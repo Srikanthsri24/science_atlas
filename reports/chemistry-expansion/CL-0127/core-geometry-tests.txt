@@ -1,0 +1,23 @@
+✔ stock gauges are exact fixed-scale amount references and empty reservoirs contain no visible gas signs (5.393003ms)
+✔ actual reaction controls flame and feed signs while the cooling thermal node can remain warm (2.078978ms)
+✔ feed markers and flame geometry genuinely move through elapsed reference time (3.052288ms)
+✔ all reservoir stock corners, markers, complete plume and apparatus fit both framing envelopes (3.420077ms)
+✔ selected gas-water formation enthalpies yield the declared reaction reference (1.472474ms)
+✔ cold fuel and oxygen alone do not burn; ignition heats the node before enabling reaction (1.551888ms)
+✔ removing the igniter can sustain combustion through retained reaction heat (0.462855ms)
+✔ each missing ingredient blocks reaction while existing energy cools without vanishing (0.571727ms)
+✔ increased heat loss crosses the thermal threshold and extinguishes without consuming future fuel (0.365362ms)
+✔ finite fuel or oxygen exhaustion preserves leftovers and all element and energy accounts (2.81617ms)
+✔ history partitioning does not change analytical stock or thermal evolution (0.350253ms)
+✔ tiny positive thermal losses and long cooling tails are not erased by cancellation (0.48455ms)
+✔ guide retains chronological conditions and distinguishes ingredient removal from heat feedback (7.302154ms)
+✔ invalid stocks, powers, gates, durations and retroactive overlong histories are rejected (0.668677ms)
+✔ committing controls preserves past exposure and merges only compatible chronological intervals (0.384083ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 598.434148

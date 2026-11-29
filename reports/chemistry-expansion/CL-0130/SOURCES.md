@@ -1,0 +1,9 @@
+# CL-0130 source and model conventions
+
+Reuses the neutral-species standard gas-formation references already retrieved and documented in ../CL-0128/SOURCES.md and ../CL-0127/SOURCES.md. Implementation imports combustionChannels and channelFormation read-only from the frozen CL0128 core. This is reusable reference data, not a new claim of a measured oxygen-starved burner yield.
+
+Original derived model: for reacted methane extentξ, carbon fractionsx,y,1−x−y give CO2=xξ, CO=yξ and graphite-reference carbon=(1−x−y)ξ; all reacted H goes to2ξH2O(g). Oxygen demand=(1+x+y/2)ξ. The full-prepared-fuel allocation triangle is clipped by x+y/2<=initialO2/initialCH4−1. These equations follow element balances within the stated selected family; they do not determine real combustion products, kinetics or equilibrium. Other hydrogen products and actual soot are outside this family. Region area is geometric, not a likelihood.
+
+Official Class 8 board/year mapping remains pending. This is an original editorial investigation with internal functional/numerical review, not independent human expert certification or an official curriculum mapping. Numerical checks use exact canonical-decimal fractions and an independently implemented generic polygon clipping algorithm. The browser review covers the actual guide, native selection/camera interactions, responsive layouts and exported student reports; see review.json when finalized.
+
+Numerical convention: finite inputs are interpreted by their canonical decimal strings, with exact rational stoichiometry before floating display conversion. The feasible-region test oracle uses independent generic half-plane clipping and exact rational arithmetic with the same declared input convention. Pointer selection is quantized to one-millionth allocation increments for stable valid decimal edge selections; this is UI resolution, not a physical instrument uncertainty.

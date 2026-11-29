@@ -1,0 +1,40 @@
+✔ physical fragmentation redistributes carbon without biological mineralization (2.191851ms)
+✔ both references close carbon and CO2 capture accounts across supported controls (9.607981ms)
+✔ changing only physical fragmentation leaves biomass and respiratory curves unchanged (0.397373ms)
+✔ stable convolution agrees with independent Simpson integration at equal and nearby rates (18.286601ms)
+✖ zero carbon has undefined normalized readings and captured CO2 needs both corrections (1.492331ms)
+✔ invalid controls never enter the biological reference model (0.99496ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 509.719259
+
+✖ failing tests:
+
+test at tests/chemistry-biodegradation.test.mjs:25:1
+✖ zero carbon has undefined normalized readings and captured CO2 needs both corrections (1.492331ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 1.4000000000000001
+  - 1.4
+       ^
+  
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/tests/chemistry-biodegradation.test.mjs:26:222)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1.4000000000000001,
+    expected: 1.4,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

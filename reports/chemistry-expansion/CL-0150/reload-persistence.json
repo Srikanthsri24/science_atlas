@@ -1,0 +1,92 @@
+{
+  "tablesUnchanged": true,
+  "writingUnchanged": true,
+  "tables": [
+    "Preparation and calculation assumptions\nTrial\tTarget form\tAssumed form\tReference specimen /g\tKnown target fraction /1\tApply fraction\tGrid /g\tPhysical /s\tGuide /s\tChosen /s\tNote\n1\tbicarbonate\tbicarbonate\t8.4\t1\tYes\t0.001\t200\t180\tManual\tFull 180-second 2D guide endpoint: subtract the supplied 12.5 g receiver tare from the 20.9 g gross reading.\n2\tbicarbonate\tbicarbonate\t8.4\t1\tYes\t0.001\t200\t180\tManual\tFull 180-second 3D guide endpoint agrees with the 2D reference; camera orbit and zoom do not change the specimen.\n3\tpentahydrate\tsulfate\t24.968\t0.8\tIgnored\t0.001\t45.281\tManual\t27.1686\tSelected hydrate run paused during delivery. These are reference inventories; settled balance and inferred-amount columns remain pending.\n4\tpentahydrate\tsulfate\t24.968\t0.8\tIgnored\t0.001\t200\tManual\t120\tSelected 120-second hydrate run: 24.968 g specimen at known target fraction 0.8 gives 19.9744 g target and 0.0800009612 mol. The explicitly wrong anhydrous assumption with ignored fraction gives 0.156439142 mol.\n5\tsalt\tsalt\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n6\tbicarbonate\tbicarbonate\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n7\tcarbonate\tcarbonate\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n8\thydroxide\thydroxide\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n9\tsucrose\tsucrose\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n10\twater\twater\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n11\tsulfate\tsulfate\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n12\tpentahydrate\tpentahydrate\t24.968\t0.8\tYes\t0.001\t200\tManual\tManual\t\n13\tpentahydrate\tsulfate\t0\t0.8\tYes\t0.001\t200\tManual\tManual\t\n14\tpentahydrate\tsulfate\t10\t0\tYes\t0.001\t200\tManual\tManual\t\n15\tpentahydrate\tsulfate\t10\t1\tYes\t0.001\t200\tManual\tManual\t\n16\twater\twater\t10\t1\tYes\t0.1\t200\tManual\tManual\t\n17\twater\twater\t0\t1\tYes\t0.1\t200\tManual\tManual\t\n18\tbicarbonate\tbicarbonate\t8.401\t1\tYes\t0.001\t200\tManual\tManual\t",
+    "Current reference mass and composition ledgers\nTrial\tStock /g\tIn flight /g\tReceived /g\tTarget /g\tUnspecified /g\tCrystal water /g\tFormula core /g\tReference amount /mol\tCorrect M /g mol⁻¹\tAssumed M /g mol⁻¹\n1\t0\t0\t8.4\t8.4\t0\t0\t8.4\t0.0999931323\t84.0057693\t84.0057693\n2\t0\t0\t8.4\t8.4\t0\t0\t8.4\t0.0999931323\t84.0057693\t84.0057693\n3\t20.728711\t0.221937778\t4.0173512\t3.21388096\t0.80347024\t1.15945933\t2.05442163\t0.0128721547\t249.677\t159.602\n4\t0\t0\t24.968\t19.9744\t4.9936\t7.20608658\t12.7683134\t0.0800009612\t249.677\t159.602\n5\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.341794642\t58.4397693\t58.4397693\n6\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.237774145\t84.0057693\t84.0057693\n7\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.199572368\t100.086\t100.086\n8\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.269589159\t74.092\t74.092\n9\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.0583540025\t342.297\t342.297\n10\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t1.10876492\t18.015\t18.015\n11\t0\t0\t24.968\t19.9744\t4.9936\t0\t19.9744\t0.125151314\t159.602\t159.602\n12\t0\t0\t24.968\t19.9744\t4.9936\t7.20608658\t12.7683134\t0.0800009612\t249.677\t249.677\n13\t0\t0\t0\t0\t0\t0\t0\t0\t249.677\t159.602\n14\t0\t0\t10\t0\t10\t0\t0\t0\t249.677\t159.602\n15\t0\t0\t10\t10\t0\t3.6076611\t6.3923389\t0.0400517469\t249.677\t159.602\n16\t0\t0\t10\t10\t0\t0\t10\t0.555092978\t18.015\t18.015\n17\t0\t0\t0\t0\t0\t0\t0\t0\t18.015\t18.015\n18\t0\t0\t8.401\t8.401\t0\t0\t8.401\t0.100005036\t84.0057693\t84.0057693",
+    "Settled observations and basis comparison\nTrial\tGross /g\tNet /g\tTarget /g\tCorrect /mol\tUnder assumption /mol\tBasis bias /mol\tRelative bias /%\tQuantization bias /mol\tLower /mol\tUpper /mol\tFormula match\tFraction match\tStage\n1\t20.9\t8.4\t8.4\t0.0999931323\t0.0999931323\t0\t0\t0\t0.0999871803\t0.0999990843\tYes\tYes\tSettled\n2\t20.9\t8.4\t8.4\t0.0999931323\t0.0999931323\t0\t0\t0\t0.0999871803\t0.0999990843\tYes\tYes\tSettled\n3\tPending\tPending\tPending\tPending\tPending\tPending\tPending\tPending\tPending\tPending\tNo\tNo\tNot yet eligible\n4\t37.468\t24.968\t19.9744\t0.0800009612\t0.156439142\t0.0764381811\t95.5465784\t0\t0.0799993592\t0.0800025633\tNo\tNo\tSettled\n5\t37.468\t24.968\t19.9744\t0.341794642\t0.341794642\t0\t0\t0\t0.341787797\t0.341801486\tYes\tYes\tSettled\n6\t37.468\t24.968\t19.9744\t0.237774145\t0.237774145\t0\t0\t0\t0.237769384\t0.237778907\tYes\tYes\tSettled\n7\t37.468\t24.968\t19.9744\t0.199572368\t0.199572368\t0\t0\t0\t0.199568371\t0.199576364\tYes\tYes\tSettled\n8\t37.468\t24.968\t19.9744\t0.269589159\t0.269589159\t0\t0\t0\t0.269583761\t0.269594558\tYes\tYes\tSettled\n9\t37.468\t24.968\t19.9744\t0.0583540025\t0.0583540025\t0\t0\t0\t0.0583528339\t0.0583551711\tYes\tYes\tSettled\n10\t37.468\t24.968\t19.9744\t1.10876492\t1.10876492\t0\t0\t0\t1.10874271\t1.10878712\tYes\tYes\tSettled\n11\t37.468\t24.968\t19.9744\t0.125151314\t0.125151314\t0\t0\t0\t0.125148808\t0.12515382\tYes\tYes\tSettled\n12\t37.468\t24.968\t19.9744\t0.0800009612\t0.0800009612\t0\t0\t0\t0.0799993592\t0.0800025633\tYes\tYes\tSettled\n13\t12.5\t0\t0\t0\t0\t0\tUndefined\t0\t0\t0.00000160206987\tNo\tYes\tSettled\n14\t22.5\t10\t0\t0\t0\t0\tUndefined\t0\t0\t0\tNo\tYes\tSettled\n15\t22.5\t10\t10\t0.0400517469\t0.0626558564\t0.0226041096\t56.4372627\t0\t0.0400497443\t0.0400537494\tNo\tYes\tSettled\n16\t22.5\t10\t10\t0.555092978\t0.555092978\t0\t0\t0\t0.552317513\t0.557868443\tYes\tYes\tSettled\n17\t12.5\t0\t0\t0\t0\t0\tUndefined\t0\t0\t0.00277546489\tYes\tYes\tSettled\n18\t20.901\t8.401\t8.401\t0.100005036\t0.100005036\t0\t0\t0\t0.0999990843\t0.100010988\tYes\tYes\tSettled",
+    "Calculated target preparation; not an observed successful dose\nTrial\tTarget /mol\tRequired /g\tNearest grid /g\tNearest inferred /mol\tResidual /mol\tWithin 50 g range\tResolvable on grid\n1\t0.1\t8.40057693\t8.401\t0.100005036\t0.00000503622553\tYes\tYes\n2\t0.1\t8.40057693\t8.401\t0.100005036\t0.00000503622553\tYes\tYes\n3\t0.1\t31.209625\t31.21\t0.100001202\t0.00000120155241\tYes\tYes\n4\t0.1\t31.209625\t31.21\t0.100001202\t0.00000120155241\tYes\tYes\n5\t0.1\t7.30497116\t7.305\t0.100000395\t3.94799642e-7\tYes\tYes\n6\t0.1\t10.5007212\t10.501\t0.100002655\t0.00000265543667\tYes\tYes\n7\t0.1\t12.51075\t12.511\t0.100001998\t0.00000199828148\tYes\tYes\n8\t0.1\t9.2615\t9.262\t0.100005399\t0.00000539869352\tYes\tYes\n9\t0.1\t42.787125\t42.787\t0.0999997079\t-2.92143957e-7\tYes\tYes\n10\t0.1\t2.251875\t2.252\t0.100005551\t0.00000555092978\tYes\tYes\n11\t0.1\t19.95025\t19.95\t0.0999987469\t-0.00000125311713\tYes\tYes\n12\t0.1\t31.209625\t31.21\t0.100001202\t0.00000120155241\tYes\tYes\n13\t0.1\t31.209625\t31.21\t0.100001202\t0.00000120155241\tYes\tYes\n14\t0.1\tImpossible\tUndefined\tUndefined\tUndefined\tNo\tNo\n15\t1\t249.677\t249.677\t1\t0\tNo\tYes\n16\t0.001\t0.018015\t0\t0\t-0.001\tYes\tNo\n17\t0\t0\t0\t0\t0\tYes\tYes\n18\t0.1\t8.40057693\t8.401\t0.100005036\t0.00000503622553\tYes\tYes"
+  ],
+  "writing": [
+    {
+      "label": "Formula weighing practical plan",
+      "value": "Predict n = wm/M. Compare copper(II) sulfate pentahydrate with an explicitly incorrect anhydrous formula assumption, using the same supplied 80% target fraction. Record reference inventories during delivery and the settled gross and tare readings separately."
+    },
+    {
+      "label": "Formula weighing observation note 1",
+      "value": "Full 180-second 2D guide endpoint: subtract the supplied 12.5 g receiver tare from the 20.9 g gross reading."
+    },
+    {
+      "label": "Formula weighing observation note 2",
+      "value": "Full 180-second 3D guide endpoint agrees with the 2D reference; camera orbit and zoom do not change the specimen."
+    },
+    {
+      "label": "Formula weighing observation note 3",
+      "value": "Selected hydrate run paused during delivery. These are reference inventories; settled balance and inferred-amount columns remain pending."
+    },
+    {
+      "label": "Formula weighing observation note 4",
+      "value": "Selected 120-second hydrate run: 24.968 g specimen at known target fraction 0.8 gives 19.9744 g target and 0.0800009612 mol. The explicitly wrong anhydrous assumption with ignored fraction gives 0.156439142 mol."
+    },
+    {
+      "label": "Formula weighing observation note 5",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 6",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 7",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 8",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 9",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 10",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 11",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 12",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 13",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 14",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 15",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 16",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 17",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing observation note 18",
+      "value": ""
+    },
+    {
+      "label": "Formula weighing practical conclusion",
+      "value": "Use the complete prepared formula, subtract tare, and multiply net mass by the supplied target fraction before dividing by M. Omitting crystal water or ignoring the fraction changes the assumed answer without changing the specimen. The balance alone does not establish purity."
+    }
+  ]
+}

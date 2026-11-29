@@ -1,0 +1,15 @@
+# CL-0135 — compare thermoplastic and cured thermoset networks
+
+In progress; no completion claim. Class8 is an editorial path, official mapping pending.
+
+Original split workbench: a load-controlled tensile creep apparatus, paired force/displacement readouts and a microscope topology inset. Unconnected linear chains versus a permanently crosslinked schematic network; diagrams are statistical topology, not atomistic geometry. Curing is distinguished from heating an already cured thermoset. A thermoset can soften and creep; it is not infinitely rigid and sufficiently severe heating can degrade either category. No universal melting/strength claims.
+
+Use declared small-strain phenomenological references: a Maxwell liquid (spring Em in series with dashpot eta) for terminal thermoplastic response, versus an equilibrium spring Eeq in parallel with that Maxwell arm for a cured network. This is an illustrative comparison, not a fitted named polymer, glass transition, crystallization, curing or degradation model. Thermoplastic elastomer and dynamic covalent network exceptions must be stated. Crosslinks are not removed by the simulation's heating controls.
+
+Choose one isothermal preparation per experiment. Both use the same selected Em and eta(T); eta(T)=eta293.15 exp[Ea/R(1/T−1/293.15)]. Arrhenius is selected reference scaling, not a universal polymer law. No thermal expansion. Temperature changes start a fresh run; never silently switch temperature inside an isothermal closed form.
+
+Stress pulse sigma0 from t=0 to hold time h, then unload. Strain jumps elastically at loading and unloading. Maxwell epsilon=sigma0/Em+sigma0*t/eta while loaded, residual sigma0*h/eta after unloading. Cured reference has total modulus E0=Em+Eeq, retardation tau=eta*E0/(Em*Eeq), creep J=1/E0+Em/(Eeq*E0)(1−exp(−t/tau)). During recovery epsilon=sigma0*Em/(Eeq*E0)(1−exp(−h/tau))*exp(−(t−h)/tau). Evaluate with expm1 to avoid cancellation. At t=h report right-continuous unloaded state; record h-left separately if needed using explicit phase/time, not arbitrary epsilon.
+
+Inputs bounded so worst Maxwell strain remains <10%: Em0.5–5MPa, Eeq0.1–2MPa, eta293.15 100–10000MPa s, Ea0–40kJ/mol,T293–353K,stress0–1kPa,hold10–300s,time0–600s. All unit conversions explicit. Apparatus extension mm=initial gauge length50mm*strain; no hidden physical magnification; optional labelled display magnification only, same for both specimens. Total original lengths and cross-sectional area explicit; load F=sigma*A. Topology inset deforms affinely as a schematic relation, not a molecular dynamics computation.
+
+Next: strict core validation; independent high precision oracle/mutation audit; shared geometry and original SVG/R3F apparatus; 180s explanation and >=120s chosen run; all measured/derived table values, formulas, report and input provenance; actual complete playback, native camera, responsive matrix and persisted notebook. Do not mark ready until these exist and pass. Preserve frozen CL0134 and prior labs.

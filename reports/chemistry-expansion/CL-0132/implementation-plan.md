@@ -1,0 +1,19 @@
+# CL-0132 — Activated-carbon adsorption investigation
+
+In progress; no implemented/reviewed claim. Class8 is an editorial path pending board/year mapping. Goal remains270distinct labs; reviewed131, published125, nextpush150.
+
+Original finite-batch model with contact, ideal solid/liquid separation and clear-filtrate readout. Students vary carbon dose, initial dissolved dye and contact time, distinguish adsorption from destruction, and account for dissolved dye plus carbon-retained dye. A filter removes suspended carbon; an illustrative ideal dissolved-phase optical response is only available for nonzero clear filtrate. Removing visible colour does not establish drinking-water safety or complete contaminant removal.
+
+Planned controls: liquid volume50–500mL; initial dye0–100mg/L; carbon0–5g; reference maximum capacity0–40mg/g; affinity0–.2L/mg; prescribed relaxation rate0–.5/min; contact time0–60min; ideal transfer fraction0–1. Constants are original illustrative reference parameters, not measured activated-carbon/dye performance. No competition, pH/speciation, pore diffusion calibration, temperature dependence, irreversible destruction, carbon regeneration or real apparatus calibration.
+
+Derivation at fixed conditions:
+
+- V=volumeMl/1000L; M0=C0Vmg; S=m qmaxmg.
+- Equilibrium site fraction theta=K Ce/(1+K Ce), from equal selected adsorption/desorption site rates. Qeq=S theta. The batch balance M0=V Ce+Qeq gives (V K)Ce²+[V+K(S−M0)]Ce−M0=0. Use a stable positive-root branch with explicit zero stock/dose/capacity/affinity limits; independently verify by monotone bisection.
+- Simplified relaxation A(t)=Qeq[1−exp(−k t)] and D=M0−A. This is an explicit reference approach to the finite-batch endpoint, not a fitted intraparticle-diffusion law. Use complementary evaluation near complete uptake rather than erasing positive dissolved dye through cancellation.
+- Contact/separation uses a fixed final-contact snapshot. At transfer fraction f, donor liquid/dissolved dye/carbon/adsorbed dye are multiplied by1−f; clear receiver liquid/dissolved dye and filter-retained carbon/adsorbed dye byf. No additional adsorption occurs during this ideal separation; no filter holdup or liquid loss. All liquid, dye and carbon inventories close.
+- Clear filtrate concentration remains D/V when f>0. Optional illustrative absorbance Aopt=alpha*l*C with alpha=.015L/(mg cm), l=1cm and transmission10^(−Aopt); these optical constants are not measured dye extinction data. No reading before clear filtrate exists; real turbid suspensions are not treated as dissolved-dye spectrometry.
+
+Visualization: original metered contact beaker, stirrer/carbon granules, adsorption-site magnifier that explicitly represents model occupancy, funnel/filter-retained carbon and clear receiver. Animate conserved inventory transfer through filter and changing dissolved concentration; do not add decorative unaccounted dye or product. Static particle marks are representative, not molecular counts. At least180second guide with contact, separation, readout and a comparison; separate>=60second manual animation. Usable2Dand3D formats/theatre, transparent vessel/labels/flow controls, native camera, clear projected/model curves if helpful.
+
+Practical: independent preparation, contact/loading, separation inventory and optical-result tables. Formula substitutions for equilibrium root/balance, time approach, remaining dissolved inventory, loading/capacity fraction, all transfer accounts and optical readout. Original student plan/conclusion, strict guide provenance, bounded persistent notebook and escaped exam-style download. Independent high-precision/bisection oracle, boundary/seeded/equilibrium-capacity and cancellation tests, numerical/report mutations, actual playback/native controls, zero/max cases, sixviewports×bothformats×bothmodes×normal/theatre, persistence/export and finalregression/TS/build before frozenreview.

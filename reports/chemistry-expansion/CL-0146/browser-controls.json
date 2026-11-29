@@ -1,0 +1,116 @@
+{
+  "presets": [
+    {
+      "name": "Omit mixing",
+      "text": "Prepare the dilution series\nStock concentration: 0.1 mol/L\nNominal aliquot: 5 mL\nNominal prepared volume: 50 mL\nNumber of dilution stages: 3\nSupplied aliquot bias: 0 %\nImposed mixing completion: 0\nPhysical protocol time: 140 s\nDefault tenfold series\nOmit mixing\nPartial mixing\nBiased aliquot\nBlank stock\nRun selected protocol · 120 s\n\nActual aliquot 5 mL + diluent 45 mL = 50 mL. Volume-based factor per stage: 10.\n\nFinal historical concentration: 0.01 mol/L. Fully mixed actual-volume prediction: 0.0001 mol/L.\n\nRecord dilution observation\n\n2/30 observations. Saved preparation settings, time-gated observations and worked calculations."
+    },
+    {
+      "name": "Partial mixing",
+      "text": "Prepare the dilution series\nStock concentration: 0.1 mol/L\nNominal aliquot: 5 mL\nNominal prepared volume: 50 mL\nNumber of dilution stages: 3\nSupplied aliquot bias: 0 %\nImposed mixing completion: 0.5\nPhysical protocol time: 140 s\nDefault tenfold series\nOmit mixing\nPartial mixing\nBiased aliquot\nBlank stock\nRun selected protocol · 120 s\n\nActual aliquot 5 mL + diluent 45 mL = 50 mL. Volume-based factor per stage: 10.\n\nFinal historical concentration: 0.003025 mol/L. Fully mixed actual-volume prediction: 0.0001 mol/L.\n\nRecord dilution observation\n\n3/30 observations. Saved preparation settings, time-gated observations and worked calculations."
+    },
+    {
+      "name": "Biased aliquot",
+      "text": "Prepare the dilution series\nStock concentration: 0.1 mol/L\nNominal aliquot: 5 mL\nNominal prepared volume: 50 mL\nNumber of dilution stages: 3\nSupplied aliquot bias: 10 %\nImposed mixing completion: 1\nPhysical protocol time: 140 s\nDefault tenfold series\nOmit mixing\nPartial mixing\nBiased aliquot\nBlank stock\nRun selected protocol · 120 s\n\nActual aliquot 5.5 mL + diluent 45 mL = 50.5 mL. Volume-based factor per stage: 9.1818182.\n\nFinal historical concentration: 0.00012918555 mol/L. Fully mixed actual-volume prediction: 0.00012918555 mol/L.\n\nRecord dilution observation\n\n4/30 observations. Saved preparation settings, time-gated observations and worked calculations."
+    },
+    {
+      "name": "Blank stock",
+      "text": "Prepare the dilution series\nStock concentration: 0 mol/L\nNominal aliquot: 5 mL\nNominal prepared volume: 50 mL\nNumber of dilution stages: 3\nSupplied aliquot bias: 0 %\nImposed mixing completion: 1\nPhysical protocol time: 140 s\nDefault tenfold series\nOmit mixing\nPartial mixing\nBiased aliquot\nBlank stock\nRun selected protocol · 120 s\n\nActual aliquot 5 mL + diluent 45 mL = 50 mL. Volume-based factor per stage: 10.\n\nFinal historical concentration: 0 mol/L. Fully mixed actual-volume prediction: 0 mol/L.\n\nRecord dilution observation\n\n5/30 observations. Saved preparation settings, time-gated observations and worked calculations."
+    },
+    {
+      "name": "Default tenfold series",
+      "text": "Prepare the dilution series\nStock concentration: 0.1 mol/L\nNominal aliquot: 5 mL\nNominal prepared volume: 50 mL\nNumber of dilution stages: 3\nSupplied aliquot bias: 0 %\nImposed mixing completion: 1\nPhysical protocol time: 0 s\nDefault tenfold series\nOmit mixing\nPartial mixing\nBiased aliquot\nBlank stock\nRun selected protocol · 120 s\n\nActual aliquot 5 mL + diluent 45 mL = 50 mL. Volume-based factor per stage: 10.\n\nFinal historical concentration: Not yet delivered. Fully mixed actual-volume prediction: 0.0001 mol/L.\n\nRecord dilution observation\n\n6/30 observations. Saved preparation settings, time-gated observations and worked calculations."
+    }
+  ],
+  "endpoints": [
+    {
+      "label": "Stock concentration",
+      "endpoint": "Home",
+      "value": "0"
+    },
+    {
+      "label": "Stock concentration",
+      "endpoint": "End",
+      "value": "1"
+    },
+    {
+      "label": "Nominal aliquot",
+      "endpoint": "Home",
+      "value": "1"
+    },
+    {
+      "label": "Nominal aliquot",
+      "endpoint": "End",
+      "value": "10"
+    },
+    {
+      "label": "Nominal prepared volume",
+      "endpoint": "Home",
+      "value": "20"
+    },
+    {
+      "label": "Nominal prepared volume",
+      "endpoint": "End",
+      "value": "50"
+    },
+    {
+      "label": "Number of dilution stages",
+      "endpoint": "Home",
+      "value": "2"
+    },
+    {
+      "label": "Number of dilution stages",
+      "endpoint": "End",
+      "value": "5"
+    },
+    {
+      "label": "Supplied aliquot bias",
+      "endpoint": "Home",
+      "value": "-10"
+    },
+    {
+      "label": "Supplied aliquot bias",
+      "endpoint": "End",
+      "value": "10"
+    },
+    {
+      "label": "Imposed mixing completion",
+      "endpoint": "Home",
+      "value": "0"
+    },
+    {
+      "label": "Imposed mixing completion",
+      "endpoint": "End",
+      "value": "1"
+    },
+    {
+      "label": "Physical protocol time",
+      "endpoint": "Home",
+      "value": "0"
+    },
+    {
+      "label": "Physical protocol time",
+      "endpoint": "End",
+      "value": "220"
+    }
+  ],
+  "inspectionClamp": {
+    "selected": "2",
+    "text": "Tube 251 mLSolution detail"
+  },
+  "axisLinear": "00.0250.050.0750.1StockTube 1Tube 2Tube 3Concentration /mol L⁻¹ · linear",
+  "axisLog": "0.00010.00056230.0031620.017780.1StockTube 1Tube 2Tube 3Concentration /mol L⁻¹ · logarithmic",
+  "persistenceLiteral": {
+    "conclusion": "Final fully mixed concentration is 0.0001 mol/L. Literal </script><script>alert(1)</script> stays text.",
+    "note": "Three complete tenfold preparations. Literal <b>note</b> stays text.",
+    "plan": "Compare fully mixed and partial mixing. Literal test: <img src=x onerror=alert(1)>",
+    "rows": 18,
+    "tables": 6
+  },
+  "persistenceFinal": {
+    "conclusion": "Three fully mixed tenfold steps reduce 0.1 mol/L stock to 0.0001 mol/L. In the imposed two-compartment model, omitted mixing gives 0.01 mol/L in the last preparation, and half mixing gives 0.003025 mol/L. With a +10% aliquot bias, the prepared volume is 50.5 mL, not 50 mL. A blank stock remains zero; concentration-inferred dilution is undefined for 0/0. Each observation must be interpreted using its own settings and time.",
+    "note": "Three fully mixed 5 mL aliquots, each delivered into 45 mL diluent, give prepared concentrations of 0.01, 0.001 and 0.0001 mol/L. Earlier tubes retain 45 mL after the next transfer.",
+    "plan": "Compare successive fully mixed dilutions with omitted mixing, partial mixing, supplied aliquot bias and blank stock. Record preparation settings and physical time. Distinguish historical prepared concentrations from retained solution and sampled layers.",
+    "rows": 77,
+    "tables": 22
+  }
+}

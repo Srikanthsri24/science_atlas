@@ -1,0 +1,70 @@
+✔ schematic permanent graph bridges four chains and preserves topology under strain (3.350935ms)
+✔ display has declared equal magnification, finite bounds and physically unchanged results (4.975666ms)
+✔ guide lasts180seconds, reaches600modelseconds and unloads at105presentationseconds (0.602647ms)
+✔ input-only notebook validates bounded trials, text and exact guide provenance (3.370555ms)
+✔ three observation tables match headers and contain original physical readings (1.669692ms)
+✖ worked calculations cover units, physical force/strain, two time scales and energy (2.827809ms)
+✖ exam report safely escapes input and carries reconstructible preparation only (4.169399ms)
+✔ network model validates every field and copies bounded scientific inputs (3.061738ms)
+✔ constant stress has correct elastic impulses and right-continuous unloading (1.129794ms)
+✔ stress superposition, thermal time scaling and geometric units are independent (0.92875ms)
+✔ all domain corners close force, strain compatibility and energy without clipping (14.49085ms)
+✔ independent RK4 dashpot evolution agrees with closed form across load and recovery (47.460486ms)
+✔ terminal reference retains viscous deformation; cured reference recovers after unloading (0.246831ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 11
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 780.095254
+
+✖ failing tests:
+
+test at tests/chemistry-polymer-network-record.test.mjs:5:1
+✖ worked calculations cover units, physical force/strain, two time scales and energy (2.827809ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   24,
+      25,
+  -   26
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/tests/chemistry-polymer-network-record.test.mjs:5:176)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 24, 25 ],
+    expected: [ 25, 26 ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/chemistry-polymer-network-record.test.mjs:6:1
+✖ exam report safely escapes input and carries reconstructible preparation only (4.169399ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  98 !== 102
+  
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/tests/chemistry-polymer-network-record.test.mjs:6:246)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 98,
+    expected: 102,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

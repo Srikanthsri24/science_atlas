@@ -152,35 +152,35 @@ This is the complete development list, not a claim that all labs are finished. C
 - **CL-0123** — Compare reactivity through metal-displacement reactions · ready
 - **CL-0124** — Observe metal reactions with dilute acid in a chosen model · ready
 - **CL-0125** — Compare metal-oxide and non-metal-oxide behaviour · ready
-- **CL-0126** — Balance atoms in a simple reaction model · planned
-- **CL-0127** — Investigate a combustion triangle using controlled conditions · planned
-- **CL-0128** — Compare complete and incomplete combustion of a fuel model · planned
-- **CL-0129** — Compare fuel energy per gram using calorimetry · planned
-- **CL-0130** — Investigate how oxygen availability changes combustion products · planned
-- **CL-0131** — Compare biodegradable and persistent material breakdown models · planned
-- **CL-0132** — Investigate adsorption by activated carbon · planned
-- **CL-0133** — Compare oil cleanup by adsorption and decantation · planned
-- **CL-0134** — Investigate polymer-chain length and a stated property model · planned
-- **CL-0135** — Compare thermoplastic and thermoset network structures · planned
-- **CL-0136** — Investigate alloy composition and a chosen property model · planned
-- **CL-0137** — Compare water purification methods and their limits · planned
-- **CL-0138** — Investigate conservation of mass during precipitation · planned
+- **CL-0126** — Balance atoms in a simple reaction model · ready
+- **CL-0127** — Investigate a combustion triangle using controlled conditions · ready
+- **CL-0128** — Compare complete and incomplete combustion of a fuel model · ready
+- **CL-0129** — Compare fuel energy per gram using calorimetry · ready
+- **CL-0130** — Investigate how oxygen availability changes combustion products · ready
+- **CL-0131** — Compare biodegradable and persistent material breakdown models · ready
+- **CL-0132** — Investigate adsorption by activated carbon · ready
+- **CL-0133** — Compare oil cleanup by adsorption and decantation · ready
+- **CL-0134** — Investigate polymer-chain length and a stated property model · ready
+- **CL-0135** — Compare thermoplastic and thermoset network structures · ready
+- **CL-0136** — Investigate alloy composition and a chosen property model · ready
+- **CL-0137** — Compare water purification methods and their limits · ready
+- **CL-0138** — Investigate conservation of mass during precipitation · ready
 
 ## Class 9 — Atomic and quantitative foundations
 
-- **CL-0139** — Measure the density of a regular solid with uncertainty · planned
-- **CL-0140** — Separate a colloid from a suspension using scattering evidence · planned
-- **CL-0141** — Compare true solution, colloid and suspension particle sizes · planned
-- **CL-0142** — Investigate crystallization yield and mother-liquor losses · planned
-- **CL-0143** — Compare boiling-point measurements for pure and mixed samples · planned
-- **CL-0144** — Investigate fractional distillation with relative volatility · planned
-- **CL-0145** — Find a melting-point range from a heating trace · planned
-- **CL-0146** — Calculate concentration after successive dilutions · planned
-- **CL-0147** — Verify mass conservation in a closed gas-forming reaction · planned
-- **CL-0148** — Investigate fixed mass ratios in a chosen compound · planned
-- **CL-0149** — Count particles using the mole and Avogadro constant · planned
-- **CL-0150** — Convert mass to moles for several substances · planned
-- **CL-0151** — Compare empirical and molecular formulas · planned
+- **CL-0139** — Measure the density of a regular solid with uncertainty · ready
+- **CL-0140** — Separate a colloid from a suspension using scattering evidence · ready
+- **CL-0141** — Compare true solution, colloid and suspension particle sizes · ready
+- **CL-0142** — Investigate crystallization yield and mother-liquor losses · ready
+- **CL-0143** — Compare boiling-point measurements for pure and mixed samples · ready
+- **CL-0144** — Investigate fractional distillation with relative volatility · ready
+- **CL-0145** — Find a melting-point range from a heating trace · ready
+- **CL-0146** — Calculate concentration after successive dilutions · ready
+- **CL-0147** — Verify mass conservation in a closed gas-forming reaction · ready
+- **CL-0148** — Investigate fixed mass ratios in a chosen compound · ready
+- **CL-0149** — Count particles using the mole and Avogadro constant · ready
+- **CL-0150** — Convert mass to moles for several substances · ready
+- **CL-0151** — Compare empirical and molecular formulas · in progress
 - **CL-0152** — Determine a hydrate formula from a mass-loss model · planned
 - **CL-0153** — Compare isotopes and weighted atomic mass · planned
 - **CL-0154** — Simulate Rutherford scattering at different impact parameters · planned

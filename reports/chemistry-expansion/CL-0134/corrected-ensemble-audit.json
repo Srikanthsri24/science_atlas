@@ -1,0 +1,65 @@
+{
+  "seedCount": 4000,
+  "preparation": {
+    "beadCount": 3,
+    "segmentNm": 1,
+    "temperatureK": 298,
+    "frictionKgS": 1e-11,
+    "elapsedNs": 0,
+    "perturbationNm": 0,
+    "seed": 134
+  },
+  "timeNs": 0.8101756729351144,
+  "checks": [
+    {
+      "quantity": "initial mode variance",
+      "observed": 0.3295110803414699,
+      "expected": 0.3333333333333334,
+      "tolerance": 0.04472695076831483,
+      "passed": true
+    },
+    {
+      "quantity": "one-mode-time covariance",
+      "observed": 0.13010611726071453,
+      "expected": 0.12262648039048081,
+      "tolerance": 0.03369473672899988,
+      "passed": true
+    },
+    {
+      "quantity": "initial mean",
+      "observed": 0.0019631892787345725,
+      "expected": 0,
+      "tolerance": 0.05477225575051662,
+      "passed": true
+    },
+    {
+      "quantity": "final mean",
+      "observed": 0.0018273311609067462,
+      "expected": 0,
+      "tolerance": 0.05477225575051662,
+      "passed": true
+    },
+    {
+      "quantity": "radius of gyration square",
+      "observed": 0.4411660229778386,
+      "expected": 0.4444444444444444,
+      "tolerance": 0.026666666666666665,
+      "passed": true
+    },
+    {
+      "quantity": "end-to-end square",
+      "observed": 1.9881252935406306,
+      "expected": 2,
+      "tolerance": 0.12,
+      "passed": true
+    },
+    {
+      "quantity": "centre displacement square",
+      "observed": 0.6741197976849599,
+      "expected": 0.666666666666667,
+      "tolerance": 0.051639777949432246,
+      "passed": true
+    }
+  ],
+  "scope": "Deterministic finite pseudo-random ensemble sanity check against Gaussian/Einstein moments; not a claim of physical material calibration or independent human review."
+}

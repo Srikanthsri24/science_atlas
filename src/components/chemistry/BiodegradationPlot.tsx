@@ -1,0 +1,11 @@
+import{useMemo}from'react';
+import{biodegradationState,type BiodegradationInputs}from'../../lib/chemistry/biodegradation';
+export default function BiodegradationPlot({q}:{q:BiodegradationInputs}){
+ const curves=useMemo(()=>Array.from({length:61},(_,days)=>biodegradationState({...q,days}).lanes.map(r=>r.mineralizedPercent)),[q.initialCarbonMg,q.activity,q.fragmentDay,q.biomassYield,q.turnoverDay,q.capture,q.blankMgDay]);
+ const s=biodegradationState(q),x=(days:number)=>48+days*8.8,y=(percent:number)=>200-percent*1.6;
+ return <figure className="panel bio-plot"><h2>Follow carbon over time</h2><svg viewBox="0 0 640 255" width="100%" role="img" aria-label="Illustrative material-carbon mineralization percentage against model incubation days, comparing both references under the same selected conditions">
+ {[0,25,50,75,100].map(p=><g key={p}><line x1="48" x2="576" y1={y(p)} y2={y(p)} stroke="currentColor" opacity=".15"/><text x="39" y={y(p)+4} textAnchor="end" fill="currentColor" fontSize="12">{p}</text></g>)}
+ {[0,15,30,45,60].map(d=><text key={d} x={x(d)} y="220" textAnchor="middle" fill="currentColor" fontSize="12">{d}</text>)}<text x="48" y="23" fill="currentColor" fontSize="13">Material carbon mineralized / %</text><text x="576" y="240" textAnchor="end" fill="currentColor" fontSize="12">Incubation / model days</text>
+ {q.initialCarbonMg===0?<text x="312" y="110" textAnchor="middle" fill="currentColor" fontSize="16">Undefined: no initial material carbon</text>:s.lanes.map((r,i)=><g key={r.id}><path d={curves.map((p,d)=>`${d?'L':'M'}${x(d)},${y(p[i]!)}`).join(' ')} fill="none" stroke={r.colour} strokeWidth="3" strokeDasharray={i?'7 5':undefined}/><circle cx={x(q.days)} cy={y(r.mineralizedPercent!)} r="5" fill={r.colour}/></g>)}
+ </svg><figcaption><span><i style={{background:s.lanes[0].colour}}/>Susceptible reference · solid</span><span><i style={{background:s.lanes[1].colour}}/>Persistent reference · dashed</span><p>Full curves are model projections under your selected fixed conditions; dots mark the current model day. These illustrative rates do not certify a real product lifetime. New biomass and small fragments are excluded from respiratory CO₂ mineralization.</p></figcaption></figure>;
+}

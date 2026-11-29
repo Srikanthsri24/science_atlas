@@ -1,0 +1,38 @@
+✔ seeded exact-mode trajectories reproduce snapshots without mutating their preparation (7.166811ms)
+✔ normal-mode coordinates have zero relative centroid and reconstruct sample observations (4.630077ms)
+✔ stored observations and drawing interpolation carry distinct time provenance (0.906007ms)
+✔ seed ensembles agree with independent thermal, perturbation and Brownian expectations (34.481821ms)
+✔ unsupported times, intervals and parameters are rejected (0.609654ms)
+✔ adjacent user seeds preserve initial mode variance and time correlation (26.895629ms)
+✖ querying each stored timestamp selects that exact sample without an off-by-one frame (1.740945ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 620.647712
+
+✖ failing tests:
+
+test at tests/chemistry-polymer-chain-motion.test.mjs:29:1
+✖ querying each stored timestamp selects that exact sample without an off-by-one frame (1.740945ms)
+  AssertionError [ERR_ASSERTION]: horizon 1, sample 27
+  
+  26 !== 27
+  
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/tests/chemistry-polymer-chain-motion.test.mjs:30:205)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 26,
+    expected: 27,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

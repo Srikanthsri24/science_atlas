@@ -1,0 +1,38 @@
+✔ all methods/aspect formats preserve volume geometry and keep liquid below vessel rims (8.604103ms)
+✔ arc-length sampling follows every physical segment and rejects malformed/stationary paths (1.260462ms)
+✔ 240s guide explicitly resets four fresh aliquots and each method has a60s section (0.390864ms)
+✖ raised apparatus is held by visible support hardware within the framing bounds (0.335243ms)
+✔ notebook stores validated inputs and enforces exact method/animation provenance (3.617355ms)
+✔ tables distinguish compartments, sample location and no-volume undefined assays (2.062436ms)
+✔ worked reference results reflect mass balances, inactivation and limited heat contribution (1.462968ms)
+✔ exam report escapes text and embeds inputs without executing supplied markup (1.226686ms)
+✔ treatment inputs validate all domains and make independent preparation copies (3.85991ms)
+✔ four independent aliquots conserve liquid, each tracer and marker-equivalent bookkeeping (28.583948ms)
+✔ coarse capture and selective adsorption do not silently remove dissolved salt or free markers (0.256558ms)
+✔ sharp-front carbon capacity has explicit breakthrough and zero-capacity/no-dye controls (0.368499ms)
+✔ inactivation preserves represented chemical mass and distinguishes active/inactive expected equivalents (0.314641ms)
+✔ ideal condensate excludes represented nonvolatile tracers while pot concentration increases (0.24896ms)
+✔ zero collected volume is undefined and never interpreted as a clean assay (0.268906ms)
+✔ vanishing dye inputs never expose an infinite capacity threshold (0.919804ms)
+✔ outlet dye is a right-hand threshold derivative, not the collected mean (0.448954ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 16
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 626.405125
+
+✖ failing tests:
+
+test at tests/chemistry-water-purification-geometry.test.mjs:5:1
+✖ raised apparatus is held by visible support hardware within the framing bounds (0.335243ms)
+  ReferenceError [Error]: G is not defined
+      at TestContext.<anonymous> (file:///Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/tests/chemistry-water-purification-geometry.test.mjs:5:198)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

@@ -301,6 +301,11 @@ path.write_text(json.dumps(dict(schemaVersion=1,title='Science Atlas Chemistry L
     company='VisionariesAI Labs Private Limited',
     coverageNote='A 270-investigation development catalogue. Class placement is editorial, not certified board alignment. A listed lab is not counted implemented until its review fields pass.',
     labs=rows),indent=2,ensure_ascii=False)+'\n')
+# The application imports the source catalogue, while static exports also serve
+# this public copy. Keep both on the same review ledger when regenerating.
+public_path = Path('public/data/chemistry-labs.json')
+public_path.parent.mkdir(parents=True, exist_ok=True)
+public_path.write_bytes(path.read_bytes())
 out = Path('reports/chemistry-expansion')
 out.mkdir(parents=True,exist_ok=True)
 lines = ['# Chemistry Labs — Complete Development List','','270 distinct investigations · Classes 1–12 · VisionariesAI Labs Private Limited','',

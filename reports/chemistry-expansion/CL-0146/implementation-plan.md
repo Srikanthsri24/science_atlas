@@ -1,0 +1,11 @@
+# CL-0146 — concentration after successive dilutions
+
+Previous goal turn made verified progress: CL0145 completed;145/270 reviewed locally,125published. Next push150. Preserve all frozen source hashes and146pre-existing staged blobs. CL0146 remains in_progress until reviewed.
+
+Build an original quantitative2–5stage serial-dilution bench. Fixed100mL stock, nominal aliquot1–10mL, nominal final preparation20–50mL, nonreactive stock0–1mol/L, supplied delivery bias±10%, mixing completion0–1. Each tube is preloaded with W=Vnominal-Anominal; actual aliquot A=Anominal(1+bias/100). Actual total preparation is W+A. No reaction, contraction, evaporation, adsorption, wet film or carryover; each transfer uses a clean tip.
+
+Use a declared two-compartment sample-bias illustration, not CFD or a prediction of real stratification. Delivered material initially enters an upper compartment; imposed mixing transfers solute to the lower diluent compartment conservatively. The next aliquot removes the upper compartment, so incomplete mixing may make it unrepresentative of the bulk. At complete mixing, Cj=C0[A/(W+A)]^j; at arbitrary completion mu, upper-retention ratio q=d+(1-d)(1-mu), prepared bulk Cj=C0*d*q^(j-1). Retained current averages differ from historical prepared values after biased upper-layer withdrawal.
+
+Explicit aspiration, pipette hold/move, release,0.5s imposed stream lag, arrival, mixing and clean-tip retirement. Conserve solution volume and solute in stock, both tube compartments, pipette and in-flight liquid at every time. Never teleport liquid or count future prepared concentrations as completed observations. Zero-solute controls keep concentration0 but concentration-derived ratios/relative errors undefined where appropriate.
+
+180s guide,120s selected procedural run, original SVG/R3F apparatus and real changing fills/layers/pipette content, scope-labelled mixing and flow markers, log/linear concentration evidence, observation tables, unit-bearing substitutions and original exam report. Independent Decimal/protocol audit, model/record/geometry/mutation tests, actual playback/native/responsive/download/persistence verification before readiness. Editorial Class9 placement is not an official board mapping.

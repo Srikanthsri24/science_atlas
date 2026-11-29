@@ -1,0 +1,52 @@
+{
+  "labId": "CL-0133",
+  "status": "in_progress",
+  "completedChecks": {
+    "numerical": "2572 cases /92592 independent fields;16 mutations rejected",
+    "practical": "27 fixture observations/972 workings;24 mutations rejected;25 actual browser observations/900 workings independently passed;literal text and reload preserved",
+    "animation": "Actual180s 2D and3D plus120s manual completed;25-record guide pause/resume/toolbar pause now verified after notebook memoization",
+    "responsive": "Strict96cases verify actual viewport,format,pressedmode,theatreclass plus aspect,overflow,text bounds/overlap;dark phone confirmed and light/default viewport restored",
+    "navigation": "Class8 back/searchCL0133/open working preview returns25savedobservations",
+    "focused": "21 passed after notebook memoization; TypeScript terminal0; full3771 regression passed before memo-only change",
+    "build": "Final notebook viewer Vite build session79010 terminal0,34.12s",
+    "nativeControls": "Actual unlocked-Mac drag, upward wheel and native AX reset visibly passed; native-orbit.png/native-wheel.png/native-reset.png and native-controls.json. Restored normal landscape/default viewport/light theme/25 observations."
+  },
+  "remainingChecks": [
+    "Final regression and TypeScript processes must return terminal success",
+    "Write final frozen review and update catalogue/ledger, then rebuild reviewed catalogue"
+  ],
+  "sourceHashes": {
+    "src/lib/chemistry/oilCleanup.ts": "195b7321c7378e308c864c513bc5e322bf2f1075b91633ed10f237b8e337f402",
+    "src/lib/chemistry/tiltedBeaker.ts": "640d239bb0815a42c36231c7f6d8656ff766684a840aa0087fcbaf4755f904cb",
+    "src/lib/chemistry/oilCleanupGeometry.ts": "cdc21da87c2a6df54e021dc234d691cd4fbcae17ca47c37ca39caf44e86a32bc",
+    "src/lib/chemistry/oilCleanupRecord.ts": "89a8c82152c5b593ea24f8b36092fee91d766a31e77421f16e7f412d300dbf29",
+    "src/components/chemistry/OilCleanupDiagram.tsx": "e599ececf16ed8f080102e8e674a232025366d9c9b2ed237320e737b831671eb",
+    "src/components/chemistry/OilCleanupViewer.tsx": "1b2b24e5e4098083b3dacda056141b3380637d62a5910aaba274cb792e77cb69",
+    "src/components/chemistry/OilCleanupLab.tsx": "1db825602b46825c58ef56320276a7607344912db45b8ba5121f20b519cb88f1",
+    "src/components/chemistry/oilCleanup.css": "605576faf60de9d7830248d5ae32ecb602bc290896f80438867553c151bbc7a4"
+  },
+  "evidenceHashes": {
+    "reports/chemistry-expansion/CL-0133/numerical-validation.txt": "fd1725accee0c7bc3fc3de4565657780d011bfcbcdcb87d4ad880e3fd9a47ace",
+    "reports/chemistry-expansion/CL-0133/numerical-mutation-validation.txt": "cda33a8bb785cf410a04d452be105e51b0add227e053766e09c72697eb330284",
+    "reports/chemistry-expansion/CL-0133/report-validation.txt": "25c250ed24f65584dca8feece892abc43749cfd315576c3c7a4ac3fb32e69029",
+    "reports/chemistry-expansion/CL-0133/report-mutation-validation.txt": "c0833902f07086dd7361537af3ac388559ab01ce3b80e975ed6d478415bee89e",
+    "reports/chemistry-expansion/CL-0133/browser-report-25-validation.txt": "729583b57a1e1c4cf7c6a20d85f2930fa0324adabb4aaa5ac17bd2d4fbb8c591",
+    "reports/chemistry-expansion/CL-0133/strict-final-96-layouts.json": "1309d6775f578bb64245a4d8fe6b3a43dae53b7415495817a9370ed3062b9ff2",
+    "reports/chemistry-expansion/CL-0133/notebook-playback-controls.json": "12a1ac5af248733e861a30b7208519ee98980d2f6496babcbd29c62b6ebe65a9",
+    "reports/chemistry-expansion/CL-0133/notebook-typescript.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/chemistry-expansion/CL-0133/notebook-focused-tests.txt": "fea335a9d4c5e8430c234df999ff61c5705e8d8d3d74290bc45a914f188916d6",
+    "reports/chemistry-expansion/CL-0133/corrected-regression-tests.txt": "11dea9b3eb262bfed11425abfdc797028c8758c781b03ab2b88d150b981ec67d",
+    "reports/chemistry-expansion/CL-0133/2d-playback.json": "7253ce3aa7f01c412f475c72d54e19dbf7261490ae4e2a598a1d80a7fac47878",
+    "reports/chemistry-expansion/CL-0133/3d-playback-recovered.json": "46ed29bb16d95628f8adc708896f871ee875db874fbcb333e3317599094451c7",
+    "reports/chemistry-expansion/CL-0133/manual-playback.json": "ee592d409e029a8692cafb8f3911a95e9274d86d8ae8bf3900c3f78b40291c31",
+    "reports/chemistry-expansion/CL-0133/verified-dark-phone-3d.png": "efa3690b6665aa205136a1e87c860a728fcb97a9670d87dfd692bd7b8039cfa6",
+    "reports/chemistry-expansion/CL-0133/final-3d.png": "1a223baa40e215a85e8e90529abdfa70cfe6c5aae4e69500b0a0d68c45bd0bc1",
+    "reports/chemistry-expansion/CL-0133/catalogue-return.png": "c5295163d60c87974d20567ad4dddbe9b7de61afa3dc199d824258e2bbbf3fb7",
+    "reports/chemistry-expansion/CL-0133/notebook-viewer-build.txt": "84be40187b8b4dc34a6308d05303108ea81ae12b7d86e361719d23dfc5758878",
+    "reports/chemistry-expansion/CL-0133/native-orbit.png": "a5f543d97932ebfc7c05147fc02f2e492a4b28a5ee4fb5b64cff88e27ea001a1",
+    "reports/chemistry-expansion/CL-0133/native-wheel.png": "1d5aca25275bc059dad87da5756cf238f777066dc72bf35806f6a27ce995151f",
+    "reports/chemistry-expansion/CL-0133/native-reset.png": "1a223baa40e215a85e8e90529abdfa70cfe6c5aae4e69500b0a0d68c45bd0bc1",
+    "reports/chemistry-expansion/CL-0133/native-controls.json": "5b0437745dbd696fc699ef3350dc925e940da49df7adffcedda4b76375fa6f69"
+  },
+  "limitations": "Internal review only; no independent human certification, official board mapping, physical touch/FPS or measured named-oil/sorbent performance claim. Earlier non-strict96layout logs and phone-initial-unverified.png are superseded, not final evidence."
+}

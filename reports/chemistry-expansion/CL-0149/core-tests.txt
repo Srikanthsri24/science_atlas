@@ -1,0 +1,20 @@
+✔ one mole preserves the exact SI count as an integer string for every specified material (4.089434ms)
+✔ equal mass gives reciprocal-molar-mass counts while equal positive amounts give equal entity counts (4.983124ms)
+✔ particle kinds and formula multiplicities distinguish molecules, networks and ionic formula units (0.366587ms)
+✔ in-flight sample mass is not prematurely converted into received entity count (0.369977ms)
+✔ final observed balances and estimates remain unavailable during transfer and settling (2.32153ms)
+✔ exact half-up readout ties use input rationals before converting to display floats (0.271798ms)
+✔ coarse readings may obscure a nonzero reference and do not establish exact sample counts (0.265981ms)
+✔ empty references yield zero amount/count and undefined comparison ratios (0.279864ms)
+✔ mass/amount accounts, nonnegativity and correlated readout cells hold across transfer corners (52.773619ms)
+✔ sample state serializes without lossy BigInt-to-number conversion of the exact definition (0.565072ms)
+✔ invalid, coerced and unsupported sub-reference inputs are rejected (0.600928ms)
+✔ full guide and selected sequence end with eligible paired readings and preserve selected materials (1.085773ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 568.732185

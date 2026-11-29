@@ -1,0 +1,19 @@
+✔ selected gas-water formation enthalpies yield the declared reaction reference (1.281507ms)
+✔ cold fuel and oxygen alone do not burn; ignition heats the node before enabling reaction (1.257406ms)
+✔ removing the igniter can sustain combustion through retained reaction heat (0.373699ms)
+✔ each missing ingredient blocks reaction while existing energy cools without vanishing (0.458931ms)
+✔ increased heat loss crosses the thermal threshold and extinguishes without consuming future fuel (0.292705ms)
+✔ finite fuel or oxygen exhaustion preserves leftovers and all element and energy accounts (3.896029ms)
+✔ history partitioning does not change analytical stock or thermal evolution (0.397393ms)
+✔ tiny positive thermal losses and long cooling tails are not erased by cancellation (0.444521ms)
+✔ guide retains chronological conditions and distinguishes ingredient removal from heat feedback (6.4558ms)
+✔ invalid stocks, powers, gates, durations and retroactive overlong histories are rejected (0.612037ms)
+✔ committing controls preserves past exposure and merges only compatible chronological intervals (0.325022ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 524.515288

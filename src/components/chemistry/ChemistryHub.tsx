@@ -3,6 +3,31 @@ import {lazy,Suspense,useEffect,useState} from 'react';
 import {ArrowRight,ArrowLeft,FlaskConical,Download,Search,CheckCircle2,BookOpen,Layers} from 'lucide-react';
 import {chemistryLabs,chemistryClasses,chemistryClass,filterChemistryLabs,chemistryCsv} from '../../lib/chemistry/catalog';
 import './chemistry.css';
+const MolarBasisLab=lazy(()=>import('./MolarBasisLab'));
+const MoleCountingLab=lazy(()=>import('./MoleCountingLab'));
+const FixedMassRatioLab=lazy(()=>import('./FixedMassRatioLab'));
+const ClosedReactionLab=lazy(()=>import('./ClosedReactionLab'));
+const SerialDilutionLab=lazy(()=>import('./SerialDilutionLab'));
+const MeltingRangeLab=lazy(()=>import('./MeltingRangeLab'));
+const FractionalLab=lazy(()=>import('./FractionalLab'));
+const BoilingLab=lazy(()=>import('./BoilingLab'));
+const CrystallizationLab=lazy(()=>import('./CrystallizationLab'));
+const ParticleSizeLab=lazy(()=>import('./ParticleSizeLab'));
+const ScatteringEvidenceLab=lazy(()=>import('./ScatteringEvidenceLab'));
+const RegularSolidLab=lazy(()=>import('./RegularSolidLab'));
+const PrecipitationMassLab=lazy(()=>import('./PrecipitationMassLab'));
+const WaterPurificationLab=lazy(()=>import('./WaterPurificationLab'));
+const AlloyCompositionLab=lazy(()=>import('./AlloyCompositionLab'));
+const PolymerNetworkLab=lazy(()=>import('./PolymerNetworkLab'));
+const PolymerChainLab=lazy(()=>import('./PolymerChainLab'));
+const OilCleanupLab=lazy(()=>import('./OilCleanupLab'));
+const CarbonAdsorptionLab=lazy(()=>import('./CarbonAdsorptionLab'));
+const BiodegradationLab=lazy(()=>import('./BiodegradationLab'));
+const OxygenBudgetLab=lazy(()=>import('./OxygenBudgetLab'));
+const FuelCalorimetryLab=lazy(()=>import('./FuelCalorimetryLab'));
+const CombustionChannelsLab=lazy(()=>import('./CombustionChannelsLab'));
+const CombustionTriangleLab=lazy(()=>import('./CombustionTriangleLab'));
+const AtomBalanceLab=lazy(()=>import('./AtomBalanceLab'));
 const OxideNeutralLab=lazy(()=>import('./OxideNeutralLab'));
 const MetalAcidLab=lazy(()=>import('./MetalAcidLab'));
 const MetalDisplacementLab=lazy(()=>import('./MetalDisplacementLab'));
@@ -157,6 +182,31 @@ export default function ChemistryHub({classId,labId,onExisting}:{classId?:string
  if(labId==='CL-0023')return <Suspense fallback={<section className="panel">Preparing the condensation investigation…</section>}><CondensationLab/></Suspense>;
  if(labId==='CL-0024')return <Suspense fallback={<section className="panel">Preparing the tilting-container investigation…</section>}><LiquidContainerLab/></Suspense>;
  if(labId==='CL-0025')return <Suspense fallback={<section className="panel">Preparing the particle observatory…</section>}><ArrangementLab/></Suspense>;
+ if(labId==='CL-0150')return <Suspense fallback={<p>Preparing formula weighing bench…</p>}><MolarBasisLab/></Suspense>;
+ if(labId==='CL-0149')return <Suspense fallback={<p>Preparing specified-entity counting bench…</p>}><MoleCountingLab/></Suspense>;
+ if(labId==='CL-0148')return <Suspense fallback={<p>Preparing combining-mass references…</p>}><FixedMassRatioLab/></Suspense>;
+ if(labId==='CL-0147')return <Suspense fallback={<p>Preparing closed-system investigation…</p>}><ClosedReactionLab/></Suspense>;
+ if(labId==='CL-0146')return <Suspense fallback={<p>Preparing serial dilution investigation…</p>}><SerialDilutionLab/></Suspense>;
+ if(labId==='CL-0145')return <Suspense fallback={<p>Preparing melting-point investigation…</p>}><MeltingRangeLab/></Suspense>;
+ if(labId==='CL-0144')return <Suspense fallback={<p>Preparing fractional distillation column…</p>}><FractionalLab/></Suspense>;
+ if(labId==='CL-0143')return <Suspense fallback={<p>Preparing paired boiling laboratory…</p>}><BoilingLab/></Suspense>;
+ if(labId==='CL-0142')return <Suspense fallback={<p>Preparing crystallization laboratory…</p>}><CrystallizationLab/></Suspense>;
+ if(labId==='CL-0141')return <Suspense fallback={<p>Preparing particle-size laboratory…</p>}><ParticleSizeLab/></Suspense>;
+ if(labId==='CL-0140')return <Suspense fallback={<p>Preparing scattering evidence laboratory…</p>}><ScatteringEvidenceLab/></Suspense>;
+ if(labId==='CL-0139')return <Suspense fallback={<p>Preparing regular-solid measurement laboratory…</p>}><RegularSolidLab/></Suspense>;
+ if(labId==='CL-0138')return <Suspense fallback={<p>Preparing conservation-of-mass laboratory…</p>}><PrecipitationMassLab/></Suspense>;
+ if(labId==='CL-0137')return <Suspense fallback={<p>Preparing water-purification comparison…</p>}><WaterPurificationLab/></Suspense>;
+ if(labId==='CL-0136')return <Suspense fallback={<p>Preparing alloy-composition laboratory…</p>}><AlloyCompositionLab/></Suspense>;
+ if(labId==='CL-0135')return <Suspense fallback={<p>Preparing polymer-network laboratory…</p>}><PolymerNetworkLab/></Suspense>;
+ if(labId==='CL-0134')return <Suspense fallback={<p>Preparing statistical-chain laboratory…</p>}><PolymerChainLab/></Suspense>;
+ if(labId==='CL-0133')return <Suspense fallback={<p>Preparing oil cleanup laboratory…</p>}><OilCleanupLab/></Suspense>;
+ if(labId==='CL-0132')return <Suspense fallback={<p>Preparing adsorption laboratory…</p>}><CarbonAdsorptionLab/></Suspense>;
+ if(labId==='CL-0131')return <Suspense fallback={<p>Preparing carbon pathways laboratory…</p>}><BiodegradationLab/></Suspense>;
+ if(labId==='CL-0130')return <Suspense fallback={<p>Preparing oxygen-budget laboratory…</p>}><OxygenBudgetLab/></Suspense>;
+ if(labId==='CL-0129')return <Suspense fallback={<p>Preparing fuel calorimeter…</p>}><FuelCalorimetryLab/></Suspense>;
+ if(labId==='CL-0128')return <Suspense fallback={<p>Preparing combustion comparison…</p>}><CombustionChannelsLab/></Suspense>;
+ if(labId==='CL-0127')return <Suspense fallback={<p>Preparing combustion reference…</p>}><CombustionTriangleLab/></Suspense>;
+ if(labId==='CL-0126')return <Suspense fallback={<p>Preparing atom balancing workbench…</p>}><AtomBalanceLab/></Suspense>;
  if(labId==='CL-0125')return <Suspense fallback={<p>Preparing paired oxide neutralization…</p>}><OxideNeutralLab/></Suspense>;
  if(labId==='CL-0124')return <Suspense fallback={<p>Preparing metal and dilute acid…</p>}><MetalAcidLab/></Suspense>;
  if(labId==='CL-0123')return <Suspense fallback={<p>Preparing metal displacement…</p>}><MetalDisplacementLab/></Suspense>;
@@ -265,7 +315,7 @@ export default function ChemistryHub({classId,labId,onExisting}:{classId?:string
  return <div className="chemistry-hub"><a className="back-link" href="#dashboard"><ArrowLeft size={16}/>Back to overview</a><section className="chemistry-hero"><div><span className="chem-hero-badge"><FlaskConical size={15}/>CHEMISTRY LABS · VISIONARIESAI LABS</span><h1>{grade?<>Class {grade}<br/><em>chemistry discoveries.</em></>:<>Small observations.<br/><em>Extraordinary chemistry.</em></>}</h1><p>{grade?chemistryClasses[grade-1].strand+'. Explore the class path and record your practical observations.':'270 distinct investigations, from everyday materials to advanced analytical chemistry. Choose your class and follow the journey from low to high.'}</p><div className="chem-hero-actions"><a className="button primary" href={firstClassLab?'#chemistry/lab/'+firstClassLab.id:'#chemistry'}>{firstClassLab?'Start the first lab':'Browse all labs'}<ArrowRight size={16}/></a><button className="chem-list-download" onClick={downloadList}><Download size={16}/>Download all 270 labs</button></div></div><div className="chem-hero-art" aria-hidden="true"><svg viewBox="0 0 330 290"><defs><linearGradient id="chem-hero-liquid" x2="1" y2="1"><stop stopColor="#b3a3ff"/><stop offset="1" stopColor="#68c8c5"/></linearGradient></defs><circle cx="170" cy="145" r="119" fill="#e6e7ff"/><circle cx="170" cy="145" r="97" fill="none" stroke="#c2c4f5" strokeDasharray="4 9"/><path d="M135 55h70m-57 0v68l-57 93q-15 26 14 26h126q29 0 14-26l-57-93V55" fill="#ffffffb5" stroke="#7668c9" strokeWidth="4" strokeLinejoin="round"/><path d="M115 178q24-13 53 0t52 0l27 44q6 12-13 12H105q-19 0-12-12Z" fill="url(#chem-hero-liquid)"/><path d="M153 82v45l-26 43" stroke="white" strokeWidth="8" fill="none" strokeLinecap="round"/><circle cx="160" cy="197" r="8" fill="#ffffff9c"/><circle cx="191" cy="212" r="5" fill="#ffffff9c"/><circle cx="243" cy="84" r="15" fill="#d8f1e8"/><circle cx="80" cy="135" r="9" fill="#c6bafa"/><path d="M253 153v17m-8-8h16M96 59v13m-6-6h12" stroke="#8d81d1" strokeWidth="3" strokeLinecap="round"/></svg><div className="chem-art-label"><Layers size={16}/><span>Observe · experiment · explain</span></div></div></section>
  <div className="chem-programme-stats"><div><strong>{chemistryLabs.length}</strong><span>distinct labs in the programme</span></div><div><strong>1–12</strong><span>classes, ordered progressively</span></div><div><strong>{ready}</strong><span>implemented & reviewed</span></div><div><strong>{building}</strong><span>currently being built</span></div></div>
  <section className="chem-class-section" aria-label="Chemistry class selection"><div className="chem-section-title"><div><span className="chem-eyebrow">YOUR CLASS. YOUR NEXT DISCOVERY.</span><h2>Choose a class</h2></div><a href="#chemistry" className={'chem-all-link '+(!grade?'active':'')} aria-current={!grade?'page':undefined}>All 270 labs<ArrowRight size={15}/></a></div><div className="chem-class-grid">{chemistryClasses.map(c=><a key={c.grade} href={'#chemistry/'+c.grade} aria-current={grade===c.grade?'page':undefined}><span>CLASS</span><strong>{c.grade}</strong><small>{c.count} investigations</small></a>)}</div></section>
- <div className="chem-catalog-heading"><div><span className="chem-eyebrow">THE COMPLETE LABORATORY LIST</span><h2>{grade?`Class ${grade} investigations`:'All chemistry investigations'}</h2></div><button className="button secondary" onClick={onExisting}><BookOpen size={16}/>Existing chemistry concepts</button></div><div className="chem-filters"><label className="chem-search"><Search size={18}/><input aria-label="Search chemistry labs" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search a lab, concept or ID…"/></label><select aria-label="Chemistry laboratory status" value={status} onChange={e=>setStatus(e.target.value)}><option value="all">All build stages</option><option value="ready">Ready to explore</option><option value="in_progress">Being built</option><option value="planned">Planned investigations</option></select><button onClick={()=>{setQuery('');setStatus('all')}}>Clear filters</button></div><p className="chem-result-count" role="status">{filtered.length} investigations{grade?` · Class ${grade}`:' · Classes 1–12'} · Ordered from foundational to advanced</p>
+ <div className="chem-catalog-heading"><div><span className="chem-eyebrow">THE COMPLETE LABORATORY LIST</span><h2>{grade?`Class ${grade} investigations`:'All chemistry investigations'}</h2></div><button className="button secondary" onClick={onExisting}><BookOpen size={16}/>Existing chemistry concepts</button></div><div className="chem-filters"><label className="chem-search"><Search size={18}/><input aria-label="Search chemistry labs" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search a lab, concept or ID…"/></label><select aria-label="Chemistry laboratory status" value={status} onChange={e=>setStatus(e.target.value)}><option value="all">All build stages</option><option value="ready">Ready to explore</option><option value="in_progress">Being built</option><option value="planned">Planned investigations</option></select><button onClick={()=>{setQuery('');setStatus('all')}}>Clear filters</button></div><p className="chem-result-count" role="status">{filtered.length} {filtered.length===1?'investigation':'investigations'}{grade?` · Class ${grade}`:' · Classes 1–12'} · Ordered from foundational to advanced</p>
  {chemistryClasses.filter(c=>!grade||c.grade===grade).map(c=>{const labs=shown.filter(l=>l.grade===c.grade);return labs.length>0&&<section className="chem-lab-group" key={c.grade}><header><span className="chem-grade-number">{c.grade}</span><div><h3>Class {c.grade}</h3><p>{c.strand}</p></div></header><div className="chem-lab-grid">{labs.map(l=><article className="chem-lab-card" key={l.id}><div className="chem-card-top"><span className="chem-card-icon"><FlaskConical size={22}/></span><span className={'chem-build-status '+l.status}>{l.status==='ready'?<><CheckCircle2 size={13}/>Ready to explore</>:l.status==='in_progress'?'Being built':'Planned'}</span></div><span className="chem-lab-id">{l.id} · CLASS {l.grade}</span><h4>{l.title}</h4><p>{labDescriptions[l.id]??'A planned investigation in your class learning path.'}</p>{isChemistryLabImplemented(l.id)?<a className="chem-open-lab" href={'#chemistry/lab/'+l.id}>{l.status==='ready'?'Open laboratory':'Open working preview'}<ArrowRight size={16}/></a>:<details><summary>View lab plan</summary><p>{l.aim}</p><p>This investigation will include topic-specific 2D and 3D views, guided animation, interactive trials, observations and a practical report.</p><ul>{Object.entries(l.review).map(([key,value])=><li key={key}>{({model:'Scientific model',twoD:'2D visualization',threeD:'3D visualization',responsive:'Responsive review',practicalRecord:'Practical record'} as Record<string,string>)[key]}: {value}</li>)}</ul></details>}</article>)}</div></section>})}
  {!filtered.length&&<section className="panel chem-empty"><Search size={30}/><h3>No investigations match these filters</h3><p>Try a different word or browse all classes.</p><button className="button secondary" onClick={()=>{setQuery('');setStatus('all')}}>Clear filters</button><a className="button primary" href="#chemistry">All classes</a></section>}{shown.length<filtered.length&&<button className="button secondary chem-show-more" onClick={()=>setLimit(n=>n+36)}>Show next {Math.min(36,filtered.length-shown.length)} investigations<ArrowRight size={16}/></button>}
  <p className="chem-catalog-note">The catalogue is the development programme. Planned entries are not counted as completed labs. Class paths are editorial learning recommendations; board alignment and independent scientific certification are tracked separately.</p></div>;

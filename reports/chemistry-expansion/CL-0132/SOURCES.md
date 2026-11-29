@@ -1,0 +1,9 @@
+# CL-0132 private research and original model boundaries
+
+Accessed2026-11-28. These are private implementation references, not student referral panels.
+
+- US EPA, Overview of Drinking Water Treatment Technologies, Granular activated carbon section: https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies . The official page describes porous media, varying contaminant/media capacities, exhaustion and competition. It does not supply this lab's illustrative parameters or certify its output as safe drinking water.
+- IUPAC Gold Book, adsorption/adsorption-isotherm terminology. The current isotherm URL https://goldbook.iupac.org/terms/view/AT00165 returned403on direct retrieval; do not claim its full current content was read. The historical official adsorption page https://old.goldbook.iupac.org/html/A/A00155.html returned502; its indexed definition was visible, but a full direct retrieval did not succeed. Definitions inform surface versus bulk distinction; no quantitative carbon/dye parameter is attributed to IUPAC.
+- Irving Langmuir,1918, The adsorption of gases on plane surfaces of glass, mica and platinum, JACS40(9),1361–1403, publisher DOI https://doi.org/10.1021/ja02242a004 . Only the publisher-indexed bibliographic record was retrieved; direct DOI retrieval returned403, so no full-paper review is claimed. This is historical origin/context, not an activated-carbon/aqueous-dye calibration. The educational finite-batch formula is explicitly derived from a selected independent-site equilibrium and mass balance; kinetics and optical constants are original illustrative assumptions.
+
+No copied textbook passages or proprietary assets. Official Class8board/yearmapping and independent human expert review remain pending. Keep original inventory title even though precise wording distinguishes adsorption, solid separation and colour indication rather than contaminant destruction.

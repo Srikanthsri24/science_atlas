@@ -1,0 +1,11 @@
+# CL-0150 completed local internal review
+
+150/270 labs are reviewed locally; 125 remain published. CL-0151 (Compare empirical and molecular formulas) is next. The batch 126–150 is ready for isolated publication validation, not yet pushed.
+
+CL-0150: 24 focused model/record/geometry tests, 4053 full regression tests, 26 final focused/navigation tests, TypeScript and production/reviewed-catalogue builds passed. Independent model audit 4768 cases/588077 quantities; practical audit 4768 cases/349607 results/cells; mutation rejection 135 model leaves and 85 practical results/cells. Actual 18-trial browser report audit passed 629 worked blocks/1421 independent results/cells. All four 18-row tables and writing survived reload and Ready Class 9 filtered-card return.
+
+180-second 2D and final 3D guides completed. Selected 120-second hydrate protocol completed with a paused pending observation, resume and final correct amount 0.0800009612 mol versus deliberately wrong/ignored-fraction amount 0.156439142 mol. Runtime arrays before browser download timeout are persisted in final-2d-runtime.json/final-3d-runtime.json; selected endpoint evidence is selected-protocol-endpoint.json and actual recorded provenance. A browser tool reset during download path retrieval did not reset the lab; the actual downloaded HTML was found in Downloads and independently audited.
+
+112 initial light/dark normal/theatre layout checks passed. Portrait 3D was then redesigned as a stacked weighing platform and formula ledger after an edge-on overlap was caught. All 28 affected portrait layouts, 16 corrected formula/viewport screenshots, 36 caption stages and 12 focus cases passed; labels toggled in both modes. First native camera attempts after record auto-scroll were diagnostic; final-named orbit/zoom/reset screenshots show successful visible-canvas interaction without changed science inputs.
+
+Sources frozen in review.json (25 files). Scope is internal functional and independent numerical-method review, not human/board/instrument certification. Preserve all 146 pre-existing staged blobs. Publish using an isolated chemistry-only worktree from current remote main, validate candidate frozen hashes and full app checks, commit/push batch 126–150, verify Pages/live catalogue, record receipt and align original branch without altering its index. Then continue 151.

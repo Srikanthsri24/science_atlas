@@ -1,0 +1,45 @@
+import{regularSolidState,regularSolidResult,validateRegularSolid,type RegularSolidInputs}from'./regularSolidDensity';
+export interface SolidTrial extends RegularSolidInputs{guideSeconds:number|null;note:string}
+export interface SolidRecord{plan:string;conclusion:string;trials:SolidTrial[]}
+export const emptySolidRecord=():SolidRecord=>({plan:'',conclusion:'',trials:[]});
+const text=(v:unknown)=>typeof v==='string'?v.slice(0,4000):'';
+export function validateSolidRecord(raw:unknown):SolidRecord{
+ if(!raw||typeof raw!=='object'||Array.isArray(raw))return emptySolidRecord();const r=raw as Record<string,unknown>,trials:SolidTrial[]=[];
+ if(Array.isArray(r.trials))for(const t of r.trials.slice(0,30)){try{const q=validateRegularSolid(t);if(t.guideSeconds!==null&&(typeof t.guideSeconds!=='number'||!Number.isFinite(t.guideSeconds)||t.guideSeconds<0||t.guideSeconds>180))continue;trials.push({...q,guideSeconds:t.guideSeconds,note:text(t.note)})}catch{ /* Invalid saved trials never become measurements. */ }}
+ return{plan:text(r.plan),conclusion:text(r.conclusion),trials};
+}
+export const solidProcedure=[
+ 'Aim: estimate the density of a regular rectangular solid and explain an explicit uncertainty budget.',
+ 'Check that the three faces used are perpendicular and opposite faces are parallel. Record nominal dimensions, selected display increments, the common length zero correction and its standard uncertainty.',
+ 'Use external jaws gently on each pair of opposite faces. Record displayed length, width and height, then subtract the same zero correction. The view shows the estimated shape, not a hidden certified specimen.',
+ 'Read empty and loaded balance indications at the same chosen display step. Calculate specimen mass as loaded minus empty; retain both readings.',
+ 'Pause the guide before recording each preparation. Complete dimension, result and uncertainty-budget tables. Comparison trials can change resolution or the common-zero uncertainty while keeping other controls fixed.',
+ 'Calculate V=LWH/1000 in cm³ from lengths in mm, then ρ=m/V in g/cm³. Show numbers and units in every substitution.',
+ 'For display rounding use u=step/√12. Add two independent mass rounding variances and the stated independent calibration variance. Combine the three shared-zero sensitivities before squaring.',
+ 'Report ρ, uc and U=2uc with k=2 stated. Discuss missing alignment, shape, temperature, drift and calibration effects. Do not claim guaranteed accuracy, a material identity, or automatic 95% coverage.'
+];
+export function solidCalculations(raw:RegularSolidInputs){const s=regularSolidState(raw),q=s.inputs,[l,w,h]=s.dimensions;const rows:{key:string;formula:string;substitution:string;result:number;unit:string}[]=[];const add=(key:string,formula:string,substitution:string,result:number,unit:string)=>rows.push({key,formula,substitution,result,unit});
+ s.dimensions.forEach((v,i)=>add(['Corrected length','Corrected width','Corrected height'][i],'d = displayed indication − common zero',`${s.indications[i]} - (${q.zeroMm})`,v,'mm'));
+ add('Specimen mass','m = loaded − empty',`${s.loadedIndicationG} - (${s.emptyIndicationG})`,s.massG,'g');
+ add('Rectangular volume','V = L × W × H / 1000',`${l} * ${w} * ${h} / 1000`,s.volumeCm3,'cm³');
+ add('Density','ρ = m / V',`${s.massG} / ${s.volumeCm3}`,s.densityGcm3,'g cm⁻³');
+ add('SI density','ρSI = 1000ρ',`1000 * ${s.densityGcm3}`,s.densityKgm3,'kg m⁻³');
+ add('Independent length rounding variance','u²(dread) = step² / 12',`${q.lengthStepMm} * ${q.lengthStepMm} / 12`,s.lengthVariance,'mm²');
+ add('Common zero variance','u²(z) = uz²',`${q.zeroStandardMm} * ${q.zeroStandardMm}`,s.zeroVariance,'mm²');
+ add('Mass rounding variance','u²(mround) = 2 step² / 12',`2 * ${q.massStepG} * ${q.massStepG} / 12`,s.massQuantVariance,'g²');
+ add('Combined mass variance','u²(m) = u²(mround) + ucal²',`${s.massQuantVariance} + ${q.massCalibrationG} * ${q.massCalibrationG}`,s.massVariance,'g²');
+ add('Mass sensitivity','c(m) = 1/V',`1 / ${s.volumeCm3}`,s.massSensitivity,'cm⁻³');
+ s.dimensionSensitivities.forEach((v,i)=>add(['Length sensitivity','Width sensitivity','Height sensitivity'][i],'c(d) = −ρ/d',`-${s.densityGcm3} / ${s.dimensions[i]}`,v,'g cm⁻³ mm⁻¹'));
+ add('Shared-zero sensitivity','c(z) = ρ(1/L + 1/W + 1/H)',`${s.densityGcm3} * (1 / ${l} + 1 / ${w} + 1 / ${h})`,s.zeroSensitivity,'g cm⁻³ mm⁻¹');
+ const expressions=[`${s.massSensitivity} * ${s.massSensitivity} * ${s.massQuantVariance}`,`${s.massSensitivity} * ${s.massSensitivity} * ${q.massCalibrationG} * ${q.massCalibrationG}`,...s.dimensionSensitivities.map(c=>`(${c}) * (${c}) * ${s.lengthVariance}`),`${s.zeroSensitivity} * ${s.zeroSensitivity} * ${s.zeroVariance}`];
+ s.contributions.forEach((v,i)=>add(v.label,'variance contribution = sensitivity² × input variance',expressions[i],v.variance,'g² cm⁻⁶'));
+ add('Combined density variance','uc² = sum of independent-source contributions',s.contributions.map(c=>c.variance).join(' + '),s.variance,'g² cm⁻⁶');
+ add('Combined standard uncertainty','uc = √(uc²)',`sqrt(${s.variance})`,s.standardDensity,'g cm⁻³');
+ add('Expanded uncertainty','U = k uc; selected k=2',`2 * ${s.standardDensity}`,s.expandedDensity,'g cm⁻³');
+ add('Relative standard uncertainty','urel = uc / ρ',`${s.standardDensity} / ${s.densityGcm3}`,s.relativeStandard,'1');
+ return rows;
+}
+export const solidHeaders=[['Observation','Requested L / mm','Requested W / mm','Requested H / mm','Displayed L / mm','Displayed W / mm','Displayed H / mm','Zero / mm','u(z) / mm','Length step / mm','Requested loaded / g','Requested empty / g','Displayed loaded / g','Displayed empty / g','Mass step / g','u(cal) / g','Guide / s','Note'],['Observation','L / mm','W / mm','H / mm','m / g','V / cm³','ρ / g cm⁻³','uc / g cm⁻³','k','U / g cm⁻³','ρ / kg m⁻³'],['Observation','Source','Variance contribution / g² cm⁻⁶','Budget fraction / 1']];
+export function solidTables(record:SolidRecord){const r=validateSolidRecord(record);return solidHeaders.map((headers,index)=>({headers,rows:r.trials.flatMap((t,i)=>{const s=regularSolidState(t);if(index===0)return[[i+1,t.lengthMm,t.widthMm,t.heightMm,...s.indications,t.zeroMm,t.zeroStandardMm,t.lengthStepMm,t.loadedG,t.emptyG,s.loadedIndicationG,s.emptyIndicationG,t.massStepG,t.massCalibrationG,t.guideSeconds??'Manual',t.note]];if(index===1)return[[i+1,...s.dimensions,s.massG,s.volumeCm3,s.densityGcm3,s.standardDensity,2,s.expandedDensity,s.densityKgm3]];return s.contributions.map(c=>[i+1,c.label,c.variance,c.fraction]);})}));}
+const esc=(v:unknown)=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
+export function solidReport(raw:SolidRecord){const r=validateSolidRecord(raw);return`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regular solid density — virtual practical</title><style>body{font:16px system-ui;max-width:1100px;margin:30px auto;padding:20px;color:#172238}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:7px;overflow-wrap:anywhere}section{overflow:auto}code{overflow-wrap:anywhere}article{break-inside:avoid}@media print{body{font-size:10pt;margin:0}section{overflow:visible}table{font-size:7pt}}</style><h1>Density of a regular solid with uncertainty</h1><p>Science Atlas 360° · VisionariesAI Labs Private Limited · CL-0139 · Virtual practical</p><h2>Aim and apparatus</h2><p>Estimate rectangular-solid density using simulated external jaws and an empty/loaded balance. Explain the selected uncertainty model.</p><h2>Prediction and plan</h2><p>${esc(r.plan)}</p><h2>Procedure and precautions</h2><ol>${solidProcedure.map(v=>`<li>${esc(v)}</li>`).join('')}</ol><h2>Observations</h2>${solidTables(r).map((t,i)=>`<section><h3>${['Preparation and displayed readings','Corrected quantities and result','Independent-source uncertainty budget'][i]}</h3><table><thead><tr>${t.headers.map(v=>`<th>${esc(v)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`).join('')}<h2>Formula substitution and calculations</h2>${r.trials.map((t,i)=>`<section><h3>Observation ${i+1}</h3>${solidCalculations(t).map(w=>`<article><h4>${esc(w.key)}</h4><p>${esc(w.formula)}</p><code>${esc(w.substitution)} = ${w.result} ${esc(w.unit)}</code></article>`).join('')}</section>`).join('')}<h2>Result and conclusion</h2>${r.trials.map((t,i)=>`<p>Observation ${i+1}: ${esc(regularSolidResult(t))}. U is rounded to two significant digits; density is rounded to the same decimal place. Full precision is retained in the workings.</p>`).join('')}<p>${esc(r.conclusion)}</p><h2>Assumptions and limitations</h2><p>${esc(regularSolidState().scope)}</p><p>Class path is editorial; official board mapping and independent human certification are separate.</p><script type="application/json" id="regular-solid-record-inputs">${JSON.stringify(r).replace(/</g,'\\u003c')}</script></html>`;}

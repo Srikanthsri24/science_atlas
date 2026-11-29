@@ -1,0 +1,11 @@
+# CL-0142 — cooling crystallization and mother-liquor recovery
+
+Planning only; CL-0141 remains the current implementation under review. Preserve the inventory title and editorial Class9 path.
+
+Investigation: compare the dry crystal crop with solute retained in the mother liquor and optional cold-wash losses. Use an explicitly supplied illustrative equilibrium solubility curve, not fabricated empirical data for a named compound. Work in g solute per100g solvent, with mass rather than volume as the solvent basis. Allow excess/insufficient solvent and zero crystallization; distinguish undissolved hot residue from newly formed crystals. Solubility need not increase with temperature for all real materials.
+
+Proposed controlled equilibrium process: weigh charge and solvent, establish hot dissolved fraction, remove hot insoluble residue from the crystallization path, cool to selected temperature, separate cold crystals, optionally wash with fresh solvent at the cold temperature, dry and weigh the retained crop. Track original solute in hot residue + cold mother liquor + wash liquid + recovered dry crop + supplied handling loss. Never count residual solvent as recovered dry solute. The optional wash is an upper-bound equilibrium dissolution model, not a prediction of flow/kinetics or purity.
+
+2D/3D: original covered heated vessel and thermometer, temperature/solubility plot, visible cooling bath, cutaway filtration receiver and distinct crystal crop/filtrate paths, dry balance. Controlled process stages must account for where each mass is located. Explain large crystal glyphs as representative, not molecular geometry or predicted habit/count. ≥180s staged guide and120s chosen preparation. No unsupported purity prediction or automatic infinite yield. Practical tables must include supplied curve, stage capacities and complete solute mass balance, with units and substituted calculations; null recovery percentage if starting charge is zero.
+
+Validation: independently derive all accounts in Decimal, test boundaries/capacity transitions/zero charge/zero crystals/insufficient hot dissolution, mutate evidence, compare apparatus motion and unit scales, actual full playback, native camera interactions, responsive formats and downloaded report/reload. Mark ready only after all review gates.

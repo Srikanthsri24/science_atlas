@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/scripts/chemistry/validate_polymer_network.py", line 44, in <module>
+    rows=json.load(open(sys.argv[1]));count=verify(rows);print(f'Passed {len(rows)} paired cases / {count} independent high-precision quantities and balance checks')
+  File "/Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/scripts/chemistry/validate_polymer_network.py", line 38, in verify
+    if k!='panels':check(row[k],v)
+  File "/Users/macbookpro/Documents/ChatGPT/atlas/science_atlas_360/scripts/chemistry/validate_polymer_network.py", line 33, in check
+    v=D(str(a));assert v.is_finite();assert abs(v-b)<=max(abs(b)*D('2e-11'),D('1e-65')),(a,str(b))
+AssertionError: (9.999999974752427e-07, '0.000001')

@@ -1,0 +1,21 @@
+# CL-0133 — Oil cleanup: surface retention and decantation
+
+In progress, not reviewed. Preserve inventory title: Compare oil cleanup by adsorption and decantation. Class8 is an editorial path pending official board/year mapping. Reviewed132/270; published125; nextpush150.
+
+Create a distinct immiscible-layer investigation, rather than reusing the dissolved-dye model from132. Compare a declared surface-retention reference with ideal top-layer pouring after gravity separation. Adsorption is surface retention; do not depict a swelling sponge and call its bulk absorption adsorption. Oil-laden material must remain an explicitly recovered inventory. A wet-mass comparison should expose the error of treating retained water as recovered oil.
+
+Proposed original reference inputs: water50–150mL,oil0–30mL,dry material0–3g,oil capacity0–10g/g,approach rate0–.3/min,contact0–30min,water film0–3mL/g,pickup fraction0–1,poured volume0–180mL. Fixed illustrative densities water1g/mL and oil.85g/mL, not calibrated named oil or temperature data. No real cleanup/disposal instructions,emulsion breakup,viscous entrainment,chemical destruction,dissolved oil,desorption or actual sorbent calibration.
+
+Mass model to implement and independently check:
+
+- O0=.85*oilMl g; capacity=m*qmax; Aeq=min(O0,capacity); A=Aeq*(1-exp(-kt)). Surface-retained oil is a conserved inventory, not destroyed.
+- Free oil volume=(O0-A)/.85. Keep complementary positive residual oil accurate near the endpoint.
+- Oil on the material is partitioned between still-immersed and recovered material by pickup fraction l. Material-associated oil total remains A. Retained water film=waterFilmMlG*m*l; water remaining free=W0-film. Recovered dry mass=m*l. Model recovered wet mass=ml+A*l+film*1. The excess wet mass contains both oil and water; do not infer pure oil from two weighings without the model water-film correction.
+- Pouring starts after pickup fraction1. Requested top-decanted volume is clamped to available free liquid, with requested/actual values both reported. Oil is collected first: OcollectMl=min(actualPour,freeOilMl); WcollectMl=max(0,actualPour-freeOilMl). The remaining phases plus receiver, recovered oil and retained-water film must close independently for oil,water and dry material.
+- Empty-receiver purity,zero-initial-oil removal percentages and weighing before full recovery are unavailable/undefined, not fabricated zero readings. Over-pouring should visibly carry water into the oil receiver and reduce its oil volume fraction.
+
+Decantation fidelity: implement actual controlled top-pouring, not silently substitute a bottom-draining separatory funnel. A separatory funnel may be mentioned for comparison, with its opposite drainage order made explicit; do not label bottom-water withdrawal as the pictured top pour. Use a quasi-static volume-conserving tilted cylindrical beaker and horizontal free surfaces. If a simplified view is needed, label the simplification and preserve inventories; do not rotate upright full-liquid meshes through glass walls.
+
+Geometry approach for tilted beaker: radius3cm,height10cm supports180mL under a282.7mL capacity. For tilt angle theta from vertical, horizontal-plane volume equals integral over x of2sqrt(R²-x²)*clamp(a+x*tan(theta),0,H), where a is plane height relative to the tilted base divided by cos(theta). During pouring the total free surface meets the lowest rim; solve tilt from remaining total liquid and solve a separate water-interface height for remaining water. Check with independent numeric integration and analytic upright/half-capacity limits. Use stable segment formulas or bounded quadrature, not an unvalidated decorative tilt. State explicitly: quasi-static geometry,not Navier–Stokes flow/time prediction.
+
+Original2D/SVG and3D/R3F: oil/water layers, surface-only material/lift-and-recovery station, dry/wet weighing access, top-pour beaker/receiver, interface/carryover cues and separate inventory readouts. At least180second topic guide and>=60second manual demonstration. Topic-specific observations,all applicable formulas with substituted values,exam report and bounded persistent notes; independent numeric/report/mutation checks; actual native and sixviewport/bothformat/mode/theatre checks before review. No ready claim until all gates pass.

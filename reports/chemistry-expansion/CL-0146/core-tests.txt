@@ -1,0 +1,25 @@
+✔ pipette trajectory is continuous through aspiration, lift, traverse, lowering and withdrawal (381.770967ms)
+✔ all liquid layers map to model volume; droplets exist only in the accounted delivery stream (9.889161ms)
+✔ mixing movement stops for omitted mixing and after the mixing window (7.852449ms)
+✔ worked serial calculations distinguish current retained and historical prepared values (4.020503ms)
+✔ blank and incomplete observations never invent concentration dilution factors (0.966349ms)
+✔ aliquot bias uses actual prepared volume and reports conservation units (1.098865ms)
+✔ standalone practical preserves literal notes and embeds safe original inputs (3.024052ms)
+✔ record validator rejects nonfinite settings, excessive text and invalid provenance clocks (0.607428ms)
+✔ strict serial settings reject coercion, invalid values and noninteger stage counts (3.187092ms)
+✔ three fully mixed tenfold preparations give the known concentrations and retained volumes (1.948561ms)
+✔ omitted mixing conserves solute while forwarding an unrepresentative upper layer (0.37096ms)
+✔ partially mixed preparations distinguish historical bulk, sampled upper layer and retained average (0.480114ms)
+✔ delivery bias changes both aliquot amount and actual final volume for preloaded diluent (0.692178ms)
+✔ volume and solute close in every compartment at protocol corners and transitions (35.991641ms)
+✔ released solution stays in flight before arrival and remains accounted after the pipette empties (0.306577ms)
+✔ blank stock is zero concentration in nonempty compartments, not an empty pipette or inferred0/0 factor (0.367704ms)
+✔ stage chronology, clean-tip counts and guide/custom clocks respect the chosen number of preparations (5.864471ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1076.071127

@@ -1,0 +1,3 @@
+import{writeFileSync}from'node:fs';import{loadTs}from'../../tests/load-ts.mjs';const M=await loadTs('src/lib/chemistry/polymerNetwork.ts');
+const rows=[];for(const E of [.5,1,5])for(const eq of [.1,.5,2])for(const eta of [100,10000])for(const T of [293,333,353])for(const stress of [0,1])for(const Ea of [0,40])for(const t of [0,1e-10,30,179.999999,180,180.000001,300,600])rows.push(M.polymerNetworkState({...M.defaultPolymerNetwork,armModulusMPa:E,networkModulusMPa:eq,viscosityRefMPaS:eta,temperatureK:T,stressKPa:stress,activationKJMol:Ea,elapsedSeconds:t}));
+writeFileSync(process.argv[2]??'reports/chemistry-expansion/CL-0135/numerical-cases.json',JSON.stringify(rows));console.log(`${rows.length} paired reference cases exported`);

@@ -1,0 +1,19 @@
+# CL-0134 — Investigate polymer-chain length and a stated property model
+
+Implementation started; catalogue is in_progress. CL-0133 is implemented but its final native camera review remains open. Continue its review without falsely marking it ready, while implementing the next listed model in sequence. Keep all270 IDs/titles/class paths. Class8 is an editorial learning path, not an official verified board heading.
+
+Build a distinct microscopic chain investigation using an explicitly selected ideal free-draining Gaussian bead–spring (Rouse) reference. Compare equilibrium coil size, centre-of-mass mobility and conformational relaxation while changing statistical bead count. Do not claim universal tensile strength, viscosity, melting temperature or measured named-polymer performance. A statistical bead may represent many chemical repeat units: bead count N is not automatically the IUPAC degree of polymerization. Explain this in the student view and report.
+
+Proposed controls: integerN2–60, root-mean-square statistical connector lengthb0.5–2nm, temperature273–333K, bead friction0.5–5×10⁻¹¹kg/s and elapsed model time0–100000ns. Illustrative parameters, fixed-friction comparisons: no hidden claim that actual solvent friction is independent of temperature. Exact SI Boltzmann constant1.380649×10⁻²³J/K. Convert lengths/time/friction explicitly.
+
+Original derived model:
+
+- N beads, N−1 Gaussian connectors, harmonic energy(k/2)sum|r[j+1]−r[j]|², k=3kBT/b². Connector RMS length is b; connectors are statistical springs, not fixed-length chemical bonds. No finite extension or bond-breakage prediction.
+- Open-chain Laplacian: endpoint diagonal1, interior diagonal2, adjacent−1. Eigenvectors cos(pπ(j+1/2)/N), eigenvaluesλp=4sin²(pπ/(2N)), p0..N−1. Zero mode is whole-chain translation.
+- Conformational amplitude timeτp=ζ/(kλp), p≥1. Longest amplitude timeτ1 uses exact finite-N eigenvalue, not the large-N approximation. A quadratic stress observable can relax at twice the mode rate: do not mix amplitudeτ with stressτ/2.
+- Centre-of-mass diffusion D=kBT/(Nζ). Three-dimensional ensemble MSD=6Dt; a projected2D MSD=4Dt. Clearly distinguish a single stochastic trajectory from ensemble expectation.
+- Equilibrium mean-square end-to-end distance=(N−1)b². Radius-of-gyration square=b²(N²−1)/(6N). Finite-N result must agree with independent pair-distance summation and mode-trace identity.
+
+Dynamics/visual fidelity: use exact Gaussian Ornstein–Uhlenbeck mode transitions with seeded randomness and documented equilibrium variances; do not use arbitrary sinusoidal wriggling as a molecular simulation or untested unstable Euler steps. Optional initial first-mode perturbation provides a deterministic mean relaxation to compare with noisy individual samples. Separate mode/coil geometry from whole-chain centre-of-mass diffusion; if camera follows the centre, label that frame. Never wrap or clamp a Brownian trajectory silently to fit the viewport. Use a dedicated displacement plot/ensemble envelope or explicitly following camera when long manual times exceed the microscopic field. Show nm/ns units and qualitative bead radii; no photographic molecular accuracy claim.
+
+UI: original2D projected chain/mode/diffusion plot and3D statistical-coil workbench, side-by-side short/long references with common physical units. >=180second guide and>=60second chosen-preparation animation. Student introduction uses plain language, advanced formulas stay in practical workings/teacher details. Clear observations for N,T,b,friction,time,coil statistics,D,expected MSD,mode amplitude/time. Original exam report with substituted values,controls,conclusion and limitations. Independent arithmetic/modal/noise checks,actual full playback,report/persistence,strict actual-state responsive matrix and native controls before reviewed status. No additional backend/API.
