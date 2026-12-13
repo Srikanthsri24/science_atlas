@@ -1,0 +1,24 @@
+{
+  "prediction": "With the same starting sugar mass, 512 smaller model grains should dissolve faster than 8 coarse grains because their initial exposed area is four times greater. Dissolved sugar should remain in the clear liquid.",
+  "conclusion": "The 18 trials conserve solid plus dissolved sugar. Matched 512-grain sugar has four times the initial area and reaches the selected model endpoint sooner than 8 grains. Zero forced stirring retains background transfer and leaves coarse solid at 120 s. Near and after completion, the solid inventory transfers to dissolved sugar without changing total sugar mass. All five grain counts and parameter bounds were inspected. Completion times depend on chosen coefficients, not calibrated kitchen measurements. The cubes represent equal teaching grains, not sucrose unit cells or actual crystal habit; well-mixed liquid and an ideal retaining holder are assumed.",
+  "observations": [
+    "Eight coarse grains initially contain all 10 g as solid; dissolved sugar starts at zero.",
+    "At 15 s the coarse grains are smaller, with lower exposed area and sugar in both inventories.",
+    "At 30 s the coarse grains continue shrinking; solid plus dissolved still equals 10 g.",
+    "At 60 s the coarse model still has some solid, with a lower current transfer rate.",
+    "At 120 s the matched coarse grains are fully dissolved; the 10 g remains in clear liquid.",
+    "The 512-grain start has the same 10 g but four times the total initial exposed area and one-quarter the initial grain side of 8 grains.",
+    "At the same 15 s, finer grains have transferred more sugar to solution than the matched coarse reference.",
+    "At 30 s the fine-grain model is complete; clear liquid contains all 10 g sugar.",
+    "One model second before fine-grain completion, a positive residual solid and positive transfer rate remain.",
+    "At the completion snapshot, solid and current rate are zero; all starting sugar is accounted in solution.",
+    "No forced stirring starts from the same coarse 10 g reference; background transfer is still positive.",
+    "At 120 s without forced stirring, coarse grains remain; this is incomplete dissolution, not missing sugar.",
+    "The 64-grain state at 15 s lies between coarse and fine area/side comparisons under matched inputs.",
+    "The 216-grain state at 15 s uses the same mass and stirring while changing grain count.",
+    "The 20 g, 400 mL, 1000-grain, maximum-stirring start tests all upper parameter bounds without adding hidden sugar.",
+    "The corresponding 120 s upper-bound state accounts for all 20 g in solution.",
+    "The 2 g, 200 mL, 8-grain, zero-stirring bound still has positive solid at 120 s; the completion option correctly remains unavailable within this run.",
+    "A complete manual 120 s coarse run, paused at 0.5× then resumed at 1.5×, ended exactly at 120 s and matched the earlier coarse endpoint."
+  ]
+}

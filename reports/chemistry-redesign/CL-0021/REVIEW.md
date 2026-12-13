@@ -1,0 +1,9 @@
+# CL-0021 internal implementation review
+
+Rebuilt matched coupon soak/lift/drain/weigh workstation with separate bath, collector and tared balance.3Dtracks specimen, with texture/material differentiation and native orbit/wheel/reset.2Dwholeprotocol plus four-compartment mass ledger and clearly scaled0.2gfilm close-up.180s guide played1x unseeked throughpaper/clay/metal and automaticfilm inspection. Complete manualpaper protocol played1x, pause/resume tested, exact96s endpointconfirmed. Fixedqueuedframeovershoot bygivingmanualclockdurationsoak+36. Both3stransfers and30sdrain retained.
+
+18actualUIstates coverallprotocolphases, matchedclay/metal, bath/soakbounds andcompletedmanualrun. Oneearlier180sstaticreferencepreservedwithobservationexplainingidenticalpostdraininventory; nohistoricalrowdeleted. Actualdownloadbyte-matchesall18states/formula substitutions/writing. Exportexplicitlylabels calculatedspecimenmass separatelyfromtaredbalancereading; off-panblanknotmeasurement. Record/writingreloadpass.
+
+Fiveviewer/theatre/notebookwidths390–1920 have no pageoverflow andcontainedtablescroll. Portraitcamera nowcontainsworkstation, both2Dviewsreadable. Light/dark/sciencenavigationpass. FreshWebGLconsoleempty; fullscreenfallbackhonest(nativeunavailable).193regressionsincluding10targetedwettingtests,strictallStudioTS,✓ built in 19.71s.971frozenhashslots/146stagedblobs preserved.
+
+Chosenintactcouponcapacities/rates, referencewaterdensity1g/mL, noerosion/corrosion/swelling/strength/evaporation/lostsolids. Wetmetalcanretainfilmwithzerobulkuptake; residualfilmremainsonweighing. Drymassesdiffer,sogrambalanceandpercentagesareseparate. Waterlevels/textures/dripscuesarequalitative,notporeorvolumetricmetrology. Internalimplementationverification,notindependentexpertorofficialboardcertification.

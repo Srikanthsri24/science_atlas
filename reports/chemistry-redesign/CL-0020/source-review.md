@@ -1,0 +1,5 @@
+# Droplet geometry audit
+
+Frozen original core and record schema preserved. Rebuilt views use the existing exact volume-conserving ideal half-spheroid model. Independently checked the hemisphere volume and curved area, prolate half-spheroid area sphere limit, equal-drop radius/pressure ratios, current versus hypothetical endpoint energy, mm²/m² and µJ/J conversions. Centre of volume remains fixed in the separated pair. Chosen switch/relaxation times are disclosed and are not CFD predictions. No uniform equilibrium pressure is assigned to the intermediate. At ideal90° Young contact angle the net solid interfacial-energy contribution is zero; only liquid–air curved area is reported. No evaporation/pinning/gravity/bridge growth.
+
+Reference surface tension checked against IAPWS Revised Release on Surface Tension of Ordinary Water Substance, table1,20°C72.74mN/m (0.07274N/m). Internal evidence only; no external referral added to the product. Primary document https://iapws.org/public/documents/CH-L9/Surf-H2O-2014.pdf . No official board or independent expert certification implied.

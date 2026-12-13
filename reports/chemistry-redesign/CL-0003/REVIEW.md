@@ -1,0 +1,7 @@
+# CL-0003 internal implementation review
+
+Full 100-second guide played unseeked. Ten targeted science/record/reference-geometry tests and final targeted strict TypeScript pass. Ten actual observations cover initial/60 s paper, cloth/plastic/foil at 60 s, punctured foil/plastic, 40 mL and zero-water controls, and 40 mL paper at 120 s. Actual downloaded report byte-matches inputs and writing; ten trials and conclusion persist after reload. Five viewport widths have no page overflow. Complete/focused portrait 2D and loaded 3D checked. Native orbit/wheel/reset, fullscreen and playback checked. No browser errors observed.
+
+New scene-first workspace, full water ledger, elapsed-volume graph, barrier condition control and magnified intact/punctured views. Reference 3D upper area 5 cm² and wider collector area 20 cm²: each water height reconstructs its compartment volume; upper height equals the hydraulic head. Improved tall-apparatus framing and legible DOM readings, true geometric hole, textured sheets and explanatory flow markers. Fixed portrait footer overlap and close-up water depth to follow remaining inventory.
+
+Chosen conductance and delay, sealed edges and two-compartment volume balance. No absorption, capillarity, swelling, deformation, rupture or hole-flow solver. Droplets are illustrative and have no separate inventory. A finite no-flow test applies only to the specified virtual conditions; zero starting water is not waterproof evidence. Internal implementation review is not independent scientific or physical product certification.

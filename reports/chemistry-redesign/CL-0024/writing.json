@@ -1,0 +1,24 @@
+{
+  "prediction": "An intact open cup should hold water upright, a perfectly sealed vessel should retain it while tilted, and an open base hole should allow leakage even without tilt. A higher fill may reach the lowest rim sooner.",
+  "conclusion": "The 18 trials conserve retained plus rim-spilled plus base-leaked water. The 150 mL open cup retains water upright and at 45°, but empties at 90°; at 45° the 200 mL fill spills some water while 150 mL does not. The ideal sealed vessel retains its150 mL through 100°. The vented base hole drains upright and can combine leakage with rim loss during tilt. Current hole flow decreases with head, so final flow×30 s is not total leakage. The model is quasistatic with chosen discharge factor and a perfect seal; it excludes sloshing, capillarity, seal deformation and airborne inventory. This does not certify a real cup or lid.",
+  "observations": [
+    "Initial open90° target reference starts upright with 150 mL retained and no loss.",
+    "At5 modelseconds the vessel has reached 22.5°; the lower150 mL fill remains below the lowest rim.",
+    "At10 s the actual tilt is45° and this fill still has no rim spill.",
+    "At15 s the open vessel has reached 67.5° and its declining rim capacity has caused loss.",
+    "At20 s the 90° target has been reached; all open-cup water is accounted in the collector.",
+    "At30 s holding90° does not restore the spilled water or create additional water.",
+    "The matched sealed vessel at 67.5° retains150 mL despite the open-vessel capacity limit.",
+    "The sealed vessel at 90° still retains its150 mL; the free surface remains horizontal in world coordinates.",
+    "The holed vessel at 10 s has leaked water through the base; rim and hole channels are recorded separately.",
+    "The holed vessel at 15 s is further tilted; current head and both cumulative channels must be read separately.",
+    "At30 s the 90° holed vessel has no retained water; rim spill plus base leakage sums to150 mL.",
+    "At45° the open150 mL fill remains below the lowest rim.",
+    "At the same45°, an open200 mL fill exceeds the reduced rim capacity and spills some water.",
+    "The perfect sealed150 mL vessel retains all water even at 100°; this is an ideal seal assumption.",
+    "The50 mL open vessel at 100° empties completely; the collector still accounts for 50 mL.",
+    "An upright holed vessel drains without rim spill; the final flow is lower than the average loss rate.",
+    "An upright intact open cup retains150 mL for the same30 s observation window.",
+    "The full manual upright-holed run at displayed 1× (0.5 model seconds per wall second) stopped exactly at 30 s and matched its earlier snapshot."
+  ]
+}

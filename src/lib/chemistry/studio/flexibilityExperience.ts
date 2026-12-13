@@ -1,0 +1,6 @@
+import{transformReportSection}from'./trialWorking';
+import{flexibilityState,type FlexibilitySample}from'../flexibility';
+export function bendExperience(sample:FlexibilitySample,loadG:number,magnification:1|5){if(magnification!==1&&magnification!==5)throw new RangeError('Use true-scale or 5× displayed bending');const state=flexibilityState(sample,loadG);return{...state,magnification,displayedTipDeflectionM:state.tipDeflectionM*magnification,comparison:(['polymer','wood','steel']as const).map(sample=>flexibilityState(sample,loadG))}}
+export function loadTransition(from:number,to:number,seconds:number){if(![from,to,seconds].every(Number.isFinite)||from<0||from>8||to<0||to>8||seconds<0||seconds>2)throw new RangeError('Supported loads 0–8 g and transition 0–2 s required');const p=seconds/2;return from+(to-from)*p*p*(3-2*p)}
+import{flexibilityReport,type FlexibilityRecord}from'../flexibilityRecord';
+export function flexibilityStudioReport(record:FlexibilityRecord){return transformReportSection(flexibilityReport(record),'Precautions and model limits',section=>section.replace('Display bending is exaggerated 5×.','The teaching view can magnify displayed bending 5×; a true-scale view is also available. All numerical report values are actual model outputs.'))}

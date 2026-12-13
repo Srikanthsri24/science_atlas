@@ -1,0 +1,21 @@
+{
+  "prediction": "A lid below the initial-air dew point should receive liquid from the sealed humid air. A warm dry lid should stay dry, and a cold lid with zero initial humidity should not create water.",
+  "conclusion": "The 15 states conserve remaining vapour plus liquid droplets. Matched 10°C and 25°C lids condense different amounts; the 40°C lid stays initially dry. At the 35°C, 80% initial-air reference, 31°C is below and 32°C above the calculated dew point. Zero humidity gives no water and no finite dew point. A saturated 20°C air/lid pair has no positive driving difference at equal temperature. Current bulk humidity falls during condensation rather than being maintained. Droplet geometry and reference latent heat agree with the water ledger. Temperatures and transfer coefficient are prescribed; local cooling, nucleation, gravity, coalescence and shedding are excluded.",
+  "observations": [
+    "Initial cooled-lid reference has all water as invisible vapour and zero liquid; latent power is an instantaneous model flux, not accumulated heat.",
+    "At 60 reference seconds, liquid grows and vapour decreases by the same mass.",
+    "At 150 s, condensation slows as vapour pressure approaches the lid saturation pressure.",
+    "At 300 s, the finite reservoir retains vapour; the liquid plateau is approached, not labelled 100% complete.",
+    "A matched 25°C lid gives less liquid than the 10°C lid because its equilibrium vapour pressure is higher.",
+    "A matched 40°C initially dry lid has no net condensation while the humid air still contains water.",
+    "With zero initial humidity, the cold lid has no available water, no finite initial dew point and no latent heat transfer.",
+    "At 31°C, just below the initial reference dew point, a small positive amount can condense.",
+    "At 32°C, above that dew point, the initially dry lid has no net condensation.",
+    "The 3 L, 40°C, 100% initial-RH bound contains the largest starting water inventory in these trials.",
+    "At the same upper bounds after 300 s, vapour plus liquid still equals the starting water; all 50 pinned-drop volumes match liquid mass.",
+    "A 1 L, 20°C saturated-air reference with a 40°C dry lid has water present but no positive condensation drive.",
+    "At equal 20°C air and lid with 100% initial RH, the driving difference is zero; the next strictly above-dew preset is correctly 21°C.",
+    "At 1 L, 20°C, 5% initial RH and 10°C lid, the water-saturation dew reference is below the available lid range; no net condensation occurs. This is not frost-point modelling.",
+    "The complete 300-reference-second manual run at displayed 1× (5 model seconds per wall second) ended exactly at 300 s and matched the earlier cool-lid snapshot."
+  ]
+}
