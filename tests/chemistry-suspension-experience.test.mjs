@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {loadTs} from './load-ts.mjs';
+const{suspensionStudioGuide,suspensionChapter,suspensionExperience}=await loadTs('src/lib/chemistry/studio/suspensionExperience.ts');
+test('guide distinguishes the fresh fine sample from continued settling of coarse material',()=>{
+ for(const[t,r,time,inspect]of[[0,10,0,false],[15,10,0,false],[45,10,300,true],[59,10,300,true],[60,5,0,false],[65,5,0,false],[100,5,300,false],[110,5,300,false]]){const s=suspensionStudioGuide(t);assert.equal(s.radiusUm,r);assert.equal(s.timeS,time);assert.equal(s.inspect,inspect)}
+ assert.match(suspensionStudioGuide(62).clockNote,/fresh.*reset/);assert.equal(suspensionChapter(60),3);assert.throws(()=>suspensionStudioGuide(Infinity));
+});
+test('settling chart never extends beyond the displayed time and preserves both mass budgets',()=>{for(const r of [5,7,10,15])for(const t of [0,15,300,1000]){const s=suspensionExperience(r,t);assert.equal(s.trace.at(-1).time,t);assert.equal(s.trace.at(-1).a,s.suspendedG);assert.equal(s.trace.at(-1).b,s.settledG);for(const p of s.trace){assert.ok(p.time<=t);assert.ok(Math.abs(p.a+p.b-2)<1e-12)}assert.equal(s.solutionDissolvedG,2);assert.equal(s.solutionMassG,102);assert.ok(Math.abs(s.suspensionMassG-102)<1e-12)}});
+test('halving radius quarters terminal speed but does not turn powder into dissolved material',()=>{const a=suspensionExperience(10,300),b=suspensionExperience(5,300);assert.equal(a.settlingSpeedMS/b.settlingSpeedMS,4);assert.equal(a.settledG,2);assert.ok(b.settledG<2);assert.ok(b.suspendedG>0);assert.equal(b.solutionDissolvedG,2)});

@@ -1,0 +1,11 @@
+import {solutionSuspensionState} from '../solutionSuspension';
+export const suspensionChapters=[
+ {at:0,title:'Compare prepared samples',question:'Can two mixtures look different and have the same mass?',detail:'A has 2 g salt already dissolved in 100 mL water. B has 2 g insoluble model powder in the same starting water. Both total 102 g.'},
+ {at:15,title:'Follow the settling front',question:'Where does the suspended powder go?',detail:'Insoluble spheres settle under gravity. A clearer upper layer grows while a thin sediment bed forms. The dissolved salt stays in solution.'},
+ {at:45,title:'Inspect the sediment',question:'Did the powder disappear?',detail:'Look closely at the lower section of B. Settled plus suspended powder remains 2 g. Enlarged markers represent paths rather than physical particle counts.'},
+ {at:60,title:'Prepare a finer powder',question:'What changes when the particle radius is halved?',detail:'This is a fresh 5 µm suspension. At the same 300-second observation time, its Stokes settling speed is one quarter of the 10 µm case.'},
+ {at:100,title:'Explain the comparison',question:'How is settling different from dissolving?',detail:'Separate dissolved salt from insoluble powder. Use the same elapsed time in fresh samples, and support your conclusion with the recorded masses.'},
+] as const;
+export function suspensionChapter(time:number){return suspensionChapters.reduce((n,c,i)=>time>=c.at?i:n,0)}
+export function suspensionStudioGuide(seconds:number){if(!Number.isFinite(seconds))throw new RangeError('Finite guide time required');const t=Math.max(0,Math.min(110,seconds));return{radiusUm:t>=60?5:10,timeS:t<15?0:t<45?(t-15)*10:t<60?300:t<65?0:Math.min(300,(t-65)*300/35),inspect:t>=45&&t<60,clockNote:t<15?'Preparation · model time 0 s':t<45?'10 µm experiment · 10 model s per guide s':t<60?'Sediment inspection · model clock held at 300 s':t<65?'Preparing a fresh 5 µm suspension · model time reset to 0 s':t<100?'5 µm experiment · 300/35 model s per guide s':'Comparison · model time held at 300 s'}};
+export function suspensionExperience(radiusUm:number,timeS:number){const s=solutionSuspensionState(radiusUm,timeS);return {...s,trace:Array.from({length:61},(_,i)=>{const t=timeS*i/60,p=solutionSuspensionState(radiusUm,t);return{time:t,a:p.suspendedG,b:p.settledG}})}}

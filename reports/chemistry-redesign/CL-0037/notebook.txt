@@ -1,0 +1,165 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use dark theme":
+  - button "Open learning preferences": S
+- main:
+  - article:
+    - link "Class 3 chemistry":
+      - /url: "#chemistry/3"
+      - text: Class 3 chemistry
+    - text: THE CHEMISTRY STUDIO
+    - generic: CL-0037
+    - heading "Colour spreads. Matter stays." [level=1]
+    - paragraph: Explore a computed concentration field in a magnified, closed water microcell.
+    - navigation "Chemistry experience sections":
+      - button "Explore & experiment":
+        - text: Explore & experiment
+      - button "Lab notebook 5":
+        - text: Lab notebook
+        - generic: "5"
+      - button "Understand the science":
+        - text: Understand the science
+    - generic: YOUR PRACTICAL RECORD
+    - heading "Predict. Observe. Explain." [level=2]
+    - paragraph: Record the pattern, time and conserved dye.
+    - button "Download exam-style report" [active]
+    - heading "Aim" [level=3]
+    - paragraph: Compare diffusion spreading without stirring in a closed millimetre-scale water cell.
+    - heading "How to note observations" [level=3]
+    - list:
+      - listitem: Prepare the default 2 mm cell and record the initial concentrated pattern and total dye.
+      - listitem: Advance the model clock and capture at least two later states without changing the controls.
+      - listitem: Repeat with a fresh smaller cell or one changed reference radius, comparing matched model times.
+      - listitem: Record spread, concentration variation and mean concentration. Explain why the dye is conserved and why a free-space estimate eventually fails.
+    - text: My prediction
+    - textbox "Diffusion prediction":
+      - /placeholder: If I change …, I predict … because …
+      - text: The spot should spread while all dye remains in the closed cell.
+    - heading "Observation table · 5 trials" [level=3]
+    - button "Capture current state":
+      - text: Capture current state
+    - button "Back to experiment":
+      - text: Back to experiment
+    - paragraph: Capture pauses the simulation. These are calculated model readings, not measurements from physical apparatus. Displayed values are rounded; calculations retain full precision.
+    - region "Diffusion observation table":
+      - table "Computed still-water microcell · fixed 0.02 μg dye":
+        - caption: Computed still-water microcell · fixed 0.02 μg dye
+        - rowgroup:
+          - row "Trial Edge mm Radius nm Time s Mean μg/mm³ RMS mm CV Dye μg What I observed":
+            - columnheader "Trial"
+            - columnheader "Edge mm"
+            - columnheader "Radius nm"
+            - columnheader "Time s"
+            - columnheader "Mean μg/mm³"
+            - columnheader "RMS mm"
+            - columnheader "CV"
+            - columnheader "Dye μg"
+            - columnheader "What I observed"
+        - rowgroup:
+          - row "1 2 0.7 0.00 0.002500 0.280243 6.545572 .020000":
+            - cell "1"
+            - cell "2"
+            - cell "0.7"
+            - cell "0.00"
+            - cell "0.002500"
+            - cell "0.280243"
+            - cell "6.545572"
+            - cell ".020000"
+            - cell:
+              - textbox "Diffusion observation 1":
+                - /placeholder: I noticed …
+          - row "2 2 0.7 360.00 0.002500 0.831675 0.667117 .020000":
+            - cell "2"
+            - cell "2"
+            - cell "0.7"
+            - cell "360.00"
+            - cell "0.002500"
+            - cell "0.831675"
+            - cell "0.667117"
+            - cell ".020000"
+            - cell:
+              - textbox "Diffusion observation 2":
+                - /placeholder: I noticed …
+          - row "3 2 0.7 3600.00 0.002500 0.999998 0.000009 .020000":
+            - cell "3"
+            - cell "2"
+            - cell "0.7"
+            - cell "3600.00"
+            - cell "0.002500"
+            - cell "0.999998"
+            - cell "0.000009"
+            - cell ".020000"
+            - cell:
+              - textbox "Diffusion observation 3":
+                - /placeholder: I noticed …
+          - row "4 1 0.7 3600.00 0.020000 0.500000 0.000000 .020000":
+            - cell "4"
+            - cell "1"
+            - cell "0.7"
+            - cell "3600.00"
+            - cell "0.020000"
+            - cell "0.500000"
+            - cell "0.000000"
+            - cell ".020000"
+            - cell:
+              - textbox "Diffusion observation 4":
+                - /placeholder: I noticed …
+          - row "5 2 1.5 3600.00 0.002500 0.998347 0.006674 .020000":
+            - cell "5"
+            - cell "2"
+            - cell "1.5"
+            - cell "3600.00"
+            - cell "0.002500"
+            - cell "0.998347"
+            - cell "0.006674"
+            - cell ".020000"
+            - cell:
+              - textbox "Diffusion observation 5":
+                - /placeholder: I noticed …
+    - heading "Formula → substitution → result" [level=3]
+    - paragraph: Cell volume = L³ = 2³ = 8.000000 mm³ = 8.000000 μL.
+    - paragraph: Mean concentration = dye mass / cell volume = 0.02 μg / 8.000000 mm³ = 0.002500000 μg/mm³.
+    - paragraph: Radial RMS spread = √(3 × axis variance) = √(3 × 0.332232203 mm²) = 0.998346938 mm.
+    - paragraph: Closed-cell uniform axis variance = L² / 12 = 2² / 12 = 0.333333333 mm². The current finite-cell state need not already be uniform.
+    - paragraph: "Teacher extension: D = kBT/(6πηr) = (1.380649 × 10⁻²³ × 298.15)/(6π × 0.00089 × 1.5 × 10⁻⁹) = 1.63582073e-10 m²/s."
+    - generic "Teacher extension · complete model substitutions"
+    - text: Result, conclusion and limitation
+    - textbox "Diffusion conclusion":
+      - /placeholder: The evidence shows … A model limitation is …
+      - text: At 3600 s the default cell is nearly uniform while total dye remains 0.02 μg. The larger effective radius gives a smaller reference diffusivity. The colour proxy and microcell model do not represent a stirred beaker.
+    - paragraph: Numerical values are calculated model outputs. Effective radius and colour are teaching references, not measured food-dye data. The exam-style report includes aim, apparatus, method, observations, per-trial working and your writing. Use Print → Save as PDF for a printable copy. The latest 60 observations are retained in this browser.
+    - status: Captured concentration evidence at 3600.0 model s.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

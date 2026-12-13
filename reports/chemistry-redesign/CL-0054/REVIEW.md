@@ -1,0 +1,5 @@
+# CL-0054 internal implementation review
+
+Full 150-second guide played unseeked from setup through the ideal dry endpoint. Twenty-four targeted tests pass. Ten actual observations cover initial, intermediate and final stages, solvent shortage, increased salt and sufficient solvent. Downloaded report byte-matches all inputs and writing; ten records and conclusion persist after reload. Five viewport widths have no page overflow. Complete and focused portrait 2D, loaded 3D, native orbit/wheel/reset and fullscreen checked. Fixed initial 3D camera framing after mode changes; retested portrait entry without reset. No browser errors observed.
+
+Ideal selective iron pickup, 25°C reference NaCl capacity 0.36 g/g-water, particle filtration and lossless transfer. Recovery differs from purity. Procedure progress is not physical time or kinetics. Adaptive presentation slows near crystallisation; water transferred to air stays in the mass budget. Reference geometry and grain/crystal markers are explanatory. Internal implementation checks do not constitute independent scientific certification.

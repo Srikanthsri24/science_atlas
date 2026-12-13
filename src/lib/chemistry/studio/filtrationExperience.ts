@@ -1,0 +1,11 @@
+import {chalkFiltrationState} from '../chalkFiltration';
+export const filtrationChapters=[
+ {at:0,title:'Prepare the suspension',question:'Can a filter separate insoluble powder from water?',detail:'Begin with 100 mL reference water and 2 g of ideal 20 µm insoluble particles. The fine model opening is 5 µm.'},
+ {at:10,title:'Follow every compartment',question:'Where do the water and powder go?',detail:'Collected water increases as the upper cell drains. Powder is captured by the ideal fine filter. Some water and powder remain upstream at finite time.'},
+ {at:40,title:'Inspect the opening',question:'Why is this particle retained?',detail:'Compare a 20 µm particle with a 5 µm opening. This animated encounter explains an ideal size rule; it is not a measured particle trajectory.'},
+ {at:60,title:'Watch the changing flow',question:'Why does collection slow down?',detail:'The chosen model combines falling reference head with added resistance from captured powder. Compare a fresh no-cake control at the same elapsed time.'},
+ {at:90,title:'Test a coarse opening',question:'Does faster collection always mean better separation?',detail:'Try a fresh 40 µm opening: powder passes the ideal screen. Judge both collected water and powder in the receiver, not collection speed alone.'},
+] as const;
+export function filtrationChapter(time:number){return filtrationChapters.reduce((n,c,i)=>time>=c.at?i:n,0)}
+export function filtrationStudioGuide(seconds:number){if(!Number.isFinite(seconds))throw new RangeError('Finite guide time required');const t=Math.max(0,Math.min(110,seconds));return{poreUm:5,cakePerG:1,timeS:t<10?0:t<40?(t-10)*6:t<60?180:t<90?180+(t-60)*14:600,inspect:t>=40&&t<60,encounterS:t>=40&&t<60?(t-40)*.6:0,clockNote:t<10?'Preparation · model time 0 s':t<40?'Collection phase · 6 model s per guide s':t<60?'Explanatory encounter · inventory clock held at 180 s':t<90?'Collection phase · 14 model s per guide s':'Conclusion · inventory clock held at 600 s'}};
+export function filtrationExperience(poreUm:number,cakePerG:number,timeS:number){const s=chalkFiltrationState(poreUm,cakePerG,timeS);return {...s,trace:Array.from({length:61},(_,i)=>{const t=timeS*i/60,p=chalkFiltrationState(poreUm,cakePerG,t);return{time:t,a:p.remainingWaterMl,b:p.filtrateWaterMl}})}}

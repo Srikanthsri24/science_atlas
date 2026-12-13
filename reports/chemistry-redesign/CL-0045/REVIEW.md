@@ -1,0 +1,5 @@
+# CL-0045 internal implementation review
+
+Verified: full 120-second guide ran unseeked to completion; 23 targeted numerical tests and final targeted TypeScript passed. Matched default, common bias, nearest-mark, exact-mark, dry and filling controls produced seven actual captured trials. Actual report downloaded and byte-matched to all seven inputs and student writing. All trials and conclusion persisted after reload. Native orbit/wheel/reset/fullscreen entry and exit exercised. Five device widths showed no page overflow. Portrait 2D and loaded 3D inspected and final reminder/name-label overlaps fixed and rechecked. No browser errors observed.
+
+Separate equal aliquots conserve the finite inventory. Readings are unavailable during filling. Fine divisions reduce rounding-only bounds, not systematic bias or total uncertainty. Prescribed curved surfaces and lumped transfer omit hydrodynamic settling, films and jet inventory. Internal review is not independent expert or manufacturer calibration certification. Shared presentation framing requires final cross-lab batch regression.

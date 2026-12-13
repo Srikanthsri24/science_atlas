@@ -1,0 +1,9 @@
+# CL-0041 — internal review still in progress
+
+13 December2026. Rebuild and23 targeted numerical tests/targeted TypeScript passed. Full uninterrupted110-second3D guide completed, including explicitly fresh second sample. Native fullscreen entered/exited; five landscape profiles390–1920px had no page-width overflow. Four initial records were captured: radius50 at wait0/draw0, wait20/draw80, wait2/draw80, wait20/draw0. Two further matched early-wait records were captured at radii35 and75, wait2/draw80. Additional target limits wait60/draw0 visibly reset the demonstration to0.
+
+The settled20s/80mL case retained2g sand and20mL water:22g wet residue. Early2s/80mL case transferred1.1925g sand to receiver and retained0.8075g; water volumes20.45/79.55mL close independently. No withdrawal retains102g source mass. Native bed orbit/wheel inputs worked but the image revealed an overlit, overly cropped bed. The new renderer was patched with lower lighting, an actual granular texture map and wider bed camera bounds. That final patch has NOT been visually verified.
+
+Browser connection failed during the reset check: CDP timeout, then native AX timeout/kernel reset, then repeated transport closure. A documented runtime reset/rebind attempt could not recover it. Local devserver separately returnedHTTP200. Do not mistake this connection failure for a proven app failure or a locked Mac. The current local page was in theatre mode, CL-0041 wet-bed3D inspection. Viewport override had been reset before failure.
+
+Still required: visually inspect repaired bed, repeat native camera/reset checks on final renderer, inspect2D focused/macro views and mobile portrait, download/independently check the six-trial report, test writing and reload persistence, final error capture. No student writing/report download has yet been performed in this lab during this redesign run. Do not mark this lab verified until those checks pass.

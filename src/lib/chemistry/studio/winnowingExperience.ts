@@ -1,0 +1,11 @@
+import {winnowingState} from '../winnowing';
+export const winnowingChapters=[
+ {at:0,title:'Prepare the collection lane',question:'Will wind separate rice from loose husk?',detail:'Predict landing positions before release. Compare near-mat purity with overall rice recovery rather than maximizing either alone.'},
+ {at:10,title:'Release into moving air',question:'Why can loose husk travel farther?',detail:'Gravity acts downward on both references. Relative airflow, effective area and mass determine their different vector-drag accelerations.'},
+ {at:35,title:'Inspect an airborne marker',question:'What does this enlarged marker represent?',detail:'One magnified marker represents 1000 independent identical kernels, not one physical clump. Its position follows a single reference trajectory.'},
+ {at:55,title:'Account for the whole batch',question:'Have all the kernels arrived yet?',detail:'Feed and flight remain separate inventories. Count near mat, far mat and outside-floor material without discarding any mass.'},
+ {at:90,title:'Test separation quality',question:'Is stronger wind always better?',detail:'Prepare still-air and strong-wind controls. Compare both purity and recovery only after the reference batch has landed.'},
+] as const;
+export const winnowingChapter=(t:number)=>winnowingChapters.reduce((n,c,i)=>t>=c.at?i:n,0);
+export function winnowingStudioGuide(seconds:number){if(!Number.isFinite(seconds))throw new RangeError('Finite guide time required');const t=Math.max(0,Math.min(110,seconds));return{windMS:3,heightM:1.2,boundaryM:.5,timeS:t<10?0:t<35?(t-10)*.14:t<55?3.5:t<90?3.5+(t-55)*(71.5/35):75,inspect:t>=35&&t<55,clockNote:t<10?'Preparation · model time 0 s':t<35?'Slow-motion release · 0.14 model s per guide s':t<55?'Airborne inspection · model clock held at 3.5 s':t<90?'Complete feeding · 2.043 model s per guide s':'Conclusion · model clock held at 75 s'}}
+export function winnowingExperience(windMS:number,heightM:number,boundaryM:number,timeS:number){const s=winnowingState(windMS,heightM,boundaryM,timeS);return{...s,trace:Array.from({length:41},(_,i)=>{const t=timeS*i/40,p=winnowingState(windMS,heightM,boundaryM,t);return{time:t,a:p.buckets.rice.near,b:p.buckets.husk.near}})}}

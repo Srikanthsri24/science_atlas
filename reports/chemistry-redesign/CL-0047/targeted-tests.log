@@ -1,0 +1,32 @@
+✔ guide conserves both phase inventories while probe crosses all regions (81.188056ms)
+✔ base force matches contained weight, surface pressure is zero, and pressure is continuous at interface (21.361706ms)
+✔ source plunger and receiver layer volumes reconstruct the same finite oil inventory (2.820954ms)
+✔ constant gauge range contains every pressure and maps correctly to the needle angle (0.437451ms)
+✔ pressure samples use real heights,nonnegative gauge pressure and the correct monotonic direction (0.770988ms)
+✔ actual camera poses keep intended world-space regions inside all six device viewports (6.08279ms)
+✔ receiver camera includes the gauge and full probe range while boundary view intentionally crops them (0.506925ms)
+✔ source and nozzle fit the full apparatus and source material never intersects the receiver (0.342042ms)
+✔ unsupported sampling and camera states are rejected (0.794432ms)
+✔ record preserves original valid observations and rejects missing,coerced and nonfinite parameters (7.933935ms)
+✔ worked calculations include actual substitutions,SI conversions and independently calculated force balance (1.625645ms)
+✔ table pairs every header with a reproducible value and handles dry source,air and zero delivered oil (0.637036ms)
+✔ exam report escapes student content and retains every trial calculation with clear procedural limits (1.208552ms)
+✔ initial state has only the water pool and keeps all oil in the finite source (3.433692ms)
+✔ water,oil and source conserve volume and mass throughout every parameter corner (2.950938ms)
+✔ phase heights reconstruct contained volumes and never exceed the250mL vessel capacity (0.711304ms)
+✔ independent contained-weight over base-area calculation recovers base pressure in SI units (1.191976ms)
+✔ pressure is continuous across the ideal interface and vanishes at or above the free surface (0.939919ms)
+✔ independent midpoint integration of the piecewise density column agrees with probe gauge pressure (20.584777ms)
+✔ pressure gradients match each reference density and remain negative as probe height rises (3.067739ms)
+✔ changing chosen oil density changes mass and pressure without changing phase volumes or heights (0.59602ms)
+✔ probe classification distinguishes water,oil,interface,surface and air without inventing an absent interface (1.066651ms)
+✔ 120-second guide includes60s oil transfer and a continuous probe sweep with valid states (15.701932ms)
+✔ unsupported and nonfinite parameters are rejected without importing coerced numerical strings (3.498097ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 799.45757

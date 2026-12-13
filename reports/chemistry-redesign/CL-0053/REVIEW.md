@@ -1,0 +1,7 @@
+# CL-0053 internal implementation review
+
+Full 120-second guide played unseeked: reference sieve 15 g and filter 25 g dry-equivalent retention, each receiver 100 mL prepared liquid and 1 g dissolved salt. Twenty-three targeted tests and final targeted TypeScript passed. Ten actual observations cover initial/partial/final transfer, 4000 µm sieve, 250 µm filter, 150/3000 µm equality boundaries, salt-free and fine-rich feeds, and 200 mL prepared solution. Downloaded report byte-matches all captured inputs and writing; ten trials and conclusion persist after reload.
+
+Native orbit/wheel/reset/fullscreen checked. Five actual responsive widths show no page overflow. Rebuilt larger complete 2D apparatus and matched-scale magnifier; mobile complete/magnified 2D and loaded 3D stations checked. Moved opening labels below the grain paths and expanded 3D framing for fully passed grains; confirmed a 3000 µm grain passes 4000 µm sieve but is retained by 20 µm filter. Removed duplicate vessel tags and used matte bases to distinguish supports. No browser errors observed.
+
+Two independent matched prepared feeds; solution volume already includes dissolved salt. Prescribed 60 s transfer, ideal rigid grains, diameter≥opening retention and immediate drainage. Dry-equivalent masses omit wet-paper and liquid holdup. Main glyphs/piles are inventory illustrations, not settled-particle kinetics. No adsorption, selective membrane, clogging, force integration or water-quality certification is claimed.

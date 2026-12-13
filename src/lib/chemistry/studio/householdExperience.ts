@@ -1,0 +1,11 @@
+import {householdSolidState,type HouseholdSolid} from '../householdSolids';
+export const householdChapters=[
+ {at:0,title:'Prepare matched samples',question:'Does residue always mean insoluble?',detail:'Four separate vessels start with equal water and solid doses. Predict sugar, salt, baking soda and clean sand separately.'},
+ {at:10,title:'Deliver the doses',question:'Where is all the solid during addition?',detail:'Track the dosing reservoir, grains in flight, dissolved solid and residue. The eight-second delivery is part of the mass account.'},
+ {at:30,title:'Inspect soluble excess',question:'Why does baking soda leave residue?',detail:'At this loading its reference capacity is 5.15 g in 50 g water. A soluble substance can still leave an excess beyond capacity.'},
+ {at:60,title:'Compare practical insolubility',question:'Is the sand residue the same kind of evidence?',detail:'Clean quartz is treated as practically insoluble here. Compare its persistent residue with the shrinking sugar and salt aggregates.'},
+ {at:90,title:'Change one condition',question:'What would a lower dose reveal?',detail:'Prepare a fresh 2 g dose at matched water and time. Distinguish transient residue, soluble excess and practical insolubility before concluding.'},
+] as const;
+export const householdChapter=(t:number)=>householdChapters.reduce((n,c,i)=>t>=c.at?i:n,0);
+export function householdStudioGuide(seconds:number){if(!Number.isFinite(seconds))throw new RangeError('Finite guide time required');const t=Math.max(0,Math.min(110,seconds));return{doseG:10,waterG:50,timeS:t<10?0:t<30?(t-10)*.5:t<60?10+(t-30)*2:t<90?70+(t-60)*5/3:120,inspect:t>=30&&t<90,selected:(t<60?'bicarbonate':'sand') as HouseholdSolid,clockNote:t<10?'Preparation · model time 0 s':t<30?'Metered addition · 0.5 model s per guide s':t<60?'Baking soda inspection · 2 model s per guide s':t<90?'Sand comparison · 1⅔ model s per guide s':'Conclusion · model clock held at 120 s'}}
+export function householdExperience(material:HouseholdSolid,doseG:number,waterG:number,timeS:number){const s=householdSolidState(material,doseG,waterG,timeS);return{...s,trace:Array.from({length:61},(_,i)=>{const t=timeS*i/60,p=householdSolidState(material,doseG,waterG,t);return{time:t,a:p.dissolvedG,b:p.residueG}})}}

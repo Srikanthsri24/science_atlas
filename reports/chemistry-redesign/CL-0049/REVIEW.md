@@ -1,0 +1,7 @@
+# CL-0049 internal implementation review
+
+An initial 120-second guide was deliberately stopped at 24.8 s after discovering an instructional pacing issue: initial sensible warming lasts under three physical seconds. Rebuilt it as a 150-second guide with a preparation hold, explicit piecewise time mapping and conclusion hold. The revised guide played unseeked to 150 s, reaching the physical 120 s reference cycle end: −10°C ice, 24000 J supplied and removed.
+
+Twenty-eight targeted tests and final targeted TypeScript pass. Ten actual observations cover cycle 0/24/48/72/96/120/240 s, heating-only and cooling-only 240 s limits, and a 100 g/100 W cycle limit. Downloaded report byte-matches all captured inputs and writing. Ten observations and conclusion persist after reload. Native orbit/wheel/reset/fullscreen checked; five device widths show no page overflow. Mobile complete/inspection 2D and loaded 3D sample views inspected. Removed a duplicate controller label obscured by the apparatus control. No browser errors observed.
+
+Reference constant-pressure piecewise enthalpy model: fixed heat capacities and latent heat, separate actual/blocked demand, fixed mass and phase-dependent volume. Representative cube is a phase-volume encoding with static flotation/floor support; not crystal-growth simulation. No supercooling, gradients, evaporation or apparatus heat capacity. Internal review is not independent scientific certification.

@@ -1,0 +1,7 @@
+# CL-0052 internal implementation review
+
+Full 120-second guide played unseeked to 60 physical seconds: 300 mL collected including all 100 mL labelled water, 70 mL resident pore water retained, valves closed. Twenty-four targeted tests and final targeted TypeScript pass. Nine actual trials cover initial/final state, first-arrival-plus-one-second, exact exhaustion, no chase, insufficient 50 mL feed in a 100 mL-pore bed, and matched area/head comparisons. Downloaded report byte-matches all captured inputs and writing. Nine observations and conclusion persist after reload.
+
+Native orbit/wheel/reset/fullscreen checked. Five actual responsive widths show no page overflow. Mobile complete/connected-pore-budget 2D and loaded complete/column 3D views inspected. New complete 2D diagram uses larger apparatus and coherent vertical scale; source positions/plumbing are schematic. Moved feed tags into tank freeboard to clear controls and changed matte support colouring to distinguish empty bases from water. No browser errors observed.
+
+Prewetted, saturated series Darcy reference, finite feed, ideal piston displacement and zero-holdup connections. Water already in the bed is included in whole-water balance. Actual stopped flow, interval-average flow and wet-reference flow remain distinct. Wet head profiles are not shutdown transient predictions. Colour tracks water, not contaminants or purity. No adsorption, particle capture, dispersion, clogging or water-quality certification is claimed.

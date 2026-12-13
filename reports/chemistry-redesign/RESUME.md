@@ -1,0 +1,3 @@
+# Resume checkpoint — 13 December 2026
+
+CL-0029 benchmark and CL-0030–CL-0054 verified: 26/270 redesigned overall, 25/25 in first publication batch. Isolated worktree /Users/macbookpro/.codex/worktrees/chemistry-redesign/science_atlas_360 on codex/chemistry-redesign-0029-0054 is prepared from published HEAD with only 26 studio route changes. Final publication-tree build, tests, shared viewer/browser regression and push remain required. No redesign push yet. Next queue CL-0001–0028 then CL-0055–0270. Preserve original index and frozen legacy sources. Dev server 5182 remains original checkout. User authorizes continuous work and pushes every 25 verified labs.

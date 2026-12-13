@@ -1,0 +1,11 @@
+# CL-0041 — sedimentation and decantation — internal upgrade review
+
+13 December2026. Current-run baseline captured. Rebuilt studio retains corrected terminal settling/bed/withdrawal model, original record schema and reference apparatus. Added explicit staged manual timeline, two-fresh-sample110s explanation, wet-bed inspection, separate water/sand accounts, six-trial practical table and substitutions. Bed lighting reduced, procedural granular texture applied and close-up widened after actual overlit/cropped-image findings. Dedicated2D depth diagram reorganized for landscape/portrait with its graphic scale explicit. Actual bed depth is preserved.
+
+Twenty-three numerical tests and final targeted TypeScript pass. Full110-second3D guide completed before the final visual refinements; those refinements were then inspected after browser reconnect. Native orbit/wheel/reset visibly worked on repaired scene. Theatre/fullscreen and five landscape profiles390–1920px previously passed; portrait2D/3D and table containment316/1000px at390px passed after reconnect. Final error log empty.
+
+Six actual captures: radius50µm at wait/draw(0,0),(20,80),(2,80),(20,0); radius35/75 at(2,80). Settled20s/80mL leaves2g sand+20mL water=22g wet residue. Early50µm trial transfers1.1925g sand; radius35/75 matched early trials retain30.8743%/60.0511% sand. Target wait60/draw0 limits reset demonstration. Actual six-trial downloaded report exactly matches independently reconstructed inputs and student writing. Writing and six rows survived reload.
+
+Prior browser connection failure and unfinished checks are retained in REVIEW-IN-PROGRESS.md as history, superseded by this acceptance. Reconnect required restarting the stopped Vite server and opening a new test tab. No missing observations were invented.
+
+Internal model/engineering review only. Dilute spherical quartz, chosen packing, terminal drag correction and frozen settling snapshot are explicit. Adapter transfer is staged with zero hold-up; no tilt-flow or bed-disturbance solver. Enlarged glyphs and schematic texture are not resolved grain counts. No drying or independent expert/official-board certification claimed. Exact publication-tree regression/build remains a batch gate.

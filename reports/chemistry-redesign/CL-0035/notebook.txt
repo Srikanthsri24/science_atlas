@@ -1,0 +1,194 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use dark theme":
+  - button "Open learning preferences": S
+- main:
+  - article:
+    - link "Class 3 chemistry":
+      - /url: "#chemistry/3"
+      - text: Class 3 chemistry
+    - text: THE CHEMISTRY STUDIO
+    - generic: CL-0035
+    - heading "Melting is one change. Dissolving is another." [level=1]
+    - paragraph: Follow ice into liquid water and salt into a solution, in two separate vessels.
+    - navigation "Chemistry experience sections":
+      - button "Explore & experiment":
+        - text: Explore & experiment
+      - button "Lab notebook 5":
+        - text: Lab notebook
+        - generic: "5"
+      - button "Understand the science":
+        - text: Understand the science
+    - generic: YOUR PRACTICAL RECORD
+    - heading "Predict. Observe. Explain." [level=2]
+    - paragraph: Compare a phase change with formation of a solution.
+    - button "Download exam-style report" [active]
+    - heading "Aim" [level=3]
+    - paragraph: Distinguish melting ice from dissolving salt using temperature, heat and separate conserved mass budgets.
+    - heading "How to note observations" [level=3]
+    - list:
+      - listitem: "Prepare separate samples: 10 g ice at 0 °C and 10 g salt in 100 g water at 25 °C. Capture the baseline."
+      - listitem: Run and capture before the predicted full-melt time, then after it. Record temperature, remaining solids, melted water and dissolved salt.
+      - listitem: Repeat with no supplied heat on the left, still water on the right and less solvent. Prepare a fresh sample for each control.
+      - listitem: Check the ice sample and salt-vessel budgets separately. Apply latent-energy and solution-capacity formulas, then explain the different processes.
+    - text: My prediction
+    - textbox "Comparison prediction":
+      - /placeholder: If I change …, I predict … because …
+      - text: Without supplied heat the ice will remain solid, while salt can still dissolve in the separate water vessel.
+    - heading "Observation table · 5 trials" [level=3]
+    - button "Capture current state":
+      - text: Capture current state
+    - button "Back to experiment":
+      - text: Back to experiment
+    - paragraph: Capture pauses the simulation. These are calculated model readings, not measurements from physical apparatus. Displayed values are rounded; calculations retain full precision.
+    - region "Comparison observation table":
+      - table "Separate vessels · maintained 25 °C bath and salt-solution condition":
+        - caption: Separate vessels · maintained 25 °C bath and salt-solution condition
+        - rowgroup:
+          - row "Trial Solid sample g Water solvent g Conductance W/K Stirred Time s Ice g Melted water g Left °C Heat supplied J Solid salt g Dissolved salt g What I observed":
+            - columnheader "Trial"
+            - columnheader "Solid sample g"
+            - columnheader "Water solvent g"
+            - columnheader "Conductance W/K"
+            - columnheader "Stirred"
+            - columnheader "Time s"
+            - columnheader "Ice g"
+            - columnheader "Melted water g"
+            - columnheader "Left °C"
+            - columnheader "Heat supplied J"
+            - columnheader "Solid salt g"
+            - columnheader "Dissolved salt g"
+            - columnheader "What I observed"
+        - rowgroup:
+          - row "1 10 100 0.3 Yes 0.36 9.9919 0.0081 0.000 2.686 9.9571 0.0429":
+            - cell "1"
+            - cell "10"
+            - cell "100"
+            - cell "0.3"
+            - cell "Yes"
+            - cell "0.36"
+            - cell "9.9919"
+            - cell "0.0081"
+            - cell "0.000"
+            - cell "2.686"
+            - cell "9.9571"
+            - cell "0.0429"
+            - cell:
+              - textbox "Comparison observation 1":
+                - /placeholder: I noticed …
+          - row "2 10 100 0.3 Yes 900.00 0.0000 10.0000 24.048 4340.201 0.0002 9.9998":
+            - cell "2"
+            - cell "10"
+            - cell "100"
+            - cell "0.3"
+            - cell "Yes"
+            - cell "900.00"
+            - cell "0.0000"
+            - cell "10.0000"
+            - cell "24.048"
+            - cell "4340.201"
+            - cell "0.0002"
+            - cell "9.9998"
+            - cell:
+              - textbox "Comparison observation 2":
+                - /placeholder: I noticed …
+          - row "3 10 100 0 Yes 900.00 10.0000 0.0000 0.000 0.000 0.0002 9.9998 At 900 s with zero conductance, 10 g ice remains but nearly 10 g salt has dissolved.":
+            - cell "3"
+            - cell "10"
+            - cell "100"
+            - cell "0"
+            - cell "Yes"
+            - cell "900.00"
+            - cell "10.0000"
+            - cell "0.0000"
+            - cell "0.000"
+            - cell "0.000"
+            - cell "0.0002"
+            - cell "9.9998"
+            - cell "At 900 s with zero conductance, 10 g ice remains but nearly 10 g salt has dissolved.":
+              - textbox "Comparison observation 3":
+                - /placeholder: I noticed …
+                - text: At 900 s with zero conductance, 10 g ice remains but nearly 10 g salt has dissolved.
+          - row "4 10 20 0 Yes 900.00 10.0000 0.0000 0.000 0.000 2.8001 7.1999":
+            - cell "4"
+            - cell "10"
+            - cell "20"
+            - cell "0"
+            - cell "Yes"
+            - cell "900.00"
+            - cell "10.0000"
+            - cell "0.0000"
+            - cell "0.000"
+            - cell "0.000"
+            - cell "2.8001"
+            - cell "7.1999"
+            - cell:
+              - textbox "Comparison observation 4":
+                - /placeholder: I noticed …
+          - row "5 10 100 0.3 No 900.00 0.0000 10.0000 24.048 4340.201 0.2732 9.7268":
+            - cell "5"
+            - cell "10"
+            - cell "100"
+            - cell "0.3"
+            - cell "No"
+            - cell "900.00"
+            - cell "0.0000"
+            - cell "10.0000"
+            - cell "24.048"
+            - cell "4340.201"
+            - cell "0.2732"
+            - cell "9.7268"
+            - cell:
+              - textbox "Comparison observation 5":
+                - /placeholder: I noticed …
+    - heading "Formula → substitution → result" [level=3]
+    - paragraph: Initial ice heat rate P₀ = H(25 − 0) = 0.300 W/K × 25 K = 7.500000 W.
+    - paragraph: Full-melt time t = mL/P₀ = 10 g × 333.5 J/g / 7.500000 J/s = 444.666667 s.
+    - paragraph: Latent energy = melted mass × L = 10.000000 g × 333.5 J/g = 3335.000000 J.
+    - paragraph: Sensible energy relative to 0 °C = m c ΔT = 10 g × 4.18 J/(g K) × 24.047882 K = 1005.201486 J.
+    - paragraph: Total supplied heat = latent + sensible = 3335.000000 + 1005.201486 = 4340.201486 J.
+    - paragraph: Right reference capacity = 36 g salt per 100 g water × 100 g water / 100 = 36.000000 g salt.
+    - paragraph: Right target = min(sample, capacity) = min(10, 36.000000) = 10.000000 g.
+    - paragraph: Dissolved salt = target[1 − exp(−kt)] = 10.000000[1 − exp(−0.004 × 900.000)] = 9.726763 g.
+    - paragraph: "Ice budget: 0.000000 + 10.000000 = 10 g. Salt-vessel budget: 100 + 9.726763 + 0.273237 = 110 g."
+    - generic "Teacher extension · complete model substitutions"
+    - text: Result, conclusion and limitation
+    - textbox "Comparison conclusion":
+      - /placeholder: The evidence shows … A model limitation is …
+      - text: Melting and dissolving are distinct. Each vessel conserves its own mass. The maintained temperatures and chosen dissolution rate are model assumptions.
+    - paragraph: The right liquid fill shows reference water geometry; solution volume and solution enthalpy are not solved. The exam-style report includes aim, apparatus, method, observations, per-trial working and your writing. Use Print → Save as PDF for a printable copy. The latest 60 observations are retained in this browser.
+    - status: Captured both separate mass budgets at 900.0 model s.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs
