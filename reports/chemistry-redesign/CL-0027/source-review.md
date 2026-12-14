@@ -1,0 +1,7 @@
+# Internal scientific model review
+
+Equal12cm arms, rigid beam mass80g with centre of mass1.5cm below pivot, equal15g pans constrained vertical. Original RK4 dynamics retained with maximum1/240s step, linear damping, and inelastic±12°stops. New visual/evidence acquisition chooses canonical0.05s states. Sample/reference load pieces are illustrative; they are not density/volume measurements or hidden unknown masses.
+
+Independent small-amplitude damped-oscillator solution agrees with nonlinear model in its small-angle limit; positive/negative load swaps mirror motion, zero damping conserves energy between impacts, positive damping removes energy, gravity scales forces while cancelling from static equilibrium, and equal masses stay level at rest. Geometry checks pan-string length and mirrored positions. Static unconstrained angle beyond stops is never drawn as a reachable equilibrium. At a stop, free-motion torque omits the contact reaction and is labelled accordingly.
+
+A level initial release or dynamic crossing is not evidence of equal masses. Only equal-arm level rest supports the reference-mass comparison. Numerical settling tolerances are not physical calibration. No pan swing, bearing friction, buoyancy or instrument certification is claimed. Five guide comparisons reset to level separately; no isolated moving beam silently changes its mass. Internal implementation verification, not independent expert/official curriculum review.

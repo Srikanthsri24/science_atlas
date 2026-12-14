@@ -1,0 +1,11 @@
+# Internal scientific and interaction review — CL-0070
+
+Passed internal model, rendering, browser and practical checks. This is not independent expert certification or official curriculum approval.
+
+The frozen source model/geometry/record files remain unchanged. All47original calculations and28table columns remain available. Independent reduced Stokes arithmetic, zero-volume-flux correction, terminal force balance, actual closed envelope volumes, primary-core separation/connectivity and joint preparation extrema pass. Bed/cloud/clear envelopes retain both original water and dry mineral. No dissolved-contaminant or full water-treatment claim is made.
+
+A full240-second guide and full120-second manual run completed at1×without seeking. Guide includes78seconds of evolving settling plus separately disclosed fresh controls. Manual120seconds spans2400physical seconds; the slow primary reference continues settling after the prepared-floc cloud disappears. The two jars share preparation and physical time. Representative height packets are enlarged; N1markers now have identical size, position and colour in both2Dconditions, confirmed from the visible SVG.
+
+Whole jars, a uniformly magnified physical bed crop and a connected primary-core illustration serve different educational purposes. The crop uses a common uniform scale for both samples, never a selectively enlarged sediment thickness. The structural illustration uses nonoverlapping connected cores within a chosen effective drag envelope, with a common micrometre scale. These are not measured real-floc shape or permeability predictions. Camera motion does not model shaking.
+
+The actual downloaded57-state report byte-matches all original tables, all47steps for every trial and saved writing. Twenty-six saved-trial calculators match;59writing fields persist after reload,57records survive class navigation. Twenty-eight viewer,24presentation-fit and six notebook profiles pass. All four native3Dcamera contexts, playback, feedback, science navigation and theatre fallback/Escape pass. Final fresh-source console is clean. UI fixes include readable graduations, clean crop edges, no overlapping mobile disclosure and readable observation copy.

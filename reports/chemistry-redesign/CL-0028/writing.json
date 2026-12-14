@@ -1,0 +1,28 @@
+{
+  "prediction": "With the same sugar, water and grains, the stronger chosen stirring setting should reach a common 9 g dissolved target sooner. Equal settings should produce equal model results, and exchanging the settings should exchange the faster cell.",
+  "conclusion": "The 22 recorded states conserve 10 g sugar in each cell as solid plus dissolved inventory. In the original comparison, model times to the same 9 g target are about 66.433970 s for A and 13.286794 s for B, giving the dimensionless time ratio 5. Equal settings give matching results; exchanged settings exchange the faster trajectory. Once B is fully dissolved its instantaneous solid-transfer rate is zero even while A continues dissolving. The full 120 s paired run ends with a small positive A residue and all B sugar in clear solution. Just-before and at-target status uses the unrounded model event, so a rounded 9 g display is not proof of crossing. The chosen coefficients, well-mixed bulk, supported cubic grains and prescribed rods are teaching assumptions, not calibrated kitchen-sugar times or RPM.",
+  "observations": [
+    "Both matched cells start with 10 g solid, zero dissolved sugar and the same starting water; mean rate at zero elapsed time is undefined.",
+    "At the same 5 model seconds, compare both shrinking grains and solid/dissolved inventories. The dissolved sugar remains in clear liquid.",
+    "At the same 10 model seconds, compare both shrinking grains and solid/dissolved inventories. The dissolved sugar remains in clear liquid.",
+    "At the same 20 model seconds, compare both shrinking grains and solid/dissolved inventories. The dissolved sugar remains in clear liquid.",
+    "The faster B cell has no solid left and zero current solid-transfer rate. A continues dissolving, so later instantaneous rate is not the same as time-to-target ranking.",
+    "The faster B cell has no solid left and zero current solid-transfer rate. A continues dissolving, so later instantaneous rate is not the same as time-to-target ranking.",
+    "The faster B cell has no solid left and zero current solid-transfer rate. A continues dissolving, so later instantaneous rate is not the same as time-to-target ranking.",
+    "The faster B cell has no solid left and zero current solid-transfer rate. A continues dissolving, so later instantaneous rate is not the same as time-to-target ranking.",
+    "Just before A reaches its predicted 9 g event: A target remains not reached even though rounded mass can look like 9.000000 g.",
+    "At the A 9 g model event: the target is reached, with about 1 g solid still present. This is not complete dissolution.",
+    "Just before B reaches its 9 g event: distinguish the unrounded acquired status from rounded displayed mass.",
+    "At the B 9 g event: the target is reached before A reaches the same fraction; about 1 g solid remains in B.",
+    "Both matched cells start with 10 g solid, zero dissolved sugar and the same starting water; mean rate at zero elapsed time is undefined.",
+    "Equal setting 0.5 in both cells gives identical solid/dissolved inventories at 10 model seconds, supporting the fair-control comparison.",
+    "Equal setting 0.5 in both cells gives identical solid/dissolved inventories at 30 model seconds, supporting the fair-control comparison.",
+    "Equal setting 0.5 in both cells gives identical solid/dissolved inventories at 120 model seconds, supporting the fair-control comparison.",
+    "Exchanged settings A=1, B=0: the faster trajectory follows the imposed stirring setting rather than the cell name.",
+    "Exchanged settings A=1, B=0: the faster trajectory follows the imposed stirring setting rather than the cell name.",
+    "Exchanged settings A=1, B=0: the faster trajectory follows the imposed stirring setting rather than the cell name.",
+    "Equal setting 1 in both cells gives identical solid/dissolved inventories at 30 model seconds, supporting the fair-control comparison.",
+    "Equal setting 0 in both cells gives identical solid/dissolved inventories at 120 model seconds, supporting the fair-control comparison.",
+    "Complete 120 s paired run at displayed 1×: A retains a positive residue below 0.001 g, while B has all 10 g dissolved. Both cells still account for their starting sugar."
+  ]
+}

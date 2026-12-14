@@ -1,0 +1,7 @@
+# CL-0072 — recover feed while accounting for heat and a separate coolant
+
+Rebuild the long legacy page as a scene-first original distillation apparatus: round-bottom source in a heater mantle, physically separated vapour tube and counterflow condenser jacket, vented hot collector and labelled escape path. Actual source/collector closed meshes use original polygon profile volumes and temperature-dependent density. PBR glass/metal, current temperature/power and separate flow cues make the process legible without extra in-flight mass.
+
+Portrait playback follows the active source/condenser/collector automatically; explicit selection pauses and keeps inspection. Contents/cutaway view reveals the inner tube and separate jacket while leaving the scientific state unchanged. No phantom visible vapour inventory or subcooling is claimed.
+
+Preserve frozen original lumped heat balance, quasi-steady latent-only condenser, ideal insulated100°C collector, target prediction and10g heater cutoff. Keep all33table columns and51calculation steps (verify count), with saved-trial substitutions and full report. Manual120seconds spans2400physical seconds;240-second guide includes100seconds evolving process and fresh no-cooling/strong-cooling/high-power/no-boiling controls. Validate independent source integration, finite cutoff/capacity/target edge cases, full energy/feed balance, exact mesh volumes, distinct coolant path, reports/persistence/native controls and responsiveness before verification.

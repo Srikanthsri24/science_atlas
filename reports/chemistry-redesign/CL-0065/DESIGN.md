@@ -1,0 +1,5 @@
+# CL-0065 redesign in progress
+
+Baseline captured: tiny apparatus and crowded legacy controls. Rebuild scene-first with four sealed reference stations, magnified two-zone coupon, independent exposed/covered inventories and diagnostic half-depth section. Preserve frozen finite-inventory segment kinetics, true-volume box geometry and original records. No invented oxygen trajectories, measured paint rankings or mechanical cracking. PBR materials and calibrated equal scale are viewing aids.240s guide,120s manual across30days, actual trial calculator, original25-column observations and exam report. All browser acceptance pending; do not mark verified.
+
+Verified:full240s guide and120s manual unseeked1x,57actual UI states,59savedwritingfields retained,downloadedreport byte-audited,13saved-trial31–49step calculators match,28viewerprofiles/5theatre per renderer/6notebook, nativeoverviewandportraitmacro, controlblanks/extremeaccess/playback/navigation/console pass.382regressions,strictStudioTS,Vite23.08s;971frozenhashslots and146stagedblobs preserved. Internal verification only.

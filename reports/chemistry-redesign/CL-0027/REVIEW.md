@@ -1,0 +1,9 @@
+# CL-0027 internal implementation review
+
+Rebuilt equal-arm balance in2D/3D: physical suspended pans and reference pieces, gold below-pivot centre marker, stops, static level reference, native camera and angle/equilibrium chart. Fixed2D beam/header/footer overlap and misleading rounded negative zeros without changing model values or stored evidence.
+
+180s guide at1x completed unseeked with five separate releases. Full120s undamped50g/49g manual run completed exactly120 at1x; pause/speed/native orbit/wheel/reset tested including390pxportrait.25actualUItrial parameter rows match intended inputs exactly. Cases cover initial level with unequal loads, intermediate motion, stops both directions, equal and empty/max loads, zero/lower/reference damping and three gravities. Final report(2).html byte-matches all25cases/full substitutions/student writing; reload preserves25rows and writing.
+
+20normal viewer profiles plus landscape/portrait theatre and five notebook widths pass without page/viewer overflow; tables scroll within their region. Science navigation, themes, fullscreen-to-theatre fallback and clean3D startup pass.12targeted checks include independent small-angle solution and nonlinear undamped turning point from energy/elliptic-integral quadrature, gravity invariance, mirrored pan geometry, energy loss, stop status and rounded display.256totalregressions, strict allStudioTS and Vite20.55s pass;971 frozen hashes and146 pre-existing index blobs preserved.
+
+Rigid beam, constrained vertical pans, linear damping, inelastic±12°stops, no swing/bearing friction/buoyancy/calibration. Revealed input masses and illustrative load geometry; numerical settling is not a certified weighing result. Internal implementation verification, not independent expert or official curriculum review.

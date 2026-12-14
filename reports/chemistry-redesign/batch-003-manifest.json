@@ -1,0 +1,169 @@
+{
+  "base": "3d72544",
+  "batchIds": [
+    "CL-0026",
+    "CL-0027",
+    "CL-0028",
+    "CL-0055",
+    "CL-0056",
+    "CL-0057",
+    "CL-0058",
+    "CL-0059",
+    "CL-0060",
+    "CL-0061",
+    "CL-0062",
+    "CL-0063",
+    "CL-0064",
+    "CL-0065",
+    "CL-0066",
+    "CL-0067",
+    "CL-0068",
+    "CL-0069",
+    "CL-0070",
+    "CL-0071",
+    "CL-0072",
+    "CL-0073",
+    "CL-0074",
+    "CL-0075",
+    "CL-0076"
+  ],
+  "routes": [
+    {
+      "id": "CL-0026",
+      "component": "CylinderLab",
+      "declaration": "const CylinderLab=lazy(()=>import('./studio/CylinderStudio'));"
+    },
+    {
+      "id": "CL-0027",
+      "component": "BalanceLab",
+      "declaration": "const BalanceLab=lazy(()=>import('./studio/BalanceStudio'));"
+    },
+    {
+      "id": "CL-0028",
+      "component": "StirringLab",
+      "declaration": "const StirringLab=lazy(()=>import('./studio/StirringStudio'));"
+    },
+    {
+      "id": "CL-0055",
+      "component": "MaterialChangesLab",
+      "declaration": "const MaterialChangesLab=lazy(()=>import('./studio/ChangesStudio'));"
+    },
+    {
+      "id": "CL-0056",
+      "component": "ClosedDissolutionLab",
+      "declaration": "const ClosedDissolutionLab=lazy(()=>import('./studio/ClosedStudio'));"
+    },
+    {
+      "id": "CL-0057",
+      "component": "WaterTurbidityLab",
+      "declaration": "const WaterTurbidityLab=lazy(()=>import('./studio/TurbidityStudio'));"
+    },
+    {
+      "id": "CL-0058",
+      "component": "ColouredDistillationLab",
+      "declaration": "const ColouredDistillationLab=lazy(()=>import('./studio/DistillationStudio'));"
+    },
+    {
+      "id": "CL-0059",
+      "component": "SupersaturatedCrystalLab",
+      "declaration": "const SupersaturatedCrystalLab=lazy(()=>import('./studio/CrystalStudio'));"
+    },
+    {
+      "id": "CL-0060",
+      "component": "CoolingCrystalLab",
+      "declaration": "const CoolingCrystalLab=lazy(()=>import('./studio/CoolingStudio'));"
+    },
+    {
+      "id": "CL-0061",
+      "component": "CarbonateGasLab",
+      "declaration": "const CarbonateGasLab=lazy(()=>import('./studio/CarbonateStudio'));"
+    },
+    {
+      "id": "CL-0062",
+      "component": "CabbageLab",
+      "declaration": "const CabbageLab=lazy(()=>import('./studio/CabbageStudio'));"
+    },
+    {
+      "id": "CL-0063",
+      "component": "NeutralizationLab",
+      "declaration": "const NeutralizationLab=lazy(()=>import('./studio/NeutralizationStudio'));"
+    },
+    {
+      "id": "CL-0064",
+      "component": "RustConditionsLab",
+      "declaration": "const RustConditionsLab=lazy(()=>import('./studio/RustStudio'));"
+    },
+    {
+      "id": "CL-0065",
+      "component": "CorrosionCoatingsLab",
+      "declaration": "const CorrosionCoatingsLab=lazy(()=>import('./studio/CoatingStudio'));"
+    },
+    {
+      "id": "CL-0066",
+      "component": "AirExpansionLab",
+      "declaration": "const AirExpansionLab=lazy(()=>import('./studio/AirStudio'));"
+    },
+    {
+      "id": "CL-0067",
+      "component": "InvertedCupLab",
+      "declaration": "const InvertedCupLab=lazy(()=>import('./studio/InvertedStudio'));"
+    },
+    {
+      "id": "CL-0068",
+      "component": "ColourConcentrationLab",
+      "declaration": "const ColourConcentrationLab=lazy(()=>import('./studio/ColourStudio'));"
+    },
+    {
+      "id": "CL-0069",
+      "component": "GasSolubilityLab",
+      "declaration": "const GasSolubilityLab=lazy(()=>import('./studio/SolubilityStudio'));"
+    },
+    {
+      "id": "CL-0070",
+      "component": "FlocculationSettlingLab",
+      "declaration": "const FlocculationSettlingLab=lazy(()=>import('./studio/FlocStudio'));"
+    },
+    {
+      "id": "CL-0071",
+      "component": "CompleteSeparationLab",
+      "declaration": "const CompleteSeparationLab=lazy(()=>import('./studio/SeparationStudio'));"
+    },
+    {
+      "id": "CL-0072",
+      "component": "WaterRecoveryDesignLab",
+      "declaration": "const WaterRecoveryDesignLab=lazy(()=>import('./studio/RecoveryStudio'));"
+    },
+    {
+      "id": "CL-0073",
+      "component": "MaterialClassificationLab",
+      "declaration": "const MaterialClassificationLab=lazy(()=>import('./studio/ClassificationStudio'));"
+    },
+    {
+      "id": "CL-0074",
+      "component": "MixtureComparisonLab",
+      "declaration": "const MixtureComparisonLab=lazy(()=>import('./studio/MixtureStudio'));"
+    },
+    {
+      "id": "CL-0075",
+      "component": "GasLiquidDiffusionLab",
+      "declaration": "const GasLiquidDiffusionLab=lazy(()=>import('./studio/GasDiffusionStudio'));"
+    },
+    {
+      "id": "CL-0076",
+      "component": "ParticleEvidenceLab",
+      "declaration": "const ParticleEvidenceLab=lazy(()=>import('./studio/IdentityStudio'));"
+    }
+  ],
+  "addedDependencies": [],
+  "note": "All25batchlabs internally verified. Exact assembled tree passes full-project TypeScript,501experience regressions,Vite production build and all76upgraded browser routes;25earlier inspection controls toggle successfully.",
+  "branch": "codex/chemistry-redesign-batch-003",
+  "checks": {
+    "projectTypeScript": "passed",
+    "experienceRegressions": 501,
+    "productionBuild": "passed34.48s",
+    "browserRoutes": 76,
+    "previousInspectionControls": 25,
+    "sourceHashesPreserved": 971,
+    "originalStagedBlobsPreserved": 146
+  }
+}

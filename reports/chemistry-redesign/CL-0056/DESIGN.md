@@ -1,0 +1,5 @@
+# CL-0056 closed dissolution redesign
+
+Rebuild around a sealed apparatus on a static-equivalent balance, not a generic rotating molecular model. Retain original frozen analytical model and saved unversioned records. Four distinct salt compartments, weighted in-flight representatives, bulk beds and colourless liquid boundary, cutaway/optional schematic ion tags. 180s guide slows first and last transfer; manual120s presentation covers300 physical seconds. Adjustable water/salt/chosen relaxation, exact physical-time snapshots and gross/net comparison. Native orbit/zoom/reset, both viewer formats and persistent practical notebook with all original grouped tables and per-trial calculations. Internal verification only, no independent expert claim.
+
+Model reviewed with independent RK4 relaxation integration, mass closure across limits, transport events, geometry/void volume, marker weights and finite-time versus capacity residue. Nine targeted checks pass; still pending browser verification and report audit.

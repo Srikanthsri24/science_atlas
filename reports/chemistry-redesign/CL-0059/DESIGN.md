@@ -1,0 +1,9 @@
+# CL-0059 crystal-growth redesign
+
+Keep original prepared/cooled potassium-nitrate model, water-mass solubility basis, coarse20–40°C reference interpolation, density/partial-volume drawing assumptions and saved records. Chosen kinetics/induction are not measured natural growth. PairA contains0.2g initial seed whileB has none: same original dissolved charge but different total salt. Compare new solid separately. Demonstrate seeded growth, slow passage through unseeded activation, seed loss at40°C, saturated control and finite-time departure even when a ratio rounds to1.
+
+210s guide,120s manual presentation spanning1200 physical seconds. Real facets/covered vessels/held-temperature bases; true-volume crystal and fluid meshes, fixed2cm representative-form closeup and retained initial-seed wireframe.21 schematic capped-rhombic forms, not literal nucleation count, natural size distribution or unit cells. Colourless liquid and solids; directional weighted transfer tags fade with relative rate. Saved-trial worked calculation selector and full original grouped report required.
+
+Ten targeted checks cover numerical RK4 with activation-event clipping, mass/seed closure, mesh volumes/voids, maximum packing/immersion, flux weights, finite lag, exact guide states and original report compatibility. New 2D and 3D views and route are implemented. Full 210-second guide is under active browser testing. Twenty normal and eight compact viewer profiles have no page/viewer overflow. Still not verified: manual full run, actual recorded report, persistence, native controls and final checks remain. 58/270 verified, batch003 7/25.
+
+Accepted after individual browser/numerical/report checks. See verification.json and playback, report, persistence and layout receipts for final status. Earlier in-progress notes above are retained as history.

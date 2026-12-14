@@ -1,0 +1,5 @@
+# CL-0066 — air expansion redesign in progress
+
+Baseline captured. Rebuild scene-first calibrated piston/rigid gas references with actual polygon volumes, clear physical temperature/absolute-pressure readouts, visible moving boundary, acquired histories and signed energy. Preserve frozen scientific model, geometry and records. No invented particle trajectories or measured piston dynamics.240s guided warm/return/cold/equal comparisons,120s manual spans300physicalseconds. Full numerical/browser/report/responsive acceptance pending.
+
+Verified:full240s guide and120s manual1xunseeked through300physicalseconds;57actualUIcases/report(1).html byte-audited;59writingfieldspersist;14saved-trial26–42step calculators match with pausedpreparation unchanged.28viewer+5theatreperrenderer+6notebook/nativewholeandportraitboundary/extrema/playback/feedback/navigation/freshconsole pass.10targeted/392regressions,strictStudioTS,Vite24.16s;971/146preserved. Tiny first-law residuals below1e-12J displayedas0 with explicit numerical tolerance; frozenmodel unchanged. Internal verification only.

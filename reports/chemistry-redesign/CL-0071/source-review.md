@@ -1,0 +1,11 @@
+# Internal scientific and interaction review — CL-0071
+
+Passed internal model, geometry, browser and practical checks. This is not independent expert certification or official curriculum approval.
+
+Frozen original science, geometry and record files remain unchanged. All30original table columns and30–33calculation steps depending on wash count remain available. Independent repeated dilution/drainage, salt/sand/water/whole-mass inventories, closed wet/dry/free-solution envelope volumes, pore occupancy, schedule continuity and preparation-fixed detail bounds pass. Rounded dissolving capacity, apparent dissolved volume and porous packing are stated reference assumptions, not calibrated measurements.
+
+A full240-second guide ran unseeked at1×. Its100-second evolving process follows dissolution, filtration, washing and drying before separate fresh controls. A manual attempt was interrupted by the necessary portrait-following UI change and is not counted. The corrected final manual120-second run completed unseeked at1×, spanning1200physical sequence seconds. Live browser receipts show automatic mixing→residue→filtrate focus at162/480/942seconds, so portrait playback no longer stays on an empty source. Selecting a compartment pauses, retains all inputs and disables following; restoring following is also tested.
+
+Four selectable process compartments show actual closed porous/solution bands. Transfer arrows are labelled process cues, not literal gravity flow or unaccounted in-flight matter. Invisible evaporated water is counted as mass, not fake steam volume. Contents detail crops unused upper wall/rim while preserving physical band heights; scene tint and grain texture are explanatory. There is no claimed heater power, real filtration dynamics or microscopic grain calibration.
+
+The actual downloaded60-state report byte-matches every original table, each full30–33step substitution and student writing. Thirty-five saved-trial calculators match; all62writing fields persist after reload. Sixty observations survive class navigation. Twenty-eight final viewer profiles,24presentation-fit profiles and six notebook profiles pass. Whole-process and all four selected native camera contexts, playback, feedback, science navigation and theatre fallback/Escape pass. Final fresh-source console is clean.

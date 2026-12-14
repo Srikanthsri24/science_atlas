@@ -49,3 +49,14 @@
 /* Fixed-height presentation containers must scroll rather than compress text
    beneath the transport row. Keep each direct panel's intrinsic height. */
 .cx-viewer-theatre>*,.cx-viewer:fullscreen>*{flex-shrink:0}
+/* The presentation owns scrolling while open; keep the background page still. */
+body:has(.cx-viewer-theatre){overflow:hidden}
+
+.cx-viewer{scroll-margin-top:78px}
+
+/* Keep every transport action available on touch-sized screens. */
+@container(max-width:540px){.cx-transport{display:grid;grid-template-columns:44px minmax(0,1fr) 64px 44px;gap:8px}.cx-transport>.cx-play{grid-column:1;grid-row:1;width:44px;height:44px;min-width:44px}.cx-transport>label{grid-column:2/4;grid-row:1;min-width:0}.cx-transport>button:last-child{display:grid;grid-column:4;grid-row:1;min-width:44px;min-height:44px}.cx-transport>output{grid-column:1/3;grid-row:2;min-width:0}.cx-transport>select{grid-column:3/5;grid-row:2;justify-self:end;min-height:44px;max-width:none;width:72px}}
+/* Keep the entire presentation stage below its toolbar on short desktops,
+   tablets and panels. Supporting explanation and transport remain scrollable. */
+.cx-studio .cx-viewer-theatre .cx-scene:not(.cx-portrait),.cx-studio .cx-viewer:fullscreen .cx-scene:not(.cx-portrait){width:min(100%,1400px,calc((100dvh - 180px)*16/9))}
+.cx-studio .cx-viewer-theatre .cx-scene.cx-portrait,.cx-studio .cx-viewer:fullscreen .cx-scene.cx-portrait{width:min(100%,480px,calc((100dvh - 180px)*9/16))}

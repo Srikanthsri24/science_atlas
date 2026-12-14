@@ -1,0 +1,78 @@
+[
+  {
+    "preset": "Closed-partition control",
+    "facts": {
+      "Clock comparison": "Equal physical clocks",
+      "Gas / liquid exchange θ": "0 / 0",
+      "Gas / liquid grid flux µg/(mm²·s)": "0 / 0",
+      "Gas / liquid physical s": "0 / 0",
+      "Gas / liquid total µg": "1 / 1",
+      "Gas / liquid transfer µg/s": "0 / 0",
+      "Gas left / right µg": "1 / 0",
+      "Liquid left / right µg": "1 / 0",
+      "Partition": "Closed · no exchange",
+      "Selected left / right mean µg/mL": "1 / 0",
+      "Selected maximum deviation": "100% · outside5%",
+      "Selected predicted5% time": "Blocked by partition"
+    }
+  },
+  {
+    "preset": "Equal clocks · 10 seconds",
+    "facts": {
+      "Clock comparison": "Equal physical clocks",
+      "Gas / liquid exchange θ": "0.25 / 0.000025",
+      "Gas / liquid grid flux µg/(mm²·s)": "0.00008481169552 / 0.000003233021269",
+      "Gas / liquid physical s": "10 / 10",
+      "Gas / liquid total µg": "1 / 1",
+      "Gas / liquid transfer µg/s": "0.008481169552 / 0.0003233021269",
+      "Gas left / right µg": "0.5343739898 / 0.4656260102",
+      "Liquid left / right µg": "0.9950312884 / 0.004968711623",
+      "Partition": "Removed",
+      "Selected left / right mean µg/mL": "0.5343739898 / 0.4656260102",
+      "Selected maximum deviation": "10.79821349% · outside5%",
+      "Selected predicted5% time": "13.12056085s"
+    }
+  },
+  {
+    "preset": "Matched progress · θ0.1",
+    "facts": {
+      "Clock comparison": "Matched θ; different physical clocks",
+      "Gas / liquid exchange θ": "0.1 / 0.1",
+      "Gas / liquid grid flux µg/(mm²·s)": "0.0003728587906 / 3.728587906e-8",
+      "Gas / liquid physical s": "4 / 40000",
+      "Gas / liquid total µg": "1 / 1",
+      "Gas / liquid transfer µg/s": "0.03728587906 / 0.000003728587906",
+      "Gas left / right µg": "0.6510687077 / 0.3489312923",
+      "Liquid left / right µg": "0.6510687077 / 0.3489312923",
+      "Partition": "Removed",
+      "Selected left / right mean µg/mL": "0.6510687077 / 0.3489312923",
+      "Selected maximum deviation": "47.44871267% · outside5%",
+      "Selected predicted5% time": "13.12056085s"
+    }
+  },
+  {
+    "preset": "Longer slow channels",
+    "facts": {
+      "Clock comparison": "Equal physical clocks",
+      "Gas / liquid exchange θ": "0.6666666667 / 0.00006666666667",
+      "Gas / liquid grid flux µg/(mm²·s)": "3.085575218e-7 / 4.016658503e-7",
+      "Gas / liquid physical s": "120 / 120",
+      "Gas / liquid total µg": "1 / 1",
+      "Gas / liquid transfer µg/s": "0.00003085575218 / 0.00004016658503",
+      "Gas left / right µg": "0.5005627595 / 0.4994372405",
+      "Liquid left / right µg": "0.9911483497 / 0.008851650276",
+      "Partition": "Removed",
+      "Selected left / right mean µg/mL": "0.3337085063 / 0.3329581603",
+      "Selected maximum deviation": "0.1767847575% · within5%",
+      "Selected predicted5% time": "59.04252383s"
+    }
+  },
+  {
+    "answer": "mass",
+    "status": "Check each closed-channel account: left plus right remains the prepared mass."
+  },
+  {
+    "answer": "redistribute",
+    "status": "Correct. Diffusion redistributes tracer without creating or removing it."
+  }
+]

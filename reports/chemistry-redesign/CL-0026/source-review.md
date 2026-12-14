@@ -1,0 +1,7 @@
+# Internal model review
+
+Existing ideal cylinder model and v1 record schema retained. Geometry uses R1.25cm, volume cm³=mL, a prescribed radial parabolic water meniscus and a thin calibrated front scale at z=R. Independent radial quadrature checks delivered volume, and independent interpolation of the actual eye-to-centre sight line checks intersection at the front plane. Only valid10–100mL marked-range readings are rounded; empty/below-range/off-scale values remain invalid. Partial/filling states are visibly marked, with final-readiness requiring20model seconds and an in-range projection. Geometric parallax plus rounding equals total reading error. Half-division resolution is not physical accuracy certification.
+
+The prescribed20model-second transfer lasts60wall seconds at displayed1×.180second guide keeps50mL fixed during eye-above/below/level comparison. Main3D apparatus is native-orbitable; separate perspective eye inset always follows controlled observer geometry.2D side-section uses equal horizontal/vertical geometric scale; the separately enlarged scale strip labels its magnification. Straight-line projection excludes refraction/glass thickness; wetting/contact-angle evolution, sloshing, thermal expansion, manufacturer calibration and in-flight/tube inventory are not solved. Streams are accounting cues.
+
+No official board mapping or independent expert certification is manufactured.

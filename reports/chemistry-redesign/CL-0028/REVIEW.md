@@ -1,0 +1,9 @@
+# CL-0028 internal implementation review
+
+Rebuilt paired dissolution apparatus on one bench/clock,128initial cubic grains in supports clear of orbital rods, matched fixed-scale grain microscope/initial wireframe, actual shrinkage and clear-solution mass ledgers.2D matched grain scales/solid+dissolved bars distinguish acquired target status from predicted crossing time and full completion. Small positive120s unstirred residue remains visible/labelledpositive; later zero rate in the already-complete faster cell is explained.
+
+180s guide at1x completed unseeked through original/equal/exchanged controls. Full120s manual paired run at1x completed exactly120;pause/speed/nativeorbit/wheel/reset tested including mobileportraitmicroscope.22actualUIrow settings/times match entered values. Cases include just-before/exact9g events in each cell, initial/intermediate/final states,equal/exchanged settings and sliderextremes. Finalreport(1).htmlbyte-matchesall22rows,originalandnewsubstitutions/studentwriting;reloadpreserves22rows/writing.
+
+20normalviewerprofiles and theatre/notebook fivewidth checks pass. Found oldsharedspanrule hidmobile3Dledger;dedicatedresponsiveledgernowvisible11–15px. Contextfadeandwaterlevelringimprovegrainclarity. Bodybackgroundscrolllockaddedonlywhiletheatreopen; toolbar/SVGscrollmovesviewerwithoutmovingpage,Exitrestoresbackgroundscroll;earlierCL0025regressionpasses. Science/themes/nativefullscreenfallbackandclean3Dstartup pass.10targeted independentODE/conservation/threshold/geometry/control/reportchecks,266totalregressions,strictallStudioTS,Vite22.26s;971frozenhashslots/146indexblobspreserved.
+
+Chosen kineticflux/normalizedstirring,well-mixedbulkevenat0,heldcubicteachinggrains,starting-solventwaterlevel,noflow/RPMcalibration/clumping/fragmentation/evaporation/displacement/expansion/actualcrystalhabitclaim. Internalverification,notindependentexpert/officialcurriculumcertification.

@@ -1,0 +1,5 @@
+# CL-0057 optical comparison redesign
+
+Scene-first matched optical benches, lamp, direct and perpendicular detectors, isotropically scaled variable square100mL cells. Three-minute guide separates blank, rays, common-clock settling, retained particles, dissolved-colour absorption and fresh diluted aliquot. Two-minute manual presentation covers300 physical seconds; weighted tags/rays are deliberately schematic, not literal particle counts, calibrated brightness or light speed. Mobile portrait focuses selected cell while keeping paired readings. No NTU/FNU or drinking-safety claim.
+
+Frozen legacy analytical model and source record/report retained. New report wrapper changes obsolete independently-rescaled chamber wording to actual isotropic aspect/100cm³, adds representation notes without changing original tables/formulas. Ten independent numeric/geometry/inventory/optical-extrema checks pass. Full180s guide1× unseeked passed; manual/trial/report/responsive final verification still pending. Do not mark verified yet.

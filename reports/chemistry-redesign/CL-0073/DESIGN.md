@@ -1,0 +1,7 @@
+# CL-0073 — particle evidence before colour or atom count
+
+Replace the long control-heavy page with a premium sample/selected-molecule studio. Whole-sample2Dprojections and a3Dobservation cube retain every entity and chemical identity. The selected molecule is a large rigid ball-and-stick reference with rounded bond geometry, equivalent ozone connections and an explicit atom-colour key. Gas colour, quantum surfaces, bond vibration, chemical reaction, Maxwell statistics and intermolecular collision solving are not claimed.
+
+Sample and molecule views both work in portrait/landscape. Entity selection pauses and preserves preparation. Cube side, temperature, total entities and composition control the original ideal reference; glyph magnification does not change counts or amounts. Keep both pure endpoints and oxygen/ozone counterexample clear. Guide240s includes100scontinuous water motion then fresh oxygen, oxygen/ozone, unreacted hydrogen/oxygen, endpoints and water/CO2comparisons. Manual120s spans100ps.
+
+Preserve original31table columns, student classification prediction and full per-species/per-element formulas. Adapt old plan records to the shared notebook without deleting legacy records. Independently verify classification, atoms, number/mass/pressure closures, RMSspeed reference, rigid geometry/COM/bond angles, reflected boundaries, report escaping and both composition endpoints. Full actual browser, timing, controls, per-trial working/report/persistence, native camera and responsive checks are required before marking verified.
