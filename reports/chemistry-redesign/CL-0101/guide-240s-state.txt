@@ -1,0 +1,214 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - article:
+    - link "Class 7 chemistry":
+      - /url: "#chemistry/7"
+      - text: Class 7 chemistry
+    - text: THE CHEMISTRY STUDIO
+    - generic: CL-0101
+    - heading "Same concentration. Different pH?" [level=1]
+    - paragraph: Raise. Move. Immerse. Compare controlled solution models.
+    - navigation "Chemistry experience sections":
+      - button "Explore & experiment":
+        - text: Explore & experiment
+      - button "Lab notebook":
+        - text: Lab notebook
+      - button "Understand the science":
+        - text: Understand the science
+    - generic: YOUR INVESTIGATION
+    - strong: Does equal formal concentration mean equal pH?
+    - generic: Five independent analogues · one virtual probe · full immersion · calculated populations · logarithmic comparison
+    - region "Interactive experiment viewer":
+      - generic "Visualization mode":
+        - button "3D laboratory":
+          - text: 3D laboratory
+        - button "2D explanation" [active] [pressed]:
+          - text: 2D explanation
+      - button "Reset camera" [disabled]:
+      - button "Fullscreen experiment":
+      - button "Exit theatre" [pressed]:
+      - generic: GUIDED DISCOVERY
+      - text: Screen
+      - combobox "Experiment screen format":
+        - option "16:9 · landscape" [selected]
+        - option "9:16 · portrait"
+      - img "Five independent model solutions with one ideal virtual probe,calculated pH comparison and species populations":
+        - generic: RAISE · MOVE · IMMERSE · COMPARE
+        - generic: Water
+        - generic: Acetic
+        - generic: Lactic
+        - generic: Citric
+        - generic: NaHCO₃
+        - generic: VIRTUAL PROBE · ideal pH 7
+        - generic: Colourless analogues · not actual food measurements
+      - region "Current solution probe measurements":
+        - generic: ONE PROBE · FIVE CALCULATED PREDICTIONS
+        - text: Inspect
+        - combobox "In-player food probe view":
+          - option "Five independent preparations" [selected]
+          - option "Selected cell and virtual probe"
+          - option "Inspect complete bulb immersion"
+          - option "Selected dissolved populations"
+          - option "Compare calculated pH"
+        - text: Selected cell
+        - combobox "In-player food probe cell":
+          - option "Water control"
+          - option "Acetic-acid model"
+          - option "Lactic-acid model"
+          - option "Citric-acid model"
+          - option "Sodium-bicarbonate model" [selected]
+        - heading "Sodium-bicarbonate model" [level=3]
+        - generic: Single virtual probe
+        - strong: 7 ideal pH
+        - generic: Selected calculated pH
+        - strong: "7"
+        - generic: Formal concentration
+        - strong: 0 mol/L
+        - generic: Formal solute amount
+        - strong: 0 mol
+        - generic: Bulb upper edge
+        - strong: 3.86777 cm
+        - generic: Liquid surface
+        - strong: 4.18438 cm
+        - paragraph: The complete bulb is immersed. This ideal readout omits actual electrode calibration,response time and uncertainty.
+        - generic "Five predictions are not five readings"
+        - generic "Analogue is not actual food"
+        - generic "Keep the logarithmic comparison clear"
+      - text: USE ALL-WATER CONTROLS
+      - heading "Immerse the whole bulb." [level=2]
+      - paragraph: With zero formal solute,all five preparations are water controls. Ideal pH is7 and formal solute amounts are zero. A full immersed bulb can display an ideal reading,but real electrode calibration and response are omitted.
+      - button "Play animation":
+      - text: Guided demonstration
+      - slider "Guided demonstration timeline": "240"
+      - status:
+        - text: "240.0"
+        - generic: / 240 s
+      - combobox "Animation playback speed":
+        - option "0.5×"
+        - option "1×" [selected]
+        - option "1.5×"
+      - button "Replay current animation":
+      - generic: 120s five-cell scan · ideal equilibrium at25°C · no electrode response-time model
+      - button "Try it myself":
+        - text: Try it myself
+    - complementary:
+      - generic: PREPARE FIVE SEPARATE ANALOGUES
+      - heading "Compare chemistry,not food labels." [level=2]
+      - text: Inspection
+      - combobox "Food probe inspection":
+        - option "Five independent preparations" [selected]
+        - option "Selected cell and virtual probe"
+        - option "Inspect complete bulb immersion"
+        - option "Selected dissolved populations"
+        - option "Compare calculated pH"
+      - text: Volume per cell
+      - strong: 40 mL
+      - slider "Food probe volumeMl": "40"
+      - generic: 20–80 mL
+      - text: Acetic concentration
+      - strong: 0 mol/L
+      - slider "Food probe aceticMolL": "0"
+      - generic: 0–0.1 mol/L
+      - text: Lactic concentration
+      - strong: 0 mol/L
+      - slider "Food probe lacticMolL": "0"
+      - generic: 0–0.1 mol/L
+      - text: Citric concentration
+      - strong: 0 mol/L
+      - slider "Food probe citricMolL": "0"
+      - generic: 0–0.1 mol/L
+      - text: Bicarbonate concentration
+      - strong: 0 mol/L
+      - slider "Food probe bicarbonateMolL": "0"
+      - generic: 0–0.1 mol/L
+      - paragraph: Changing preparation raises the probe and reconstructs the samples. Zero formal concentration is a deliberate water control.
+      - text: Select sample
+      - combobox "Food probe sample":
+        - option "Water control"
+        - option "Acetic-acid model"
+        - option "Lactic-acid model"
+        - option "Citric-acid model"
+        - option "Sodium-bicarbonate model" [selected]
+      - text: Probe insertion
+      - strong: 100%
+      - slider "Food probe insertionFraction": "1"
+      - paragraph: Readout appears only when the whole bulb is immersed. Selecting a sample raises the probe. Play demonstrates raised lateral travel through all five cells.
+      - button "Matched 0.01M samples"
+      - button "All-water controls"
+      - button "Maximum concentration · small cells"
+      - button "Large matched aliquots"
+      - button "Unequal concentrations"
+      - button "Raise probe"
+      - button "Inspect just above full immersion"
+      - button "Inspect immersion threshold"
+      - button "Immerse probe"
+      - paragraph: "Single virtual probe: ideal pH 7. Predictions are separate from a probe observation."
+      - button "Record solution probe observation"
+      - paragraph: Save one probe observation and all five calculated preparations.
+    - generic "Complete sample predictions and balances"
+    - button "1 Prepare controlled analogues 0:00":
+      - generic: "1"
+      - strong: Prepare controlled analogues
+      - generic: 0:00
+    - button "2 Raise,move,immerse and compare 0:12":
+      - generic: "2"
+      - strong: Raise,move,immerse and compare
+      - generic: 0:12
+    - button "3 Compare matched concentrations 2:12":
+      - generic: "3"
+      - strong: Compare matched concentrations
+      - generic: 2:12
+    - button "4 Separate pH from hydrogen ratio 2:44":
+      - generic: "4"
+      - strong: Separate pH from hydrogen ratio
+      - generic: 2:44
+    - button "5 Inspect dissolved populations 3:12":
+      - generic: "5"
+      - strong: Inspect dissolved populations
+      - generic: 3:12
+    - button "6 Use all-water controls 3:40":
+      - generic: "6"
+      - strong: Use all-water controls
+      - generic: 3:40
+    - heading "Two samples differ by one pH unit." [level=2]
+    - paragraph: What does this mean for their hydrogen-ion concentration ratio?
+    - button "A factor of ten in this ideal concentration model."
+    - button "A difference of one mol/L for every sample."
+    - button "Check my explanation" [disabled]
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

@@ -1,0 +1,21 @@
+✔ independent lumped-node RK4 matches both vessel temperatures and released heat (37.933619ms)
+✔ energy inventory,path partitions and water/vessel releases close across bounds (10.378421ms)
+✔ zero thickness removes conductivity dependence and identical vessels stay matched (0.873886ms)
+✔ isothermal control has no transfer and null percentages rather than invented zeros (2.088263ms)
+✔ removing parallel path stops only its markers and leaves side cooling active (2.172981ms)
+✔ conductive-cover counterexample and critical-radius maximum agree with independent derivatives (1.630833ms)
+✔ current power comparison can reverse while accumulated heat still favours the insulating jacket (1.072565ms)
+✔ inverse manual mapping retains ordinary and four-hour exact snapshots (4.962802ms)
+✔ elapsed cooling histories retain exact endpoint while radial profile and parameter curve are separate predictions (6.833532ms)
+✔ 240second guide retains full120second programme plus meaningful controls and counterexample (9.879865ms)
+✔ closed water and annular-band meshes conserve their actual physical volumes (129.502176ms)
+✔ heat marker phase uses cumulative side or other energy,with zero at wrap boundaries (0.792211ms)
+✔ 60trial practical migrates legacy writing and retains both original calculations plus comparison (75.684675ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1959.881354

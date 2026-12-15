@@ -1,0 +1,278 @@
+{
+  "status": "verified",
+  "reviewScope": "Internal engineering verification;not independent expert,official-board or optical-instrument certification",
+  "targetedTests": 13,
+  "regressions": 793,
+  "guideSeconds": 240,
+  "manualSeconds": 120,
+  "finalMobileContinuousSeconds": 120,
+  "browserStates": 60,
+  "mainFacts": 1860,
+  "playerFacts": 360,
+  "observationFields": 4200,
+  "savedCalculationSelectors": 60,
+  "workedLines": 8820,
+  "studentWritingFields": 62,
+  "responsiveConfigurations": 288,
+  "selectedCellConfigurations": 64,
+  "nativeCameraConfigurations": 10,
+  "notebookProfiles": 6,
+  "controls": [
+    {
+      "title": "Acid reference",
+      "inputs": [
+        {
+          "name": "Paired dilution inspection",
+          "value": "bench"
+        },
+        {
+          "name": "Paired dilution selected cell",
+          "value": "1"
+        },
+        {
+          "name": "Paired dilution acid or base",
+          "value": "acid"
+        },
+        {
+          "name": "Paired dilution initial aliquot",
+          "value": "10"
+        },
+        {
+          "name": "Paired dilution stock concentration",
+          "value": "0.01"
+        },
+        {
+          "name": "Paired dilution water per test",
+          "value": "80"
+        },
+        {
+          "name": "Paired dilution orangeFraction",
+          "value": "0"
+        },
+        {
+          "name": "Paired dilution phenolFraction",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "title": "Base reference",
+      "inputs": [
+        {
+          "name": "Paired dilution inspection",
+          "value": "bench"
+        },
+        {
+          "name": "Paired dilution selected cell",
+          "value": "1"
+        },
+        {
+          "name": "Paired dilution acid or base",
+          "value": "base"
+        },
+        {
+          "name": "Paired dilution initial aliquot",
+          "value": "10"
+        },
+        {
+          "name": "Paired dilution stock concentration",
+          "value": "0.01"
+        },
+        {
+          "name": "Paired dilution water per test",
+          "value": "80"
+        },
+        {
+          "name": "Paired dilution orangeFraction",
+          "value": "0"
+        },
+        {
+          "name": "Paired dilution phenolFraction",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "title": "Maximum-volume preparation",
+      "inputs": [
+        {
+          "name": "Paired dilution inspection",
+          "value": "bench"
+        },
+        {
+          "name": "Paired dilution selected cell",
+          "value": "1"
+        },
+        {
+          "name": "Paired dilution acid or base",
+          "value": "acid"
+        },
+        {
+          "name": "Paired dilution initial aliquot",
+          "value": "20"
+        },
+        {
+          "name": "Paired dilution stock concentration",
+          "value": "0.1"
+        },
+        {
+          "name": "Paired dilution water per test",
+          "value": "80"
+        },
+        {
+          "name": "Paired dilution orangeFraction",
+          "value": "0"
+        },
+        {
+          "name": "Paired dilution phenolFraction",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "title": "Small water addition",
+      "inputs": [
+        {
+          "name": "Paired dilution inspection",
+          "value": "bench"
+        },
+        {
+          "name": "Paired dilution selected cell",
+          "value": "1"
+        },
+        {
+          "name": "Paired dilution acid or base",
+          "value": "acid"
+        },
+        {
+          "name": "Paired dilution initial aliquot",
+          "value": "10"
+        },
+        {
+          "name": "Paired dilution stock concentration",
+          "value": "0.01"
+        },
+        {
+          "name": "Paired dilution water per test",
+          "value": "5"
+        },
+        {
+          "name": "Paired dilution orangeFraction",
+          "value": "0"
+        },
+        {
+          "name": "Paired dilution phenolFraction",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "title": "Concentrated basic preparation",
+      "inputs": [
+        {
+          "name": "Paired dilution inspection",
+          "value": "bench"
+        },
+        {
+          "name": "Paired dilution selected cell",
+          "value": "1"
+        },
+        {
+          "name": "Paired dilution acid or base",
+          "value": "base"
+        },
+        {
+          "name": "Paired dilution initial aliquot",
+          "value": "20"
+        },
+        {
+          "name": "Paired dilution stock concentration",
+          "value": "0.1"
+        },
+        {
+          "name": "Paired dilution water per test",
+          "value": "20"
+        },
+        {
+          "name": "Paired dilution orangeFraction",
+          "value": "0"
+        },
+        {
+          "name": "Paired dilution phenolFraction",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "title": "Zero water guards",
+      "disabled": true
+    },
+    {
+      "title": "Recording locked during playback",
+      "pass": true
+    },
+    {
+      "title": "Timeline seeks pause; partial additions retained",
+      "fractions": [
+        0.75,
+        0.25
+      ]
+    },
+    {
+      "title": "Adding water removed some indicator from the cell.",
+      "feedback": "Reconsider. Water increases volume without removing indicator in this ideal model. Amount and concentration are different quantities."
+    },
+    {
+      "title": "Concentration decreased;the prepared indicator amount stayed the same.",
+      "feedback": "Correct. Use amount divided by the larger volume. The drawing is not a measured absorbance ratio."
+    },
+    {
+      "title": "Complete methyl-orange addition",
+      "fractions": [
+        1,
+        0.25
+      ]
+    },
+    {
+      "title": "Complete phenolphthalein addition",
+      "fractions": [
+        1,
+        1
+      ]
+    },
+    {
+      "title": "Fresh paired samples",
+      "fractions": [
+        0,
+        0
+      ]
+    },
+    {
+      "title": "Complete both additions",
+      "fractions": [
+        1,
+        1
+      ]
+    },
+    {
+      "title": "Science explanation opens",
+      "pass": true
+    },
+    {
+      "title": "Fullscreen fallback",
+      "pass": true
+    }
+  ],
+  "build": "Strict/noUnused TypeScript passed;Vite33.14s;existing chunk warning",
+  "preservation": {
+    "sourceHashes": 971,
+    "stagedBlobs": 146,
+    "passed": true
+  },
+  "report": "Actual60-trial HTML exact;rendered60-row preparation and240-row four-cell tables without horizontal page overflow;2940workingblocks.62writingfields survive reload.",
+  "threeD": "Four selectable hollow glass cells,volume-correct rectangular fills,finite shared water reservoir,independent metered branches,staged droplets reaching liquid surfaces and fixed2cm depth annotation. Native orbit,wheel/reset verified in5physical scopes and both screen formats. Amount accounts intentionally analytical2D in either mode.",
+  "twoD": "Separate physical views and amount/concentration accounts. Fixed-depth geometric annotation;flow painted behind cell volume labels to avoid collision.288main+64selected-cell configurations pass. Per-cell amounts and nominal volume/solute/tracer balances remain explicit.",
+  "scientificScope": "Frozen idealstrongHCl/NaOH water-inclusivecharge model25C and nonperturbingindicatortracer. Independent486-state balances and independent log-charge roots. Stocks .01\u2013.1M and0\u201380mLwater nevercross endpoint colourfamilies;no invented transition. Artistopacity not measured absorbance/RGB/transmission. Additional high-pH phenolphthalein fading omitted and visibly explained. All49originalworkingblocks/source/geometry/record/renderers preserved.",
+  "timingScope": "Full240sguide,full120s2Dmanual and finalfull120smobile3D1xunseeked. Guide/manual layout receipts captured in those modes after playback;not claimed as live animation profiles. 4Knative snapshot scaled incorrectly;browser-rendered2400x1350frame plusDOM correctly displayscompleteequipmentandreadings.",
+  "freshConsole": []
+}

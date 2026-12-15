@@ -1,0 +1,9 @@
+# CL-0085 audit and rebuild plan
+
+Preserve the existing dilute capillary-screen and radial Stokes models. Legacy views use small static labels and a very wide apparatus pair; readouts sit outside the actual demonstration. Rebuild a shared in-player instrument panel, properly scaled apparatus, native camera, clear weighted-particle trajectories and five contextual scopes. Preserve every original preparation, summary and per-size field and migrate old records without losing notes.
+
+Explain that filtration moves liquid through a chosen ideal opening while centrifugation retains all liquid and captures outward-moving solid. Keep the balanced opposite cell and closed physical lid. A cell cutaway is an inspection schematic. Use true-volume filter and cell geometry, solid-equivalent thin deposits and explicitly enlarged weighted markers. Never imply the model computes actual wet packing, decanted product or physical paper retention.
+
+120-second selected run and240-second contextual guide; full exact snapshot inverse,60-record practical and all original worked substitutions. Browser QA and numerical checks are pending; do not count this lab yet.
+
+Final:independently framed filter/closed rotor,radial cell,actual hole geometry,weighted transport,solid-equivalent depth gauge with per-size bands and original plus new depth substitutions. Adaptive2D typography,caption band,compact ticks;small landscape uses a full-width16:9 graphic above instruments. One view selector removes redundant overlay navigation.13 targeted/610 regressions,strictTS,Vite38.78s. Full240s guide/full120s manual,final106.9165s mobile playback,60 states,all4260 original cells,6300 working lines,62 writingfields,actualbyte-exactreport,persistence,six native cameras,240 final responsive configurations plus20TV configurations passed. Fresh console empty. See verification.json for timing scope and model limits.

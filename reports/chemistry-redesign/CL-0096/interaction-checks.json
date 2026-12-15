@@ -1,0 +1,247 @@
+[
+  {
+    "control": "Reference preparation",
+    "actual": [
+      25,
+      10,
+      50,
+      7,
+      "methyl-red"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Transition-region reference",
+    "actual": [
+      25,
+      10,
+      50,
+      7,
+      "bromothymol-blue"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Colourless completed control",
+    "actual": [
+      25,
+      10,
+      50,
+      7,
+      "phenolphthalein"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Acid-range reference",
+    "actual": [
+      25,
+      10,
+      50,
+      2,
+      "thymol-blue"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Basic reference",
+    "actual": [
+      25,
+      10,
+      50,
+      11,
+      "phenolphthalein"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Maximum-volume preparation",
+    "actual": [
+      100,
+      20,
+      100,
+      7,
+      "methyl-red"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Minimum-volume preparation",
+    "actual": [
+      10,
+      5,
+      10,
+      7,
+      "methyl-red"
+    ],
+    "passed": true
+  },
+  {
+    "control": "Larger relative indicator dose",
+    "actual": [
+      10,
+      5,
+      100,
+      11,
+      "thymol-blue"
+    ],
+    "passed": true
+  },
+  {
+    "control": "empty-tip delivery guards",
+    "passed": true
+  },
+  {
+    "control": "native range delivery and aspiration lock",
+    "actual": "1 / 0.01",
+    "passed": true
+  },
+  {
+    "control": "completed selected tip guard",
+    "passed": true
+  },
+  {
+    "control": "native range lifecycle reset on station and delivery-limit changes",
+    "receipt": "native-range-reset-checks.json",
+    "passed": true
+  },
+  {
+    "control": "all60slider/model/limit/disabled states rechecked after fix",
+    "receipt": "input-state-rechecks.json",
+    "passed": true
+  },
+  {
+    "control": "native partial uptake caps delivery without claiming full protocol",
+    "actual": "0.04 / 0.04",
+    "passed": true
+  },
+  {
+    "control": "fresh loaded tips retain liquid outside cells",
+    "actual": [
+      "1 / 0",
+      "1 / 0"
+    ],
+    "passed": true
+  },
+  {
+    "control": "both independently loaded tips dispense to their own cells",
+    "passed": true
+  },
+  {
+    "control": "completed colourless evidence has nonzero dye mass",
+    "player": [
+      "Phenolphthalein alone",
+      "24.95 mL",
+      "0 µL",
+      "10.05 mL / 50 µL",
+      "colourless",
+      "0.01 mg"
+    ],
+    "passed": true
+  },
+  {
+    "control": "prediction empty",
+    "feedback": "Inspect the colourless completed control. Read its delivered volume and dye mass;clear appearance alone cannot establish an empty or undosed cell.",
+    "passed": true
+  },
+  {
+    "control": "prediction evidence",
+    "feedback": "Correct. A completed phenolphthalein reference can be colourless while containing its delivered dye. Dose and mass accounts distinguish it from an undosed cell.",
+    "passed": true
+  },
+  {
+    "control": "1Keep stock,tip and cell separate0:00",
+    "time": 0,
+    "passed": true
+  },
+  {
+    "control": "2Follow a complete loading and delivery protocol0:12",
+    "time": 12,
+    "passed": true
+  },
+  {
+    "control": "3Colourless can be a completed endpoint2:12",
+    "time": 132,
+    "passed": true
+  },
+  {
+    "control": "4Keep transition hues unresolved2:34",
+    "time": 154,
+    "passed": true
+  },
+  {
+    "control": "5Compare matched constituent amounts2:56",
+    "time": 176,
+    "passed": true
+  },
+  {
+    "control": "6Inspect a larger stock preparation3:18",
+    "time": 198,
+    "passed": true
+  },
+  {
+    "control": "7Record the accounts and evidence limits3:40",
+    "time": 220,
+    "passed": true
+  },
+  {
+    "control": "partial continuation preserves prior uptake/delivery",
+    "actual": [
+      "1 / 0.65",
+      "0.6 / 0.2"
+    ],
+    "passed": true
+  },
+  {
+    "control": "speed .5",
+    "passed": true
+  },
+  {
+    "control": "speed 1",
+    "passed": true
+  },
+  {
+    "control": "speed 1.5",
+    "passed": true
+  },
+  {
+    "control": "37.125s resume and playing capture guard",
+    "time": 44.86029999999394,
+    "passed": true
+  },
+  {
+    "control": "replay reconstructs fresh stock uptake and delivery",
+    "time": 8.642899999996997,
+    "passed": true
+  },
+  {
+    "control": "completed-phase resume retains programme position",
+    "time": 117.6032999999941,
+    "passed": true
+  },
+  {
+    "control": "immediate Play from completed inspection starts fresh",
+    "time": 0.6341999999999535,
+    "fractions": [
+      "0 / 0",
+      "0 / 0"
+    ],
+    "passed": true
+  },
+  {
+    "control": "saved calculation selection preserves current paused state",
+    "passed": true
+  },
+  {
+    "control": "science/themes/class7 return/writing persistence",
+    "passed": true
+  },
+  {
+    "control": "visible loaded-tip cutaway preserves all quantities",
+    "passed": true
+  },
+  {
+    "control": "fullscreen theatre fallback and Escape",
+    "passed": true
+  }
+]

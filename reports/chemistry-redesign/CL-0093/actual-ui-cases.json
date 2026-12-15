@@ -1,0 +1,2402 @@
+[
+  {
+    "i": 0,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "5 / 0 / 0",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.000005",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 1,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "1 / 0",
+      "Red paper remains red",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "4.95 / 0.05 / 0",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.00000495",
+      "5e-8 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 2,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "4.95 / 0 / 0.05",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.00000495",
+      "0 / 5e-8",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper becomes red",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 3,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / acid-endpoint",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.00000495",
+      "1.25e-8 / 3.75e-8",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 4,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "1 / 1",
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "Yes / acid-endpoint",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.0000049",
+      "5e-8 / 5e-8",
+      "8.47032947254e-22 / 0 / 0",
+      "1 / 1.5597184423",
+      "The blue paper turns red;the pair supports an acidic reference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 5,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000005 / 0.000004925",
+      "2.5e-8 / 5e-8",
+      "-8.47032947254e-22 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 6,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "5 / 0 / 0",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.000005",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 7,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "1 / 0",
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "4.95 / 0.05 / 0",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.00000495",
+      "5e-8 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 8,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "4.95 / 0 / 0.05",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.00000495",
+      "0 / 5e-8",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper remains blue",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 9,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "red",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / base-endpoint",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.00000495",
+      "1.25e-8 / 3.75e-8",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 10,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "1 / 1",
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "Yes / base-endpoint",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.0000049",
+      "5e-8 / 5e-8",
+      "8.47032947254e-22 / 0 / 0",
+      "1 / 1.5597184423",
+      "The red paper turns blue;the pair supports a basic reference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 11,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "1 / 1",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.000005 / 0.000004925",
+      "2.5e-8 / 5e-8",
+      "-8.47032947254e-22 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 12,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "bench",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / water-control",
+      "5 / 0 / 0",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 13,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "red",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "1 / 0",
+      "Red paper remains red",
+      "Untested blue paper",
+      "No / water-control",
+      "4.95 / 0.05 / 0",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 14,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper remains blue",
+      "No / water-control",
+      "4.95 / 0 / 0.05",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper remains blue",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 15,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "sample",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / water-control",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 16,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "1 / 1",
+      "Red paper remains red",
+      "Blue paper remains blue",
+      "Yes / water-control",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.5597184423",
+      "Both papers retain their starting colours in the chosen water control. This does not prove that an unknown sample has exactly pH7."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Blue paper remains blue",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 17,
+    "q": {
+      "kind": "water",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "red",
+    "facts": [
+      "water",
+      "1 / 1",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "No / water-control",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "0 / 1e-7 / 1e-7",
+      "7 / 7",
+      "neutral",
+      "0 / 0",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 18,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "5 / 0 / 0",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 1e-9",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 19,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "1 / 0",
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "4.95 / 0.05 / 0",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 9.9e-10",
+      "1e-11 / 0",
+      "2.06795153138e-25 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 20,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.95 / 0 / 0.05",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 9.9e-10",
+      "0 / 1e-11",
+      "2.06795153138e-25 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Transition colour unresolved",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 21,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / transition-unresolved",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 9.9e-10",
+      "2.5e-12 / 7.5e-12",
+      "2.06795153138e-25 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 22,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "1 / 1",
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "Yes / transition-unresolved",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 9.8e-10",
+      "1e-11 / 1e-11",
+      "0 / 0 / 0",
+      "1 / 1.5597184423",
+      "The prepared reference lies within the broad transition region. Do not assign an exact pH or a confident classification from this paired-paper model."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 23,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.002,
+      "dilutionFactor": 10,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "0.002 / 10",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "2e-7 / 2.41421356237e-7 / 4.14213562373e-8",
+      "6.61722431466 / 7.38277568534",
+      "acidic",
+      "1e-9 / 9.85e-10",
+      "5e-12 / 1e-11",
+      "0 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 24,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "5 / 0 / 0",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 5e-13",
+      "0 / 0",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 25,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "1 / 0",
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "4.95 / 0.05 / 0",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 4.95e-13",
+      "5e-15 / 0",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 26,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.95 / 0 / 0.05",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 4.95e-13",
+      "0 / 5e-15",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Transition colour unresolved",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 27,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / transition-unresolved",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 4.95e-13",
+      "1.25e-15 / 3.75e-15",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 28,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "1 / 1",
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "Yes / transition-unresolved",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 4.9e-13",
+      "5e-15 / 5e-15",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.5597184423",
+      "The prepared reference lies within the broad transition region. Do not assign an exact pH or a confident classification from this paired-paper model."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 29,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "0.001 / 10000",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "1e-10 / 1.000500125e-7 / 9.99500125e-8",
+      "6.99978285277 / 7.00021714723",
+      "acidic",
+      "5e-13 / 4.925e-13",
+      "2.5e-15 / 5e-15",
+      "0 / -1.89476059063e-23 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 30,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "5 / 0 / 0",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 5e-13",
+      "0 / 0",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 31,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "1 / 0",
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "No / transition-unresolved",
+      "4.95 / 0.05 / 0",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 4.95e-13",
+      "5e-15 / 0",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 32,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.95 / 0 / 0.05",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 4.95e-13",
+      "0 / 5e-15",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Transition colour unresolved",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 33,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "red",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / transition-unresolved",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 4.95e-13",
+      "1.25e-15 / 3.75e-15",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 34,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "1 / 1",
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "Yes / transition-unresolved",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 4.9e-13",
+      "5e-15 / 5e-15",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.5597184423",
+      "The prepared reference lies within the broad transition region. Do not assign an exact pH or a confident classification from this paired-paper model."
+    ],
+    "readings": [
+      "Transition colour unresolved",
+      "Transition colour unresolved",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 35,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 0.001,
+      "dilutionFactor": 10000,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "0.001 / 10000",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "No / transition-unresolved",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "1e-10 / 9.99500125e-8 / 1.000500125e-7",
+      "7.00021714723 / 6.99978285277",
+      "basic",
+      "5e-13 / 4.925e-13",
+      "2.5e-15 / 5e-15",
+      "0 / 1.89476059063e-23 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Transition colour unresolved",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 36,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "1 / 0 / 0",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 0.000001",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 0.318309886184",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "1 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 37,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "1 / 0",
+      "Red paper remains red",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "0.9 / 0.1 / 0",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 9e-7",
+      "1e-7 / 0",
+      "2.11758236814e-22 / 0 / 0",
+      "1 / 0.286478897565",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Untested blue paper",
+      "100 µL",
+      "0 µL",
+      "0.9 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 38,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "0.9 / 0 / 0.1",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 9e-7",
+      "0 / 1e-7",
+      "2.11758236814e-22 / 0 / 0",
+      "1 / 0.286478897565",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper becomes red",
+      "0 µL",
+      "100 µL",
+      "0.9 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 39,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / acid-endpoint",
+      "0.9 / 0.025 / 0.075",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 9e-7",
+      "2.5e-8 / 7.5e-8",
+      "0 / 0 / 0",
+      "1 / 0.286478897565",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "25 µL",
+      "75 µL",
+      "0.9 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 40,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "1 / 1",
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "Yes / acid-endpoint",
+      "0.8 / 0.1 / 0.1",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 8e-7",
+      "1e-7 / 1e-7",
+      "2.11758236814e-22 / 0 / 0",
+      "1 / 0.254647908947",
+      "The blue paper turns red;the pair supports an acidic reference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "100 µL",
+      "100 µL",
+      "0.8 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 41,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 1,
+      "dropVolumeUl": 100,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "1 / 1",
+      "1 / 100",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "0.85 / 0.05 / 0.1",
+      "0",
+      "0.001 / 0.00100000001 / 9.9999999e-12",
+      "2.99999999566 / 11.0000000043",
+      "acidic",
+      "0.000001 / 8.5e-7",
+      "5e-8 / 1e-7",
+      "0 / 0 / 0",
+      "1 / 0.270563403256",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "50 µL",
+      "100 µL",
+      "0.85 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 42,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "10 / 0 / 0",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00001",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 3.18309886184",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "10 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 43,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "1 / 0",
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "9.98 / 0.02 / 0",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00000998",
+      "2e-8 / 0",
+      "0 / 0 / 0",
+      "1 / 3.17673266411",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "20 µL",
+      "0 µL",
+      "9.98 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 44,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "9.98 / 0 / 0.02",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00000998",
+      "0 / 2e-8",
+      "0 / 0 / 0",
+      "1 / 3.17673266411",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper remains blue",
+      "0 µL",
+      "20 µL",
+      "9.98 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 45,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "red",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / base-endpoint",
+      "9.98 / 0.005 / 0.015",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00000998",
+      "5e-9 / 1.5e-8",
+      "0 / 0 / 0",
+      "1 / 3.17673266411",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "5 µL",
+      "15 µL",
+      "9.98 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 46,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "1 / 1",
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "Yes / base-endpoint",
+      "9.96 / 0.02 / 0.02",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00000996",
+      "2e-8 / 2e-8",
+      "0 / 0 / 0",
+      "1 / 3.17036646639",
+      "The red paper turns blue;the pair supports a basic reference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "20 µL",
+      "20 µL",
+      "9.96 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 47,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 1,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 10,
+      "dropVolumeUl": 20,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "1 / 1",
+      "10 / 20",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "9.97 / 0.01 / 0.02",
+      "0",
+      "0.001 / 9.9999999e-12 / 0.00100000001",
+      "11.0000000043 / 2.99999999566",
+      "basic",
+      "0.00001 / 0.00000997",
+      "1e-8 / 2e-8",
+      "0 / 0 / 0",
+      "1 / 3.17354956525",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "10 µL",
+      "20 µL",
+      "9.97 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 48,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "5 / 0 / 0",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.00005",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 49,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "1 / 0",
+      "Red paper remains red",
+      "Untested blue paper",
+      "No / acid-endpoint",
+      "4.95 / 0.05 / 0",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.0000495",
+      "5e-7 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 50,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "4.95 / 0 / 0.05",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.0000495",
+      "0 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper becomes red",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 51,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "sample",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / acid-endpoint",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.0000495",
+      "1.25e-7 / 3.75e-7",
+      "6.77626357803e-21 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 52,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "1 / 1",
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "Yes / acid-endpoint",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.000049",
+      "5e-7 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.5597184423",
+      "The blue paper turns red;the pair supports an acidic reference."
+    ],
+    "readings": [
+      "Red paper remains red",
+      "Blue paper becomes red",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 53,
+    "q": {
+      "kind": "acid",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "red",
+    "facts": [
+      "acid",
+      "10 / 1",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "No / acid-endpoint",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "0.01 / 0.010000000001 / 9.999999999e-13",
+      "1.99999999996 / 12",
+      "acidic",
+      "0.00005 / 0.00004925",
+      "2.5e-7 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper becomes red",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 54,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 0
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "0 / 0",
+      "Untested red paper",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "5 / 0 / 0",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.00005",
+      "0 / 0",
+      "0 / 0 / 0",
+      "1 / 1.59154943092",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Untested blue paper",
+      "0 µL",
+      "0 µL",
+      "5 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 55,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 0
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "1 / 0",
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "No / base-endpoint",
+      "4.95 / 0.05 / 0",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.0000495",
+      "5e-7 / 0",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Untested blue paper",
+      "50 µL",
+      "0 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 56,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0,
+      "blueFraction": 1
+    },
+    "focus": "bench",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "0 / 1",
+      "Untested red paper",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "4.95 / 0 / 0.05",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.0000495",
+      "0 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Untested red paper",
+      "Blue paper remains blue",
+      "0 µL",
+      "50 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 57,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.25,
+      "blueFraction": 0.75
+    },
+    "focus": "red",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "0.25 / 0.75",
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "No / base-endpoint",
+      "4.95 / 0.0125 / 0.0375",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.0000495",
+      "1.25e-7 / 3.75e-7",
+      "6.77626357803e-21 / 0 / 0",
+      "1 / 1.57563393661",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Contact stage;reading pending",
+      "12.5 µL",
+      "37.5 µL",
+      "4.95 mL",
+      "Incomplete"
+    ]
+  },
+  {
+    "i": 58,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 1,
+      "blueFraction": 1
+    },
+    "focus": "blue",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "1 / 1",
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "Yes / base-endpoint",
+      "4.9 / 0.05 / 0.05",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.000049",
+      "5e-7 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.5597184423",
+      "The red paper turns blue;the pair supports a basic reference."
+    ],
+    "readings": [
+      "Red paper becomes blue",
+      "Blue paper remains blue",
+      "50 µL",
+      "50 µL",
+      "4.9 mL",
+      "Both complete"
+    ]
+  },
+  {
+    "i": 59,
+    "q": {
+      "kind": "base",
+      "stockMilliM": 10,
+      "dilutionFactor": 1,
+      "sampleVolumeMl": 5,
+      "dropVolumeUl": 50,
+      "redFraction": 0.5,
+      "blueFraction": 1
+    },
+    "focus": "sample",
+    "facts": [
+      "base",
+      "10 / 1",
+      "5 / 50",
+      "0.5 / 1",
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "No / base-endpoint",
+      "4.925 / 0.025 / 0.05",
+      "0",
+      "0.01 / 9.999999999e-13 / 0.010000000001",
+      "12 / 1.99999999996",
+      "basic",
+      "0.00005 / 0.00004925",
+      "2.5e-7 / 5e-7",
+      "0 / 0 / 0",
+      "1 / 1.56767618946",
+      "Test both fresh papers before making an inference."
+    ],
+    "readings": [
+      "Contact stage;reading pending",
+      "Blue paper remains blue",
+      "25 µL",
+      "50 µL",
+      "4.925 mL",
+      "Incomplete"
+    ]
+  }
+]

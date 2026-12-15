@@ -1,0 +1,2 @@
+# CL-0101 redesign
+Five independent colourless pure-solute analogues. Motorized raised carriage,visible probe bulb and surface threshold,selectable matched cells and physical digital readout. Distinguish a single ideal immersed-probe observation from all-five calculated predictions. Five-cell scan120s;240s guided explanation adds matched-strength/log-scale/speciation/water-control comparisons. No fabricated food pH,calibration or sensor kinetics. Preserve112originalcalculations,all5detailedtables andoldnotes.

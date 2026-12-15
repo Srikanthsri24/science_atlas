@@ -1,0 +1,209 @@
+[
+  {
+    "title": "Reference preparation",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 50,
+      "Oxide station headspaceMl": 100,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0.2,
+      "Oxide station waterMl": 50
+    }
+  },
+  {
+    "title": "No CO₂ control",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 0,
+      "Oxide station headspaceMl": 100,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0.2,
+      "Oxide station waterMl": 50
+    }
+  },
+  {
+    "title": "No gas delivery guard",
+    "pass": true
+  },
+  {
+    "title": "No CaO control",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 50,
+      "Oxide station headspaceMl": 100,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0,
+      "Oxide station waterMl": 50
+    }
+  },
+  {
+    "title": "No oxide hydration guard",
+    "pass": true
+  },
+  {
+    "title": "Small oxide · unsaturated",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 50,
+      "Oxide station headspaceMl": 100,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0.001,
+      "Oxide station waterMl": 50
+    }
+  },
+  {
+    "title": "Maximum charge · small water",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 100,
+      "Oxide station headspaceMl": 50,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0.5,
+      "Oxide station waterMl": 25
+    }
+  },
+  {
+    "title": "Large water and headspace",
+    "q": {
+      "Oxide station gasFraction": 0,
+      "Oxide station gasStockMl": 100,
+      "Oxide station headspaceMl": 200,
+      "Oxide station hydrationFraction": 0,
+      "Oxide station oxideFraction": 0,
+      "Oxide station oxideG": 0.5,
+      "Oxide station waterMl": 100
+    }
+  },
+  {
+    "title": "Native End at partial delivery",
+    "pass": true,
+    "deliveryLocked": true
+  },
+  {
+    "title": "Native End remounted at full delivery",
+    "pass": true
+  },
+  {
+    "title": "Deliver available CO₂",
+    "values": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "title": "Fresh investigation",
+    "values": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "title": "Transfer oxide from pan",
+    "values": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "title": "Hydrate delivered oxide",
+    "values": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "title": "Complete both investigations",
+    "values": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "title": "Completed preparation Play reconstructs fresh",
+    "pass": true,
+    "recordLocked": true
+  },
+  {
+    "title": "Pause/resume retains timeline",
+    "timeline": "38.422899999996986"
+  },
+  {
+    "title": "Playback speed .5",
+    "pass": true
+  },
+  {
+    "title": "Playback speed 1.5",
+    "pass": true
+  },
+  {
+    "title": "Playback speed 1",
+    "pass": true
+  },
+  {
+    "title": "Yes. Every extra solid portion dissolves completely.",
+    "feedback": "Reconsider. Hydration and dissolution are distinct. Excess hydroxide can remain solid while dissolved concentration is limited."
+  },
+  {
+    "title": "No. Conditional solubility limits the dissolved amount.",
+    "feedback": "Correct. Hydration produces hydroxide,but excess solid remains after conditional saturation."
+  },
+  {
+    "title": "Chapter 1",
+    "timeline": 0
+  },
+  {
+    "title": "Chapter 2",
+    "timeline": 12
+  },
+  {
+    "title": "Chapter 3",
+    "timeline": 132
+  },
+  {
+    "title": "Chapter 4",
+    "timeline": 160
+  },
+  {
+    "title": "Chapter 5",
+    "timeline": 188
+  },
+  {
+    "title": "Chapter 6",
+    "timeline": 216
+  },
+  {
+    "title": "Chapter 7",
+    "timeline": 232
+  },
+  {
+    "title": "Science explanation",
+    "pass": true
+  },
+  {
+    "title": "Fullscreen",
+    "fallback": true
+  },
+  {
+    "title": "Class return and calculator isolation",
+    "writingRetained": true,
+    "q": [
+      50,
+      100,
+      50,
+      0.2,
+      0,
+      0,
+      0
+    ]
+  }
+]

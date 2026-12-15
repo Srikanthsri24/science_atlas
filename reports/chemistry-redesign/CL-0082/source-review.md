@@ -1,0 +1,9 @@
+# CL-0082 internal review
+
+Preserved frozen threeProductSeparation, threeProductGeometry and threeProductRecord. Independent repeated magnetic-capture calculations and capacity-limited batch wash calculations match the source model. Bounds/transfer tests close iron, sand, salt, water and whole-system mass. Grain volumes and liquid displacement agree with specified reference densities. Component recovery and product purity are separate ratios; dry sand/salt balance results remain gated until the prescribed cooled endpoint.
+
+Rebuilt magnetic collection, dissolution, filter/wash assembly and individual products. Added source/cake/receiver/reserve closeups with correct active filling/drainage following. Transfer and vapour cues are suppressed when the corresponding inventory transfer is zero. Grains are representative, not a literal particle size distribution. Mechanical co-pickup is not magnetic attraction of nonmagnetic substances.
+
+Full 240-second guide and 120-second manual run completed unseeked at 1×. Earlier development attempt is excluded. Static in-player selectors, mobile product-label simplification and diagram/control overlap fixes are documented in verification.json. 60 actual UI cases, 960 facts, all saved calculators and 4590 working lines audited; actual downloaded report retains all 39 original fields. 168 normal and 152 theatre configurations, all 11 native cameras, 24 SVG label bounds and 24 overlay-intersection checks pass. All 62 writing fields persist after reload/class navigation.
+
+No measured magnetic force, flow, corrosion, heat balance or real drying-time prediction. The dry endpoint assumes suitable cooling. Purity requires composition evidence; weighing alone does not determine it. Internal engineering checks are not independent expert or official curriculum certification.

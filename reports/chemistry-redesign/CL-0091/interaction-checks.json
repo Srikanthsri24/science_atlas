@@ -1,0 +1,196 @@
+[
+  {
+    "name": "Low-conductivity jacket",
+    "actual": [
+      "400",
+      "10",
+      "0.04",
+      "8",
+      "75",
+      "0.08",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "Zero-thickness control",
+    "actual": [
+      "400",
+      "0",
+      "0.04",
+      "8",
+      "75",
+      "0.08",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "Equal-temperature control",
+    "actual": [
+      "400",
+      "10",
+      "0.04",
+      "8",
+      "75",
+      "0.08",
+      "25",
+      "0"
+    ]
+  },
+  {
+    "name": "Conductive-cover counterexample",
+    "actual": [
+      "400",
+      "4",
+      "0.4",
+      "10",
+      "75",
+      "0.08",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "No other heat-loss path",
+    "actual": [
+      "400",
+      "10",
+      "0.04",
+      "8",
+      "75",
+      "0",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "Thick low-conductivity jacket",
+    "actual": [
+      "400",
+      "30",
+      "0.04",
+      "8",
+      "75",
+      "0.08",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "Smaller thermal inventory",
+    "actual": [
+      "100",
+      "10",
+      "0.04",
+      "8",
+      "0",
+      "0.08",
+      "65",
+      "0"
+    ]
+  },
+  {
+    "name": "Late four-hour snapshot",
+    "actual": [
+      "100",
+      "10",
+      "0.04",
+      "8",
+      "0",
+      "0.08",
+      "65",
+      "14400"
+    ]
+  },
+  {
+    "answer": "always",
+    "status": [
+      "110.000000 / 120 s",
+      "Test the conductive-cover counterexample. A larger outside area can outweigh its small added conduction resistance;more cover does not guarantee slower cooling."
+    ]
+  },
+  {
+    "answer": "paths",
+    "status": [
+      "110.000000 / 120 s",
+      "Correct. The cover changes conduction resistance and outside area. A conductive cover can increase loss;the selected other path remains in parallel."
+    ]
+  },
+  {
+    "name": "Inspect initial vessels",
+    "time": 0
+  },
+  {
+    "name": "Inspect ten physical minutes",
+    "time": 600
+  },
+  {
+    "name": "Inspect thirty physical minutes",
+    "time": 1800
+  },
+  {
+    "name": "Inspect one physical hour",
+    "time": 3600
+  },
+  {
+    "name": "Inspect reference endpoint",
+    "time": "13033.343483556642"
+  },
+  {
+    "chapter": 1,
+    "seconds": 0
+  },
+  {
+    "chapter": 2,
+    "seconds": 12
+  },
+  {
+    "chapter": 3,
+    "seconds": 132
+  },
+  {
+    "chapter": 4,
+    "seconds": 154
+  },
+  {
+    "chapter": 5,
+    "seconds": 176
+  },
+  {
+    "chapter": 6,
+    "seconds": 198
+  },
+  {
+    "chapter": 7,
+    "seconds": 220
+  },
+  {
+    "speed": ".5"
+  },
+  {
+    "speed": "1.5"
+  },
+  {
+    "speed": "1"
+  },
+  {
+    "resumedFrom": 37.125,
+    "to": 322.42488885477616
+  },
+  {
+    "replayPhysical": 0
+  },
+  {
+    "calculationCase": "bare",
+    "text": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0min · 10mm jacket\nTrial 2 · 0.00001666666667min · 10mm jacket\nTrial 3 · 0.61875min · 10mm jacket\nTrial 4 · 10min · 10mm jacket\nTrial 5 · 60min · 10mm jacket\nTrial 6 · 240min · 10mm jacket\nTrial 7 · 0min · 0mm jacket\nTrial 8 · 0.00001666666667min · 0mm jacket\nTrial 9 · 0.61875min · 0mm jacket\nTrial 10 · 10min · 0mm jacket\nTrial 11 · 60min · 0mm jacket\nTrial 12 · 240min · 0mm jacket\nTrial 13 · 0min · 10mm jacket\nTrial 14 · 0.00001666666667min · 10mm jacket\nTrial 15 · 0.61875min · 10mm jacket\nTrial 16 · 10min · 10mm jacket\nTrial 17 · 60min · 10mm jacket\nTrial 18 · 240min · 10mm jacket\nTrial 19 · 0min · 4mm jacket\nTrial 20 · 0.00001666666667min · 4mm jacket\nTrial 21 · 0.61875min · 4mm jacket\nTrial 22 · 10min · 4mm jacket\nTrial 23 · 60min · 4mm jacket\nTrial 24 · 240min · 4mm jacket\nTrial 25 · 0min · 10mm jacket\nTrial 26 · 0.00001666666667min · 10mm jacket\nTrial 27 · 0.61875min · 10mm jacket\nTrial 28 · 10min · 10mm jacket\nTrial 29 · 60min · 10mm jacket\nTrial 30 · 240min · 10mm jacket\nTrial 31 · 0min · 30mm jacket\nTrial 32 · 0.00001666666667min · 30mm jacket\nTrial 33 · 0.61875min · 30mm jacket\nTrial 34 · 10min · 30mm jacket\nTrial 35 · 60min · 30mm jacket\nTrial 36 · 240min · 30mm jacket\nTrial 37 · 0min · 10mm jacket\nTrial 38 · 0.00001666666667min · 10mm jacket\nTrial 39 · 0.61875min · 10mm jacket\nTrial 40 · 10min · 10mm jacket\nTrial 41 · 60min · 10mm jacket\nTrial 42 · 240min · 10mm jacket\nTrial 43 · 0min · 10mm jacket\nTrial 44 · 0.00001666666667min · 10mm jacket\nTrial 45 · 0.61875min · 10mm jacket\nTrial 46 · 10min · 10mm jacket\nTrial 47 · 60min · 10mm jacket\nTrial 48 · 240min · 10mm jacket\nTrial 49 · 0min · 0.5mm jacket\nTrial 50 · 0.00001666666667min · 0.5mm jacket\nTrial 51 · 0.61875min · 0.5mm jacket\nTrial 52 · 10min · 0.5mm jacket\nTrial 53 · 60min · 0.5mm jacket\nTrial 54 · 240min · 0.5mm jacket\nTrial 55 · 0min · 8mm jacket\nTrial 56 · 0.00001666666667min · 8mm jacket\nTrial 57 · 0.61875min · 8mm jacket\nTrial 58 · 10min · 8mm jacket\nTrial 59 · 60min · 8mm jacket\nTrial 60 · 240min · 8mm jacket\nConcise calculation case\nBare vessel\nReference jacket\nMatched comparison\n\nCylindrical jacket resistance\nRj=ln(1+d/rwall)/(2πkH)\nSubstitution: ln(1+0/0.036)/(2π ×0.04 ×0.103937922)\nResult: 0 K/W\n\nCooling time constant\nτ=C/G\nSubstitution: 1747/0.2680816327\nResult: 6516.671742 s\n\nEnergy closure\nResidual=E+Q−E0\nSubstitution: 69483.0306+396.9693981−69880\nResult: 0 J\n\nPhysical water volume in centimetres\nV/cm³ = m/g ÷1; H/cm = V/(π×3.5²)\nSubstitution: 400 /1; 400 /(π×3.5²)\nResult: 400 cm³; 10.3937922 cm"
+  },
+  {
+    "calculationCase": "jacketed",
+    "text": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0min · 10mm jacket\nTrial 2 · 0.00001666666667min · 10mm jacket\nTrial 3 · 0.61875min · 10mm jacket\nTrial 4 · 10min · 10mm jacket\nTrial 5 · 60min · 10mm jacket\nTrial 6 · 240min · 10mm jacket\nTrial 7 · 0min · 0mm jacket\nTrial 8 · 0.00001666666667min · 0mm jacket\nTrial 9 · 0.61875min · 0mm jacket\nTrial 10 · 10min · 0mm jacket\nTrial 11 · 60min · 0mm jacket\nTrial 12 · 240min · 0mm jacket\nTrial 13 · 0min · 10mm jacket\nTrial 14 · 0.00001666666667min · 10mm jacket\nTrial 15 · 0.61875min · 10mm jacket\nTrial 16 · 10min · 10mm jacket\nTrial 17 · 60min · 10mm jacket\nTrial 18 · 240min · 10mm jacket\nTrial 19 · 0min · 4mm jacket\nTrial 20 · 0.00001666666667min · 4mm jacket\nTrial 21 · 0.61875min · 4mm jacket\nTrial 22 · 10min · 4mm jacket\nTrial 23 · 60min · 4mm jacket\nTrial 24 · 240min · 4mm jacket\nTrial 25 · 0min · 10mm jacket\nTrial 26 · 0.00001666666667min · 10mm jacket\nTrial 27 · 0.61875min · 10mm jacket\nTrial 28 · 10min · 10mm jacket\nTrial 29 · 60min · 10mm jacket\nTrial 30 · 240min · 10mm jacket\nTrial 31 · 0min · 30mm jacket\nTrial 32 · 0.00001666666667min · 30mm jacket\nTrial 33 · 0.61875min · 30mm jacket\nTrial 34 · 10min · 30mm jacket\nTrial 35 · 60min · 30mm jacket\nTrial 36 · 240min · 30mm jacket\nTrial 37 · 0min · 10mm jacket\nTrial 38 · 0.00001666666667min · 10mm jacket\nTrial 39 · 0.61875min · 10mm jacket\nTrial 40 · 10min · 10mm jacket\nTrial 41 · 60min · 10mm jacket\nTrial 42 · 240min · 10mm jacket\nTrial 43 · 0min · 10mm jacket\nTrial 44 · 0.00001666666667min · 10mm jacket\nTrial 45 · 0.61875min · 10mm jacket\nTrial 46 · 10min · 10mm jacket\nTrial 47 · 60min · 10mm jacket\nTrial 48 · 240min · 10mm jacket\nTrial 49 · 0min · 0.5mm jacket\nTrial 50 · 0.00001666666667min · 0.5mm jacket\nTrial 51 · 0.61875min · 0.5mm jacket\nTrial 52 · 10min · 0.5mm jacket\nTrial 53 · 60min · 0.5mm jacket\nTrial 54 · 240min · 0.5mm jacket\nTrial 55 · 0min · 8mm jacket\nTrial 56 · 0.00001666666667min · 8mm jacket\nTrial 57 · 0.61875min · 8mm jacket\nTrial 58 · 10min · 8mm jacket\nTrial 59 · 60min · 8mm jacket\nTrial 60 · 240min · 8mm jacket\nConcise calculation case\nBare vessel\nReference jacket\nMatched comparison\n\nCylindrical jacket resistance\nRj=ln(1+d/rwall)/(2πkH)\nSubstitution: ln(1+0.01/0.036)/(2π ×0.04 ×0.103937922)\nResult: 9.383594097 K/W\n\nCooling time constant\nτ=C/G\nSubstitution: 1747/0.1538301637\nResult: 11356.68037 s\n\nEnergy closure\nResidual=E+Q−E0\nSubstitution: 69651.93518+228.0648179−69880\nResult: 0 J\n\nPhysical water volume in centimetres\nV/cm³ = m/g ÷1; H/cm = V/(π×3.5²)\nSubstitution: 400 /1; 400 /(π×3.5²)\nResult: 400 cm³; 10.3937922 cm"
+  },
+  {
+    "calculationCase": "comparison",
+    "text": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0min · 10mm jacket\nTrial 2 · 0.00001666666667min · 10mm jacket\nTrial 3 · 0.61875min · 10mm jacket\nTrial 4 · 10min · 10mm jacket\nTrial 5 · 60min · 10mm jacket\nTrial 6 · 240min · 10mm jacket\nTrial 7 · 0min · 0mm jacket\nTrial 8 · 0.00001666666667min · 0mm jacket\nTrial 9 · 0.61875min · 0mm jacket\nTrial 10 · 10min · 0mm jacket\nTrial 11 · 60min · 0mm jacket\nTrial 12 · 240min · 0mm jacket\nTrial 13 · 0min · 10mm jacket\nTrial 14 · 0.00001666666667min · 10mm jacket\nTrial 15 · 0.61875min · 10mm jacket\nTrial 16 · 10min · 10mm jacket\nTrial 17 · 60min · 10mm jacket\nTrial 18 · 240min · 10mm jacket\nTrial 19 · 0min · 4mm jacket\nTrial 20 · 0.00001666666667min · 4mm jacket\nTrial 21 · 0.61875min · 4mm jacket\nTrial 22 · 10min · 4mm jacket\nTrial 23 · 60min · 4mm jacket\nTrial 24 · 240min · 4mm jacket\nTrial 25 · 0min · 10mm jacket\nTrial 26 · 0.00001666666667min · 10mm jacket\nTrial 27 · 0.61875min · 10mm jacket\nTrial 28 · 10min · 10mm jacket\nTrial 29 · 60min · 10mm jacket\nTrial 30 · 240min · 10mm jacket\nTrial 31 · 0min · 30mm jacket\nTrial 32 · 0.00001666666667min · 30mm jacket\nTrial 33 · 0.61875min · 30mm jacket\nTrial 34 · 10min · 30mm jacket\nTrial 35 · 60min · 30mm jacket\nTrial 36 · 240min · 30mm jacket\nTrial 37 · 0min · 10mm jacket\nTrial 38 · 0.00001666666667min · 10mm jacket\nTrial 39 · 0.61875min · 10mm jacket\nTrial 40 · 10min · 10mm jacket\nTrial 41 · 60min · 10mm jacket\nTrial 42 · 240min · 10mm jacket\nTrial 43 · 0min · 10mm jacket\nTrial 44 · 0.00001666666667min · 10mm jacket\nTrial 45 · 0.61875min · 10mm jacket\nTrial 46 · 10min · 10mm jacket\nTrial 47 · 60min · 10mm jacket\nTrial 48 · 240min · 10mm jacket\nTrial 49 · 0min · 0.5mm jacket\nTrial 50 · 0.00001666666667min · 0.5mm jacket\nTrial 51 · 0.61875min · 0.5mm jacket\nTrial 52 · 10min · 0.5mm jacket\nTrial 53 · 60min · 0.5mm jacket\nTrial 54 · 240min · 0.5mm jacket\nTrial 55 · 0min · 8mm jacket\nTrial 56 · 0.00001666666667min · 8mm jacket\nTrial 57 · 0.61875min · 8mm jacket\nTrial 58 · 10min · 8mm jacket\nTrial 59 · 60min · 8mm jacket\nTrial 60 · 240min · 8mm jacket\nConcise calculation case\nBare vessel\nReference jacket\nMatched comparison\n\nRetained energy difference\nΔE=C Δθ\nSubstitution: 1747 ×0.09668264468\nResult: 168.9045803 J;positive means more energy retained in the jacketed reference\n\nInitial loss-power reduction\n100(Gbare−Gjacket)/Gbare,when the initial temperature excess is positive\nSubstitution: 100 ×(0.2680816327−0.1538301637)/0.2680816327\nResult: 42.61816368 %"
+  }
+]

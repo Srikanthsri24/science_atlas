@@ -33,12 +33,12 @@ On 13 December 2026 the user explicitly resumed the goal: finish CL-0029, upgrad
 
 The working checkout already contains 146 protected staged blobs and substantial unrelated/legacy uncommitted chemistry preview work. Do not commit the whole working index or publish a ChemistryHub that references omitted untracked legacy modules. At batch publication, use an isolated worktree/branch based on the current published tree, copy the verified studio files and required tracked scientific dependencies, and apply only the batch's route changes against that tree. Build/test that exact tree before pushing. Preserve the original checkout's staged blobs and frozen legacy scientific source hashes throughout. Create worktrees under `/Users/macbookpro/.codex/worktrees/<name>/<repo>` and attach the checkout using the available Desktop attachment tool.
 
-## Current checkpoint — 14 December 2026
+## Current checkpoint
 
-76/270 labs internally verified: CL-0001–CL-0076. CL-0077 is next;194 remain. This verification does not claim independent expert or official curriculum approval.
+101/270 labs internally verified: CL-0001–CL-0101. Publish batch004,then CL-0102 is next;169 remain. This verification does not claim independent expert or official curriculum approval.
 
-Published batches:825fab3 (benchmark29 plus30–54) and3d72544 (1–25). Current batch003 has25/25 verified:26–28 and55–76. All25verified;publication checks pass and push is pending. Last published branch:codex/chemistry-redesign-0001-0025. Keep the original staged index intact; publish via an isolated worktree based on3d72544.
+Published batches:825fab3 (benchmark29 plus30–54),3d72544 (1–25),and2f19f97 (26–28 plus55–76). Batch00325/25verified,pushed and remote SHA confirmed. Last published branch:codex/chemistry-redesign-batch-003. Batch004 covers77–101;25/25verified(77–101),publish now. Keep the original staged index intact;publish the next isolated worktree based on2f19f97.
 
-Current checks:501 regression tests, strict studio TypeScript, original Vite25.20s;publication Vite34.48s;971 frozen source hash slots and146 original staged blobs preserved. CL0058 has two210s guide passes, full120s manual run and30-state audited practical report. Receipts live in each lab directory; RESUME.md retains detailed history and current execution state.
+Current checks:820 regression tests, strict studio TypeScript, latest original Vite47.74s;last publication Vite34.48s;971 frozen source hash slots and146 original staged blobs preserved. CL0058 has two210s guide passes, full120s manual run and30-state audited practical report. Receipts live in each lab directory; RESUME.md retains detailed history and current execution state.
 
 Development server:http://127.0.0.1:5182/ in the original science_atlas_360 checkout. Published comparison servers5183/5184 are older isolated trees. Continue the entire270-lab goal without routine approval gates.

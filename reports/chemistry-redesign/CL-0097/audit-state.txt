@@ -1,0 +1,173 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0097 · CLASS 7 · NEUTRALIZATION CALORIMETER
+  - heading "A warm cup. A measurable heat story." [level=1]
+  - paragraph: Follow the delivery. Read the probe. Balance the heat.
+  - paragraph: Investigate temperature as evidence of neutralization. Compare reacted amounts,excess reagent and heat absorbed by both solution and cup. Start with observation;open the optional quantitative extension when ready.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Calorimeter presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate calorimeter ·120s"
+  - region "Calorimeter 2D controls":
+    - text: Inspect
+    - combobox "Calorimeter 2D inspection":
+      - option "Calorimeter and delivery" [selected]
+      - option "Temperature versus acid volume"
+      - option "Signed heat accounts"
+    - button "Labels" [pressed]
+  - img "Neutralization calorimeter,apparatus. 0mL acid delivered;temperature25degrees Celsius.":
+    - generic: Follow the heat,not a colour change
+    - generic: 25 °C
+    - generic: Probe reading
+    - generic: Acid reservoir
+    - generic: 50 mL
+    - generic: "Cup: 50 mL"
+    - generic: Cutaway diagram · colourless liquid · flow marks schematic
+  - region "Live calorimeter readings":
+    - article:
+      - heading "Temperature probe" [level=3]
+      - strong: 25 °C
+      - paragraph: Initial 25 °C · rise 0 K
+      - paragraph: Acid delivered 0 mL · remaining 50 mL
+    - article:
+      - heading "Reaction and heat" [level=3]
+      - strong: not started
+      - paragraph: Reacted 0 mol · released 0 J
+      - paragraph: Solution absorbs 0 J · cup absorbs 0 J
+    - paragraph: Record the common initial temperature before delivery.
+    - paragraph: "Analytical excess: acid 0 mol; base 0.05 mol. Equivalence needs 50 mL acid: reachable with this reservoir."
+    - generic "Optional quantitative extension"
+  - generic: YOUR INVESTIGATION
+  - paragraph: Record the common initial temperature before delivery.
+  - generic: 120-second staged investigation:60seconds of acid delivery,stirring,probe inspection and heat accounting. The model assumes instant mixing at each delivered volume;presentation time is not a measured reaction rate. Rewinding reconstructs a preparation. On phones choose9:16 or rotate for larger labels.
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Calorimeter guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Prepare the calorimeter" [level=2]
+    - text: "Initial acid volume: 50 mL"
+    - slider "Calorimeter initial acid volume": "50"
+    - text: "Initial base volume: 50 mL"
+    - slider "Calorimeter initial base volume": "50"
+    - text: "Acid concentration: 1 mol/L"
+    - slider "Calorimeter acid concentration": "1"
+    - text: "Base concentration: 1 mol/L"
+    - slider "Calorimeter base concentration": "1"
+    - text: "Common initial temperature: 25 °C"
+    - slider "Calorimeter common initial temperature": "25"
+    - text: "Cup heat capacity: 15 J/K"
+    - slider "Calorimeter cup heat capacity": "15"
+    - paragraph: Changing a preparation input starts a fresh delivery. Acid,base and cup share the chosen initial temperature. Fixed ideal reaction enthalpy−57.3kJ/mol is a teaching parameter.
+    - button "Matched reference preparation"
+    - button "Acid-excess preparation"
+    - button "Base-excess preparation"
+    - button "Negligible cup capacity"
+    - button "High cup capacity"
+    - button "Maximum-volume preparation"
+    - button "Minimum-volume preparation"
+    - button "Equivalence beyond reservoir"
+    - text: "Acid delivered: 0%"
+    - slider "Calorimeter delivered fraction": "0"
+    - button "Inspect stoichiometric delivery"
+    - button "Inspect full reservoir delivery"
+    - button "Fresh delivery"
+    - button "Record calorimeter observation"
+    - button "Reset preparation"
+    - status: "Notebook: 0 observations · 0 worked calculations."
+  - heading "Observation records and exam-style practical" [level=2]
+  - list:
+    - listitem: "Aim: investigate temperature change during strong-acid/strong-base neutralization and distinguish reaction extent from temperature evidence."
+    - listitem: "Apparatus: finite prepared acid reservoir with metered delivery,insulated cup containing prepared base,stirring rod,temperature probe,volume scale and temperature-versus-delivered-volume trace. This virtual activity is not a home mixing instruction."
+    - listitem: Before delivery,record both initial volumes,concentrations,the common initial temperature and cup heat capacity. Keep these fixed while comparing different delivery fractions.
+    - listitem: Record the zero-delivery control. Meter acid into the cup in stages. At every observation,record delivered and remaining acid volumes,solution volume,temperature and analytical excess. The reservoir and cup together retain the original additive volume.
+    - listitem: Observe the well-mixed solution and temperature trace. The ideal model mixes/reacts immediately at each controlled delivered-volume state;stirring/flow animation is explanatory,not measured kinetics.
+    - listitem: Calculate initial/delivered amounts in moles using concentration in mol/L and volumes converted from mL. Use the smaller delivered acid/base amount as reaction extent for the1:1 reaction.
+    - listitem: Compute the signed reaction heat and positive heat absorbed by both solution and cup. Apply Q_released = (m c + C_cup) ΔT,then show all substitutions with units.
+    - listitem: Compare the cup-corrected reconstructed molar enthalpy with the solution-only apparent estimate. At zero reacted amount,write not defined rather than dividing by zero. The reconstructed value repeats the chosen model parameter;it is not an independent experimental determination.
+    - listitem: Check whether the calculated equivalence volume is reachable with available acid. Temperature can fall after equivalence as additional acid increases heat capacity;the ideal model contains no environmental heat loss.
+    - listitem: Write a separate result and conclusion:state whether warming occurred,which analytical reagent remains,and the limits of the ideal calorimeter model. Warming alone does not prove a neutral endpoint or chemical identity.
+  - text: Aim,hypothesis and plan
+  - textbox "Calorimeter practical plan"
+  - region "Calorimeter preparation observations":
+    - table "Calorimeter preparation observations":
+      - caption: Calorimeter preparation observations
+      - rowgroup:
+        - row "Trial Initial acid mL Initial base mL Acid mol/L Base mol/L Common initial °C Cup heat capacity J/K Delivered fraction Observation":
+          - columnheader "Trial"
+          - columnheader "Initial acid mL"
+          - columnheader "Initial base mL"
+          - columnheader "Acid mol/L"
+          - columnheader "Base mol/L"
+          - columnheader "Common initial °C"
+          - columnheader "Cup heat capacity J/K"
+          - columnheader "Delivered fraction"
+          - columnheader "Observation"
+      - rowgroup
+  - region "Calorimeter temperature and energy observations":
+    - table "Calorimeter temperature and energy observations":
+      - caption: Calorimeter temperature and energy observations
+      - rowgroup:
+        - row "Trial Acid delivered mL Acid reservoir mL Initial acid mol Delivered acid mol Reservoir acid mol Initial base mol Reacted mol Acid excess mol Base excess mol Solution mL Solution mass g Solution heat capacity J/K Total heat capacity J/K Reaction heat J Released heat J Temperature rise K Temperature °C Heat to solution J Heat to cup J Volume residual mL Acid residual mol Base residual mol Charge residual mol Energy residual J Corrected kJ/mol Solution-only kJ/mol Equivalence acid mL Equivalence reachable Peak delivered mL Peak temperature °C Analytical condition":
+          - columnheader "Trial"
+          - columnheader "Acid delivered mL"
+          - columnheader "Acid reservoir mL"
+          - columnheader "Initial acid mol"
+          - columnheader "Delivered acid mol"
+          - columnheader "Reservoir acid mol"
+          - columnheader "Initial base mol"
+          - columnheader "Reacted mol"
+          - columnheader "Acid excess mol"
+          - columnheader "Base excess mol"
+          - columnheader "Solution mL"
+          - columnheader "Solution mass g"
+          - columnheader "Solution heat capacity J/K"
+          - columnheader "Total heat capacity J/K"
+          - columnheader "Reaction heat J"
+          - columnheader "Released heat J"
+          - columnheader "Temperature rise K"
+          - columnheader "Temperature °C"
+          - columnheader "Heat to solution J"
+          - columnheader "Heat to cup J"
+          - columnheader "Volume residual mL"
+          - columnheader "Acid residual mol"
+          - columnheader "Base residual mol"
+          - columnheader "Charge residual mol"
+          - columnheader "Energy residual J"
+          - columnheader "Corrected kJ/mol"
+          - columnheader "Solution-only kJ/mol"
+          - columnheader "Equivalence acid mL"
+          - columnheader "Equivalence reachable"
+          - columnheader "Peak delivered mL"
+          - columnheader "Peak temperature °C"
+          - columnheader "Analytical condition"
+      - rowgroup
+  - 'generic "Current preparation: formulas,substitution and worked results"'
+  - option "All28 worked calculations" [selected]
+  - option "Delivery and reacted amounts"
+  - option "Heat capacity and temperature"
+  - option "Enthalpy,equivalence and closure"
+  - heading "Calculated result from last observation" [level=3]
+  - paragraph: Record an observation to create the calculated result.
+  - text: Result,conclusion and limitations
+  - textbox "Calorimeter practical conclusion"
+  - paragraph: Ideal adiabatic,constant-pressure HCl/NaOH teaching model with complete1:1 reaction and identical initial solution/cup temperatures. Selected approximate reaction enthalpy−57.3kJ/mol,density1g/mL and specific heat4.184J/(g K) are fixed model parameters,not experimentally fitted measurements. Heat of dilution,activities,temperature-dependent properties,heat exchange with air,evaporation,probe lag and measured mixing kinetics are omitted. Volume is additive and thermal expansion neglected. Analytical excess is not a calculated free-ion concentration or pH. Flow/stir/energy marks are annotations,not extra liquid or measured reaction rates. Reconstructed molar enthalpy repeats the model parameter and is not an independent experimental validation.
+  - button "Download calorimeter practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

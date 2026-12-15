@@ -1,0 +1,20 @@
+✔ independent Welford calculation agrees with all recorded raw and corrected summary statistics (18.677599ms)
+✔ known hand-worked sample and empty/one-reading definitions are retained (0.601023ms)
+✔ half-away rounding handles signed binary-exact ties and suppresses negative zero (0.608792ms)
+✔ same seed preserves generated prefixes when planned repeats grow and no future prefix is exposed (7.15334ms)
+✔ zero correction subtracts the displayed empty check without removing its sub-step residual (0.890643ms)
+✔ identical biased readings retain nonzero mean error and zero spread (0.425796ms)
+✔ zero correction preserves deviations and spread while shifting the mean by the empty indication (2.601707ms)
+✔ settled selection reaches exact counts and handling withholds moving/settling/removing indications (33.651823ms)
+✔ staged specimen rests on the pan when fully placed and returns to the same parking position (1.897093ms)
+✔ 240second guide includes full120second reference and bias/residual/no-offset/longer-series comparisons (23.485371ms)
+✔ longer prefixes can increase a realized repeatability estimate and do not remove fixed offset (1.297886ms)
+✔ 60series practical migrates legacy series and preserves every reached reading and original working block (47.751726ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1494.212028

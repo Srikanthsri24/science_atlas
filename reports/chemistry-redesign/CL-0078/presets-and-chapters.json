@@ -1,0 +1,70 @@
+{
+  "presets": [
+    {
+      "name": "Prepare initial materials",
+      "facts": "Required / weighed solute g\n2 / 2\nLive pan / retained weighed g\n2 / 2\nBoat / undissolved / dissolved g\n2 / 0 / 0\nWater / final solution mL\n0 / 0\nOccupied / nominal volume mL\n0 / 100\nActual bulk concentration g/L\nUndefined;no solution\nDifference from requested %\nNot applicable\nSolute account / weighed g\n2 / 2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n-100\nQuantitative process / target\nNot passed / Not passed\nIntended preparation\nNot yet passed"
+    },
+    {
+      "name": "Correct completed preparation",
+      "facts": "Required / weighed solute g\n2 / 2\nLive pan / retained weighed g\n0 / 2\nBoat / undissolved / dissolved g\n0 / 0 / 2\nWater / final solution mL\n98.8 / 100\nOccupied / nominal volume mL\n100 / 100\nActual bulk concentration g/L\n20\nDifference from requested %\n0\nSolute account / weighed g\n2 / 2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n0\nQuantitative process / target\nPassed / Passed\nIntended preparation\nAll checks passed"
+    },
+    {
+      "name": "Omit the rinse",
+      "facts": "Required / weighed solute g\n2 / 2\nLive pan / retained weighed g\n0.2 / 2\nBoat / undissolved / dissolved g\n0.2 / 0 / 1.8\nWater / final solution mL\n98.92 / 100\nOccupied / nominal volume mL\n100 / 100\nActual bulk concentration g/L\n18\nDifference from requested %\n-10\nSolute account / weighed g\n2 / 2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n0\nQuantitative process / target\nNot passed / Not passed\nIntended preparation\nNot yet passed"
+    },
+    {
+      "name": "Add nominal water instead",
+      "facts": "Required / weighed solute g\n2 / 2\nLive pan / retained weighed g\n0 / 2\nBoat / undissolved / dissolved g\n0 / 0 / 2\nWater / final solution mL\n100 / 101.2\nOccupied / nominal volume mL\n101.2 / 100\nActual bulk concentration g/L\n19.76284585\nDifference from requested %\n-1.185770751\nSolute account / weighed g\n2 / 2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n1.2\nQuantitative process / target\nNot passed / Not passed\nIntended preparation\nNot yet passed"
+    },
+    {
+      "name": "Weigh 10% too much",
+      "facts": "Required / weighed solute g\n2 / 2.2\nLive pan / retained weighed g\n0 / 2.2\nBoat / undissolved / dissolved g\n0 / 0 / 2.2\nWater / final solution mL\n98.68 / 100\nOccupied / nominal volume mL\n100 / 100\nActual bulk concentration g/L\n22\nDifference from requested %\n10\nSolute account / weighed g\n2.2 / 2.2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n0\nQuantitative process / target\nPassed / Not passed\nIntended preparation\nNot yet passed"
+    },
+    {
+      "name": "Fill before dissolution ends",
+      "facts": "Required / weighed solute g\n2 / 2\nLive pan / retained weighed g\n0 / 2\nBoat / undissolved / dissolved g\n0 / 0 / 2\nWater / final solution mL\n98.80871238 / 100.0087124\nOccupied / nominal volume mL\n100.0087124 / 100\nActual bulk concentration g/L\n19.99825767\nDifference from requested %\n-0.008711625269\nSolute account / weighed g\n2 / 2\nSolvent account / prepared mL\n150 / 150\nUpright-equivalent mark difference mL\n0.008712384259\nQuantitative process / target\nNot passed / Not passed\nIntended preparation\nNot yet passed"
+    },
+    {
+      "name": "Prepare 250 mL correctly",
+      "facts": "Required / weighed solute g\n5 / 5\nLive pan / retained weighed g\n0 / 5\nBoat / undissolved / dissolved g\n0 / 0 / 5\nWater / final solution mL\n247 / 250\nOccupied / nominal volume mL\n250 / 250\nActual bulk concentration g/L\n20\nDifference from requested %\n0\nSolute account / weighed g\n5 / 5\nSolvent account / prepared mL\n375 / 375\nUpright-equivalent mark difference mL\n0\nQuantitative process / target\nPassed / Passed\nIntended preparation\nAll checks passed"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "timeline": "0",
+      "heading": "CALCULATE THE REQUIRED MASS\nCalculate the mass before preparing the solution.\n\nA mass concentration uses dissolved solute mass divided by final solution volume in litres. Calculate the required mass before transfer. The reference balance is tared with the weighing boat."
+    },
+    {
+      "chapter": 2,
+      "timeline": "12",
+      "heading": "FOLLOW THE COMPLETE PREPARATION\nCalculate the mass before preparing the solution.\n\nWeigh the solute,then add less than the final flask volume as initial solvent. Retain the weighed mass separately when the boat leaves the pan."
+    },
+    {
+      "chapter": 3,
+      "timeline": "132",
+      "heading": "TEST INCOMPLETE RINSING\nKeep preparation checks separate from concentration.\n\nOmit rinsing in a fresh preparation. Some weighed solute remains in the boat,so the flask contains less than the required mass. Final solution volume may be correct while concentration is too low."
+    },
+    {
+      "chapter": 4,
+      "timeline": "154",
+      "heading": "COMPARE WATER AND SOLUTION VOLUME\nKeep preparation checks separate from concentration.\n\nAdd the nominal amount as water instead of making the final solution to the mark. Dissolved solute contributes apparent volume in this chosen model. The final solution is too large and concentration is lower."
+    },
+    {
+      "chapter": 5,
+      "timeline": "176",
+      "heading": "TEST THE WEIGHED MASS\nThe process is complete. Check the requested concentration.\n\nWeigh10%too much solute in a fresh trial. Complete transfer,dissolution and final volume do not correct the wrong initial mass. Process completion and target achievement are separate checks."
+    },
+    {
+      "chapter": 6,
+      "timeline": "198",
+      "heading": "FILL BEFORE DISSOLUTION FINISHES\nKeep preparation checks separate from concentration.\n\nFill before dissolution finishes. Remaining solid and dissolved solute occupy different assigned volumes;the level can drift after setting the early mark. A later wait does not retroactively complete the required post-dissolution mixing step."
+    },
+    {
+      "chapter": 7,
+      "timeline": "220",
+      "heading": "PREPARE THE LARGER FLASK\nThe process and requested concentration both pass.\n\nPrepare250mL at the same requested mass concentration. The required mass scales with final solution volume. Read the correct amount,quantitative transfer,upright-equivalent mark and target result separately."
+    }
+  ],
+  "guideSeek150": "TEST INCOMPLETE RINSING\nKeep preparation checks separate from concentration.\n\nOmit rinsing in a fresh preparation. Some weighed solute remains in the boat,so the flask contains less than the required mass. Final solution volume may be correct while concentration is too low."
+}

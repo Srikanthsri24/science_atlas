@@ -1,0 +1,22 @@
+✔ independent unit conversions reproduce every dye inventory and cell concentration (7.640913ms)
+✔ stock uptake,carry and cell delivery remain separate while total inventories close (0.297501ms)
+✔ matched complete volumes deliver equal chosen dye mass but unequal partial volumes stay unequal (0.420239ms)
+✔ nominal solvent bookkeeping closes without silently calculating ethanol-water contraction (0.315199ms)
+✔ all constituent transition intervals retain inclusive unresolved boundaries and valid colourless endpoints (0.372696ms)
+✔ independent decade concentrations follow maintained reference pH without changing dye inventories (0.469385ms)
+✔ continuation retains arbitrary valid cumulative uptake and delivery while respecting delivery<=load (70.830454ms)
+✔ rendered aspiration immersion remains submerged while the instrument body stays clear (7.488819ms)
+✔ carry stages preserve loaded quantities and reach the correct cell before dispensing (3.855115ms)
+✔ flow annotations remain within the conical cavity or above the receiving liquid (115.658244ms)
+✔ actual full stock cylinders and conical tip meshes reproduce their physical volumes (81.614229ms)
+✔ 240second explanation includes full protocol and colourless/unresolved/mass/stock comparisons (16.482343ms)
+✔ every original stock,cell,dye and comparison calculation survives with six geometry blocks (3.305722ms)
+✔ 60trial migration and report preserve original inputs and reject delivery beyond aspiration (66.057693ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1278.55473

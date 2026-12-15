@@ -1,0 +1,208 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0094 · CLASS 7 · TURMERIC REFERENCE WELLS
+  - heading "Yellow is only part of the story." [level=1]
+  - paragraph: Compare the controls. Track every addition.
+  - paragraph: Water and an acid reference can both leave a prepared turmeric indicator yellow. Compare four independent wells,then meter base and acid into the investigation well. Can the selected acid dose change a basic endpoint back toward yellow?
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Turmeric presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate turmeric investigation ·120s"
+  - region "Turmeric 2D controls":
+    - text: Inspect
+    - combobox "Turmeric 2D inspection":
+      - option "Four reference wells" [selected]
+      - option "Reversal well close-up"
+      - option "Acid and base equivalents"
+  - 'img "plate: investigation yellow,100 microlitres"':
+    - generic: Compare four separate wells
+    - generic: Water
+    - generic: 100 µL
+    - generic: Yellow
+    - generic: Acid dose
+    - generic: 200 µL
+    - generic: Yellow
+    - generic: Base dose
+    - generic: 150 µL
+    - generic: Rust-red
+    - generic: Investigation
+    - generic: 100 µL
+    - generic: Yellow
+    - generic: Base
+    - generic: Acid
+    - generic: Controls are prepared separately;only the investigation receives additions.
+    - generic: Schematic fibre/flow · qualitative colour,not a pH meter
+  - region "Live turmeric reference readings":
+    - article:
+      - heading "Water reference" [level=3]
+      - strong: Yellow endpoint
+      - paragraph: 100 µL · base 0 µL · acid 0 µL
+      - paragraph: Neutralized formal equivalents 0 mol
+    - article:
+      - heading "Acid-dose reference" [level=3]
+      - strong: Yellow endpoint
+      - paragraph: 200 µL · base 0 µL · acid 100 µL
+      - paragraph: Neutralized formal equivalents 0 mol
+    - article:
+      - heading "Base-dose reference" [level=3]
+      - strong: Rust-red endpoint
+      - paragraph: 150 µL · base 50 µL · acid 0 µL
+      - paragraph: Neutralized formal equivalents 0 mol
+    - article:
+      - heading "Reversal investigation" [level=3]
+      - strong: Yellow endpoint
+      - paragraph: 100 µL · base 0 µL · acid 0 µL
+      - paragraph: Neutralized formal equivalents 0 mol
+    - paragraph:
+      - strong: "Investigation:"
+      - text: Yellow is consistent with the chosen acid,water or equivalent references;yellow alone does not distinguish them.
+    - paragraph: Follow the staged additions and record the current state separately from the planned final preparation.
+    - paragraph: "Full base dose requires 50 µL of the selected acid reference. Planned fraction at equivalence: 0.5."
+    - generic "Optional ideal-reference calculations"
+  - generic: YOUR INVESTIGATION
+  - paragraph: Yellow is consistent with the chosen acid,water or equivalent references;yellow alone does not distinguish them. Follow the staged additions and record the current state separately from the planned final preparation.
+  - generic: 120-second staged preparation,base approach/addition,inspection,acid approach/addition and conclusion. The three controls are separately prepared. Presentation time is not chemical kinetics. Rewinding reconstructs a preparation;it does not undo a real reaction.
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Turmeric guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Prepare independent wells" [level=2]
+    - text: "Initial water per well: 100 µL"
+    - slider "Turmeric Initial water per well": "100"
+    - text: "Planned base aliquot: 50 µL"
+    - slider "Turmeric Planned base aliquot": "50"
+    - text: "Planned acid aliquot: 100 µL"
+    - slider "Turmeric Planned acid aliquot": "100"
+    - generic "Optional reference concentrations"
+    - button "Reference preparation"
+    - button "Equal planned equivalents"
+    - button "Insufficient acid control"
+    - button "No acid dose"
+    - button "No base dose"
+    - button "Unresolved basic reference"
+    - button "1 · Inspect initial wells"
+    - button "2 · Inspect base endpoint"
+    - button "3 · Inspect selected final dose"
+    - text: "Base fraction delivered: 0%"
+    - slider "Turmeric base delivery": "0"
+    - text: "Acid fraction delivered: 0%"
+    - slider "Turmeric acid delivery": "0"
+    - paragraph: "Current additions: base 0 µL · acid 0 µL. Controls use the full selected reference doses independently."
+    - button "Record turmeric observation"
+    - status: "Notebook: 0 observations · 0 well records."
+    - button "Reset preparation"
+  - heading "Observation records and exam-style practical" [level=2]
+  - list:
+    - listitem: "Aim: compare prepared turmeric-indicator reference wells and investigate whether a selected acid dose changes a previously basic investigation well back toward yellow."
+    - listitem: Use an explicitly prepared trace-indicator reference in four separate wells. The water,acid-dose and base-dose controls are already prepared independently. The fourth well receives the staged additions. Do not claim that arbitrary turmeric powder dissolves completely in water.
+    - listitem: Record initial aqueous volume per well,chosen strong-reference acid/base concentrations,planned aliquot volumes and actual delivered fractions. Each well has its own liquid inventory;the three controls do not draw water from the investigation well.
+    - listitem: Inspect the water and acid-dose controls. Both may be yellow,so yellow alone cannot distinguish an acid from a neutral reference. Record the base-dose control too;zero or dilute base may not show the chosen rust-red endpoint.
+    - listitem: Meter the selected base aliquot into the investigation well. Record volume,base equivalents and the current endpoint. Staged delivery time is not a measured chemical rate.
+    - listitem: Add the chosen acid reference. Track both delivered equivalent amounts. Use one acid equivalent per base equivalent for the selected ideal HCl/NaOH reference reaction.
+    - listitem: Calculate neutralized formal equivalents as the smaller delivered amount. Keep excess acid/base equivalent amounts separate from free H⁺/OH⁻ concentrations,which include water autoionization.
+    - listitem: Calculate total additive solution volume,signed excess concentration and optional ideal25°CpH. These are model calculations,not values measured from turmeric hue. Include water equilibrium instead of setting a zero excess concentration equal to zero H⁺.
+    - listitem: Compare the selected acid capacity with the full planned base dose. If acid is insufficient,retain the calculated basic outcome. If there is no base dose,the preparation does not demonstrate a base-to-acid reversal.
+    - listitem: Write the observed endpoint and contrasting evidence. Our conservative unresolved basic region is not an exact measured transition range. Yellow is not proof of exact neutralization. State the trace-indicator,isothermal,instant-mixing and uncalibrated-colour assumptions.
+  - text: Aim,hypothesis and plan
+  - textbox "Turmeric practical plan"
+  - region "Turmeric preparation observations":
+    - table "Turmeric preparation observations":
+      - caption: Turmeric preparation observations
+      - rowgroup:
+        - row "Trial Initial water per well µL Base mM Planned base µL Acid mM Planned acid µL Base fraction Acid fraction Observation":
+          - columnheader "Trial"
+          - columnheader "Initial water per well µL"
+          - columnheader "Base mM"
+          - columnheader "Planned base µL"
+          - columnheader "Acid mM"
+          - columnheader "Planned acid µL"
+          - columnheader "Base fraction"
+          - columnheader "Acid fraction"
+          - columnheader "Observation"
+      - rowgroup
+  - region "Turmeric four-well observations":
+    - table "Turmeric four-well observations":
+      - caption: Turmeric four-well observations
+      - rowgroup:
+        - row "Trial Well Water µL Base delivered µL Acid delivered µL Total µL Base equivalents mol Acid equivalents mol Neutralized equivalents mol Excess acid equivalents mol Excess base equivalents mol Calculated pH Qualitative endpoint Known model class":
+          - columnheader "Trial"
+          - columnheader "Well"
+          - columnheader "Water µL"
+          - columnheader "Base delivered µL"
+          - columnheader "Acid delivered µL"
+          - columnheader "Total µL"
+          - columnheader "Base equivalents mol"
+          - columnheader "Acid equivalents mol"
+          - columnheader "Neutralized equivalents mol"
+          - columnheader "Excess acid equivalents mol"
+          - columnheader "Excess base equivalents mol"
+          - columnheader "Calculated pH"
+          - columnheader "Qualitative endpoint"
+          - columnheader "Known model class"
+      - rowgroup
+  - region "Turmeric equilibrium and quantity checks":
+    - table "Turmeric equilibrium and quantity checks":
+      - caption: Turmeric equilibrium and quantity checks
+      - rowgroup:
+        - row "Trial Well H⁺ mol/L OH⁻ mol/L Na⁺ mol/L Cl⁻ mol/L Signed excess mol/L Calculated pOH pH sum residual Volume residual µL Acid residual mol Base residual mol Charge residual mol/L Spectator residual mol/L Water-product residual (mol/L)²":
+          - columnheader "Trial"
+          - columnheader "Well"
+          - columnheader "H⁺ mol/L"
+          - columnheader "OH⁻ mol/L"
+          - columnheader "Na⁺ mol/L"
+          - columnheader "Cl⁻ mol/L"
+          - columnheader "Signed excess mol/L"
+          - columnheader "Calculated pOH"
+          - columnheader "pH sum residual"
+          - columnheader "Volume residual µL"
+          - columnheader "Acid residual mol"
+          - columnheader "Base residual mol"
+          - columnheader "Charge residual mol/L"
+          - columnheader "Spectator residual mol/L"
+          - columnheader "Water-product residual (mol/L)²"
+      - rowgroup
+  - region "Turmeric comparison and inference":
+    - table "Turmeric comparison and inference":
+      - caption: Turmeric comparison and inference
+      - rowgroup:
+        - row "Trial Required acid µL for full base dose Planned acid fraction at equivalence Enough planned acid Base-dose reference endpoint Current investigation endpoint Inference Planned/current outcome":
+          - columnheader "Trial"
+          - columnheader "Required acid µL for full base dose"
+          - columnheader "Planned acid fraction at equivalence"
+          - columnheader "Enough planned acid"
+          - columnheader "Base-dose reference endpoint"
+          - columnheader "Current investigation endpoint"
+          - columnheader "Inference"
+          - columnheader "Planned/current outcome"
+      - rowgroup
+  - 'generic "Current preparation: formulas,substitution and worked results"'
+  - option "water well"
+  - option "acid well"
+  - option "base well"
+  - option "reversal well" [selected]
+  - option "Selected additions and equivalence"
+  - heading "Calculated result from the last recorded observation" [level=3]
+  - paragraph: Record an observation to create the calculated practical result.
+  - text: Result,conclusion and limitations
+  - textbox "Turmeric practical conclusion"
+  - paragraph: Prepared trace-indicator references,not arbitrary turmeric powder dissolved in water. Ideal25°Cinstant mixing,complete strong-reference dissociation,additive volumes and chosenKw1e-14(mol/L)². No substrate buffering,indicator loading,solvent effects,degradation,CO₂uptake,evaporation,activity corrections,heating or measured kinetics. Formal equivalents are separate from free ion concentrations. Numerical equivalence tolerance is not measurement uncertainty;raw differences remain. The unresolved basic region is a conservative colour policy,not a measured transition band or pH meter. Yellow alone does not prove neutralization. No official-board or independent-expert certification is claimed.
+  - button "Download turmeric practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

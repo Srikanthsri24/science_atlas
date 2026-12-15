@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Standard rod comparison",
+    "values": [
+      "10",
+      "6",
+      "45",
+      "0"
+    ]
+  },
+  {
+    "name": "Equal-temperature control",
+    "values": [
+      "10",
+      "6",
+      "25",
+      "0"
+    ]
+  },
+  {
+    "name": "Double rod length",
+    "values": [
+      "20",
+      "6",
+      "45",
+      "0"
+    ]
+  },
+  {
+    "name": "Double rod diameter",
+    "values": [
+      "10",
+      "12",
+      "45",
+      "0"
+    ]
+  },
+  {
+    "name": "Short rods",
+    "values": [
+      "5",
+      "6",
+      "45",
+      "0"
+    ]
+  },
+  {
+    "name": "Thin rods",
+    "values": [
+      "10",
+      "3",
+      "45",
+      "0"
+    ]
+  },
+  {
+    "name": "Smaller temperature difference",
+    "values": [
+      "10",
+      "6",
+      "35",
+      "0"
+    ]
+  },
+  {
+    "name": "Late 7200 s snapshot",
+    "values": [
+      "10",
+      "6",
+      "35",
+      "7200"
+    ]
+  },
+  {
+    "answer": "faster",
+    "status": [
+      "110.000000 / 120 s",
+      "Compare at the same physical time. Diameter changes area,heat powers and mass together;thermal diffusivity k/(ρCp) and this temperature history remain unchanged."
+    ]
+  },
+  {
+    "answer": "area",
+    "status": [
+      "110.000000 / 120 s",
+      "Correct. Cross-sectional area scales fourfold. Conductance and heat capacity both scale with area,so it cancels from this insulated1D temperature evolution."
+    ]
+  },
+  {
+    "name": "Inspect initial boundary step",
+    "time": 0
+  },
+  {
+    "name": "Inspect 30 physical seconds",
+    "time": 30
+  },
+  {
+    "name": "Inspect 60 physical seconds",
+    "time": 60
+  },
+  {
+    "name": "Inspect 180 physical seconds",
+    "time": 180
+  },
+  {
+    "name": "Inspect reference endpoint",
+    "time": 1547.118748717566
+  },
+  {
+    "chapter": 1,
+    "seconds": 0
+  },
+  {
+    "chapter": 2,
+    "seconds": 12
+  },
+  {
+    "chapter": 3,
+    "seconds": 132
+  },
+  {
+    "chapter": 4,
+    "seconds": 154
+  },
+  {
+    "chapter": 5,
+    "seconds": 176
+  },
+  {
+    "chapter": 6,
+    "seconds": 198
+  },
+  {
+    "chapter": 7,
+    "seconds": 220
+  },
+  {
+    "speed": ".5"
+  },
+  {
+    "speed": "1.5"
+  },
+  {
+    "speed": "1"
+  },
+  {
+    "resumedFrom": 37.125,
+    "to": 74.31685714288253
+  },
+  {
+    "replayPhysical": 0
+  },
+  {
+    "material": "copper",
+    "working": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0s · 10cm/6mm\nTrial 2 · 0.001s · 10cm/6mm\nTrial 3 · 37.125s · 10cm/6mm\nTrial 4 · 180s · 10cm/6mm\nTrial 5 · 1200s · 10cm/6mm\nTrial 6 · 7200s · 10cm/6mm\nTrial 7 · 0s · 10cm/6mm\nTrial 8 · 0.001s · 10cm/6mm\nTrial 9 · 37.125s · 10cm/6mm\nTrial 10 · 180s · 10cm/6mm\nTrial 11 · 1200s · 10cm/6mm\nTrial 12 · 7200s · 10cm/6mm\nTrial 13 · 0s · 10cm/12mm\nTrial 14 · 0.001s · 10cm/12mm\nTrial 15 · 37.125s · 10cm/12mm\nTrial 16 · 180s · 10cm/12mm\nTrial 17 · 1200s · 10cm/12mm\nTrial 18 · 7200s · 10cm/12mm\nTrial 19 · 0s · 20cm/6mm\nTrial 20 · 0.001s · 20cm/6mm\nTrial 21 · 37.125s · 20cm/6mm\nTrial 22 · 180s · 20cm/6mm\nTrial 23 · 1200s · 20cm/6mm\nTrial 24 · 7200s · 20cm/6mm\nTrial 25 · 0s · 5cm/6mm\nTrial 26 · 0.001s · 5cm/6mm\nTrial 27 · 37.125s · 5cm/6mm\nTrial 28 · 180s · 5cm/6mm\nTrial 29 · 1200s · 5cm/6mm\nTrial 30 · 7200s · 5cm/6mm\nTrial 31 · 0s · 10cm/3mm\nTrial 32 · 0.001s · 10cm/3mm\nTrial 33 · 37.125s · 10cm/3mm\nTrial 34 · 180s · 10cm/3mm\nTrial 35 · 1200s · 10cm/3mm\nTrial 36 · 7200s · 10cm/3mm\nTrial 37 · 0s · 10cm/6mm\nTrial 38 · 0.001s · 10cm/6mm\nTrial 39 · 37.125s · 10cm/6mm\nTrial 40 · 180s · 10cm/6mm\nTrial 41 · 1200s · 10cm/6mm\nTrial 42 · 7200s · 10cm/6mm\nTrial 43 · 0s · 20cm/12mm\nTrial 44 · 0.001s · 20cm/12mm\nTrial 45 · 37.125s · 20cm/12mm\nTrial 46 · 180s · 20cm/12mm\nTrial 47 · 1200s · 20cm/12mm\nTrial 48 · 7200s · 20cm/12mm\nTrial 49 · 0s · 5cm/3mm\nTrial 50 · 0.001s · 5cm/3mm\nTrial 51 · 37.125s · 5cm/3mm\nTrial 52 · 180s · 5cm/3mm\nTrial 53 · 1200s · 5cm/3mm\nTrial 54 · 7200s · 5cm/3mm\nTrial 55 · 0s · 15cm/9mm\nTrial 56 · 0.001s · 15cm/9mm\nTrial 57 · 37.125s · 15cm/9mm\nTrial 58 · 180s · 15cm/9mm\nTrial 59 · 1200s · 15cm/9mm\nTrial 60 · 7200s · 15cm/9mm\nMaterial for concise working\nCopper\nAluminium\nStainless steel 304\n\nCross-sectional area\nA=πd²/4\nSubstitution: π ×(0.006)²/4\nResult: 0.00002827433388 m²\n\nSteady Fourier-law power\nPsteady=kAΔT/L\nSubstitution: 400 ×0.00002827433388 ×20/0.1\nResult: 2.261946711 W; a reference,not the current hot-end reading\n\nTotal-energy closure\nResidual=Qhot−Qcold−Estored\nSubstitution: 148.4255012−52.02164426−96.40385696\nResult: -5.528022484e-12 J\n\nPhysical cylinder volume in centimetres\nr/cm = d/mm ÷20; V/cm³ = πr²L\nSubstitution: 6 /20; π×0.3²×10\nResult: 2.827433388 cm³"
+  },
+  {
+    "material": "aluminium",
+    "working": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0s · 10cm/6mm\nTrial 2 · 0.001s · 10cm/6mm\nTrial 3 · 37.125s · 10cm/6mm\nTrial 4 · 180s · 10cm/6mm\nTrial 5 · 1200s · 10cm/6mm\nTrial 6 · 7200s · 10cm/6mm\nTrial 7 · 0s · 10cm/6mm\nTrial 8 · 0.001s · 10cm/6mm\nTrial 9 · 37.125s · 10cm/6mm\nTrial 10 · 180s · 10cm/6mm\nTrial 11 · 1200s · 10cm/6mm\nTrial 12 · 7200s · 10cm/6mm\nTrial 13 · 0s · 10cm/12mm\nTrial 14 · 0.001s · 10cm/12mm\nTrial 15 · 37.125s · 10cm/12mm\nTrial 16 · 180s · 10cm/12mm\nTrial 17 · 1200s · 10cm/12mm\nTrial 18 · 7200s · 10cm/12mm\nTrial 19 · 0s · 20cm/6mm\nTrial 20 · 0.001s · 20cm/6mm\nTrial 21 · 37.125s · 20cm/6mm\nTrial 22 · 180s · 20cm/6mm\nTrial 23 · 1200s · 20cm/6mm\nTrial 24 · 7200s · 20cm/6mm\nTrial 25 · 0s · 5cm/6mm\nTrial 26 · 0.001s · 5cm/6mm\nTrial 27 · 37.125s · 5cm/6mm\nTrial 28 · 180s · 5cm/6mm\nTrial 29 · 1200s · 5cm/6mm\nTrial 30 · 7200s · 5cm/6mm\nTrial 31 · 0s · 10cm/3mm\nTrial 32 · 0.001s · 10cm/3mm\nTrial 33 · 37.125s · 10cm/3mm\nTrial 34 · 180s · 10cm/3mm\nTrial 35 · 1200s · 10cm/3mm\nTrial 36 · 7200s · 10cm/3mm\nTrial 37 · 0s · 10cm/6mm\nTrial 38 · 0.001s · 10cm/6mm\nTrial 39 · 37.125s · 10cm/6mm\nTrial 40 · 180s · 10cm/6mm\nTrial 41 · 1200s · 10cm/6mm\nTrial 42 · 7200s · 10cm/6mm\nTrial 43 · 0s · 20cm/12mm\nTrial 44 · 0.001s · 20cm/12mm\nTrial 45 · 37.125s · 20cm/12mm\nTrial 46 · 180s · 20cm/12mm\nTrial 47 · 1200s · 20cm/12mm\nTrial 48 · 7200s · 20cm/12mm\nTrial 49 · 0s · 5cm/3mm\nTrial 50 · 0.001s · 5cm/3mm\nTrial 51 · 37.125s · 5cm/3mm\nTrial 52 · 180s · 5cm/3mm\nTrial 53 · 1200s · 5cm/3mm\nTrial 54 · 7200s · 5cm/3mm\nTrial 55 · 0s · 15cm/9mm\nTrial 56 · 0.001s · 15cm/9mm\nTrial 57 · 37.125s · 15cm/9mm\nTrial 58 · 180s · 15cm/9mm\nTrial 59 · 1200s · 15cm/9mm\nTrial 60 · 7200s · 15cm/9mm\nMaterial for concise working\nCopper\nAluminium\nStainless steel 304\n\nCross-sectional area\nA=πd²/4\nSubstitution: π ×(0.006)²/4\nResult: 0.00002827433388 m²\n\nSteady Fourier-law power\nPsteady=kAΔT/L\nSubstitution: 235 ×0.00002827433388 ×20/0.1\nResult: 1.328893692 W; a reference,not the current hot-end reading\n\nTotal-energy closure\nResidual=Qhot−Qcold−Estored\nSubstitution: 94.32821183−27.23440514−67.09380668\nResult: -2.98427949e-12 J\n\nPhysical cylinder volume in centimetres\nr/cm = d/mm ÷20; V/cm³ = πr²L\nSubstitution: 6 /20; π×0.3²×10\nResult: 2.827433388 cm³"
+  },
+  {
+    "material": "steel",
+    "working": "Formula → substitution → result\n\nCalculations here use the current paused model state. Your downloaded report includes separate substitutions for every recorded trial.\n\nChoose calculation values\nCurrent paused preparation\nTrial 1 · 0s · 10cm/6mm\nTrial 2 · 0.001s · 10cm/6mm\nTrial 3 · 37.125s · 10cm/6mm\nTrial 4 · 180s · 10cm/6mm\nTrial 5 · 1200s · 10cm/6mm\nTrial 6 · 7200s · 10cm/6mm\nTrial 7 · 0s · 10cm/6mm\nTrial 8 · 0.001s · 10cm/6mm\nTrial 9 · 37.125s · 10cm/6mm\nTrial 10 · 180s · 10cm/6mm\nTrial 11 · 1200s · 10cm/6mm\nTrial 12 · 7200s · 10cm/6mm\nTrial 13 · 0s · 10cm/12mm\nTrial 14 · 0.001s · 10cm/12mm\nTrial 15 · 37.125s · 10cm/12mm\nTrial 16 · 180s · 10cm/12mm\nTrial 17 · 1200s · 10cm/12mm\nTrial 18 · 7200s · 10cm/12mm\nTrial 19 · 0s · 20cm/6mm\nTrial 20 · 0.001s · 20cm/6mm\nTrial 21 · 37.125s · 20cm/6mm\nTrial 22 · 180s · 20cm/6mm\nTrial 23 · 1200s · 20cm/6mm\nTrial 24 · 7200s · 20cm/6mm\nTrial 25 · 0s · 5cm/6mm\nTrial 26 · 0.001s · 5cm/6mm\nTrial 27 · 37.125s · 5cm/6mm\nTrial 28 · 180s · 5cm/6mm\nTrial 29 · 1200s · 5cm/6mm\nTrial 30 · 7200s · 5cm/6mm\nTrial 31 · 0s · 10cm/3mm\nTrial 32 · 0.001s · 10cm/3mm\nTrial 33 · 37.125s · 10cm/3mm\nTrial 34 · 180s · 10cm/3mm\nTrial 35 · 1200s · 10cm/3mm\nTrial 36 · 7200s · 10cm/3mm\nTrial 37 · 0s · 10cm/6mm\nTrial 38 · 0.001s · 10cm/6mm\nTrial 39 · 37.125s · 10cm/6mm\nTrial 40 · 180s · 10cm/6mm\nTrial 41 · 1200s · 10cm/6mm\nTrial 42 · 7200s · 10cm/6mm\nTrial 43 · 0s · 20cm/12mm\nTrial 44 · 0.001s · 20cm/12mm\nTrial 45 · 37.125s · 20cm/12mm\nTrial 46 · 180s · 20cm/12mm\nTrial 47 · 1200s · 20cm/12mm\nTrial 48 · 7200s · 20cm/12mm\nTrial 49 · 0s · 5cm/3mm\nTrial 50 · 0.001s · 5cm/3mm\nTrial 51 · 37.125s · 5cm/3mm\nTrial 52 · 180s · 5cm/3mm\nTrial 53 · 1200s · 5cm/3mm\nTrial 54 · 7200s · 5cm/3mm\nTrial 55 · 0s · 15cm/9mm\nTrial 56 · 0.001s · 15cm/9mm\nTrial 57 · 37.125s · 15cm/9mm\nTrial 58 · 180s · 15cm/9mm\nTrial 59 · 1200s · 15cm/9mm\nTrial 60 · 7200s · 15cm/9mm\nMaterial for concise working\nCopper\nAluminium\nStainless steel 304\n\nCross-sectional area\nA=πd²/4\nSubstitution: π ×(0.006)²/4\nResult: 0.00002827433388 m²\n\nSteady Fourier-law power\nPsteady=kAΔT/L\nSubstitution: 15 ×0.00002827433388 ×20/0.1\nResult: 0.08482300165 W; a reference,not the current hot-end reading\n\nTotal-energy closure\nResidual=Qhot−Qcold−Estored\nSubstitution: 29.35960157−1.084753556e-7−29.35960146\nResult: -1.350031198e-13 J\n\nPhysical cylinder volume in centimetres\nr/cm = d/mm ÷20; V/cm³ = πr²L\nSubstitution: 6 /20; π×0.3²×10\nResult: 2.827433388 cm³"
+  }
+]

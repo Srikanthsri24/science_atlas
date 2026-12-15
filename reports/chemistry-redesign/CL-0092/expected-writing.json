@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "prediction": "Identical displayed readings can retain a fixed zero offset. Subtracting the empty indication shifts raw values but can leave a residual when the display step is coarse.",
+  "conclusion": "Every captured series retains only its reached settled readings. Raw and zero-corrected summaries keep mean and spread separate. A fixed offset is not removed by taking more repeats;zero spread is not proof of accuracy. Sample SD and s/√n require at least two readings and estimate repeatability only under independence assumptions. Generated data,display rounding and a noiseless empty check limit the conclusion.",
+  "trials": [
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 1: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 2: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 3: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 4: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 5,
+      "observation": "Series 5: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 6,
+      "observation": "Series 6: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 7: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 8: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 9: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 5,
+      "observation": "Series 10: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 9,
+      "observation": "Series 11: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0,
+      "zeroOffsetG": 1,
+      "resolutionG": 0.01,
+      "repeats": 10,
+      "seed": 27183,
+      "recordedCount": 10,
+      "observation": "Series 12: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 13: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 14: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 15: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 16: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 5,
+      "observation": "Series 17: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.37,
+      "noiseSdG": 0,
+      "zeroOffsetG": 0.34,
+      "resolutionG": 1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 6,
+      "observation": "Series 18: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 19: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 20: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 21: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 22: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 5,
+      "observation": "Series 23: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0,
+      "resolutionG": 0.01,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 6,
+      "observation": "Series 24: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 25: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 26: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 27: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 10,
+      "observation": "Series 28: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 19,
+      "observation": "Series 29: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 20,
+      "observation": "Series 30: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 31: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 32: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 33: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 34: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 5,
+      "observation": "Series 35: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 0.3,
+      "resolutionG": 0.1,
+      "repeats": 6,
+      "seed": 27183,
+      "recordedCount": 6,
+      "observation": "Series 36: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 1,
+      "observation": "Series 37: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 2,
+      "observation": "Series 38: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 3,
+      "observation": "Series 39: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 10,
+      "observation": "Series 40: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 19,
+      "observation": "Series 41: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 50.35,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 27183,
+      "recordedCount": 20,
+      "observation": "Series 42: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 1,
+      "observation": "Series 43: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 2,
+      "observation": "Series 44: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 2,
+      "observation": "Series 45: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 1,
+      "observation": "Series 46: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 1,
+      "observation": "Series 47: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 10,
+      "noiseSdG": 0.12,
+      "zeroOffsetG": 2,
+      "resolutionG": 0.01,
+      "repeats": 2,
+      "seed": 1,
+      "recordedCount": 2,
+      "observation": "Series 48: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 1,
+      "observation": "Series 49: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 2,
+      "observation": "Series 50: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 3,
+      "observation": "Series 51: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 10,
+      "observation": "Series 52: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 19,
+      "observation": "Series 53: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 100,
+      "noiseSdG": 1,
+      "zeroOffsetG": -2,
+      "resolutionG": 0.01,
+      "repeats": 20,
+      "seed": 1000000,
+      "recordedCount": 20,
+      "observation": "Series 54: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 1,
+      "observation": "Series 55: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 2,
+      "observation": "Series 56: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 3,
+      "observation": "Series 57: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 6,
+      "observation": "Series 58: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 11,
+      "observation": "Series 59: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    },
+    {
+      "referenceMassG": 64.25,
+      "noiseSdG": 0.25,
+      "zeroOffsetG": -0.34,
+      "resolutionG": 0.1,
+      "repeats": 12,
+      "seed": 52,
+      "recordedCount": 12,
+      "observation": "Series 60: retain every reached raw/zero-corrected reading,show the empty-check subtraction,and calculate both means and ranges. Keep single-reading sample estimates undefined and separate repeatability from accuracy."
+    }
+  ]
+}

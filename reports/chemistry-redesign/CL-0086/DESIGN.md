@@ -1,0 +1,7 @@
+# CL-0086 sublimation audit
+
+The frozen source has closed iodine mass accounting, chosen linear surface conductances, equilibrium pressure thresholds, finite inventory, source exhaustion and a post-exhaustion approach. The geometry reconstructs initial free gas space including hardware and initial solids; it explicitly reports the small released-solid-volume approximation. The old film views are too thin to communicate depth clearly at normal zoom.
+
+Rebuild a physical sealed chamber, source-layer inspection, collector underside and molecular identity view. Pair physical geometry with clearly labelled depth magnification100× for isolated3D sections and micrometre depth diagrams in2D. Display a complete three-compartment iodine account, nonvolatile residue, collector recovery versus mass purity and the limited reference latent budget. Purple tint and molecular glyphs remain explicitly illustrative; no CFD, calibrated absorption, crystal habit or liquid phase is invented.
+
+Preserve all original preparation/mass/heat tables and notes. Extend the40-record legacy cap to60 without truncating export. Add per-trial film-depth and free-volume substitutions and observations. Build a120-second selected run plus240-second explanation with covered/equal-temperature collectors, small initial iodine and doubled gas volume. Every preparation change starts fresh. Browser and numerical QA pending; do not count yet.

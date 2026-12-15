@@ -1,0 +1,21 @@
+✔ independent RK4 half-cell boundary integration reproduces spatial temperatures and both heat meters (247.240548ms)
+✔ mass,physical area,capacity and integrated heat balance hold across input bounds (65.23541ms)
+✔ equal thermostats give zero temperature change,all heat accounts and energy-marker opacity (9.248107ms)
+✔ doubling diameter scales power,energy and mass fourfold without changing temperature history (11.307052ms)
+✔ doubling length preserves equal-Fourier-number profiles after fourfold time and doubles resistance (4.936184ms)
+✔ same long-time linear profile has material-dependent throughput and finite endpoint remains transient (1.498805ms)
+✔ spatial refinement converges at positive time while initial boundary-step peak depends on resolution (21.437908ms)
+✔ manual inverse preserves arbitrary,reference and late exact snapshots (2.11561ms)
+✔ elapsed histories end at exact current state and cache keys isolate material,dimensions and horizons (44.077071ms)
+✔ 240second guide contains full120second evolution,zero-gradient,diameter,length and natural-metal comparisons (18.848077ms)
+✔ actual closed cylinder mesh volumes and48 segment positions match physical rod dimensions (100.700296ms)
+✔ local energy-marker phase uses integrated heat crossing each internal face (1.752256ms)
+✔ 60trial report preserves original substitutions,all three materials,writing and escaped source inputs (155.924507ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1957.012665

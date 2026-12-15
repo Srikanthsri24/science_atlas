@@ -1,0 +1,90 @@
+{
+  "presets": [
+    {
+      "name": "Fresh equal preparations",
+      "cool": "0",
+      "heat": "0",
+      "loss": "0.01",
+      "station": "drying"
+    },
+    {
+      "name": "Cooled wet comparison",
+      "cool": "120",
+      "heat": "135",
+      "loss": "0.01",
+      "station": "weighing"
+    },
+    {
+      "name": "Finish reference drying",
+      "cool": "0",
+      "heat": "300",
+      "loss": "0.01",
+      "station": "drying"
+    },
+    {
+      "name": "Remove to cool",
+      "cool": "0",
+      "heat": "300",
+      "loss": "0.01",
+      "station": "weighing"
+    },
+    {
+      "name": "Inspect cooled reading",
+      "cool": "120",
+      "heat": "300",
+      "loss": "0.01",
+      "station": "weighing"
+    },
+    {
+      "name": "Return to drying",
+      "cool": "0",
+      "heat": "300",
+      "loss": "0.01",
+      "station": "drying"
+    },
+    {
+      "name": "No solution loss",
+      "cool": "0",
+      "heat": "0",
+      "loss": "0",
+      "station": "drying"
+    },
+    {
+      "name": "Larger controlled loss",
+      "cool": "0",
+      "heat": "0",
+      "loss": "0.02",
+      "station": "drying"
+    }
+  ],
+  "chapters": [
+    {
+      "name": "1 Equal starting inventories 0:00",
+      "time": "0"
+    },
+    {
+      "name": "2 Dry, remove, cool, weigh 0:12",
+      "time": "12"
+    },
+    {
+      "name": "3 Wet mass is not dry yield 2:12",
+      "time": "132"
+    },
+    {
+      "name": "4 Follow the lost solute 2:36",
+      "time": "156"
+    },
+    {
+      "name": "5 Cooling is a reading gate 3:00",
+      "time": "180"
+    },
+    {
+      "name": "6 Separate rounding from loss 3:22",
+      "time": "202"
+    },
+    {
+      "name": "7 Close both inventories 3:42",
+      "time": "222"
+    }
+  ]
+}

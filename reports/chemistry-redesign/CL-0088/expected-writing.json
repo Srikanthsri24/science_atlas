@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "prediction": "A boiling plateau can receive positive net heat while liquid mass falls. Sufficient room heat loss may prevent finite boiling.",
+  "conclusion": "Remaining plus escaped water closes the mass account. Source energy splits into delivered and uncoupled terms; delivered heat includes losses,retained/exported sensible energy and latent vaporisation. At dryout no current liquid temperature exists. Chosen well-mixed reference assumptions limit the conclusion.",
+  "trials": [
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 1000,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 0,
+      "observation": "Trial 1: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 0.001,
+      "observation": "Trial 2: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 37.125,
+      "observation": "Trial 3: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 100,
+      "coupling": 1,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 1494.6757751392888,
+      "observation": "Trial 4: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 100,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 330,
+      "observation": "Trial 5: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 150,
+      "coupling": 0.5,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 2002.7345172873238,
+      "observation": "Trial 6: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 150,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 3600,
+      "observation": "Trial 7: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 150,
+      "coupling": 1,
+      "lossWK": 1,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 3700,
+      "observation": "Trial 8: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 1200,
+      "observation": "Trial 9: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.5,
+      "lossWK": 2,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 7200,
+      "observation": "Trial 10: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 300,
+      "coupling": 0.8,
+      "lossWK": 2,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 0,
+      "observation": "Trial 11: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 300,
+      "coupling": 1,
+      "lossWK": 2,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 0.001,
+      "observation": "Trial 12: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 300,
+      "coupling": 0.3,
+      "lossWK": 4,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 37.125,
+      "observation": "Trial 13: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 300,
+      "coupling": 0.5,
+      "lossWK": 4,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 300,
+      "observation": "Trial 14: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 300,
+      "coupling": 0.8,
+      "lossWK": 4,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 330,
+      "observation": "Trial 15: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 1000,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 78.568,
+      "observation": "Trial 16: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 3600,
+      "observation": "Trial 17: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 3700,
+      "observation": "Trial 18: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 700,
+      "coupling": 0.8,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 1200,
+      "observation": "Trial 19: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 700,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 7200,
+      "observation": "Trial 20: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 1000,
+      "coupling": 0.3,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 0,
+      "observation": "Trial 21: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 1000,
+      "coupling": 0.5,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 0.001,
+      "observation": "Trial 22: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 1000,
+      "coupling": 0.8,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 37.125,
+      "observation": "Trial 23: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 1000,
+      "coupling": 1,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 123.52735541829203,
+      "observation": "Trial 24: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 1000,
+      "coupling": 0.3,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 747.1632222839494,
+      "observation": "Trial 25: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 100,
+      "coupling": 0.5,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 2590,
+      "observation": "Trial 26: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 3600,
+      "observation": "Trial 27: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 100,
+      "coupling": 1,
+      "lossWK": 2,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 3700,
+      "observation": "Trial 28: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 100,
+      "coupling": 0.3,
+      "lossWK": 2,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 1200,
+      "observation": "Trial 29: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 100,
+      "coupling": 0.5,
+      "lossWK": 2,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 7200,
+      "observation": "Trial 30: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 1000,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 0,
+      "observation": "Trial 31: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 0.001,
+      "observation": "Trial 32: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 37.125,
+      "observation": "Trial 33: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 150,
+      "coupling": 0.5,
+      "lossWK": 8,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 300,
+      "observation": "Trial 34: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.8,
+      "lossWK": 8,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 330,
+      "observation": "Trial 35: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 300,
+      "coupling": 1,
+      "lossWK": 8,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 261.25,
+      "observation": "Trial 36: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 300,
+      "coupling": 0.3,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 4362.444444444444,
+      "observation": "Trial 37: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 300,
+      "coupling": 0.5,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 4444.666666666666,
+      "observation": "Trial 38: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 300,
+      "coupling": 0.8,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 1200,
+      "observation": "Trial 39: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 300,
+      "coupling": 1,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 7200,
+      "observation": "Trial 40: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 700,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 0,
+      "observation": "Trial 41: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 700,
+      "coupling": 0.5,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 0.001,
+      "observation": "Trial 42: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 700,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 37.125,
+      "observation": "Trial 43: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 700,
+      "coupling": 1,
+      "lossWK": 1,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 189.68701949767,
+      "observation": "Trial 44: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 700,
+      "coupling": 0.3,
+      "lossWK": 1,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 1208.0445891796917,
+      "observation": "Trial 45: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 1000,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 78.568,
+      "observation": "Trial 46: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 1,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 3600,
+      "observation": "Trial 47: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 200,
+      "timeSeconds": 3700,
+      "observation": "Trial 48: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 1000,
+      "coupling": 0.3,
+      "lossWK": 4,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 1200,
+      "observation": "Trial 49: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 1000,
+      "coupling": 0.5,
+      "lossWK": 4,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 7200,
+      "observation": "Trial 50: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 4,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 0,
+      "observation": "Trial 51: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 100,
+      "coupling": 1,
+      "lossWK": 8,
+      "vesselCapacityJK": 0,
+      "timeSeconds": 0.001,
+      "observation": "Trial 52: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 100,
+      "coupling": 0.3,
+      "lossWK": 8,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 37.125,
+      "observation": "Trial 53: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 100,
+      "coupling": 0.5,
+      "lossWK": 8,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 300,
+      "observation": "Trial 54: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 100,
+      "coupling": 0.8,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 2354,
+      "observation": "Trial 55: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 100,
+      "heaterPowerW": 150,
+      "coupling": 1,
+      "lossWK": 0,
+      "vesselCapacityJK": 50,
+      "timeSeconds": 550.4533333333334,
+      "observation": "Trial 56: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 150,
+      "heaterPowerW": 150,
+      "coupling": 0.3,
+      "lossWK": 0,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 3600,
+      "observation": "Trial 57: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 250,
+      "heaterPowerW": 150,
+      "coupling": 0.5,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 3700,
+      "observation": "Trial 58: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 350,
+      "heaterPowerW": 150,
+      "coupling": 0.8,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 1200,
+      "observation": "Trial 59: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    },
+    {
+      "waterMassG": 500,
+      "heaterPowerW": 150,
+      "coupling": 1,
+      "lossWK": 0.5,
+      "vesselCapacityJK": 100,
+      "timeSeconds": 7200,
+      "observation": "Trial 60: distinguish requested and active physical time,record liquid temperature only if liquid remains,account for escaped water and close source and thermal energy."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0101 · CLASS7 · CONTROLLED FOOD-SOLUTION MODELS
+  - heading "Same concentration. Different pH?" [level=1]
+  - paragraph: Raise. Move. Immerse. Compare.
+  - paragraph: Investigate pure-solute analogues of vinegar,fermented-food acid,citrus acid and baking soda alongside water. Their calculated pH values describe these controlled preparations;real foods contain other substances and vary in composition.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Food model presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate five-sample comparison ·120s"
+  - text: Inspect
+  - combobox "Food model 2D inspection":
+    - option "Complete sample rack" [selected]
+    - option "Selected sample and probe"
+    - option "Selected dissolved species"
+    - option "Compare calculated pH"
+  - button "Labels" [pressed]
+  - img "Five controlled solution samples and a single moving virtual probe":
+    - generic: CONTROLLED SAMPLES · ONE VIRTUAL PROBE
+    - generic: Water
+    - generic: 40 mL
+    - generic: Acetic
+    - generic: 40 mL
+    - generic: Lactic
+    - generic: 40 mL
+    - generic: Citric
+    - generic: 40 mL
+    - generic: Bicarbonate
+    - generic: 40 mL
+    - generic: "PROBE: reading withheld"
+    - generic: Colourless model solutions · negligible probe displacement
+  - generic "Food model live readings":
+    - article:
+      - generic: SINGLE VIRTUAL PROBE
+      - strong: Pure-water control
+      - generic: Reading withheld · immerse the bulb
+      - generic: Bulb above complete immersion · ideal nonconsuming probe
+    - strong: Five calculated predictions · not five probe measurements
+    - article:
+      - generic: Pure-water control
+      - generic: pH 7 · neutral
+      - generic: 0 mol/L · 0 mol
+    - article:
+      - generic: Acetic-acid model
+      - generic: pH 3.3876 · acidic
+      - generic: 0.01 mol/L · 0.0004 mol
+    - article:
+      - generic: Lactic-acid model
+      - generic: pH 2.9555 · acidic
+      - generic: 0.01 mol/L · 0.0004 mol
+    - article:
+      - generic: Citric-acid model
+      - generic: pH 2.6208 · acidic
+      - generic: 0.01 mol/L · 0.0004 mol
+    - article:
+      - generic: Sodium-bicarbonate model
+      - generic: pH 8.336 · basic
+      - generic: 0.01 mol/L · 0.0004 mol
+    - paragraph: Pure-solute food analogues at25°C. Real food composition and buffering vary. Probe displacement,carryover and electrode response are omitted. Prepared contents 200 g · mass residual 2.8422e-14 g.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Pure-water control:raise or lower the probe. Reading is withheld until full bulb immersion.
+  - generic: 120-second investigation with raised carriage travel,insertion,comparison and withdrawal. Each prepared composition remains unchanged by this ideal virtual probe. The guide is explanatory,not an electrode response-time model.
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Food model guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Prepare controlled samples" [level=2]
+    - text: "Volume per cell: 40 mL"
+    - slider "Food model volumeMl": "40"
+    - text: "Acetic-acid model: 0.01 mol/L"
+    - slider "Food model aceticMolL": "0.01"
+    - text: "Lactic-acid model: 0.01 mol/L"
+    - slider "Food model lacticMolL": "0.01"
+    - text: "Citric-acid model: 0.01 mol/L"
+    - slider "Food model citricMolL": "0.01"
+    - text: "Sodium-bicarbonate model: 0.01 mol/L"
+    - slider "Food model bicarbonateMolL": "0.01"
+    - paragraph: Changing preparation reconstructs the samples and raises the probe. Zero concentration is a deliberate water control. Concentrations are independent;the samples do not mix.
+    - text: Select sample
+    - combobox "Food model sample":
+      - option "Pure-water control" [selected]
+      - option "Acetic-acid model"
+      - option "Lactic-acid model"
+      - option "Citric-acid model"
+      - option "Sodium-bicarbonate model"
+    - text: "Probe insertion: 0%"
+    - slider "Food model insertionFraction": "0"
+    - paragraph: Selecting a sample raises the probe before repositioning. The full guide shows lateral travel. Readings appear only once the whole bulb is immersed.
+    - button "Matched0.01M samples"
+    - button "All-water controls"
+    - button "Maximum concentration · small cells"
+    - button "Large matched aliquots"
+    - button "Unequal concentrations"
+    - button "Raise probe"
+    - button "Immerse probe"
+    - button "Record food-model observation"
+    - status: "Notebook: 0 observations · 0 worked calculations."
+    - paragraph: "Virtual probe: reading withheld. One selected sample per probe observation."
+  - heading "Observations and exam-style practical" [level=2]
+  - list:
+    - listitem: Write an aim and predict the ordering of controlled model solutions. These are pure-solute analogues,not actual food measurements.
+    - listitem: Prepare equal nominal volumes and record the four independent formal concentrations. Keep the pure-water control.
+    - listitem: Raise the ideal virtual probe above the rim before selecting another cell. Move the carriage,then lower until the complete bulb is immersed.
+    - listitem: Record the selected sample and its virtual readout. A raised probe has no pH reading. All five calculated predictions are shown separately from this single probe observation.
+    - listitem: Repeat for the other samples. Compare equal formal concentrations to explore acid strength,and compare changed concentrations while retaining other conditions.
+    - listitem: Apply formulas for amount,mass,speciation and pH. Explain hydrogen-ion ratios on the logarithmic scale. Write a result,conclusion and model limitations.
+  - text: Aim and prediction
+  - textbox "Food model practical plan"
+  - region "Food-model preparation observations":
+    - table "Food-model preparation observations":
+      - caption: Food-model preparation observations
+      - rowgroup:
+        - row "Trial Volume per cell mL Acetic mol/L Lactic mol/L Citric mol/L Bicarbonate mol/L Selected cell index0–4 Probe insertion fraction Student observation":
+          - columnheader "Trial"
+          - columnheader "Volume per cell mL"
+          - columnheader "Acetic mol/L"
+          - columnheader "Lactic mol/L"
+          - columnheader "Citric mol/L"
+          - columnheader "Bicarbonate mol/L"
+          - columnheader "Selected cell index0–4"
+          - columnheader "Probe insertion fraction"
+          - columnheader "Student observation"
+      - rowgroup
+  - paragraph: All five values in the next table are calculated predictions,not five probe measurements. The single-probe table records the selected sample separately.
+  - region "Five calculated sample predictions":
+    - table "Five calculated sample predictions":
+      - caption: Five calculated sample predictions
+      - rowgroup:
+        - row "Trial Calculated sample model Formal mol/L Formal amount mol Prepared solute g Formal preparation water g Sodium mol H⁺ mol/L OH⁻ mol/L Ideal pH Category":
+          - columnheader "Trial"
+          - columnheader "Calculated sample model"
+          - columnheader "Formal mol/L"
+          - columnheader "Formal amount mol"
+          - columnheader "Prepared solute g"
+          - columnheader "Formal preparation water g"
+          - columnheader "Sodium mol"
+          - columnheader "H⁺ mol/L"
+          - columnheader "OH⁻ mol/L"
+          - columnheader "Ideal pH"
+          - columnheader "Category"
+      - rowgroup
+  - region "Calculated species populations":
+    - table "Calculated species populations":
+      - caption: Calculated species populations
+      - rowgroup:
+        - row "Trial Sample model Protonation state charge Fraction Concentration mol/L Amount mol":
+          - columnheader "Trial"
+          - columnheader "Sample model"
+          - columnheader "Protonation state charge"
+          - columnheader "Fraction"
+          - columnheader "Concentration mol/L"
+          - columnheader "Amount mol"
+      - rowgroup
+  - region "Single virtual probe observations":
+    - table "Single virtual probe observations":
+      - caption: Single virtual probe observations
+      - rowgroup:
+        - row "Trial Selected sample Probe insertion fraction Bulb immersed Virtual probe pH Student observation":
+          - columnheader "Trial"
+          - columnheader "Selected sample"
+          - columnheader "Probe insertion fraction"
+          - columnheader "Bulb immersed"
+          - columnheader "Virtual probe pH"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Whole prepared contents":
+    - table "Whole prepared contents":
+      - caption: Whole prepared contents
+      - rowgroup:
+        - row "Trial Total nominal contents g Prepared solutes g Formal preparation water g Mass residual g":
+          - columnheader "Trial"
+          - columnheader "Total nominal contents g"
+          - columnheader "Prepared solutes g"
+          - columnheader "Formal preparation water g"
+          - columnheader "Mass residual g"
+      - rowgroup
+  - paragraph: Pause the guide or try the controls,then record. A raised probe records a withheld reading.
+  - generic "Advanced formulas,substitution and worked calculations"
+  - option "Current selected sample" [selected]
+  - option "Dissociation constants ·4results"
+  - option "Pure-water control"
+  - option "Acetic-acid model"
+  - option "Lactic-acid model"
+  - option "Citric-acid model"
+  - option "Sodium-bicarbonate model"
+  - option "Logarithmic comparisons ·8results"
+  - option "Whole contents ·4results"
+  - option "All112 worked results"
+  - text: Student result and conclusion
+  - textbox "Food model practical conclusion"
+  - list:
+    - listitem: Ideal aqueous25°C pure-solute models use concentration-based equilibrium constants. Real food mixtures contain other acids,salts,buffers and variable composition. No model pH is certified for a food product.
+    - listitem: The nonconsuming virtual probe has negligible displacement and carryover. It does not model an electrode response time,junction potential,drift,calibration uncertainty or fouling. Full bulb immersion gates the displayed ideal readout.
+    - listitem: Bicarbonate is a closed aqueous formal-carbon system with sodium charge balance and negligible gas headspace/exchange. CO₂* is the combined dissolved CO₂ and carbonic-acid pool. Its apparent first dissociation constant is not the constant of pure H₂CO₃.
+    - listitem: Nominal prepared-solution density is1g/mL. Solute and water masses are formal preparation accounts;they do not separately count every water/hydronium molecule after proton redistribution. The single aqueous contents mass remains unchanged.
+    - listitem: Protonation state fractions are mathematical populations,not visible molecular counts or calibrated colour. Calculated pH values and hydrogen-ion ratios do not measure titratable acidity,nutritional value or health/tooth safety.
+    - listitem: The120-second guide stages carriage travel,insertion,comparison and withdrawal. It is an explanation sequence,not experimental kinetics.
+  - button "Download food-model practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

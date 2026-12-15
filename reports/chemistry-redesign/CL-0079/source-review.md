@@ -1,0 +1,17 @@
+# CL-0079 internal review
+
+Preserved the original exact seeded-mixture response, chosen solubility curves, independent thermal/transfer intervals, all28 original observation columns and legacy student notes. Actual probe temperature and bath setpoint remain separate. A near-steady clear loading never automatically becomes a solubility estimate: resolved excess solid and both near-steady criteria are required.
+
+Eleven targeted tests independently integrate the thermal and clipped-target mass ODE with RK4, verify the equal-rate limit, cover trend and preparation bounds, establish opposite temperature effects for different curves, exclude clear/transient samples from estimates, and verify transient supersaturation. The equal-area128-gon carrier boundary retains the square aggregate cavity and matches analytic liquid volume, including exposed aggregate. The geometry is not a prediction of crystal habit or molecular motion.
+
+Forty-eight actual UI states match672 displayed facts. All48 saved calculators match3885 formula/substitution/result lines. The actual downloaded HTML byte-matches all trial inputs and student writing. All28 original columns and four added loading/evidence fields are retained. All50 writing fields and48 trials survive reload and class navigation.
+
+A complete240-second guide and120-second manual run spanning600 reference seconds completed at1x without seeking. The guide includes strong, weak and decreasing reference trends, a low-loading clear counterexample, actual-versus-set temperature and transient precipitation. Individual cutaway framing and display-font size were refined during the guide without changing the parent clock or analytic model. Later actual static and native camera checks cover the final rendering.
+
+All3views pass84 normal and72 theatre configurations in both viewers/formats;28 normal and24 theatre checks additionally ran during playback. Six notebook widths pass. The elapsed-only chart excludes future evidence. Native3D orbit/wheel/reset preserves model facts;mobile orbit,seven presets,seven chapters,quiz answers,calculation isolation,snapshot resumption,pause/replay/speed/seek/endpoint restart,themes,class navigation and fullscreen fallback/Escape pass. Fresh QA route/cutaway logs are empty. One earlier development-only React HMR dependency-array warning is retained in the interaction log and did not reproduce on a new page.
+
+Strict targeted noUnused and all-Studio TypeScript,Vite37.17s and536 regressions pass. All971 frozen source hash slots and146 original staged blobs remain intact. Earlier salt-saturation helper/test were restored byte-for-byte after the temporary filename collision; the new temperature work uses distinct ThermalSaturation names.
+
+Internal consistency/engineering review only. Chosen reference curves, first-order lumped response, initially equilibrated seeded samples, fixed water density and apparent dissolved volume. No evaporation,heat balance,delayed nucleation,chemical-specific kinetics,optical scattering or instrument calibration. Rate cues carry no added material. Steady/residue criteria are observation rules,not uncertainty estimates. Editorial class placement;no independent expert or official curriculum approval is claimed.
+
+Post-review refinement: shared probe placement corrected for minimum-water immersion and continuous wire connection. Two new geometry property tests plus targeted 2D/3D checks passed, 48 saved records retained, clean console. Final suite 551 tests and Vite 28.65s passed. See probe-refinement-receipt.json.

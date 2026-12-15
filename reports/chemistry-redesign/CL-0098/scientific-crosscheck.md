@@ -1,0 +1,7 @@
+# Internal scientific cross-check — CL-0098
+
+Internal engineering review only. No independent-expert, official-board, gas-purity or optical-calibration certification is claimed. External references remain in this engineering record, not learner screens or company-branded practical reports.
+
+[Purdue University chemistry demonstration18.2](https://chemed.chem.purdue.edu/genchem/demosheets/18.2.html) supports the qualitative progression from white calcium-carbonate precipitate to dissolution with additional carbon dioxide/carbonic acid. Its equilibrium discussion reinforces why this application's sequential limiting-extents envelope must not be represented as a complete carbonate-equilibrium calculation, exact turbidity curve or measured absorption law. No source passages or proprietary media copied.
+
+Original finite source/receiver chemistry, dry ideal gas assumptions, nominal drawing densities and all44calculation blocks retained. Independent tests reconstruct source limiting extent, two sequential receiver extents, all gas destinations, total chemical-content mass and five elemental balances across324states. Additional tests cover missing reagents, generation without testing, peak/partial-redissolution/clearing/bypass, actual128-sided cylinder volumes, triangular sphere volumes, constant-length syringe rod,2048equivalent-volume suspension markers, physical immersion bounds, partial continuation and exact report round trips. Marker count/size and staged bubble/flow motion are not measured physical particles or calibrated kinetics.

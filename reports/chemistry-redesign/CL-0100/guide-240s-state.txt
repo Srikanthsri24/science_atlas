@@ -1,0 +1,219 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - article:
+    - link "Class 7 chemistry":
+      - /url: "#chemistry/7"
+      - text: Class 7 chemistry
+    - text: THE CHEMISTRY STUDIO
+    - generic: CL-0100
+    - heading "Two oxides. Different evidence." [level=1]
+    - paragraph: Follow a finite gas stock. Hydrate a weighed oxide. Keep a water control.
+    - navigation "Chemistry experience sections":
+      - button "Explore & experiment":
+        - text: Explore & experiment
+      - button "Lab notebook":
+        - text: Lab notebook
+      - button "Understand the science":
+        - text: Understand the science
+    - generic: YOUR INVESTIGATION
+    - strong: How do two different oxides change water?
+    - generic: Sealed carbon partition · independent hydration · limited dissolution · unchanged water control
+    - region "Interactive experiment viewer":
+      - generic "Visualization mode":
+        - button "3D laboratory" [active] [pressed]:
+          - text: 3D laboratory
+        - button "2D explanation":
+          - text: 2D explanation
+      - button "Fullscreen experiment":
+      - button "Exit theatre" [pressed]:
+      - generic: GUIDED DISCOVERY
+      - text: Screen
+      - combobox "Experiment screen format":
+        - option "16:9 · landscape" [selected]
+        - option "9:16 · portrait"
+      - img "Separate CO₂ water,CaO hydration and water-control stations with finite inventories":
+        - generic: MATERIAL ACCOUNTS · KEEP PHASES SEPARATE
+        - generic: CO₂ still in syringe
+        - generic: 0 mol
+        - generic: CO₂ delivered
+        - generic: 0.0020437 mol
+        - generic: CaO on pan
+        - generic: 0 g
+        - generic: Unreacted CaO
+        - generic: 0 g
+        - generic: Dissolved calcium
+        - generic: 0.00053933 mol
+        - generic: Undissolved hydroxide
+        - generic: 0.22429 g
+        - generic: Solvent water consumed
+        - generic: 0.064251 g
+        - generic: Model predictions · no apparatus tare or thermal prediction
+      - region "Current oxide station measurements":
+        - generic: THREE STATIONS · DISTINCT PROCESSES
+        - text: Inspect
+        - combobox "In-player oxide station view":
+          - option "Three separate stations"
+          - option "Sealed CO₂ and water"
+          - option "CaO hydration and dissolution"
+          - option "Unchanged pure-water control"
+          - option "Finite dry-gas syringe"
+          - option "Where the delivered carbon goes"
+          - option "Keep all material accounts" [selected]
+        - heading "Compare all three stations" [level=3]
+        - generic: Control ideal pH
+        - strong: "7"
+        - generic: Acid ideal pH
+        - strong: "4.13623"
+        - generic: Base ideal pH
+        - strong: "12.3339"
+        - generic: Syringe stock left
+        - strong: 0 mL
+        - generic: CaO on pan
+        - strong: 0 g
+        - generic: Tracked mass residual
+        - strong: 0 g
+        - paragraph: All stations stay at 25 °C. Each state is an ideal equilibrium prediction;presentation time is not a reaction-rate measurement.
+        - generic "CO₂* is a combined pool"
+        - generic "Why can solid remain?"
+        - generic "Where is the heat?"
+      - text: CLOSE THE MATERIAL ACCOUNTS
+      - heading "Keep the stations separate." [level=2]
+      - paragraph: Account separately for the syringe,headspace,aqueous carbon,pan,unreacted oxide,dissolved calcium and solid hydroxide. Preserve water consumption and tracked mass closure.
+      - button "Play animation":
+      - text: Guided demonstration
+      - slider "Guided demonstration timeline": "240"
+      - status:
+        - text: "240.0"
+        - generic: / 240 s
+      - combobox "Animation playback speed":
+        - option "0.5×"
+        - option "1×" [selected]
+        - option "1.5×"
+      - button "Replay current animation":
+      - generic: 120s explanatory staging · equilibrium states at 25 °C · not measured kinetics or heat
+      - button "Try it myself":
+        - text: Try it myself
+    - complementary:
+      - generic: PREPARE THREE INDEPENDENT STATIONS
+      - heading "Keep the control. Track the material." [level=2]
+      - text: Inspection
+      - combobox "Oxide station inspection":
+        - option "Three separate stations"
+        - option "Sealed CO₂ and water"
+        - option "CaO hydration and dissolution"
+        - option "Unchanged pure-water control"
+        - option "Finite dry-gas syringe"
+        - option "Where the delivered carbon goes"
+        - option "Keep all material accounts" [selected]
+      - text: Water per station
+      - strong: 50 mL
+      - slider "Oxide station waterMl": "50"
+      - generic: 25–100 mL
+      - text: Sealed headspace
+      - strong: 100 mL
+      - slider "Oxide station headspaceMl": "100"
+      - generic: 50–200 mL
+      - text: Dry CO₂ stock
+      - strong: 50 mL at1 atm,25 °C
+      - slider "Oxide station gasStockMl": "50"
+      - generic: 0–100 mL at1 atm,25 °C
+      - text: Calcium oxide stock
+      - strong: 0.2 g
+      - slider "Oxide station oxideG": "0.2"
+      - generic: 0–0.5 g
+      - paragraph: Changing preparation starts fresh. Nominal liquid volumes are held fixed at 25 °C;the stations do not mix.
+      - text: Gas delivered
+      - strong: 100%
+      - slider "Oxide station gasFraction": "1"
+      - text: Oxide delivered
+      - strong: 100%
+      - slider "Oxide station oxideFraction" [disabled]: "1"
+      - text: Hydrated fraction of initial CaO
+      - strong: 100%
+      - slider "Oxide station hydrationFraction": "1"
+      - paragraph: Hydration cannot exceed delivered oxide. Delivery locks after hydration;start fresh to reconstruct.
+      - button "Reference preparation"
+      - button "No CO₂ control"
+      - button "No CaO control"
+      - button "Small oxide · unsaturated"
+      - button "Maximum charge · small water"
+      - button "Large water and headspace"
+      - button "Deliver available CO₂"
+      - button "Transfer oxide from pan" [disabled]
+      - button "Hydrate delivered oxide"
+      - button "Complete both investigations"
+      - button "Fresh investigation"
+      - paragraph: Calculated acid/base pH 4.13623119308 / 12.3339112376. No indicator colour or heat measurement is simulated.
+      - button "Record oxide station observation"
+      - paragraph: Save actual extents and all three independent stations.
+    - generic "Complete station measurements and balances"
+    - button "1 Keep three stations separate 0:00":
+      - generic: "1"
+      - strong: Keep three stations separate
+      - generic: 0:00
+    - button "2 Follow gas,transfer and hydration 0:12":
+      - generic: "2"
+      - strong: Follow gas,transfer and hydration
+      - generic: 0:12
+    - button "3 Partition the delivered carbon 2:12":
+      - generic: "3"
+      - strong: Partition the delivered carbon
+      - generic: 2:12
+    - button "4 Dissolve a small oxide sample 2:40":
+      - generic: "4"
+      - strong: Dissolve a small oxide sample
+      - generic: 2:40
+    - button "5 Keep excess hydroxide solid 3:08":
+      - generic: "5"
+      - strong: Keep excess hydroxide solid
+      - generic: 3:08
+    - button "6 Check missing-reagent controls 3:36":
+      - generic: "6"
+      - strong: Check missing-reagent controls
+      - generic: 3:36
+    - button "7 Close the material accounts 3:52":
+      - generic: "7"
+      - strong: Close the material accounts
+      - generic: 3:52
+    - heading "More solid remains after hydration." [level=2]
+    - paragraph: Does this mean dissolved hydroxide concentration must keep increasing without limit?
+    - button "No. Conditional solubility limits the dissolved amount."
+    - button "Yes. Every extra solid portion dissolves completely."
+    - button "Check my explanation" [disabled]
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs
