@@ -1,0 +1,4196 @@
+[
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 1 * 0 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(3036.708278201933, 0)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "No current: division by zero is not evaluated; energized duration is0s by definition.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: (1 * 0 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(3036.708278201933, 0)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: (0 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: min(3036.708278201933, 600)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600 / 1",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: min(600, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 600 - 600",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00621856179376 mol",
+      "substitution": "Substitution: 600 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.197582363873 g",
+      "substitution": "Substitution: min(1, 600 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 0.19758236387305084 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.802417636127 g",
+      "substitution": "Substitution: 1 - 0.19758236387305084",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.1975823639 g",
+      "substitution": "Substitution: 10 + 0.19758236387305084",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.8024176361269492 + 10.197582363873051",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0220516031108 cm³",
+      "substitution": "Substitution: 0.19758236387305084 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00367526718514 cm",
+      "substitution": "Substitution: 0.022051603110831566 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000367526718514 m",
+      "substitution": "Substitution: 0.0036752671851385944 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 36.7526718514 µm",
+      "substitution": "Substitution: 0.0036752671851385944 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 1666.66666667 A/m²",
+      "substitution": "Substitution: 1 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: 1 * 0.05 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: min(3036.708278201933, 30)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 30 / 0.05",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: (1 * 0.05 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: min(30, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 30 - 30",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.000310928089688 mol",
+      "substitution": "Substitution: 30 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.00987911819365 g",
+      "substitution": "Substitution: min(1, 30 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.000155464044844 mol",
+      "substitution": "Substitution: 0.009879118193652543 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.990120881806 g",
+      "substitution": "Substitution: 1 - 0.009879118193652543",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0098791182 g",
+      "substitution": "Substitution: 10 + 0.009879118193652543",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9901208818063475 + 10.009879118193652",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.00110258015554 cm³",
+      "substitution": "Substitution: 0.009879118193652543 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000183763359257 cm",
+      "substitution": "Substitution: 0.0011025801555415782 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000183763359257 m",
+      "substitution": "Substitution: 0.00018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 1.83763359257 µm",
+      "substitution": "Substitution: 0.00018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 83.3333333333 A/m²",
+      "substitution": "Substitution: 0.05 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: (0.02 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: max(0, 60.73416556403866 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(60.73416556403866, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 121.468331128 s",
+      "substitution": "Substitution: 60.73416556403866 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(300, 60.73416556403866)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 239.265834436 C",
+      "substitution": "Substitution: 300 - 60.73416556403866",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.000629465269254 mol",
+      "substitution": "Substitution: 60.73416556403866 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.02 g",
+      "substitution": "Substitution: min(0.02, 60.73416556403866 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.000314732634627 mol",
+      "substitution": "Substitution: 0.02 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.02 - 0.02",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 10 + 0.02",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0.02 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0 + 10.02",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 10.02 - 10.02",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.00223214285714 cm³",
+      "substitution": "Substitution: 0.02 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000372023809524 cm",
+      "substitution": "Substitution: 0.002232142857142857 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000372023809524 m",
+      "substitution": "Substitution: 0.0003720238095238095 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 3.72023809524 µm",
+      "substitution": "Substitution: 0.0003720238095238095 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: (0.02 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: max(0, 60.73416556403866 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(60.73416556403866, 600)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 60.734165564 s",
+      "substitution": "Substitution: 60.73416556403866 / 1",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(600, 60.73416556403866)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 539.265834436 C",
+      "substitution": "Substitution: 600 - 60.73416556403866",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.000629465269254 mol",
+      "substitution": "Substitution: 60.73416556403866 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.02 g",
+      "substitution": "Substitution: min(0.02, 60.73416556403866 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.000314732634627 mol",
+      "substitution": "Substitution: 0.02 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.02 - 0.02",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 10 + 0.02",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0.02 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0 + 10.02",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 10.02 - 10.02",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.00223214285714 cm³",
+      "substitution": "Substitution: 0.02 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000372023809524 cm",
+      "substitution": "Substitution: 0.002232142857142857 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000372023809524 m",
+      "substitution": "Substitution: 0.0003720238095238095 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 3.72023809524 µm",
+      "substitution": "Substitution: 0.0003720238095238095 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 6073.4165564 C",
+      "substitution": "Substitution: (2 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 6073.4165564 C",
+      "substitution": "Substitution: max(0, 6073.416556403866 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(6073.416556403866, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 6073.416556403866)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(2, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1.90120881806 g",
+      "substitution": "Substitution: 2 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 12 g",
+      "substitution": "Substitution: 2 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 12 g",
+      "substitution": "Substitution: 1.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 12 - 12",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 5.09879118194 g",
+      "substitution": "Substitution: 5 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 6 g",
+      "substitution": "Substitution: 1 + 5",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 6 g",
+      "substitution": "Substitution: 0.9012088180634745 + 5.098791181936526",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 30.0987911819 g",
+      "substitution": "Substitution: 30 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 31 g",
+      "substitution": "Substitution: 1 + 30",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 31 g",
+      "substitution": "Substitution: 0.9012088180634745 + 30.098791181936527",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 31 - 31",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 1.5 cm²",
+      "substitution": "Substitution: 0.5 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.00015 m²",
+      "substitution": "Substitution: 1.5 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00735053437028 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 1.5",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000735053437028 m",
+      "substitution": "Substitution: 0.007350534370277189 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 73.5053437028 µm",
+      "substitution": "Substitution: 0.007350534370277189 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 3333.33333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.00015",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 12 cm²",
+      "substitution": "Substitution: 4 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0012 m²",
+      "substitution": "Substitution: 12 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000918816796285 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 12",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000918816796285 m",
+      "substitution": "Substitution: 0.0009188167962846486 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 9.18816796285 µm",
+      "substitution": "Substitution: 0.0009188167962846486 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 416.666666667 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0012",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 2 cm²",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0002 m²",
+      "substitution": "Substitution: 2 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00551290077771 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 2",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000551290077771 m",
+      "substitution": "Substitution: 0.005512900777707891 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 55.1290077771 µm",
+      "substitution": "Substitution: 0.005512900777707891 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 2500 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0002",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 10 cm²",
+      "substitution": "Substitution: 2 * 5",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.001 m²",
+      "substitution": "Substitution: 10 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00110258015554 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 10",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000110258015554 m",
+      "substitution": "Substitution: 0.0011025801555415782 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 11.0258015554 µm",
+      "substitution": "Substitution: 0.0011025801555415782 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 500 A/m²",
+      "substitution": "Substitution: 0.5 / 0.001",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: min(3036.708278201933, 600)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600 / 1",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: min(600, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 600 - 600",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00621856179376 mol",
+      "substitution": "Substitution: 600 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.197582363873 g",
+      "substitution": "Substitution: min(1, 600 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 0.19758236387305084 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.802417636127 g",
+      "substitution": "Substitution: 1 - 0.19758236387305084",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.1975823639 g",
+      "substitution": "Substitution: 10 + 0.19758236387305084",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.8024176361269492 + 10.197582363873051",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 0.5 cm²",
+      "substitution": "Substitution: 0.5 * 1",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.00005 m²",
+      "substitution": "Substitution: 0.5 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0220516031108 cm³",
+      "substitution": "Substitution: 0.19758236387305084 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.0441032062217 cm",
+      "substitution": "Substitution: 0.022051603110831566 / 0.5",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.000441032062217 m",
+      "substitution": "Substitution: 0.04410320622166313 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 441.032062217 µm",
+      "substitution": "Substitution: 0.04410320622166313 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 20000 A/m²",
+      "substitution": "Substitution: 1 / 0.00005",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 * 0.5 * 600",
+      "title": "Requested budget in segment 2"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 2736.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 300)",
+      "title": "Available charge before segment 2"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(2736.708278201933, 0)",
+      "title": "Passed charge in segment 2"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0 / 0.5",
+      "title": "Energized duration in segment 2"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Requested budget in segment 3"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 2736.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 300)",
+      "title": "Available charge before segment 3"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: min(2736.708278201933, 600)",
+      "title": "Passed charge in segment 3"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600 / 1",
+      "title": "Energized duration in segment 3"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 1800 s",
+      "substitution": "Substitution: 600 + 600 + 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 900 C",
+      "substitution": "Substitution: (1 * 0.5 * 600) + (0 * 0.5 * 600) + (1 * 1 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 900 C",
+      "substitution": "Substitution: min(900, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 900 - 900",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00932784269064 mol",
+      "substitution": "Substitution: 900 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.29637354581 g",
+      "substitution": "Substitution: min(1, 900 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00466392134532 mol",
+      "substitution": "Substitution: 0.29637354580957626 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.70362645419 g",
+      "substitution": "Substitution: 1 - 0.29637354580957626",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.2963735458 g",
+      "substitution": "Substitution: 10 + 0.29637354580957626",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.7036264541904238 + 10.296373545809576",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0330774046662 cm³",
+      "substitution": "Substitution: 0.29637354580957626 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00551290077771 cm",
+      "substitution": "Substitution: 0.03307740466624735 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000551290077771 m",
+      "substitution": "Substitution: 0.005512900777707891 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 55.1290077771 µm",
+      "substitution": "Substitution: 0.005512900777707891 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 1666.66666667 A/m²",
+      "substitution": "Substitution: 1 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: min(0, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(1, 0 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 1 g",
+      "substitution": "Substitution: 1 - 0",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10 g",
+      "substitution": "Substitution: 10 + 0",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0 cm³",
+      "substitution": "Substitution: 0 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0 cm",
+      "substitution": "Substitution: 0 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 0 µm",
+      "substitution": "Substitution: 0 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 128.571428571 C",
+      "substitution": "Substitution: 1 * 0.5 * 257.14285714285717",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 128.571428571 C",
+      "substitution": "Substitution: min(3036.708278201933, 128.57142857142858)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 257.142857143 s",
+      "substitution": "Substitution: 128.57142857142858 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 257.142857143 s",
+      "substitution": "Substitution: 257.14285714285717",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 128.571428571 C",
+      "substitution": "Substitution: (1 * 0.5 * 257.14285714285717)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 128.571428571 C",
+      "substitution": "Substitution: min(128.57142857142858, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 128.57142857142858 - 128.57142857142858",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00133254895581 mol",
+      "substitution": "Substitution: 128.57142857142858 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0423390779728 g",
+      "substitution": "Substitution: min(1, 128.57142857142858 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.000666274477903 mol",
+      "substitution": "Substitution: 0.04233907797279662 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.957660922027 g",
+      "substitution": "Substitution: 1 - 0.04233907797279662",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.042339078 g",
+      "substitution": "Substitution: 10 + 0.04233907797279662",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9576609220272034 + 10.042339077972796",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.00472534352375 cm³",
+      "substitution": "Substitution: 0.04233907797279662 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000787557253958 cm",
+      "substitution": "Substitution: 0.004725343523749622 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000787557253958 m",
+      "substitution": "Substitution: 0.0007875572539582702 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 7.87557253958 µm",
+      "substitution": "Substitution: 0.0007875572539582702 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 833.333333333 A/m²",
+      "substitution": "Substitution: 0.5 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: (1 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 3036.7082782 C",
+      "substitution": "Substitution: max(0, 3036.708278201933 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(3036.708278201933, 300)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 300 / 0.5",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: min(300, 3036.708278201933)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 300 - 300",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.0987911819365 g",
+      "substitution": "Substitution: min(1, 300 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 0.09879118193652542 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0.901208818063 g",
+      "substitution": "Substitution: 1 - 0.09879118193652542",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.0987911819 g",
+      "substitution": "Substitution: 10 + 0.09879118193652542",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 1 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 11 g",
+      "substitution": "Substitution: 0.9012088180634745 + 10.098791181936525",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 11 - 11",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.0110258015554 cm³",
+      "substitution": "Substitution: 0.09879118193652542 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.00183763359257 cm",
+      "substitution": "Substitution: 0.011025801555415783 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.0000183763359257 m",
+      "substitution": "Substitution: 0.0018376335925692972 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 18.3763359257 µm",
+      "substitution": "Substitution: 0.0018376335925692972 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ],
+  [
+    {
+      "formula": "Qlimit = (manodeInitial / MCu) × 2 × F",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: (0.02 / 63.546) * 2 * 96485.33212331001",
+      "title": "Finite copper charge ceiling"
+    },
+    {
+      "formula": "Qrequest = connectedFlag × I × duration",
+      "reason": "A requested budget is not proof that this charge passed after cutoff.",
+      "result": "Result: 257.142857143 C",
+      "substitution": "Substitution: 1 * 1 * 257.14285714285717",
+      "title": "Requested budget in segment 1"
+    },
+    {
+      "formula": "Qavailable = max(0, Qlimit - Qprevious)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: max(0, 60.73416556403866 - 0)",
+      "title": "Available charge before segment 1"
+    },
+    {
+      "formula": "Qsegment = min(Qavailable, Qrequest)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(60.73416556403866, 257.14285714285717)",
+      "title": "Passed charge in segment 1"
+    },
+    {
+      "formula": "tactive = Qsegment / I",
+      "reason": "",
+      "result": "Result: 60.734165564 s",
+      "substitution": "Substitution: 60.73416556403866 / 1",
+      "title": "Energized duration in segment 1"
+    },
+    {
+      "formula": "telapsed = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 257.142857143 s",
+      "substitution": "Substitution: 257.14285714285717",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qrequested = sum(connectedFlag × I × duration)",
+      "reason": "",
+      "result": "Result: 257.142857143 C",
+      "substitution": "Substitution: (1 * 1 * 257.14285714285717)",
+      "title": "Total requested budget"
+    },
+    {
+      "formula": "Qpassed = min(Qrequested, Qlimit)",
+      "reason": "",
+      "result": "Result: 60.734165564 C",
+      "substitution": "Substitution: min(257.14285714285717, 60.73416556403866)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "Qunmet = Qrequested - Qpassed",
+      "reason": "This budget never passed through the ideal copper reaction.",
+      "result": "Result: 196.408691579 C",
+      "substitution": "Substitution: 257.14285714285717 - 60.73416556403866",
+      "title": "Unserved source demand"
+    },
+    {
+      "formula": "ne = Qpassed / F",
+      "reason": "",
+      "result": "Result: 0.000629465269254 mol",
+      "substitution": "Substitution: 60.73416556403866 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "mCu = min(manodeInitial, Qpassed × MCu / (2 × F))",
+      "reason": "At the exact finite-inventory boundary, deposited mass is set to the initial anode inventory.",
+      "result": "Result: 0.02 g",
+      "substitution": "Substitution: min(0.02, 60.73416556403866 * 63.546 / (2 * 96485.33212331001))",
+      "title": "Deposited copper mass"
+    },
+    {
+      "formula": "nCu = mCu / MCu",
+      "reason": "",
+      "result": "Result: 0.000314732634627 mol",
+      "substitution": "Substitution: 0.02 / 63.546",
+      "title": "Copper amount"
+    },
+    {
+      "formula": "manodeFinal = manodeInitial - mCu",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.02 - 0.02",
+      "title": "Final copper anode mass"
+    },
+    {
+      "formula": "mcathodeFinal = mcathodeInitial + mCu",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 10 + 0.02",
+      "title": "Final cathode mass"
+    },
+    {
+      "formula": "minitial = manodeInitial + mcathodeInitial",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0.02 + 10",
+      "title": "Initial electrode total"
+    },
+    {
+      "formula": "mfinal = manodeFinal + mcathodeFinal",
+      "reason": "",
+      "result": "Result: 10.02 g",
+      "substitution": "Substitution: 0 + 10.02",
+      "title": "Final electrode total"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only; not experimental uncertainty.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 10.02 - 10.02",
+      "title": "Numerical account residual"
+    },
+    {
+      "formula": "Acm2 = widthCm × heightCm",
+      "reason": "",
+      "result": "Result: 6 cm²",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Single exposed face area"
+    },
+    {
+      "formula": "Am2 = Acm2 / 10000",
+      "reason": "",
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 6 / 10000",
+      "title": "Convert exposed area"
+    },
+    {
+      "formula": "Vcm3 = mCu / rhoCu",
+      "reason": "",
+      "result": "Result: 0.00223214285714 cm³",
+      "substitution": "Substitution: 0.02 / 8.96",
+      "title": "Dense copper coating volume"
+    },
+    {
+      "formula": "dcm = Vcm3 / Acm2",
+      "reason": "",
+      "result": "Result: 0.000372023809524 cm",
+      "substitution": "Substitution: 0.002232142857142857 / 6",
+      "title": "Average film thickness"
+    },
+    {
+      "formula": "dm = dcm / 100",
+      "reason": "",
+      "result": "Result: 0.00000372023809524 m",
+      "substitution": "Substitution: 0.0003720238095238095 / 100",
+      "title": "Thickness in SI units"
+    },
+    {
+      "formula": "dµm = dcm × 10000",
+      "reason": "",
+      "result": "Result: 3.72023809524 µm",
+      "substitution": "Substitution: 0.0003720238095238095 * 10000",
+      "title": "Thickness in micrometres"
+    },
+    {
+      "formula": "j = Iactive / Am2",
+      "reason": "Current density is an account from the supplied current; no morphology/transport prediction follows.",
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0 / 0.0006",
+      "title": "Active current density"
+    }
+  ]
+]

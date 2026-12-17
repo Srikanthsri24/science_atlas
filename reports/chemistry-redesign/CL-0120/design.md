@@ -1,0 +1,6 @@
+# CL-0120 ionic mobility and hydration
+Preserve original fixed-lattice control, aqueousKCl andidealwater models, original guidebase/time and150sprotocol, three tables andvariable solid/aqueous workings. Old storage remains read-only. Solidzero idealtransportisnotmeasuredzeroκ; separation storyboardneverinterpolatesconductivity.
+
+Build120smanualACexperimentwithactual4sdisplaycycle and150sguide. Reuse immutable119presentation/contained-guidedstyles byimport. Defaultionstructureview, sharedstableionselection across2D/3D, all-ions andselectedhydration camera focus, clearcation/anion/waterlegend. Render instancedions/O/H/bonds efficiently instead ofhundredsindividualWebGLdrawcalls. Preserve original geometric positions and104.5°waterorientation; hydrationcountandspacingremainillustrative.
+
+Keep circuitapparatusavailable asaseparateview. AwaterstructureviewcontainsnoKClions butretainswaterbackgroundcurrent; showaseparatewater-backgroundsign/phase schematic usingthevalidatedconductivitygeometry. Showmaterial,current,unavailableinverseκandselectedionorientation inlegibleHUD. Saved-observationformulas/examreportuseoriginalserializer unchanged. Testsolid/solution/water, source/area/voltagecontrols, phase reversal, storyboardstage andexactrecords.

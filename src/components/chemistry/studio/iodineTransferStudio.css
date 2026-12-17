@@ -1,0 +1,22 @@
+.cx-iodine-transfer-studio .iodine-transfer-tools{display:flex;flex-wrap:nowrap;flex:0 0 auto;overflow:auto;gap:.4rem;padding:.45rem;background:#102238;color:#e6eff9}
+.cx-iodine-transfer-studio .iodine-transfer-tools label{display:flex;align-items:center;flex-wrap:nowrap;gap:.4rem;white-space:nowrap}
+.cx-iodine-transfer-studio .iodine-transfer-tools button{flex-shrink:0;white-space:nowrap}
+.cx-iodine-transfer-studio .iodine-transfer-tools button,.cx-iodine-transfer-studio .iodine-transfer-tools select{background:#243752;color:#e8f1fa;border:1px solid #4a6480;border-radius:.55rem;padding:.5rem;max-width:205px}
+.cx-iodine-transfer-studio .iodine-transfer-tools button[aria-pressed=true]{background:#5a4993;border-color:#c3aff7}
+.cx-iodine-transfer-studio .fibre-visual{flex:1 1 0;min-height:0;min-width:0;aspect-ratio:auto!important;width:100%;overflow:hidden}
+.cx-iodine-transfer-studio .fibre-visual>div,.cx-iodine-transfer-studio .fibre-visual svg{width:100%!important;height:100%!important;display:block}
+.cx-iodine-transfer-studio .dx-model .iodine-transfer-footnote{flex:0 0 auto;font-size:.68rem;line-height:1.35;padding:.4rem .6rem;margin:0;max-height:3.5rem;overflow:auto}
+@media(max-height:500px) and (orientation:landscape){.cx-iodine-transfer-studio .dx-model .iodine-transfer-footnote{display:none}.cx-iodine-transfer-studio .iodine-transfer-tools{min-height:36px;max-height:36px;padding:3px 6px;align-items:center;overflow:auto}.cx-iodine-transfer-studio .iodine-transfer-tools label{font-size:10px}.cx-iodine-transfer-studio .iodine-transfer-tools button,.cx-iodine-transfer-studio .iodine-transfer-tools select{min-height:28px;max-height:28px;padding:3px 6px;font-size:10px}}
+.it-inventory-bar{display:flex;width:100%;height:24px;border:1px solid #829bb2;border-radius:5px;overflow:hidden}.it-inventory-bar span{height:100%;display:block}.it-control-cue{display:flex;gap:.65rem;align-items:flex-start;padding:.6rem 0;border-bottom:1px solid #344b64}.it-control-cue i{display:block;width:1rem;height:1rem;border-radius:50%;flex:none;margin-top:.2rem}.it-control-cue small{display:block;color:#a9bfd3;font-size:.7rem}.it-control-cue strong{font-size:.8rem}.it-control-cue p{margin:.25rem 0!important}
+.cx-iodine-transfer-studio .it-live-overlay{position:absolute;left:8px;right:8px;bottom:8px;z-index:2;display:flex;flex-wrap:wrap;gap:6px 14px;padding:6px 8px;margin:0;border:1px solid #47627b;border-radius:8px;background:#071423ec;color:#deedf7;font:clamp(11px,1vw,14px)/1.35 system-ui;pointer-events:none;box-sizing:border-box;overflow-wrap:anywhere}
+.it-live-overlay>strong{flex:1 0 100%;font-size:inherit;color:#c5b2ee}.it-live-overlay span{white-space:nowrap;font-variant-numeric:tabular-nums}.it-live-overlay b{font-weight:600;color:#a9c3d9}
+@media(max-height:500px) and (orientation:landscape){.cx-iodine-transfer-studio .it-live-overlay{font-size:9px;gap:3px 6px;padding:3px;left:4px;right:4px;bottom:4px}.it-live-overlay>strong{display:none}}
+.it-live-overlay>small{flex:1 0 100%;font-size:inherit;line-height:1.3;color:#9cdbcf}
+@media(max-width:600px){
+ .cx-iodine-transfer-studio .it-live-overlay{left:4px;right:4px;padding:4px;gap:4px 6px}
+ .cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .dx-narrative{padding:4px 10px;max-height:44px;overflow:auto}
+ .cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .dx-narrative>p,.cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .dx-narrative>small{display:none}
+ .cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .iodine-transfer-footnote{display:none}
+ .cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .dx-stage.has-lesson:not(.portrait)>.dx-model{width:min(100cqw,calc(max(0px,100cqh - var(--dx-panel-height) - 60px)*16/9))!important;height:min(calc(100cqh - var(--dx-panel-height)),calc(100cqw*9/16 + 60px))!important}
+ .cx-iodine-transfer-studio.it-lesson-active .dx-viewer:is(.theatre,:fullscreen) .dx-stage.portrait.has-lesson>.dx-model{width:min(100cqw,calc(max(0px,100cqh - var(--dx-panel-height) - 60px)*9/16))!important;height:min(calc(100cqh - var(--dx-panel-height)),calc(100cqw*16/9 + 60px))!important}
+}

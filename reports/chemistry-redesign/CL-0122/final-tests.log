@@ -1,0 +1,31 @@
+✔ Faraday mass, electrode accounts and uniform single-face thickness agree (13.271044ms)
+✔ finite copper inventory cuts actual charge and current without losing requested source history (1.134405ms)
+✔ piecewise current/disconnected intervals preserve charge and material; post-depletion intervals deliver nothing (1.544758ms)
+✔ doubling exposed area halves average thickness but not deposited mass (1.095538ms)
+✔ zero current and disconnected histories produce no deposition; disconnect preserves prior coating (1.338889ms)
+✔ segmentation is invariant and previously saved history is immutable (6.851224ms)
+✔ guide prediction/weighing stages have no current and fresh reference preserves final mass (2.88641ms)
+✔ all parameter corners and guide transitions remain finite and conserve copper (10.15277ms)
+✔ invalid inputs and time domains are rejected (2.954865ms)
+✔ actual film and anode geometries conserve their copper volumes (30.076903ms)
+✔ cross-section magnification is explicit and shrinking anode uses a fixed scale (1.766615ms)
+✔ no copper mesh or flow remains when finite anode is exhausted (2.133847ms)
+✔ marker identities are stable, paused geometry deterministic and source-off motion absent (5.397398ms)
+✔ all selectable exposed-face dimensions remain fully immersed (1.774817ms)
+✔ wire electrons move from anode toward positive source and from negative source toward cathode (1.986363ms)
+✔ cutoff record separates requested budget from passed charge and bounded deposited mass (15.257416ms)
+✔ source segment arithmetic retains disconnected time without fabricating zero-current division (2.810168ms)
+✔ guide provenance is canonical and forged time/conditions are rejected (2.906327ms)
+✔ HTML export contains consistent tables, escaped notes and original inputs (15.600028ms)
+✔ 120-second manual preserves historical charge and finite anode ceiling across parameter corners (180.534724ms)
+✔ 150-second guide is identical to canonical protocol and never adds old history (82.077752ms)
+✔ physical film and labelled inset magnification follow the mass/density/area calculation (56.942162ms)
+✔ migration and snapshots retain original notebook/report without modifying old records (4.926541ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2376.617456

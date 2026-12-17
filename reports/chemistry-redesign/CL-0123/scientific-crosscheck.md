@@ -1,0 +1,3 @@
+# Internal cross-check
+
+OpenStax Chemistry2e17.3 Electrode and Cell Potentials https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials supports standard-state redox tendency reasoning; this product intentionally uses its existing selected divalent Zn/Fe/Cu order, not a Nernst/activity solver. NetA+B2+→A2++B is1:1and2electron equivalent. Finite extent is bounded by min(couponmoles,targetmoles). Check each element across solid+bath; sulfate spectator charge balances cations. Equal starting mass differs in moles. No external power/freeelectronsinliquid, no kinetics claim. Reverse/samechannel controls do not exclude corrosion or microscopic exchange. No copied passages/assets. Internalreview only.

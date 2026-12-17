@@ -1,0 +1,418 @@
+{
+  "status": "Design baseline from frozen model; not an independent verification or completed upgrade",
+  "rows": [
+    {
+      "name": "matched",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0.02,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 50,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 500,
+        "wet": true,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0,
+          "zincLossG": 0.00655715402618335,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -7.920747391310101e-15
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0.06745232728557876,
+          "zincLossG": 0.015,
+          "protectiveChargeC": 38.49814414326015,
+          "ironExhaustionS": null,
+          "zincExhaustionS": 481226.80179075187,
+          "phases": 2,
+          "residual": -1.582067810090848e-15
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0.009835731039275025,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 2.3592239273284576e-16
+        }
+      ]
+    },
+    {
+      "name": "dry",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0.02,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 50,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 500,
+        "wet": false,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        }
+      ]
+    },
+    {
+      "name": "detached",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0.02,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 50,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 500,
+        "wet": true,
+        "connected": false,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0,
+          "zincLossG": 0.00655715402618335,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -7.920747391310101e-15
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0.009835731039275025,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 2.3592239273284576e-16
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0.009835731039275025,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 2.3592239273284576e-16
+        }
+      ]
+    },
+    {
+      "name": "no-zinc",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 50,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 500,
+        "wet": true,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        }
+      ]
+    },
+    {
+      "name": "weak-support",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0.02,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 1,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 500,
+        "wet": true,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.095545958979983e-15
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0,
+          "zincLossG": 0.00655715402618335,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -7.920747391310101e-15
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0.025903980314912315,
+          "zincLossG": 0.007376798279456269,
+          "protectiveChargeC": 7.2576,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": -2.9073965457371287e-15
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0.1120172121725938,
+          "zincLossG": 0.009835731039275025,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 2.3592239273284576e-16
+        }
+      ]
+    },
+    {
+      "name": "no-oxygen",
+      "q": {
+        "ironG": 0.5,
+        "zincG": 0.02,
+        "carrierG": 50,
+        "areaCm2": 8,
+        "scratchFraction": 0.25,
+        "ironDemandUAcm2": 40,
+        "zincSupportUAcm2": 50,
+        "zincSelfUAcm2": 2,
+        "oxygenCapacityUA": 0,
+        "wet": true,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": null,
+          "zincExhaustionS": null,
+          "phases": 1,
+          "residual": 0
+        }
+      ]
+    },
+    {
+      "name": "early-exhaustion",
+      "q": {
+        "ironG": 0.05,
+        "zincG": 0.002,
+        "carrierG": 50,
+        "areaCm2": 20,
+        "scratchFraction": 0.5,
+        "ironDemandUAcm2": 50,
+        "zincSupportUAcm2": 100,
+        "zincSelfUAcm2": 10,
+        "oxygenCapacityUA": 1000,
+        "wet": true,
+        "connected": true,
+        "elapsedDays": 14
+      },
+      "cells": [
+        {
+          "id": "bare",
+          "ironLossG": 0.05,
+          "zincLossG": 0,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": 172773.44815705976,
+          "zincExhaustionS": null,
+          "phases": 2,
+          "residual": 4.225786387479502e-15
+        },
+        {
+          "id": "intact",
+          "ironLossG": 0.05,
+          "zincLossG": 0.002,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": 202288.69200022588,
+          "zincExhaustionS": 29515.243843166118,
+          "phases": 3,
+          "residual": 2.3592239273284576e-16
+        },
+        {
+          "id": "scratched",
+          "ironLossG": 0.05,
+          "zincLossG": 0.001,
+          "protectiveChargeC": 2.459603653597176,
+          "ironExhaustionS": 177692.65546425412,
+          "zincExhaustionS": 4919.207307194352,
+          "phases": 3,
+          "residual": -4.871103520542874e-15
+        },
+        {
+          "id": "isolated",
+          "ironLossG": 0.05,
+          "zincLossG": 0.001,
+          "protectiveChargeC": 0,
+          "ironExhaustionS": 175724.97254137637,
+          "zincExhaustionS": 17709.14630589967,
+          "phases": 3,
+          "residual": -4.871103520542874e-15
+        }
+      ]
+    }
+  ]
+}

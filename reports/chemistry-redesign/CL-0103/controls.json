@@ -1,0 +1,187 @@
+[
+  {
+    "control": "A starts faster",
+    "q": {
+      "concentrationMolL": 0.06,
+      "elapsedS": 0,
+      "kA": 0.018,
+      "kB": 0.006,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Reverse the coefficients",
+    "q": {
+      "concentrationMolL": 0.06,
+      "elapsedS": 0,
+      "kA": 0.006,
+      "kB": 0.018,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Equal coefficients",
+    "q": {
+      "concentrationMolL": 0.06,
+      "elapsedS": 0,
+      "kA": 0.01,
+      "kB": 0.01,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Cell A zero-rate control",
+    "q": {
+      "concentrationMolL": 0.06,
+      "elapsedS": 0,
+      "kA": 0,
+      "kB": 0.006,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Cell B zero-rate control",
+    "q": {
+      "concentrationMolL": 0.06,
+      "elapsedS": 0,
+      "kA": 0.018,
+      "kB": 0,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Water controls",
+    "q": {
+      "concentrationMolL": 0,
+      "elapsedS": 0,
+      "kA": 0.018,
+      "kB": 0.006,
+      "pressureKpa": 101.325,
+      "temperatureK": 298.15,
+      "volumeMl": 40
+    },
+    "passed": true
+  },
+  {
+    "control": "Maximum gas expansion",
+    "q": {
+      "concentrationMolL": 0.1,
+      "elapsedS": 0,
+      "kA": 0.04,
+      "kB": 0.001,
+      "pressureKpa": 90,
+      "temperatureK": 313.15,
+      "volumeMl": 80
+    },
+    "passed": true
+  },
+  {
+    "control": "unchanged coefficient retains model instant",
+    "passed": true
+  },
+  {
+    "control": "minimum exact coefficient1e-6",
+    "passed": true
+  },
+  {
+    "control": "subminimum coefficient rejected visibly",
+    "passed": true
+  },
+  {
+    "control": "crossover model instant",
+    "passed": true,
+    "time": 91.5510240556758
+  },
+  {
+    "control": "equal coefficients hide unavailable crossover",
+    "passed": true
+  },
+  {
+    "control": "both quiz explanations",
+    "passed": true
+  },
+  {
+    "control": "chapter 0",
+    "passed": true
+  },
+  {
+    "control": "chapter 12",
+    "passed": true
+  },
+  {
+    "control": "chapter 132",
+    "passed": true
+  },
+  {
+    "control": "chapter 164",
+    "passed": true
+  },
+  {
+    "control": "chapter 188",
+    "passed": true
+  },
+  {
+    "control": "chapter 212",
+    "passed": true
+  },
+  {
+    "control": "chapter 232",
+    "passed": true
+  },
+  {
+    "control": "science and both themes",
+    "passed": true
+  },
+  {
+    "control": "partial model time scrub37.1 maps135.975 and resume/capture guard",
+    "passed": true,
+    "resumed": 38.24249999998807
+  },
+  {
+    "control": "speed 0.5×",
+    "passed": true
+  },
+  {
+    "control": "speed 1.5×",
+    "passed": true
+  },
+  {
+    "control": "speed 1×",
+    "passed": true
+  },
+  {
+    "control": "keyboard range End",
+    "passed": true
+  },
+  {
+    "control": "fullscreen/theatre fallback and Escape",
+    "passed": true,
+    "method": {
+      "fullscreen": false,
+      "theatre": true
+    }
+  },
+  {
+    "control": "viewer controls match representation",
+    "passed": true
+  },
+  {
+    "control": "completed model starts fresh on Play",
+    "passed": true
+  }
+]

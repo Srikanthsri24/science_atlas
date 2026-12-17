@@ -1,0 +1,3 @@
+# Internal cross-check
+
+OpenStax Chemistry2e4.2 https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions and17.3 https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials . Selected Zn/Fe divalent reaction with dilute non-oxidizingHCl: M+2H+→M2++H2; Cucontrolwithinthisscope. Capacity=min(m/M,cV/2), hydrogenamount=extent; dryidealV=nRT/P atgivenT/P. Retained+reliefoverflow conservesgas; idealpressurecompensation is explicitlyassumed,not realapparatuspressureprediction. Atomandchloridechargeaccounts checked. No extrapolationtooxidizingacids/FeIII/passivation/rates. Originalroundedconstantsretained. No copiedpassages/assets; sourcesinternalonly,learnerbrandingcompanyonly.

@@ -1,0 +1,11 @@
+# CL-0111 — finite carbonate exposure
+
+Preserve eight inputs, four controls (water, half-strength acid, selected acid, specimen-free blank), all112original worked blocks, four report tables and original source-input records. Original eight scientific/renderer sources remain frozen. Capture live baseline before routing any replacement.
+
+Retain a defined nitric-acid-equivalent teaching preparation, ideal complete CO2 stripping, selected calcite density2.71g/mL, uniform thinning, explicit contact/bypass and captured/escaped fractions. Do not infer acid capacity from pH or claim real rainfall chemistry, stone erosion rate, pitting, surface-rate constants or monument life. Water-control zero loss is only for this represented channel, excluding natural carbonic-acid weathering.
+
+New scene should show four finite1000mL feed vessels and quantitative nominal runoff. Select a station for a physical slab plus a separately labelled depth-only magnification. No minimum visible slab thickness: preserve exact mass/density/area dimensions. Dry-gas equivalent gauge is a numerical gas-volume account, not a fabricated sealed chamber, wet-gas measurement or unmodelled visible bubble rate. Its20mL capacity must cover every allowedT/P/preparation. Support vessels, align all metering/flow paths, and keep geometry dimensions and caps/stock/seals honest.
+
+Use a120smanual continuation from actual current exposure, with full-preparation replay explicitly fresh. A240sguide should distinguish accessible acid, the2:1reaction ratio, specimen loss, runoff calcium and whole-account loss from escaped gas. Explicit motion gates stop arrows when no volume is added. Preserve the1nL numerical preparation boundary; clamp sub-domain animation readings only as documented numerical staging, without inventing physical droplet size.
+
+Adopt the CL0110 refined studio navigation, retained-record calculations, compact short-landscape view and persistent camera from verifiedCL0109 without editing shared verified files. Check live trial values against independent stoichiometry/ideal-gas/conservation calculations; verify every parameter, zero-contact/zero-capture/zero-acid/blank/exhausted specimen/stock shortfall, report and writing preservation, actual responsive sizes, native camera and uninterrupted playback before marking verified.

@@ -1,0 +1,9 @@
+# CL-0106 · Controlled corrosion evidence
+
+All eight original files fully read. Preserve114calculationblocks and7originaltables. Compare wet oxygen-containing, ideal oxygen-excluded/oil-barrier, and dry/desiccant controls at the same model time. The accessible oxygen account can include a connected supply; do not invent a gas pressure, headspace mole count or dissolved oxygen concentration.
+
+Planned redesign: graduated50mLreference tubes with oil boundary and separated drying bed; prominent individual specimen, full rack and close-up midshaft controls. The metal nail mesh retains pointed-nail volume,128segment correction, shrinking equivalent radius and initial-reference outline. Qualitative natural surface cues can reuse the original open patch mesh and appropriate authored rust assets; do not turn colour or patch area into measured coverage. Do not add a solid rust shell with invented thickness, expansion or density. Rust composition remains the selected hydrate equivalent rather than a universal formula.
+
+Use clearer matched-control readings, selected progress target versus oxygen cap, oxygen/water uptake and retained-specimen mass gain. Explain why specimen mass can rise while iron metal disappears. Animate only the chosen account, with transfer markers explicitly schematic and paused when oxygen budget is exhausted or controls exclude conditions.120smanualshouldpreserve an existing model day and advance to14modeldays;240sguide should explain controls, mass/atom closure, zero-rate and x=0accounting limits. Chosen rate is not calibrated real corrosion data. Keep water environmental gate even x=0, which is a dry-oxide accounting limit, not ordinary anhydrous rust.
+
+Not yet implemented or verified. Continue after CL0105acceptance. The next batch push remains afterCL0126, not partialdrafts.

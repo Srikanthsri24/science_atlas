@@ -1,0 +1,332 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0107 · CLASS 7 · SALTWATER AND CORROSION
+  - heading "Does more salt always mean more rust?" [level=1]
+  - paragraph: Compare ionic resistance, oxygen supply and equivalent metal loss in matched maintained baths.
+  - paragraph:
+    - strong: "Conditional reference:"
+    - text: this is not an empirically calibrated rust-rate law. A selected effective driving drop, oxygen-transfer ceiling and chosen fraction determine the illustrative current. The two-minute guide advances seven model days. Carrier composition and bulk oxygen are maintained by external supply; the specimen account is open.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Saltwater presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate saltwater comparison · 120s"
+  - text: Inspect
+  - combobox "Saltwater 2D inspection":
+    - option "Compare both prepared coupons" [selected]
+    - option "Cell A · face and thickness reference"
+    - option "Cell B · face and thickness reference"
+    - option "Cleaned-metal loss histories"
+    - option "Retained-specimen gain histories"
+  - button "Labels" [pressed]
+  - button "Qualitative material cue" [pressed]
+  - img "Matched prepared coupon face close-ups":
+    - generic: SALTWATER · IONIC RESISTANCE AND OXYGEN SUPPLY
+    - generic: 0 illustrative days · matched carrier 50 g per bath
+    - generic: Cell A · 0.005% NaCl
+    - generic: Side 1.414 cm · carrier 50 mL
+    - generic: Cell B · 0.05% NaCl
+    - generic: Side 1.414 cm · carrier 50 mL
+    - generic: Cleaned loss 0 g
+    - generic: Retained gain 0 g
+    - generic: Reference I₀ 21.66 µA
+    - generic: Cleaned loss 0 g
+    - generic: Retained gain 0 g
+    - generic: Reference I₀ 102.9 µA
+    - generic: Equal-magnification face close-ups · compare labelled dimensions and supplied properties.
+  - generic "Current observation explained":
+    - strong: Compare both coupons
+    - paragraph: Keep oxygen and geometry matched when investigating salt concentration. Different oxygen inputs introduce another changed variable.
+    - generic: Cell A
+    - text: Cleaned iron loss
+    - strong: 0 g
+    - text: Retained specimen gain
+    - strong: 0 g
+    - generic: Cell B
+    - text: Cleaned iron loss
+    - strong: 0 g
+    - text: Retained specimen gain
+    - strong: 0 g
+  - generic "Saltwater comparison live readings":
+    - article:
+      - strong: Cell A · 0.005% NaCl by mass
+      - generic: Used conductivity 0.010829 S/m
+      - generic: Controlled oxygen 8 mg/L
+      - generic: Initial reference current 21.657 µA
+      - generic: Current now 21.657 µA
+      - generic: Cleaned iron loss 0 g
+      - generic: Retained specimen gain 0 g
+      - generic: Whole specimen retained 0.5 g
+      - generic: Penetration per face 0 mm
+      - generic: "Ceiling regime: resistance-limited"
+    - article:
+      - strong: Cell B · 0.05% NaCl by mass
+      - generic: Used conductivity 0.10824 S/m
+      - generic: Controlled oxygen 8 mg/L
+      - generic: Initial reference current 102.92 µA
+      - generic: Current now 102.92 µA
+      - generic: Cleaned iron loss 0 g
+      - generic: Retained specimen gain 0 g
+      - generic: Whole specimen retained 0.5 g
+      - generic: Penetration per face 0 mm
+      - generic: "Ceiling regime: oxygen-transport-limited"
+    - article:
+      - strong: Matched carrier mass · 0 model days
+      - generic: B−A cleaned loss 0 g
+      - generic: B−A specimen gain 0 g
+      - generic: Initial reference current B/A 4.7524
+      - generic: Prepared area 4 cm² across two faces
+      - generic: Selected ceiling fraction 1
+      - generic: "Solution mode: restricted dilute approximation"
+    - paragraph: This maintained-bath reference includes oxygen and net hydration water supplied from outside the carrier account. The current ceiling, selected fraction and qualitative surface image are not measured corrosion-rate data. The two cells can have different oxygen inputs; a comparison then changes more than salt concentration.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Match both baths, change one reference input and compare cleaned iron loss with retained specimen gain.
+  - generic: "120-second guide: 15s preparation, 90s advancement through seven illustrative days, and 15s interpretation. Close-ups show remaining metal. Surface imagery is qualitative; supplied properties and selected fractions are not measured corrosion rates."
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Saltwater guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Prepare a paired comparison" [level=2]
+    - text: Solution-property mode
+    - combobox "Saltwater property mode":
+      - option "Restricted dilute approximation · ≤0.05%" [selected]
+      - option "Entered reference density and conductivity"
+    - paragraph: Dilute mode uses a selected density and leading-order conductivity approximation. Entered properties are supplied references, not verified measurements.
+    - group "Cell A":
+      - generic: Cell A
+      - text: "Final-solution salt mass: 0.005 %"
+      - slider "Saltwater saltPctA": "0.005"
+      - text: "Controlled dissolved oxygen: 8 mg/L"
+      - slider "Saltwater oxygenMgLA": "8"
+    - group "Cell B":
+      - generic: Cell B
+      - text: "Final-solution salt mass: 0.05 %"
+      - slider "Saltwater saltPctB": "0.05"
+      - text: "Controlled dissolved oxygen: 8 mg/L"
+      - slider "Saltwater oxygenMgLB": "8"
+    - generic "Matched geometry and chosen reference settings"
+    - paragraph: Preparation changes reset illustrative time. Equal carrier masses need not have equal volumes when entered densities differ.
+    - text: "Illustrative elapsed time: 0 model days"
+    - slider "Saltwater elapsedDays": "0"
+    - button "Fresh dilute comparison"
+    - button "Fresh equal-solution control"
+    - button "Fresh zero-oxygen control"
+    - button "Fresh zero-drop control"
+    - button "Fresh zero-fraction control"
+    - button "Compare at seven model days"
+    - button "Compare at fourteen model days"
+    - button "Record paired saltwater observation"
+    - status: "Notebook: 0/40 paired observations · 0 worked calculations."
+    - paragraph: Pause before recording. One observation captures both cells and all chosen settings. Cleaned-metal loss differs from retained specimen gain.
+  - heading "Observations and exam-style practical" [level=2]
+  - generic "Key terms and interpretation"
+  - list:
+    - listitem: Write the aim and prediction. Compare salt concentration while matching initial iron mass, prepared exposed two-face area and carrier-solution mass. State whether oxygen and other reference settings are also matched.
+    - listitem: Choose dilute or entered-property mode. Dilute mode uses a restricted leading-order conductivity approximation and selected density. Broader concentrations require supplied conductivity and density. Entered reference values are not automatically verified measurements.
+    - listitem: Record all inputs before advancing time. Calculate salt mass from percent of the final solution mass, then water mass by difference. Do not use grams per 100 g of water as though it were final-solution mass percent.
+    - listitem: "Record the initial matched observation. The model uses ideal maintained baths: carrier composition and bulk oxygen are held constant by replenishment. This is not a sealed test-tube mass account."
+    - listitem: Advance the same illustrative model time for both coupons and record both cells together. Distinguish resistance and oxygen ceilings from the selected fraction of that ceiling. A changed oxygen input is an additional variable, so the outcome cannot be attributed to salt alone.
+    - listitem: Record primary charge, cleaned-metal loss, retained-product gain and externally supplied oxygen/water. The extra oxygen for assumed FeII-to-FeIII maturation is included separately from primary cathodic reduction.
+    - listitem: Repeat with equal solutions, zero driving drop, zero selected fraction or an oxygen-limited comparison. At metal exhaustion, current and further charge accumulation stop; the time average can remain positive.
+    - listitem: Show formula, substituted values, result and units. Write a conclusion limited to the chosen reference assumptions. A physical cleaned-metal-loss experiment needs a defined cleaning/drying procedure and blank correction; weighing a wet or rust-coated specimen does not directly give cleaned-metal loss.
+  - text: Aim and prediction
+  - textbox "Saltwater practical plan"
+  - region "Shared saltwater preparation observations":
+    - table "Shared saltwater preparation observations":
+      - caption: Shared saltwater preparation observations
+      - rowgroup:
+        - row "Trial Property mode Initial iron per coupon g Carrier solution per bath g Prepared two-face area cm² Selected effective drop V Effective path mm Boundary layer mm Selected ceiling fraction Illustrative model days Student observation":
+          - columnheader "Trial"
+          - columnheader "Property mode"
+          - columnheader "Initial iron per coupon g"
+          - columnheader "Carrier solution per bath g"
+          - columnheader "Prepared two-face area cm²"
+          - columnheader "Selected effective drop V"
+          - columnheader "Effective path mm"
+          - columnheader "Boundary layer mm"
+          - columnheader "Selected ceiling fraction"
+          - columnheader "Illustrative model days"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Cell preparation inputs":
+    - table "Cell preparation inputs":
+      - caption: Cell preparation inputs
+      - rowgroup:
+        - row "Trial Cell NaCl mass % Saved entered density g/mL Saved entered conductivity S/m Controlled dissolved O₂ mg/L":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "NaCl mass %"
+          - columnheader "Saved entered density g/mL"
+          - columnheader "Saved entered conductivity S/m"
+          - columnheader "Controlled dissolved O₂ mg/L"
+      - rowgroup
+  - region "Carrier composition and used solution properties":
+    - table "Carrier composition and used solution properties":
+      - caption: Carrier composition and used solution properties
+      - rowgroup:
+        - row "Trial Control NaCl mass % Controlled O₂ mg/L Used density g/mL NaCl g Water g NaCl mol Carrier mL Carrier m³ NaCl mol/m³ Molarity mol/L Molality mol/kg water Used conductivity S/m":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "NaCl mass %"
+          - columnheader "Controlled O₂ mg/L"
+          - columnheader "Used density g/mL"
+          - columnheader "NaCl g"
+          - columnheader "Water g"
+          - columnheader "NaCl mol"
+          - columnheader "Carrier mL"
+          - columnheader "Carrier m³"
+          - columnheader "NaCl mol/m³"
+          - columnheader "Molarity mol/L"
+          - columnheader "Molality mol/kg water"
+          - columnheader "Used conductivity S/m"
+      - rowgroup
+  - region "Effective geometry and equivalent cleaned-metal thickness":
+    - table "Effective geometry and equivalent cleaned-metal thickness":
+      - caption: Effective geometry and equivalent cleaned-metal thickness
+      - rowgroup:
+        - row "Trial Control Two-face area m² Path m Boundary layer m Carrier path resistance Ω Initial Fe mL Remaining Fe mL Area per face cm² Coupon side cm Initial thickness cm Remaining thickness cm Penetration per face mm":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Two-face area m²"
+          - columnheader "Path m"
+          - columnheader "Boundary layer m"
+          - columnheader "Carrier path resistance Ω"
+          - columnheader "Initial Fe mL"
+          - columnheader "Remaining Fe mL"
+          - columnheader "Area per face cm²"
+          - columnheader "Coupon side cm"
+          - columnheader "Initial thickness cm"
+          - columnheader "Remaining thickness cm"
+          - columnheader "Penetration per face mm"
+      - rowgroup
+  - region "Transport ceilings and selected reference current":
+    - table "Transport ceilings and selected reference current":
+      - caption: Transport ceilings and selected reference current
+      - rowgroup:
+        - row "Trial Control Controlled O₂ mol/m³ O₂ flux ceiling mol/m²/s Ohmic ceiling A/m² Shared O₂ ceiling A/m² Combined ceiling A/m² Selected reference A/m² Initial reference current A Current at selected time A Current total O₂ flux mol/m²/s Ceiling regime":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Controlled O₂ mol/m³"
+          - columnheader "O₂ flux ceiling mol/m²/s"
+          - columnheader "Ohmic ceiling A/m²"
+          - columnheader "Shared O₂ ceiling A/m²"
+          - columnheader "Combined ceiling A/m²"
+          - columnheader "Selected reference A/m²"
+          - columnheader "Initial reference current A"
+          - columnheader "Current at selected time A"
+          - columnheader "Current total O₂ flux mol/m²/s"
+          - columnheader "Ceiling regime"
+      - rowgroup
+  - region "Primary charge, maturation equivalents and finite-metal limit":
+    - table "Primary charge, maturation equivalents and finite-metal limit":
+      - caption: Primary charge, maturation equivalents and finite-metal limit
+      - rowgroup:
+        - row "Trial Control Elapsed s Charge to exhaust Fe C Reference exhaustion s Active time s Actual primary charge C Mean reference current A Primary electrons mol Secondary redox equivalent C Total redox equivalent C Primary charge residual C Total redox residual C Fe exhausted":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Elapsed s"
+          - columnheader "Charge to exhaust Fe C"
+          - columnheader "Reference exhaustion s"
+          - columnheader "Active time s"
+          - columnheader "Actual primary charge C"
+          - columnheader "Mean reference current A"
+          - columnheader "Primary electrons mol"
+          - columnheader "Secondary redox equivalent C"
+          - columnheader "Total redox equivalent C"
+          - columnheader "Primary charge residual C"
+          - columnheader "Total redox residual C"
+          - columnheader "Fe exhausted"
+      - rowgroup
+  - region "Cleaned-metal loss and current loss rate":
+    - table "Cleaned-metal loss and current loss rate":
+      - caption: Cleaned-metal loss and current loss rate
+      - rowgroup:
+        - row "Trial Control Fe converted mol Cleaned Fe loss g Fe remaining g Current cleaned loss g/s Mean cleaned loss g/day New product calculated":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Fe converted mol"
+          - columnheader "Cleaned Fe loss g"
+          - columnheader "Fe remaining g"
+          - columnheader "Current cleaned loss g/s"
+          - columnheader "Mean cleaned loss g/day"
+          - columnheader "New product calculated"
+      - rowgroup
+  - region "Oxygen, hydration water and retained-product gain":
+    - table "Oxygen, hydration water and retained-product gain":
+      - caption: Oxygen, hydration water and retained-product gain
+      - rowgroup:
+        - row "Trial Control Cathodic O₂ mol Further oxidation O₂ mol Total O₂ supplied mol O₂ supplied g Selected product equivalents mol Hydration H₂O supplied mol Hydration H₂O supplied g Selected product reference g Retained specimen g Specimen mass gain g":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Cathodic O₂ mol"
+          - columnheader "Further oxidation O₂ mol"
+          - columnheader "Total O₂ supplied mol"
+          - columnheader "O₂ supplied g"
+          - columnheader "Selected product equivalents mol"
+          - columnheader "Hydration H₂O supplied mol"
+          - columnheader "Hydration H₂O supplied g"
+          - columnheader "Selected product reference g"
+          - columnheader "Retained specimen g"
+          - columnheader "Specimen mass gain g"
+      - rowgroup
+  - region "Open carrier-account and atom conservation":
+    - table "Open carrier-account and atom conservation":
+      - caption: Open carrier-account and atom conservation
+      - rowgroup:
+        - row "Trial Control Initial carrier account g External material supplied g Final carrier account g Open-account residual g Fe atom residual mol O atom residual mol H atom residual mol":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Initial carrier account g"
+          - columnheader "External material supplied g"
+          - columnheader "Final carrier account g"
+          - columnheader "Open-account residual g"
+          - columnheader "Fe atom residual mol"
+          - columnheader "O atom residual mol"
+          - columnheader "H atom residual mol"
+      - rowgroup
+  - region "Paired comparisons":
+    - table "Paired comparisons":
+      - caption: Paired comparisons
+      - rowgroup:
+        - row "Trial B−A cleaned Fe loss g B−A specimen gain g Initial reference current B/A":
+          - columnheader "Trial"
+          - columnheader "B−A cleaned Fe loss g"
+          - columnheader "B−A specimen gain g"
+          - columnheader "Initial reference current B/A"
+      - rowgroup
+  - paragraph: Record an initial observation, then compare the same controls after advancing the illustrative time. Repeat with one changed input, and state whether oxygen is matched.
+  - generic "Formulas, substitution and worked calculations"
+  - option "Cell A · 65 results" [selected]
+  - option "Cell B · 65 results"
+  - option "Paired comparison · 3 results"
+  - option "All 133 worked results"
+  - text: Student result and conclusion
+  - textbox "Saltwater practical conclusion"
+  - list:
+    - listitem: This is a conditional transport/current-ceiling reference, not an empirically calibrated corrosion-rate law. The selected effective electrolyte drop is not a complete applied cell voltage or an electrode-kinetics model. Activation polarization, oxide barriers, pH changes and chloride-specific surface reactions are omitted.
+    - listitem: Dilute mode supports 0–0.05 mass-percent NaCl with selected limiting molar conductivity 0.01265 S m²/mol, water background 5.5e-6 S/m and ideal density 1 g/mL. Finite-concentration interactions are neglected. Entered mode supports broader compositions using supplied properties; empirical consistency of those inputs is not certified.
+    - listitem: Bulk oxygen is an independently supplied boundary value. The selected diffusivity 2e-9 m²/s and boundary-layer geometry define a reference transport ceiling; dissolved oxygen is not falsely inferred from salt percentage or a seawater-salinity table.
+    - listitem: Primary FeII charge corresponds to two electron equivalents per converted Fe. Further maturation contributes an additional redox equivalent and oxygen demand. Total redox-equivalent charge is not the same as measured primary circuit charge.
+    - listitem: The selected mature product is an Fe₂O₃·H₂O accounting equivalent, not a unique composition of all real rust. All reference product is retained; flaking and dissolved-intermediate inventories are omitted. No rust density or layer thickness is predicted.
+    - listitem: The analysed open boundary includes carrier, iron and the net oxygen/hydration water supplied. Constant trace dissolved-oxygen inventory, apparatus and unchanged inert gases are excluded from the incremental account. Carrier composition is maintained by ideal replenishment.
+    - listitem: Only the two planar coupon faces are exposed; edges are masked. The selected nominal area also serves as the effective transport/conduction area. Equivalent cleaned-metal thickness is a uniform-loss representation, not a prediction of local pits. Prepared bath levels and qualitative surface art are not measured rust-volume data.
+    - listitem: Displayed digits are computational, not measured precision. Tiny conservation residuals are floating-point diagnostics. Mass differences near exhaustion have stock-scale numerical uncertainty. The report records simulated reference results and student writing, not a certificate of physical laboratory observations.
+  - button "Download saltwater practical" [disabled]
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

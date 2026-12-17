@@ -1,0 +1,5 @@
+# CL-0114 internal scientific crosscheck
+
+USGS Water Science School, Groundwater Quality, opened17December2026: https://www.usgs.gov/water-science-school/science/groundwater-quality . Its discussion distinguishes filtration of particulate material from dissolved substances and explains that clear appearance alone does not establish safe drinking water. This supports the experiment’s interpretation limit; it does not validate the selected exponential rinse equation, apparatus density envelopes or curriculum mapping. No passage or asset copied into the product.
+
+The rinse equation is explicitly a selected well-mixed constant-pore-carrier reference. Drying is carrier transfer to a vapour account, without a heating-rate/phase-equilibrium model.192canonical original worked substitutions and four tables remain unchanged. Independent tests compare1296preparations against separately computed salt, particle, carrier and rinse inventories. Apparatus volume inversions and unloaded-head clearance tested. This is internal model verification, not independent expert review or certified TSS/TDS analysis.

@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Fresh matched controls",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 500,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh dry controls",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 500,
+      "scratchFraction": 0.25,
+      "wet": false,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh open-contact control",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": false,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 500,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh no-zinc control",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 500,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh limited support",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 500,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 1
+    }
+  },
+  {
+    "name": "Fresh oxygen-limited comparison",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 20,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh zero-oxygen control",
+    "passed": true,
+    "actual": {
+      "areaCm2": 8,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 40,
+      "ironG": 0.5,
+      "oxygenCapacityUA": 0,
+      "scratchFraction": 0.25,
+      "wet": true,
+      "zincG": 0.02,
+      "zincSelfUAcm2": 2,
+      "zincSupportUAcm2": 50
+    }
+  },
+  {
+    "name": "Fresh finite-metal exhaustion reference",
+    "passed": true,
+    "actual": {
+      "areaCm2": 20,
+      "carrierG": 50,
+      "connected": true,
+      "elapsedDays": 0,
+      "ironDemandUAcm2": 50,
+      "ironG": 0.05,
+      "oxygenCapacityUA": 1000,
+      "scratchFraction": 0.5,
+      "wet": true,
+      "zincG": 0.002,
+      "zincSelfUAcm2": 10,
+      "zincSupportUAcm2": 100
+    }
+  },
+  {
+    "name": "Reject zincG \"1e-8\"",
+    "passed": true,
+    "retained": 0.02
+  },
+  {
+    "name": "Reject zincG \"1e-8\"",
+    "passed": true,
+    "retained": 0.02
+  },
+  {
+    "name": "Reject scratchFraction \"1e-9\"",
+    "passed": true,
+    "retained": 0.25
+  },
+  {
+    "name": "Reject scratchFraction \"0.999999999\"",
+    "passed": true,
+    "retained": 0.25
+  },
+  {
+    "name": "Reject ironG \"0.01\"",
+    "passed": true,
+    "retained": 0.5
+  },
+  {
+    "name": "Reject zincG \"0.2\"",
+    "passed": true,
+    "retained": 0.02
+  },
+  {
+    "name": "Reject zincG \"\"",
+    "passed": true,
+    "retained": 0.02
+  },
+  {
+    "name": "Reject zincG \"Infinity\"",
+    "passed": true,
+    "retained": 0.02
+  },
+  {
+    "name": "Valid edit clears stale source-validation notice",
+    "passed": true,
+    "actual": {
+      "notice": "",
+      "value": 0.03
+    },
+    "note": "The clock output also has role=status; this check targets the validation notice."
+  },
+  {
+    "name": "Compare at seven model days",
+    "passed": true
+  },
+  {
+    "name": "Compare at fourteen model days",
+    "passed": true
+  },
+  {
+    "name": "Contextual quiz feedback",
+    "passed": true
+  },
+  {
+    "name": "Keyboard range adjusts mass and prepares a fresh trial",
+    "passed": true
+  },
+  {
+    "name": "Native accessibility fullscreen activation and Escape exit",
+    "entered": {
+      "note": "",
+      "pseudoFullscreen": true,
+      "size": [
+        1703,
+        790
+      ],
+      "theatre": false
+    },
+    "exit": {
+      "pseudoFullscreen": false,
+      "theatre": false
+    },
+    "nativeApiVerified": true,
+    "declaredAutomationFallbackAlsoTested": true,
+    "passed": true
+  },
+  {
+    "name": "Alternate theme and restore original preference",
+    "passed": true
+  }
+]

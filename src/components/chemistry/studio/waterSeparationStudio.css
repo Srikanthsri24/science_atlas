@@ -1,0 +1,24 @@
+.cx-water-separation-studio .fibre-visual{position:relative;overflow:hidden;min-width:0}
+.cx-water-separation-studio .fibre-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cx-water-separation-studio .fibre-tools label{min-width:0;max-width:100%}
+.cx-water-separation-studio .fibre-tools select{max-width:100%}
+.cx-water-separation-studio .chem-sample-panel input{max-width:100%}
+@media(max-width:600px){.cx-water-separation-studio .fibre-tools{gap:5px}.cx-water-separation-studio .fibre-tools button{padding:7px}.cx-water-separation-studio.ws-lesson-active .dx-viewer.theatre .dx-narrative>p,.cx-water-separation-studio.ws-lesson-active .dx-viewer.theatre .dx-narrative>small{display:none}}
+
+.cx-water-separation-studio .fibre-tools{display:flex;flex-wrap:nowrap;flex:0 0 auto;overflow:auto;gap:.4rem;padding:.45rem;background:#102238;color:#e6eff9}
+.cx-water-separation-studio .fibre-tools label{display:flex;align-items:center;flex-wrap:nowrap;gap:.4rem;white-space:nowrap}
+.cx-water-separation-studio .fibre-tools button{flex-shrink:0;white-space:nowrap}
+.cx-water-separation-studio .fibre-tools button,.cx-water-separation-studio .fibre-tools select{background:#243752;color:#e8f1fa;border:1px solid #4a6480;border-radius:.55rem;padding:.5rem;max-width:205px}
+.cx-water-separation-studio .fibre-tools button[aria-pressed=true]{background:#5a4993;border-color:#c3aff7}
+.cx-water-separation-studio .fibre-visual{flex:1 1 0;min-height:0;min-width:0;aspect-ratio:auto!important;width:100%;overflow:hidden}
+.cx-water-separation-studio .fibre-visual>div,.cx-water-separation-studio .fibre-visual svg{width:100%!important;height:100%!important;display:block}
+.cx-water-separation-studio .dx-model .fibre-footnote{flex:0 0 auto;font-size:.68rem;line-height:1.35;padding:.4rem .6rem;margin:0;max-height:3.5rem;overflow:auto}
+@media(max-height:500px) and (orientation:landscape){.cx-water-separation-studio .dx-model .fibre-footnote{display:none}.cx-water-separation-studio .fibre-tools{min-height:36px;max-height:36px;padding:3px 6px;align-items:center;overflow:auto}.cx-water-separation-studio .fibre-tools label{font-size:10px}.cx-water-separation-studio .fibre-tools button,.cx-water-separation-studio .fibre-tools select{min-height:28px;max-height:28px;padding:3px 6px;font-size:10px}}
+
+.cx-water-separation-studio .ws-live-overlay{position:absolute;left:6px;right:6px;bottom:6px;z-index:2;display:flex;flex-wrap:wrap;gap:4px 10px;padding:5px 7px;margin:0;border:1px solid #47627b;border-radius:8px;background:#071423ec;color:#deedf7;font:clamp(10px,1vw,14px)/1.35 system-ui;pointer-events:none;box-sizing:border-box;overflow-wrap:anywhere}.ws-live-overlay>strong,.ws-live-overlay>small{flex:1 0 100%;font-size:inherit}.ws-live-overlay>strong{color:#bca7ee}.ws-live-overlay span{font-variant-numeric:tabular-nums}.ws-live-overlay>small{color:#9cdbcf}
+@media(max-height:500px) and (orientation:landscape){.cx-water-separation-studio .ws-live-overlay{font-size:9px;padding:3px;gap:3px 6px}.ws-live-overlay>small{display:none}}
+/* Keep the numerical readout outside the scientific drawing area. */
+.cx-water-separation-studio .fibre-visual:has(.ws-live-overlay){padding-bottom:76px;box-sizing:border-box}
+.cx-water-separation-studio .dx-viewer:is(.theatre,:fullscreen) .fibre-footnote{display:none}
+@media(max-width:600px){.cx-water-separation-studio .ws-live-overlay>small{display:none}.cx-water-separation-studio .ws-live-overlay{font-size:10px}.cx-water-separation-studio .fibre-visual:has(.ws-live-overlay){padding-bottom:60px}.cx-water-separation-studio .fibre-tools{min-height:40px;max-height:40px;padding:3px;align-items:center}.cx-water-separation-studio .fibre-tools button,.cx-water-separation-studio .fibre-tools select{min-height:30px;max-height:30px;padding:4px;font-size:11px}.cx-water-separation-studio .fibre-tools label{font-size:10px}}
+@media(max-height:500px) and (orientation:landscape){.cx-water-separation-studio .fibre-visual:has(.ws-live-overlay){padding-bottom:44px}.cx-water-separation-studio .ws-live-overlay>strong{display:none}}

@@ -1,0 +1,7 @@
+# Internal scientific cross-check
+
+Reviewed17December2026; internal model verification only, not independent certification or official curriculum mapping.
+
+[NIST SP260-142,2004edition](https://www.nist.gov/system/files/documents/srm/260-142-2ndVersion.pdf) opened successfully as officialPDF. Cross-checked cell constant l/A and conductivity Kcell/R. Original molality-based KCl solute values and pure-water background are retained; the historical publication is not a current certificate. The original audit atreports/chemistry-expansion/CL-0119/SOURCES.md documents the numeric table and solvent exclusion. The additionalPMCarticle request returned a browser-check page in this pass, so it is not claimed newly reviewed. No source assets or passages copied into the learner product.
+
+Preserve fixed25°C,1kHz ideal in-phase bulk channel. The new120second experiment uses phase=(time mod4)/4; the150second guided sequence retains the original phase and guide base/time exactly. Do not stretch the guide clock while falsely retaining4000×time magnification. Newtests cover24020manual samples and7505guided samples, including unavailable controls and exact snapshot provenance. Counts and drift amplitude in the enlarged carrier inset remain arbitrary; electrons are external-wire carriers, not liquid carriers. Dry/disconnected/zeroexcitation inverse readings remainUnavailable. Ideal sucrose assumes no added ions and unchanged water background. No safety, concentration-measurement, noise, interface or electrode-chemistry claim is inferred.

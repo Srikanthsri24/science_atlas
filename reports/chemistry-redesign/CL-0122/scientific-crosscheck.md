@@ -1,0 +1,3 @@
+# Scientific cross-check
+
+OpenStax Chemistry2e17.7 https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis covers electrodeposition and Faraday accounting. For the specified soluble copper anode: oxidation Cu→Cu2++2e−; reduction Cu2++2e−→Cu. m=Q M/(2F), bounded by finite anode inventory under the explicitly assumed ideal cutoff. Uniform dense single-face coating d=m/(rho A). No claim about porosity, adhesion, voltage, concentration profiles or side reactions. Copper reference values retained rounded; mass-account residual is a floating-point diagnostic, not observed experimental uncertainty. Internal references retained here; no external links in learner interface. No copied passages/assets.

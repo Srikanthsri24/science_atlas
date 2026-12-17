@@ -1,0 +1,3912 @@
+[
+  {
+    "q": {
+      "isotopeId": "H-1",
+      "protons": 1,
+      "neutrons": 0,
+      "electrons": 1,
+      "compareId": "H-2"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "H-1",
+        "protons": 1,
+        "neutrons": 0,
+        "electrons": 1
+      },
+      "target": {
+        "id": "H-1",
+        "z": 1,
+        "a": 1,
+        "symbol": "H",
+        "name": "Hydrogen",
+        "neutronTarget": 0,
+        "electronTarget": 1,
+        "shells": [
+          1
+        ],
+        "configuration": "1s1"
+      },
+      "placedNucleons": 1,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 1.602176634e-19,
+      "electronChargeC": -1.602176634e-19,
+      "chargeC": 0,
+      "placedShells": [
+        1
+      ],
+      "targetShells": [
+        1
+      ],
+      "shellElectronSum": 1,
+      "targetNucleons": 1,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 1,
+      "atomicNumber": 1
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "H-1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1s1"
+      ],
+      [
+        "1",
+        "Comparison",
+        "H-2",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1s1"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "H-1",
+        "1.6021766339999999e-19",
+        "-1.6021766339999999e-19",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "Comparison",
+        "H-2",
+        "1.6021766339999999e-19",
+        "-1.6021766339999999e-19",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "H-1",
+        "H-2",
+        "Yes",
+        "No",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "1 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "1 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "1 - 1",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(1 - 1) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "1 + 0 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "0 / 1",
+        "result": "0 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "1 / 1",
+        "result": "1 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "0 / 1",
+        "result": "0 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "1 + 0 + 1",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "1 + 0 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "1 + 1",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "2 - 1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "1 - 1",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(1 - 1) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "1 + 0 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "1 / 1",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "1 / 2",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "1 / 2",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "1 + 1 + 1",
+        "result": "3 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "1 + 1 - 2",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "1 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(2 - 1) - (1 - 1)",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "1 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "2 - 1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + 1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(1 - 1) - (1 - 1)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "He-4",
+      "protons": 2,
+      "neutrons": 2,
+      "electrons": 2,
+      "compareId": "He-3"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "He-4",
+        "protons": 2,
+        "neutrons": 2,
+        "electrons": 2
+      },
+      "target": {
+        "id": "He-4",
+        "z": 2,
+        "a": 4,
+        "symbol": "He",
+        "name": "Helium",
+        "neutronTarget": 2,
+        "electronTarget": 2,
+        "shells": [
+          2
+        ],
+        "configuration": "1s2"
+      },
+      "placedNucleons": 4,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 3.204353268e-19,
+      "electronChargeC": -3.204353268e-19,
+      "chargeC": 0,
+      "placedShells": [
+        2
+      ],
+      "targetShells": [
+        2
+      ],
+      "shellElectronSum": 2,
+      "targetNucleons": 4,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 4,
+      "atomicNumber": 2
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "He-4",
+        "2",
+        "4",
+        "2",
+        "2",
+        "2",
+        "2",
+        "0",
+        "0",
+        "1s2"
+      ],
+      [
+        "1",
+        "Comparison",
+        "He-3",
+        "2",
+        "3",
+        "2",
+        "1",
+        "2",
+        "2",
+        "0",
+        "0",
+        "1s2"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "He-4",
+        "3.2043532679999998e-19",
+        "-3.2043532679999998e-19",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ],
+      [
+        "1",
+        "Comparison",
+        "He-3",
+        "3.2043532679999998e-19",
+        "-3.2043532679999998e-19",
+        "0",
+        "0",
+        "0.50000000000000000",
+        "0.66666666666666663",
+        "0.33333333333333331"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "He-4",
+        "He-3",
+        "Yes",
+        "No",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "2 + 2",
+        "result": "4 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "4 - 2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "2 - 2",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "2 * 1.6021766339999999e-19",
+        "result": "3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-2 * 1.6021766339999999e-19",
+        "result": "-3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(2 - 2) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 0 + 0",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "2 / 2",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "2 / 4",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "2 / 4",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "2 + 2 + 2",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "2 + 2 - 4",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "2 + 1",
+        "result": "3 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "3 - 2",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "2 - 2",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "2 * 1.6021766339999999e-19",
+        "result": "3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-2 * 1.6021766339999999e-19",
+        "result": "-3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(2 - 2) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 0 + 0",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "1 / 2",
+        "result": "0.50000000000000000 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "2 / 3",
+        "result": "0.66666666666666663 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "1 / 3",
+        "result": "0.33333333333333331 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "2 + 1 + 2",
+        "result": "5 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "2 + 1 - 3",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "2 - 2",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(3 - 2) - (4 - 2)",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "2 - 2",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "3 - 4",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + -1",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(2 - 2) - (2 - 2)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "C-12",
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6,
+      "compareId": "C-13"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "C-12",
+        "protons": 6,
+        "neutrons": 6,
+        "electrons": 6
+      },
+      "target": {
+        "id": "C-12",
+        "z": 6,
+        "a": 12,
+        "symbol": "C",
+        "name": "Carbon",
+        "neutronTarget": 6,
+        "electronTarget": 6,
+        "shells": [
+          2,
+          4
+        ],
+        "configuration": "1s2 2s2 2p2"
+      },
+      "placedNucleons": 12,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 9.613059803999999e-19,
+      "electronChargeC": -9.613059803999999e-19,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        4
+      ],
+      "targetShells": [
+        2,
+        4
+      ],
+      "shellElectronSum": 6,
+      "targetNucleons": 12,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 12,
+      "atomicNumber": 6
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "C-12",
+        "6",
+        "12",
+        "6",
+        "6",
+        "6",
+        "2",
+        "4",
+        "0",
+        "1s2 2s2 2p2"
+      ],
+      [
+        "1",
+        "Comparison",
+        "C-13",
+        "6",
+        "13",
+        "6",
+        "7",
+        "6",
+        "2",
+        "4",
+        "0",
+        "1s2 2s2 2p2"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "C-12",
+        "9.6130598039999989e-19",
+        "-9.6130598039999989e-19",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ],
+      [
+        "1",
+        "Comparison",
+        "C-13",
+        "9.6130598039999989e-19",
+        "-9.6130598039999989e-19",
+        "0",
+        "0",
+        "1.1666666666666667",
+        "0.46153846153846156",
+        "0.53846153846153844"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "C-12",
+        "C-13",
+        "Yes",
+        "No",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "6 + 6",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "12 - 6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "6 - 6",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "6 * 1.6021766339999999e-19",
+        "result": "9.6130598039999989e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-6 * 1.6021766339999999e-19",
+        "result": "-9.6130598039999989e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(6 - 6) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "4",
+        "result": "4 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 4 + 0",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "6 / 6",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "6 / 12",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "6 / 12",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "6 + 6 + 6",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "6 + 6 - 12",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "6 + 7",
+        "result": "13 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "13 - 6",
+        "result": "7 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "6 - 6",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "6 * 1.6021766339999999e-19",
+        "result": "9.6130598039999989e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-6 * 1.6021766339999999e-19",
+        "result": "-9.6130598039999989e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(6 - 6) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "4",
+        "result": "4 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 4 + 0",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "7 / 6",
+        "result": "1.1666666666666667 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "6 / 13",
+        "result": "0.46153846153846156 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "7 / 13",
+        "result": "0.53846153846153844 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "6 + 7 + 6",
+        "result": "19 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "6 + 7 - 13",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "6 - 6",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(13 - 6) - (12 - 6)",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "6 - 6",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "13 - 12",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + 1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(6 - 6) - (6 - 6)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "Na-23",
+      "protons": 11,
+      "neutrons": 12,
+      "electrons": 11,
+      "compareId": "Mg-24"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Na-23",
+        "protons": 11,
+        "neutrons": 12,
+        "electrons": 11
+      },
+      "target": {
+        "id": "Na-23",
+        "z": 11,
+        "a": 23,
+        "symbol": "Na",
+        "name": "Sodium",
+        "neutronTarget": 12,
+        "electronTarget": 11,
+        "shells": [
+          2,
+          8,
+          1
+        ],
+        "configuration": "1s2 2s2 2p6 3s1"
+      },
+      "placedNucleons": 23,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 1.7623942974e-18,
+      "electronChargeC": -1.7623942974e-18,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        8,
+        1
+      ],
+      "targetShells": [
+        2,
+        8,
+        1
+      ],
+      "shellElectronSum": 11,
+      "targetNucleons": 23,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 23,
+      "atomicNumber": 11
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "Na-23",
+        "11",
+        "23",
+        "11",
+        "12",
+        "11",
+        "2",
+        "8",
+        "1",
+        "1s2 2s2 2p6 3s1"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Mg-24",
+        "12",
+        "24",
+        "12",
+        "12",
+        "12",
+        "2",
+        "8",
+        "2",
+        "1s2 2s2 2p6 3s2"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "Na-23",
+        "1.7623942973999999e-18",
+        "-1.7623942973999999e-18",
+        "0",
+        "0",
+        "1.0909090909090908",
+        "0.47826086956521741",
+        "0.52173913043478259"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Mg-24",
+        "1.9226119607999998e-18",
+        "-1.9226119607999998e-18",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "Na-23",
+        "Mg-24",
+        "No",
+        "No",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "11",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "11 + 12",
+        "result": "23 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "23 - 11",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "11",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "11 - 11",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "11 * 1.6021766339999999e-19",
+        "result": "1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-11 * 1.6021766339999999e-19",
+        "result": "-1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(11 - 11) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 1",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "12 / 11",
+        "result": "1.0909090909090908 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "11 / 23",
+        "result": "0.47826086956521741 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "12 / 23",
+        "result": "0.52173913043478259 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "11 + 12 + 11",
+        "result": "34 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "11 + 12 - 23",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "12",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "12 + 12",
+        "result": "24 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "24 - 12",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "12",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "12 - 12",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "12 * 1.6021766339999999e-19",
+        "result": "1.9226119607999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-12 * 1.6021766339999999e-19",
+        "result": "-1.9226119607999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(12 - 12) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 2",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "12 / 12",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "12 / 24",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "12 / 24",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "12 + 12 + 12",
+        "result": "36 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "12 + 12 - 24",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "12 - 11",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(24 - 12) - (23 - 11)",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "12 - 11",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "24 - 23",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "1 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(12 - 12) - (11 - 11)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "Cl-35",
+      "protons": 17,
+      "neutrons": 18,
+      "electrons": 17,
+      "compareId": "Cl-37"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Cl-35",
+        "protons": 17,
+        "neutrons": 18,
+        "electrons": 17
+      },
+      "target": {
+        "id": "Cl-35",
+        "z": 17,
+        "a": 35,
+        "symbol": "Cl",
+        "name": "Chlorine",
+        "neutronTarget": 18,
+        "electronTarget": 17,
+        "shells": [
+          2,
+          8,
+          7
+        ],
+        "configuration": "1s2 2s2 2p6 3s2 3p5"
+      },
+      "placedNucleons": 35,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 2.7237002777999997e-18,
+      "electronChargeC": -2.7237002777999997e-18,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        8,
+        7
+      ],
+      "targetShells": [
+        2,
+        8,
+        7
+      ],
+      "shellElectronSum": 17,
+      "targetNucleons": 35,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 35,
+      "atomicNumber": 17
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "Cl-35",
+        "17",
+        "35",
+        "17",
+        "18",
+        "17",
+        "2",
+        "8",
+        "7",
+        "1s2 2s2 2p6 3s2 3p5"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Cl-37",
+        "17",
+        "37",
+        "17",
+        "20",
+        "17",
+        "2",
+        "8",
+        "7",
+        "1s2 2s2 2p6 3s2 3p5"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "Cl-35",
+        "2.7237002777999997e-18",
+        "-2.7237002777999997e-18",
+        "0",
+        "0",
+        "1.0588235294117647",
+        "0.48571428571428571",
+        "0.51428571428571423"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Cl-37",
+        "2.7237002777999997e-18",
+        "-2.7237002777999997e-18",
+        "0",
+        "0",
+        "1.1764705882352942",
+        "0.45945945945945948",
+        "0.54054054054054057"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "Cl-35",
+        "Cl-37",
+        "Yes",
+        "No",
+        "0",
+        "2",
+        "0",
+        "2",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "17",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "17 + 18",
+        "result": "35 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "35 - 17",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "17",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "17 - 17",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "17 * 1.6021766339999999e-19",
+        "result": "2.7237002777999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-17 * 1.6021766339999999e-19",
+        "result": "-2.7237002777999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(17 - 17) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "7",
+        "result": "7 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 7",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "18 / 17",
+        "result": "1.0588235294117647 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "17 / 35",
+        "result": "0.48571428571428571 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "18 / 35",
+        "result": "0.51428571428571423 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "17 + 18 + 17",
+        "result": "52 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "17 + 18 - 35",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "17",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "17 + 20",
+        "result": "37 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "37 - 17",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "17",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "17 - 17",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "17 * 1.6021766339999999e-19",
+        "result": "2.7237002777999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-17 * 1.6021766339999999e-19",
+        "result": "-2.7237002777999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(17 - 17) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "7",
+        "result": "7 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 7",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "20 / 17",
+        "result": "1.1764705882352942 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "17 / 37",
+        "result": "0.45945945945945948 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "20 / 37",
+        "result": "0.54054054054054057 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "17 + 20 + 17",
+        "result": "54 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "17 + 20 - 37",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "17 - 17",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(37 - 17) - (35 - 17)",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "17 - 17",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "37 - 35",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + 2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(17 - 17) - (17 - 17)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "Ar-40",
+      "protons": 18,
+      "neutrons": 22,
+      "electrons": 18,
+      "compareId": "Ar-36"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Ar-40",
+        "protons": 18,
+        "neutrons": 22,
+        "electrons": 18
+      },
+      "target": {
+        "id": "Ar-40",
+        "z": 18,
+        "a": 40,
+        "symbol": "Ar",
+        "name": "Argon",
+        "neutronTarget": 22,
+        "electronTarget": 18,
+        "shells": [
+          2,
+          8,
+          8
+        ],
+        "configuration": "1s2 2s2 2p6 3s2 3p6"
+      },
+      "placedNucleons": 40,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 2.8839179411999997e-18,
+      "electronChargeC": -2.8839179411999997e-18,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        8,
+        8
+      ],
+      "targetShells": [
+        2,
+        8,
+        8
+      ],
+      "shellElectronSum": 18,
+      "targetNucleons": 40,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 40,
+      "atomicNumber": 18
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "Ar-40",
+        "18",
+        "40",
+        "18",
+        "22",
+        "18",
+        "2",
+        "8",
+        "8",
+        "1s2 2s2 2p6 3s2 3p6"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Ar-36",
+        "18",
+        "36",
+        "18",
+        "18",
+        "18",
+        "2",
+        "8",
+        "8",
+        "1s2 2s2 2p6 3s2 3p6"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "Ar-40",
+        "2.8839179411999997e-18",
+        "-2.8839179411999997e-18",
+        "0",
+        "0",
+        "1.2222222222222223",
+        "0.45000000000000001",
+        "0.55000000000000004"
+      ],
+      [
+        "1",
+        "Comparison",
+        "Ar-36",
+        "2.8839179411999997e-18",
+        "-2.8839179411999997e-18",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "Ar-40",
+        "Ar-36",
+        "Yes",
+        "No",
+        "0",
+        "-4",
+        "0",
+        "-4",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "18 + 22",
+        "result": "40 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "40 - 18",
+        "result": "22 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "18 - 18",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "18 * 1.6021766339999999e-19",
+        "result": "2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-18 * 1.6021766339999999e-19",
+        "result": "-2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(18 - 18) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 8",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "22 / 18",
+        "result": "1.2222222222222223 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "18 / 40",
+        "result": "0.45000000000000001 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "22 / 40",
+        "result": "0.55000000000000004 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "18 + 22 + 18",
+        "result": "58 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "18 + 22 - 40",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "18 + 18",
+        "result": "36 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "36 - 18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "18 - 18",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "18 * 1.6021766339999999e-19",
+        "result": "2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-18 * 1.6021766339999999e-19",
+        "result": "-2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(18 - 18) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 8",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "18 / 18",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "18 / 36",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "18 / 36",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "18 + 18 + 18",
+        "result": "54 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "18 + 18 - 36",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "18 - 18",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(36 - 18) - (40 - 18)",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "18 - 18",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "36 - 40",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + -4",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(18 - 18) - (18 - 18)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "S-36",
+      "protons": 16,
+      "neutrons": 20,
+      "electrons": 16,
+      "compareId": "S-32"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "S-36",
+        "protons": 16,
+        "neutrons": 20,
+        "electrons": 16
+      },
+      "target": {
+        "id": "S-36",
+        "z": 16,
+        "a": 36,
+        "symbol": "S",
+        "name": "Sulfur",
+        "neutronTarget": 20,
+        "electronTarget": 16,
+        "shells": [
+          2,
+          8,
+          6
+        ],
+        "configuration": "1s2 2s2 2p6 3s2 3p4"
+      },
+      "placedNucleons": 36,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 2.5634826144e-18,
+      "electronChargeC": -2.5634826144e-18,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        8,
+        6
+      ],
+      "targetShells": [
+        2,
+        8,
+        6
+      ],
+      "shellElectronSum": 16,
+      "targetNucleons": 36,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 36,
+      "atomicNumber": 16
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "S-36",
+        "16",
+        "36",
+        "16",
+        "20",
+        "16",
+        "2",
+        "8",
+        "6",
+        "1s2 2s2 2p6 3s2 3p4"
+      ],
+      [
+        "1",
+        "Comparison",
+        "S-32",
+        "16",
+        "32",
+        "16",
+        "16",
+        "16",
+        "2",
+        "8",
+        "6",
+        "1s2 2s2 2p6 3s2 3p4"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "S-36",
+        "2.5634826143999998e-18",
+        "-2.5634826143999998e-18",
+        "0",
+        "0",
+        "1.2500000000000000",
+        "0.44444444444444442",
+        "0.55555555555555558"
+      ],
+      [
+        "1",
+        "Comparison",
+        "S-32",
+        "2.5634826143999998e-18",
+        "-2.5634826143999998e-18",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "S-36",
+        "S-32",
+        "Yes",
+        "No",
+        "0",
+        "-4",
+        "0",
+        "-4",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "16",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "16 + 20",
+        "result": "36 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "36 - 16",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "16",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "16 - 16",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "16 * 1.6021766339999999e-19",
+        "result": "2.5634826143999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-16 * 1.6021766339999999e-19",
+        "result": "-2.5634826143999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(16 - 16) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 6",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "20 / 16",
+        "result": "1.2500000000000000 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "16 / 36",
+        "result": "0.44444444444444442 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "20 / 36",
+        "result": "0.55555555555555558 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "16 + 20 + 16",
+        "result": "52 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "16 + 20 - 36",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "16",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "16 + 16",
+        "result": "32 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "32 - 16",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "16",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "16 - 16",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "16 * 1.6021766339999999e-19",
+        "result": "2.5634826143999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-16 * 1.6021766339999999e-19",
+        "result": "-2.5634826143999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(16 - 16) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 8 + 6",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "16 / 16",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "16 / 32",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "16 / 32",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "16 + 16 + 16",
+        "result": "48 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "16 + 16 - 32",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "16 - 16",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(32 - 16) - (36 - 16)",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "16 - 16",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "32 - 36",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + -4",
+        "result": "-4 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(16 - 16) - (16 - 16)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "q": {
+      "isotopeId": "O-18",
+      "protons": 8,
+      "neutrons": 10,
+      "electrons": 8,
+      "compareId": "O-16"
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "O-18",
+        "protons": 8,
+        "neutrons": 10,
+        "electrons": 8
+      },
+      "target": {
+        "id": "O-18",
+        "z": 8,
+        "a": 18,
+        "symbol": "O",
+        "name": "Oxygen",
+        "neutronTarget": 10,
+        "electronTarget": 8,
+        "shells": [
+          2,
+          6
+        ],
+        "configuration": "1s2 2s2 2p4"
+      },
+      "placedNucleons": 18,
+      "missingProtons": 0,
+      "missingNeutrons": 0,
+      "missingElectrons": 0,
+      "missingTotal": 0,
+      "chargeUnits": 0,
+      "protonChargeC": 1.2817413072e-18,
+      "electronChargeC": -1.2817413072e-18,
+      "chargeC": 0,
+      "placedShells": [
+        2,
+        6
+      ],
+      "targetShells": [
+        2,
+        6
+      ],
+      "shellElectronSum": 8,
+      "targetNucleons": 18,
+      "netChargeBalanced": true,
+      "nucleusComplete": true,
+      "complete": true,
+      "status": "Complete neutral reference",
+      "massNumber": 18,
+      "atomicNumber": 8
+    },
+    "countRows": [
+      [
+        "1",
+        "Constructed",
+        "O-18",
+        "8",
+        "18",
+        "8",
+        "10",
+        "8",
+        "2",
+        "6",
+        "0",
+        "1s2 2s2 2p4"
+      ],
+      [
+        "1",
+        "Comparison",
+        "O-16",
+        "8",
+        "16",
+        "8",
+        "8",
+        "8",
+        "2",
+        "6",
+        "0",
+        "1s2 2s2 2p4"
+      ]
+    ],
+    "chargeRows": [
+      [
+        "1",
+        "Constructed",
+        "O-18",
+        "1.2817413071999999e-18",
+        "-1.2817413071999999e-18",
+        "0",
+        "0",
+        "1.2500000000000000",
+        "0.44444444444444442",
+        "0.55555555555555558"
+      ],
+      [
+        "1",
+        "Comparison",
+        "O-16",
+        "1.2817413071999999e-18",
+        "-1.2817413071999999e-18",
+        "0",
+        "0",
+        "1",
+        "0.50000000000000000",
+        "0.50000000000000000"
+      ]
+    ],
+    "comparisonRows": [
+      [
+        "1",
+        "O-18",
+        "O-16",
+        "Yes",
+        "No",
+        "0",
+        "-2",
+        "0",
+        "-2",
+        "0"
+      ]
+    ],
+    "workings": [
+      {
+        "key": "constructed.atomicNumber",
+        "group": "constructed",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.massNumber",
+        "group": "constructed",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "8 + 10",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutrons",
+        "group": "constructed",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "18 - 8",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutralElectrons",
+        "group": "constructed",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.chargeUnits",
+        "group": "constructed",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "8 - 8",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "constructed.protonChargeC",
+        "group": "constructed",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "8 * 1.6021766339999999e-19",
+        "result": "1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.electronChargeC",
+        "group": "constructed",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-8 * 1.6021766339999999e-19",
+        "result": "-1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.chargeC",
+        "group": "constructed",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(8 - 8) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "constructed.K",
+        "group": "constructed",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.L",
+        "group": "constructed",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.M",
+        "group": "constructed",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.shellSum",
+        "group": "constructed",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 6 + 0",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.neutronProtonRatio",
+        "group": "constructed",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "10 / 8",
+        "result": "1.2500000000000000 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "constructed.protonFraction",
+        "group": "constructed",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "8 / 18",
+        "result": "0.44444444444444442 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.neutronFraction",
+        "group": "constructed",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "10 / 18",
+        "result": "0.55555555555555558 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "constructed.totalTokens",
+        "group": "constructed",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "8 + 10 + 8",
+        "result": "26 count",
+        "unit": "count"
+      },
+      {
+        "key": "constructed.nucleonResidual",
+        "group": "constructed",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "8 + 10 - 18",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.atomicNumber",
+        "group": "comparison",
+        "title": "Target atomic number equals target proton count",
+        "formula": "Z = target p",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.massNumber",
+        "group": "comparison",
+        "title": "Target mass number counts nucleons",
+        "formula": "A = target p + target n",
+        "substitution": "8 + 8",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutrons",
+        "group": "comparison",
+        "title": "Neutrons needed for the target isotope",
+        "formula": "n = A - Z",
+        "substitution": "16 - 8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutralElectrons",
+        "group": "comparison",
+        "title": "Electrons required for a neutral target",
+        "formula": "eNeutral = Z",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.chargeUnits",
+        "group": "comparison",
+        "title": "Current token charge balance",
+        "formula": "Q/e0 = pPlaced - ePlaced",
+        "substitution": "8 - 8",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "comparison.protonChargeC",
+        "group": "comparison",
+        "title": "Current positive token charge",
+        "formula": "Qp = pPlaced * e0",
+        "substitution": "8 * 1.6021766339999999e-19",
+        "result": "1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.electronChargeC",
+        "group": "comparison",
+        "title": "Current negative token charge",
+        "formula": "Qe = -ePlaced * e0",
+        "substitution": "-8 * 1.6021766339999999e-19",
+        "result": "-1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.chargeC",
+        "group": "comparison",
+        "title": "Current net token charge",
+        "formula": "Q = (pPlaced - ePlaced) * e0",
+        "substitution": "(8 - 8) * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "comparison.K",
+        "group": "comparison",
+        "title": "First-shell placed count",
+        "formula": "K = counted first-shell tokens",
+        "substitution": "2",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.L",
+        "group": "comparison",
+        "title": "Second-shell placed count",
+        "formula": "L = counted second-shell tokens",
+        "substitution": "6",
+        "result": "6 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.M",
+        "group": "comparison",
+        "title": "Third-shell placed count",
+        "formula": "M = counted third-shell tokens",
+        "substitution": "0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.shellSum",
+        "group": "comparison",
+        "title": "Verify all placed electron tokens",
+        "formula": "ePlaced = K + L + M",
+        "substitution": "2 + 6 + 0",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.neutronProtonRatio",
+        "group": "comparison",
+        "title": "Current neutron/proton token ratio",
+        "formula": "N/P = nPlaced / pPlaced",
+        "substitution": "8 / 8",
+        "result": "1 ratio",
+        "unit": "ratio"
+      },
+      {
+        "key": "comparison.protonFraction",
+        "group": "comparison",
+        "title": "Placed protons per target nucleon count",
+        "formula": "fP = pPlaced / A",
+        "substitution": "8 / 16",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.neutronFraction",
+        "group": "comparison",
+        "title": "Placed neutrons per target nucleon count",
+        "formula": "fN = nPlaced / A",
+        "substitution": "8 / 16",
+        "result": "0.50000000000000000 fraction",
+        "unit": "fraction"
+      },
+      {
+        "key": "comparison.totalTokens",
+        "group": "comparison",
+        "title": "Current total construction tokens",
+        "formula": "T = pPlaced + nPlaced + ePlaced",
+        "substitution": "8 + 8 + 8",
+        "result": "24 count",
+        "unit": "count"
+      },
+      {
+        "key": "comparison.nucleonResidual",
+        "group": "comparison",
+        "title": "Check target nucleus completion",
+        "formula": "difference = pPlaced + nPlaced - A",
+        "substitution": "8 + 8 - 16",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaProtons",
+        "group": "difference",
+        "title": "Compare target proton counts",
+        "formula": "delta p = Zright - Zleft",
+        "substitution": "8 - 8",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaNeutrons",
+        "group": "difference",
+        "title": "Compare target neutron counts",
+        "formula": "delta n = (Aright - Zright) - (Aleft - Zleft)",
+        "substitution": "(16 - 8) - (18 - 8)",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaElectrons",
+        "group": "difference",
+        "title": "Compare neutral electron counts",
+        "formula": "delta eNeutral = Zright - Zleft",
+        "substitution": "8 - 8",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaMassNumber",
+        "group": "difference",
+        "title": "Compare target mass numbers",
+        "formula": "delta A = Aright - Aleft",
+        "substitution": "16 - 18",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.massDifferenceCheck",
+        "group": "difference",
+        "title": "Verify mass-number difference by particle counts",
+        "formula": "delta A = delta p + delta n",
+        "substitution": "0 + -2",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "difference.deltaChargeUnits",
+        "group": "difference",
+        "title": "Compare completed neutral reference charge",
+        "formula": "delta(Q/e0) = (Zright - eRight) - (Zleft - eLeft)",
+        "substitution": "(8 - 8) - (8 - 8)",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  }
+]

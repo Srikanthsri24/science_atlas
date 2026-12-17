@@ -1,0 +1,6 @@
+# CL-0119 ideal bulk conductivity upgrade
+Preserve original five solution references, molality/solvent exclusions, fixed25°C and1kHz ideal in-phase channel, guarded parallel-plate equations, five observation tables and31workings. Preserve original storage read-only and original guide base/time for snapshots.
+
+Keep a physically consistent display clock:120second selected-reference experiment, actual4second displayed AC period;150second guided comparison, preserving the original4second AC cycle and phases. Do not map150seconds to240with a variable slope and falsely keep4000×time magnification. Use a topic-specific presentation module with truthful2:30guide labels.
+
+Rebuild three-section studio, apparatus/carrier camera focus, linked voltage/current waveform and liveRMS/instantaneous displays. Clear difference between assignedκ, conductance and reconstructedκ. No immersion/disconnected/zeroexcitation readings stayUnavailable,notzeroκ. Add saved-observation calculation selector, complete exact report and responsiveHUD. Enlarged ions are a separate sign/phase schematic; no electrons in liquid. Physical carrier velocities, counts, concentrations, polarization, electrode reactions and detection limits are not simulated.

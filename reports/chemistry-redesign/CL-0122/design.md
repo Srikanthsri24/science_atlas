@@ -1,0 +1,3 @@
+# CL-0122 — Follow the copper account
+
+Build around an enlarged cell and a separate, selectable magnified coating/anode section. Preserve physical film thickness and dynamic explicit magnification; do not thicken the main apparatus film for visual effect. Shared electrode selection, fitted native camera, clear liquid/metal/external-electron channels, source cutoff at finite anode exhaustion, mass-balance cards, area/thickness comparison and saved-trial workings.120s manual adds600physical seconds (5×), guide150s retains canonical fresh600s protocol. Initial masses/area reset current run; current/switch preserve history. No voltage or concentration solver. Original4tables/report/migration preserved.

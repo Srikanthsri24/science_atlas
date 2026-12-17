@@ -1,0 +1,2550 @@
+[
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -1 atoms",
+      "substitution": "Substitution: 1 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 2 + 1",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: min(2, 1)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 4 - 2 - 1",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 3 - 2 - 1",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 4 - 2",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -2 atoms",
+      "substitution": "Substitution: 2 - 4",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 2 + 4",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(4, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 6 - 2 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 6 - 2 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 8 - 8",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 8 + 4",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 8 + 4",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: min(8, 8)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 8 - 4",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 8 - 4",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: gcd(4, 2, 4)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 4 / 2",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 2 / 2",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 4 / 2",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 12",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 2 * 3",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 1 * 6",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: min(12, 12)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: min(6, 6)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 18 - 12 - 6",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 18 - 12 - 6",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 3 1",
+      "substitution": "Substitution: gcd(6, 3, 6)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 6 / 3",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 3 / 3",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 6 / 3",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 1 * 0",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 0)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 0)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0 - 0",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0 - 0",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 12",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 1 * 6",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -6 atoms",
+      "substitution": "Substitution: 6 - 12",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 12 + 12",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: min(12, 12)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: min(12, 6)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 24 - 12 - 6",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 18 - 12 - 6",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 12 - 0",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 1 * 6",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -6 atoms",
+      "substitution": "Substitution: 6 - 12",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 0 + 12",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 12)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: min(12, 6)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 12 - 0 - 6",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 18 - 0 - 6",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 12",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 1 * 6",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 12 + 0",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: min(12, 12)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 6)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 12 - 12 - 0",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 18 - 12 - 0",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: -12 atoms",
+      "substitution": "Substitution: 0 - 12",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 1 * 0",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -12 atoms",
+      "substitution": "Substitution: 0 - 12",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 12 + 12",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(12, 0)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(12, 0)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 24 - 0 - 0",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0 - 0",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 12 - 0",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 1 * 6",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 12 + 6",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 12)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 6)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0 - 0",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 18 atoms",
+      "substitution": "Substitution: 18 - 0 - 0",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 2 * 6",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: -12 atoms",
+      "substitution": "Substitution: 0 - 12",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 1 * 0",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 12 + 0",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(12, 0)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: min(0, 0)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 12 - 0 - 0",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 0 - 0 - 0",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -1 atoms",
+      "substitution": "Substitution: 1 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 2 + 1",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: min(2, 1)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 4 - 2 - 1",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 3 - 2 - 1",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -1 atoms",
+      "substitution": "Substitution: 1 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 2 + 1",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: min(2, 1)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 4 - 2 - 1",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 3 - 2 - 1",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: -2 atoms",
+      "substitution": "Substitution: 2 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -1 atoms",
+      "substitution": "Substitution: 1 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 2 + 1",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(4, 2)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: min(2, 1)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 6 - 2 - 1",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 3 - 2 - 1",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: -2 atoms",
+      "substitution": "Substitution: 2 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: -1 atoms",
+      "substitution": "Substitution: 1 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 2 + 1",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(4, 2)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: min(2, 1)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 6 - 2 - 1",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 3 - 2 - 1",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ],
+  [
+    {
+      "formula": "HL = 2 × a",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the reactant side"
+    },
+    {
+      "formula": "HR = 2 × c",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Hydrogen on the product side"
+    },
+    {
+      "formula": "dH = HR - HL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Hydrogen mismatch"
+    },
+    {
+      "formula": "OL = 2 × b",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Oxygen on the reactant side"
+    },
+    {
+      "formula": "OR = 1 × c",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 1 * 2",
+      "title": "Oxygen on the product side"
+    },
+    {
+      "formula": "dO = OR - OL",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Oxygen mismatch"
+    },
+    {
+      "formula": "NL = HL + OL",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total reactant atoms"
+    },
+    {
+      "formula": "NR = HR + OR",
+      "result": "Result: 6 atoms",
+      "substitution": "Substitution: 4 + 2",
+      "title": "Total product atoms"
+    },
+    {
+      "formula": "MH = min(HL, HR)",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: min(4, 4)",
+      "title": "Hydrogen correspondences"
+    },
+    {
+      "formula": "MO = min(OL, OR)",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: min(2, 2)",
+      "title": "Oxygen correspondences"
+    },
+    {
+      "formula": "UL = NL - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched reactant atoms"
+    },
+    {
+      "formula": "UR = NR - MH - MO",
+      "result": "Result: 0 atoms",
+      "substitution": "Substitution: 6 - 4 - 2",
+      "title": "Unmatched product atoms"
+    },
+    {
+      "formula": "g = gcd(a, b, c)",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: gcd(2, 1, 2)",
+      "title": "Common divisor for a balanced nonempty equation"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced hydrogen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 1 / 1",
+      "title": "Reduced oxygen coefficient"
+    },
+    {
+      "formula": "reduced coefficient = coefficient / g",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 2 / 1",
+      "title": "Reduced water coefficient"
+    }
+  ]
+]

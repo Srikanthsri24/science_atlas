@@ -1,0 +1,251 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0106 · CLASS 7 · IRON CORROSION CONDITIONS
+  - heading "What does iron need to rust?" [level=1]
+  - paragraph: Compare matched wet, oxygen-excluded and dry preparations.
+  - paragraph: Change one environmental condition at a time. Follow the remaining metal, then separate a specimen’s mass gain from the amount of iron converted.
+  - paragraph:
+    - strong: "Illustrative reference:"
+    - text: the selected progress law and hydrate composition are assumptions. The guide compresses seven model days into a two-minute explanation; it does not predict real corrosion speed. The accessible oxygen account may include a connected supply and is not inferred from the tube headspace.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Corrosion presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate corrosion conditions · 120s"
+  - text: Inspect
+  - combobox "Corrosion 2D inspection":
+    - option "Three matched control cells" [selected]
+    - option "Wet + accessible oxygen · metal close-up"
+    - option "Water + ideal oxygen exclusion · metal close-up"
+    - option "Dry + accessible oxygen · metal close-up"
+  - button "Labels" [pressed]
+  - img "Matched wet, oxygen-excluded and dry corrosion reference preparations":
+    - generic: IRON CORROSION · COMPARE THE CONDITIONS
+    - generic: 0 model days · chosen k 0.02/day · x=1
+    - generic: Wet + O₂
+    - generic: 0% Fe converted
+    - generic: Wet oxygen reference
+    - generic: O₂ excluded
+    - generic: 0% Fe converted
+    - generic: Oil-barrier reference
+    - generic: Dry + O₂
+    - generic: 0% Fe converted
+    - generic: Drying bed, nail separated
+    - generic: Prepared levels shown · O₂ budget may include a connected supply · highlighted colour is schematic
+  - generic "Corrosion reference live readings":
+    - article:
+      - strong: Wet + accessible oxygen
+      - generic: Water available 20 g
+      - generic: Accessible O₂ left 0.001 mol
+      - generic: Iron converted 0 g · 0%
+      - generic: Iron remaining 0.4 g
+      - generic: Selected product reference 0 g
+      - generic: Retained specimen 0.4 g
+      - generic: Specimen mass gain 0 g
+      - generic: "Reference condition: initial-reference"
+    - article:
+      - strong: Water + ideal oxygen exclusion
+      - generic: Water available 20 g
+      - generic: Accessible O₂ left 0 mol
+      - generic: Iron converted 0 g · 0%
+      - generic: Iron remaining 0.4 g
+      - generic: Selected product reference 0 g
+      - generic: Retained specimen 0.4 g
+      - generic: Specimen mass gain 0 g
+      - generic: "Reference condition: oxygen-excluded"
+    - article:
+      - strong: Dry + accessible oxygen
+      - generic: Water available 0 g
+      - generic: Accessible O₂ left 0.001 mol
+      - generic: Iron converted 0 g · 0%
+      - generic: Iron remaining 0.4 g
+      - generic: Selected product reference 0 g
+      - generic: Retained specimen 0.4 g
+      - generic: Specimen mass gain 0 g
+      - generic: "Reference condition: water-excluded"
+    - paragraph: 0 illustrative model days · selected k = 0.02 per day · selected hydrate x = 1. The progress law and composition are assumptions, not measured corrosion data. The finite accessible O₂ account may include a connected supply; it is not a dissolved concentration or tube pressure.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Match the specimens and compare controls at the same illustrative time. Use a close-up to inspect remaining iron and the initial metal envelope.
+  - generic: "120-second guide: 15s preparation, 90s advancement through seven illustrative model days, and 15s interpretation. Follow guide magnifies the wet specimen for 75s. The chosen law is not measured corrosion data."
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Corrosion guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Match the comparison" [level=2]
+    - text: "Initial iron per specimen: 0.4 g"
+    - slider "Corrosion ironG": "0.4"
+    - text: "Prepared water in wet cells: 20 g"
+    - slider "Corrosion waterG": "20"
+    - text: "Accessible oxygen budget: 0.001 mol"
+    - slider "Corrosion accessibleOxygenMol": "0.001"
+    - text: "Chosen reference k: 0.02 per day"
+    - slider "Corrosion chosenRatePerDay": "0.02"
+    - text: "Selected hydration x: 1 H₂O per formula equivalent"
+    - slider "Corrosion hydrationNumber": "1"
+    - text: "Nail length: 4 cm"
+    - slider "Corrosion nailLengthCm": "4"
+    - paragraph: Preparation changes make fresh samples and reset the illustrative time. The dry control has no water; the oxygen-excluded control has no accessible oxygen.
+    - text: "Illustrative elapsed time: 0 model days"
+    - slider "Corrosion elapsedDays": "0"
+    - button "Fresh matched controls"
+    - button "Fresh zero-oxygen preparation"
+    - button "Fresh oxygen-limited preparation"
+    - button "Fresh zero-rate reference"
+    - button "Fresh dry-oxide accounting limit"
+    - button "Fresh x = 3 hydrate reference"
+    - button "Compare at seven model days"
+    - button "Compare at fourteen model days"
+    - button "Record matched corrosion observation"
+    - status: "Notebook: 0/40 matched observations · 0 worked calculations."
+    - paragraph: Pause before recording. Each observation captures all three controls under the same selected settings. Product amounts and highlighted appearance are calculated references, not physical measurements.
+  - heading "Observations and exam-style practical" [level=2]
+  - list:
+    - listitem: Write an aim and predict the difference between wet oxygen-containing, ideal oxygen-excluded and dry controls. Match initial iron mass, nail dimensions and the comparison time.
+    - listitem: Record the initial water and accessible oxygen budget. The oxygen budget is an externally specified model account, not a measured dissolved concentration or a quantity inferred from tube headspace. The oxygen-excluded and dry preparations are ideal boundaries.
+    - listitem: Record the initial state before advancing model days. Distinguish metal remaining from the selected product reference. Keep k and hydration x visible in the preparation record; neither is inferred from the appearance of a real specimen.
+    - listitem: Advance the illustrative time with the same selected k for all controls. A zero-rate reference gives no product even when both environmental conditions are available. Do not interpret that chosen control as evidence that real corrosion has a universal zero rate.
+    - listitem: Record each matched control at the same time. Note water availability, accessible oxygen, converted iron, retained specimen mass and calculated product. Colour and highlighted areas are schematic evidence markers, not measured corrosion coverage or a corrosion-rate calibration.
+    - listitem: For an oxygen-limited comparison, prepare a smaller accessible oxygen budget and repeat. Compare the finite material limit separately from the chosen target progression.
+    - listitem: Show formula, substituted values and units. The selected overall account is 4Fe + 3O₂ + 2xH₂O → 2(Fe₂O₃·xH₂O). It represents a chosen hydrate equivalent rather than a unique composition for every real rust sample.
+    - listitem: Write the result and a justified conclusion using the matched controls. State that real observations, composition and rate require an actual experiment. Include limitations and distinguish computational residuals from measurement error.
+  - text: Aim and prediction
+  - textbox "Corrosion practical plan"
+  - region "Corrosion preparation observations":
+    - table "Corrosion preparation observations":
+      - caption: Corrosion preparation observations
+      - rowgroup:
+        - row "Trial Initial Fe g Prepared water g Accessible O₂ budget mol Chosen k per day Illustrative model days Selected hydration x Nail length cm Student observation":
+          - columnheader "Trial"
+          - columnheader "Initial Fe g"
+          - columnheader "Prepared water g"
+          - columnheader "Accessible O₂ budget mol"
+          - columnheader "Chosen k per day"
+          - columnheader "Illustrative model days"
+          - columnheader "Selected hydration x"
+          - columnheader "Nail length cm"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Controlled conditions and calculated product evidence":
+    - table "Controlled conditions and calculated product evidence":
+      - caption: Controlled conditions and calculated product evidence
+      - rowgroup:
+        - row "Trial Control Water available g Accessible O₂ mol Water and O₂ available New product calculated Reference condition":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Water available g"
+          - columnheader "Accessible O₂ mol"
+          - columnheader "Water and O₂ available"
+          - columnheader "New product calculated"
+          - columnheader "Reference condition"
+      - rowgroup
+  - region "Chosen progress and finite material limits":
+    - table "Chosen progress and finite material limits":
+      - caption: Chosen progress and finite material limits
+      - rowgroup:
+        - row "Trial Control Initial Fe mol Initial H₂O mol Chosen target fraction Target Fe mol O₂-limited Fe mol Hydration-water Fe limit mol Fe converted mol Actual converted fraction":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Initial Fe mol"
+          - columnheader "Initial H₂O mol"
+          - columnheader "Chosen target fraction"
+          - columnheader "Target Fe mol"
+          - columnheader "O₂-limited Fe mol"
+          - columnheader "Hydration-water Fe limit mol"
+          - columnheader "Fe converted mol"
+          - columnheader "Actual converted fraction"
+      - rowgroup
+  - region "Iron mass and equivalent metal geometry":
+    - table "Iron mass and equivalent metal geometry":
+      - caption: Iron mass and equivalent metal geometry
+      - rowgroup:
+        - row "Trial Control Fe converted g Fe remaining g Fe remaining mol Initial metal mL Remaining metal mL Initial circular shaft radius cm Remaining circular shaft radius cm":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Fe converted g"
+          - columnheader "Fe remaining g"
+          - columnheader "Fe remaining mol"
+          - columnheader "Initial metal mL"
+          - columnheader "Remaining metal mL"
+          - columnheader "Initial circular shaft radius cm"
+          - columnheader "Remaining circular shaft radius cm"
+      - rowgroup
+  - region "Accessible oxygen account":
+    - table "Accessible oxygen account":
+      - caption: Accessible oxygen account
+      - rowgroup:
+        - row "Trial Control O₂ consumed mol O₂ remaining mol Initial O₂ g Consumed O₂ g Remaining O₂ g":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "O₂ consumed mol"
+          - columnheader "O₂ remaining mol"
+          - columnheader "Initial O₂ g"
+          - columnheader "Consumed O₂ g"
+          - columnheader "Remaining O₂ g"
+      - rowgroup
+  - region "Selected hydrate reference and retained specimen":
+    - table "Selected hydrate reference and retained specimen":
+      - caption: Selected hydrate reference and retained specimen
+      - rowgroup:
+        - row "Trial Control Product formula-equivalent mol Hydration H₂O mol Hydration H₂O g Free water remaining g Free water remaining mol Dry-oxide equivalent g Selected product reference g Selected formula mass g/mol Retained specimen g Specimen mass gain g":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Product formula-equivalent mol"
+          - columnheader "Hydration H₂O mol"
+          - columnheader "Hydration H₂O g"
+          - columnheader "Free water remaining g"
+          - columnheader "Free water remaining mol"
+          - columnheader "Dry-oxide equivalent g"
+          - columnheader "Selected product reference g"
+          - columnheader "Selected formula mass g/mol"
+          - columnheader "Retained specimen g"
+          - columnheader "Specimen mass gain g"
+      - rowgroup
+  - region "Analysed material and Fe/O/H atom balances":
+    - table "Analysed material and Fe/O/H atom balances":
+      - caption: Analysed material and Fe/O/H atom balances
+      - rowgroup:
+        - row "Trial Control Initial analysed material g Final analysed material g Mass residual g Fe atom residual mol O atom residual mol H atom residual mol":
+          - columnheader "Trial"
+          - columnheader "Control"
+          - columnheader "Initial analysed material g"
+          - columnheader "Final analysed material g"
+          - columnheader "Mass residual g"
+          - columnheader "Fe atom residual mol"
+          - columnheader "O atom residual mol"
+          - columnheader "H atom residual mol"
+      - rowgroup
+  - paragraph: Record an initial observation, then compare the same controls after advancing the model time. Repeat with a changed oxygen budget or chosen reference setting.
+  - generic "Formulas, substitution and worked calculations"
+  - option "Wet + oxygen · 38 results" [selected]
+  - option "Oxygen excluded · 38 results"
+  - option "Dry + oxygen · 38 results"
+  - option "All 114 worked results"
+  - text: Student result and conclusion
+  - textbox "Corrosion practical conclusion"
+  - list:
+    - listitem: The reference progression 1−exp(−kt) is chosen, not empirically calibrated. Seven simulated days in the guide do not establish how much real rust forms in seven days. No temperature, dissolved-oxygen transport, electrolyte, pH or passivation law is solved.
+    - listitem: The variable hydrate composition is selected as Fe₂O₃·xH₂O. Real corrosion products vary. At x=0 this is a dry-oxide accounting limit, not a claim that ordinary rust contains no water. Water is still required by the environmental gate.
+    - listitem: The finite accessible oxygen pool may include a connected supply. It is not all dissolved in the preparation water and is not a computed gas pressure, oxygen solubility, air composition or headspace measurement.
+    - listitem: The analysed boundary contains iron, accessible oxygen and water. Unchanged inert gases, oil, drying agent and apparatus tare are excluded. No gas pressure, rust density, rust expansion or total physical tube mass is predicted.
+    - listitem: All calculated product is retained with the specimen. Dissolved intermediates, flaking and losses are omitted. Apparent specimen mass gain includes selected hydration water as well as oxygen uptake.
+    - listitem: Equivalent pure-iron geometry uses density 7.87 g/mL and a pointed nail with a 0.3 cm tip and 0.12 cm head thickness. It does not predict the microstructure or local pitting of a real steel nail. Prepared waterlines do not predict displacement by variable-volume rust.
+    - listitem: Displayed digits are computational, not measurement precision. Conservation residuals near floating-point precision are diagnostics. This is a virtual reference record, not a certificate of a real laboratory result.
+  - button "Download corrosion practical" [disabled]
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

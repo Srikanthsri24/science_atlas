@@ -1,0 +1,21 @@
+@import './neutralizationCalorimeterStudio.css';
+.cx-saltwater-evidence-studio .cx-saltwater-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.cx-saltwater-facts>div{padding:14px;border:1px solid var(--border);border-radius:12px;display:grid;gap:8px;overflow-wrap:anywhere}.cx-saltwater-facts span{font-size:.8rem;opacity:.8}.cx-saltwater-facts strong{font-size:.95rem}.cx-saltwater-question{margin:24px 0;padding:24px;border:1px solid var(--border);border-radius:18px}.cx-saltwater-question button{margin:5px;max-width:100%;white-space:normal}
+
+.cx-saltwater-evidence-studio input[inputmode=decimal]{width:100%;min-width:0;padding:9px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px}
+/* Keep playback usable while the experiment remains visible. */
+.cx-saltwater-evidence-studio .cx-viewer-theatre,.cx-saltwater-evidence-studio .cx-viewer:fullscreen{padding-bottom:150px;scroll-padding-bottom:150px}
+.cx-saltwater-evidence-studio .cx-viewer-theatre>.cx-transport,.cx-saltwater-evidence-studio .cx-viewer:fullscreen>.cx-transport{position:fixed;left:0;right:0;bottom:0;z-index:8;box-sizing:border-box;border-top:1px solid #496170;box-shadow:0 -8px 30px #08172255;background:#122935f7;backdrop-filter:blur(10px)}
+.cx-saltwater-evidence-studio .cx-viewer-theatre .cx-cal-panel,.cx-saltwater-evidence-studio .cx-viewer:fullscreen .cx-cal-panel{padding-bottom:150px}
+.cx-saltwater-evidence-studio .cx-viewer-theatre>.cx-transport>button,.cx-saltwater-evidence-studio .cx-viewer:fullscreen>.cx-transport>button{min-width:44px;min-height:44px}
+.cx-saltwater-evidence-studio .cx-viewer-theatre>.cx-transport input[type=range],.cx-saltwater-evidence-studio .cx-viewer:fullscreen>.cx-transport input[type=range]{min-height:28px}
+
+.cx-saltwater-evidence-studio fieldset{min-width:0;border:1px solid var(--border);border-radius:12px;margin:14px 0;padding:12px}.cx-saltwater-evidence-studio .cx-viewer:has(.cx-cal-live>svg) .cx-tools button[aria-label="Reset camera"]{display:none}
+
+.cx-saltwater-evidence-studio:has(.cx-cal-live>svg) button[data-control=glass],.cx-saltwater-evidence-studio[data-focus^=edge]:has(.cx-cal-live>svg) button[data-control=surface],.cx-saltwater-evidence-studio[data-focus^=coupon]:has(.cx-cal-live>svg) button[data-control=outline]{display:none}
+
+.cx-saltwater-evidence-studio .cx-controls h2{font-size:20px;line-height:1.35;margin:12px 0 20px}.cx-saltwater-evidence-studio .cx-controls label{display:grid;gap:9px;font-size:12px;line-height:1.5;margin:16px 0;min-width:0}.cx-saltwater-evidence-studio .cx-controls label>strong{font-size:16px;font-weight:650}.cx-saltwater-evidence-studio .cx-controls label>strong small{font-size:11px;font-weight:400}.cx-saltwater-evidence-studio .cx-controls input[type=range]{width:100%;min-height:28px;accent-color:#9a86df}.cx-saltwater-evidence-studio .cx-controls select{width:100%;min-height:44px}.cx-saltwater-evidence-studio .cx-control-buttons,.cx-saltwater-evidence-studio .cx-presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.cx-saltwater-evidence-studio .cx-control-buttons button,.cx-saltwater-evidence-studio .cx-presets button{padding:10px;border:1px solid var(--border);border-radius:9px;color:var(--purple);min-height:44px;white-space:normal}.cx-saltwater-evidence-studio .cx-presets{display:grid}.cx-saltwater-evidence-studio .cx-question{line-height:1.6;row-gap:6px}.cx-saltwater-evidence-studio .cx-question>strong{font-size:15px}.cx-saltwater-evidence-studio .cx-question>small{font-size:11px;line-height:1.7}
+
+.cx-saltwater-evidence-studio[data-focus=baths]:has(.cx-cal-live>svg) button[data-control=surface]{display:none}
+
+/* Reserve the complete toolbar, format row and fixed transport above the scene. */
+@media(min-width:701px){.cx-saltwater-evidence-studio .cx-viewer-theatre .cx-scene:not(.cx-portrait),.cx-saltwater-evidence-studio .cx-viewer:fullscreen .cx-scene:not(.cx-portrait){width:min(100%,1400px,calc(max(180px,100dvh - 250px)*16/9))}}

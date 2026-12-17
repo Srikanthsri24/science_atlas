@@ -1,0 +1,3 @@
+# Internal scientific cross-check
+
+OpenStax Chemistry2e17.7 Electrolysis: https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis . Negative electrolytic cathode gives hydrogen by reduction; positive anode gives oxygen by oxidation for the stated acidified non-chloride system. Q=sum(I dt), nH2=Q/(2F), nO2=Q/(4F). Common ideal dry T/P gives generated2:1 volume ratio. This does not certify wet-gas experimental readings. Chloride-containing electrolytes can change products and are excluded. Exact SI defining constants derive F and R in the retained model. Use source-history tests and independent charge/volume identities. No copied source assets/passages; learner UI contains company identity rather than external reference links. Internal review only.

@@ -1,0 +1,3522 @@
+[
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 3 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 2 bond-order units",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 4 electrons",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 3 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 2 bond-order units",
+      "substitution": "Substitution: 2 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 4 electrons",
+      "substitution": "Substitution: 2 * 2",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 4 * 1",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 5 atoms",
+      "substitution": "Substitution: 5 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 4 bond-order units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 8 electrons",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 4 * 1",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 5 atoms",
+      "substitution": "Substitution: 5 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 4 bond-order units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 8 electrons",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 3 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 4 bond-order units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 8 electrons",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 1 cells",
+      "substitution": "Substitution: 1 * 1 * 1",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 27 displayed copies",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 13 displayed copies",
+      "substitution": "Substitution: (27 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 14 displayed copies",
+      "substitution": "Substitution: (27 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 6 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 1 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 0 + 3 + 0 + 1",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 4 effective ions",
+      "substitution": "Substitution: 1 + 0 + 3 + 0",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 8 effective ions",
+      "substitution": "Substitution: 4 + 4",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 4 / 4",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 4 formula units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 4 - 4 * 1",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 4 - 4",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 13 - 14",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 1 atoms",
+      "substitution": "Substitution: 1 * 1",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 2 atoms",
+      "substitution": "Substitution: 2 * 1",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 3 atoms",
+      "substitution": "Substitution: 3 * 1",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 4 bond-order units",
+      "substitution": "Substitution: 4 * 1",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 8 electrons",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 8 bond-order units",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 16 electrons",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 8 bond-order units",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 16 electrons",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 4 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 20 atoms",
+      "substitution": "Substitution: 5 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 4 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 4 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 20 atoms",
+      "substitution": "Substitution: 5 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 4 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 4 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 4 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 2 * 8",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 3 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 2 * 8",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 3 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 16 bond-order units",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 32 electrons",
+      "substitution": "Substitution: 2 * 16",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 32 atoms",
+      "substitution": "Substitution: 4 * 8",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 40 atoms",
+      "substitution": "Substitution: 5 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 32 bond-order units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 64 electrons",
+      "substitution": "Substitution: 2 * 32",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 32 atoms",
+      "substitution": "Substitution: 4 * 8",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 40 atoms",
+      "substitution": "Substitution: 5 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 32 bond-order units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 64 electrons",
+      "substitution": "Substitution: 2 * 32",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 2 * 8",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 3 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 32 bond-order units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 64 electrons",
+      "substitution": "Substitution: 2 * 32",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 27 cells",
+      "substitution": "Substitution: 3 * 3 * 3",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 343 displayed copies",
+      "substitution": "Substitution: 7 * 7 * 7",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 171 displayed copies",
+      "substitution": "Substitution: (343 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 172 displayed copies",
+      "substitution": "Substitution: (343 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 9 effective ions",
+      "substitution": "Substitution: 36 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 36 effective ions",
+      "substitution": "Substitution: 72 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 39 effective ions",
+      "substitution": "Substitution: 78 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 63 effective ions",
+      "substitution": "Substitution: 63 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 62 effective ions",
+      "substitution": "Substitution: 62 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 0 + 9 + 36 + 63",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 108 effective ions",
+      "substitution": "Substitution: 1 + 6 + 39 + 62",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 216 effective ions",
+      "substitution": "Substitution: 108 + 108",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 108 / 108",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 108 formula units",
+      "substitution": "Substitution: 4 * 27",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 108 - 4 * 27",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 108 - 108",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 171 - 172",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 - 0",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 0 neighbours",
+      "substitution": "Substitution: 6 - 6",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 6 + 0",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 1 * 8",
+      "title": "C atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 16 atoms",
+      "substitution": "Substitution: 2 * 8",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 24 atoms",
+      "substitution": "Substitution: 3 * 8",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 32 bond-order units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 64 electrons",
+      "substitution": "Substitution: 2 * 32",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 8 bond-order units",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 16 electrons",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular shared electrons"
+    }
+  ],
+  [
+    {
+      "formula": "Ncells = n * n * n",
+      "result": "Result: 8 cells",
+      "substitution": "Substitution: 2 * 2 * 2",
+      "title": "Conventional cell count"
+    },
+    {
+      "formula": "Ndisplay = (2n + 1) * (2n + 1) * (2n + 1)",
+      "result": "Result: 125 displayed copies",
+      "substitution": "Substitution: 5 * 5 * 5",
+      "title": "Closed-box display sites"
+    },
+    {
+      "formula": "NrawNa = (Ndisplay - 1) / 2",
+      "result": "Result: 62 displayed copies",
+      "substitution": "Substitution: (125 - 1) / 2",
+      "title": "Raw sodium boundary-copy count"
+    },
+    {
+      "formula": "NrawCl = (Ndisplay + 1) / 2",
+      "result": "Result: 63 displayed copies",
+      "substitution": "Substitution: (125 + 1) / 2",
+      "title": "Raw chloride boundary-copy count"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 0 * 0.125",
+      "title": "corner Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 1 effective ions",
+      "substitution": "Substitution: 8 * 0.125",
+      "title": "corner Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 6 effective ions",
+      "substitution": "Substitution: 24 * 0.25",
+      "title": "edge Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 3 effective ions",
+      "substitution": "Substitution: 12 * 0.25",
+      "title": "edge Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 12 effective ions",
+      "substitution": "Substitution: 24 * 0.5",
+      "title": "face Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 15 effective ions",
+      "substitution": "Substitution: 30 * 0.5",
+      "title": "face Cl− contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 14 effective ions",
+      "substitution": "Substitution: 14 * 1",
+      "title": "interior Na+ contribution"
+    },
+    {
+      "formula": "Neffective(group) = raw copies * sharing weight",
+      "result": "Result: 13 effective ions",
+      "substitution": "Substitution: 13 * 1",
+      "title": "interior Cl− contribution"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 0 + 6 + 12 + 14",
+      "title": "Na+ weighted total"
+    },
+    {
+      "formula": "Neffective(species) = sum(group contributions)",
+      "result": "Result: 32 effective ions",
+      "substitution": "Substitution: 1 + 3 + 15 + 13",
+      "title": "Cl− weighted total"
+    },
+    {
+      "formula": "Nions = NNa + NCl",
+      "result": "Result: 64 effective ions",
+      "substitution": "Substitution: 32 + 32",
+      "title": "Total weighted ions"
+    },
+    {
+      "formula": "Ratio = NNa / NCl",
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 32 / 32",
+      "title": "Sodium-to-chloride ratio"
+    },
+    {
+      "formula": "Nformula = 4 * Ncells",
+      "result": "Result: 32 formula units",
+      "substitution": "Substitution: 4 * 8",
+      "title": "NaCl formula-unit count"
+    },
+    {
+      "formula": "Residual = NNa - 4 * Ncells",
+      "result": "Result: 0 effective ions",
+      "substitution": "Substitution: 32 - 4 * 8",
+      "title": "Cell-content check"
+    },
+    {
+      "formula": "qweighted/e0 = NNa - NCl",
+      "result": "Result: 0 elementary-charge units",
+      "substitution": "Substitution: 32 - 32",
+      "title": "Weighted periodic-box charge"
+    },
+    {
+      "formula": "qcopies/e0 = NrawNa - NrawCl",
+      "result": "Result: -1 elementary-charge units",
+      "substitution": "Substitution: 62 - 63",
+      "title": "Raw display-copy charge (not isolated-crystal charge)"
+    },
+    {
+      "formula": "Nshown = 6 - boundary axes",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Neighbours visible inside the box"
+    },
+    {
+      "formula": "Noutside = 6 - Nshown",
+      "result": "Result: 3 neighbours",
+      "substitution": "Substitution: 6 - 3",
+      "title": "Beyond-box neighbour images"
+    },
+    {
+      "formula": "CN = Nshown + Noutside",
+      "result": "Result: 6 neighbours",
+      "substitution": "Substitution: 3 + 3",
+      "title": "Full bulk coordination"
+    },
+    {
+      "formula": "d = normalized cell edge / 2",
+      "result": "Result: 0.5 normalized cell units",
+      "substitution": "Substitution: 1 / 2",
+      "title": "Nearest opposite-charge separation"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 4 atoms",
+      "substitution": "Substitution: 1 * 4",
+      "title": "O atom count"
+    },
+    {
+      "formula": "Nelement = atoms per molecule * whole molecules",
+      "result": "Result: 8 atoms",
+      "substitution": "Substitution: 2 * 4",
+      "title": "H atom count"
+    },
+    {
+      "formula": "Natoms = atoms per molecule * whole molecules",
+      "result": "Result: 12 atoms",
+      "substitution": "Substitution: 3 * 4",
+      "title": "Total molecular-rack atoms"
+    },
+    {
+      "formula": "B = bond-order sum per molecule * whole molecules",
+      "result": "Result: 8 bond-order units",
+      "substitution": "Substitution: 2 * 4",
+      "title": "Intramolecular bond-order total"
+    },
+    {
+      "formula": "Eshared = 2 * B",
+      "result": "Result: 16 electrons",
+      "substitution": "Substitution: 2 * 8",
+      "title": "Intramolecular shared electrons"
+    }
+  ]
+]

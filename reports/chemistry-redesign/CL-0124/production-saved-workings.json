@@ -1,0 +1,5652 @@
+[
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 0.1 / 55.845",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 1 * min(0.0017906706061420004, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0017906706061420004",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0017906706061420004 * 55.845)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0017906706061420004)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00641865878772 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.0035813412122840007)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 0.0017906706061420004",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 0.0017906706061420004",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 2 * 0.0017906706061420004",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.000044389954868 m3",
+      "substitution": "Substitution: 0.0017906706061420004 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 44.389954868 mL",
+      "substitution": "Substitution: 0.00004438995486798081 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 44.389954868 mL",
+      "substitution": "Substitution: min(44.38995486798081, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 44.38995486798081 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 44.38995486798081 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0017906706061420004 - 0.0017906706061420004)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0017906706061420004 / 0.0017906706061420004",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.358134121228 1",
+      "substitution": "Substitution: 0.0035813412122840007 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006418658787715999 + 2 * 0.0017906706061420004",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 0.0017906706061420004",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 0 + 0.0017906706061420004",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006418658787715999 + 2 * 0.0017906706061420004",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.00157366317313 mol",
+      "substitution": "Substitution: 0.1 / 63.546",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.0015736631731344225, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 63.546)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015736631731344225",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.00157366317313 mol",
+      "substitution": "Substitution: 0.0015736631731344225",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.00157366317313 mol",
+      "substitution": "Substitution: 0.0015736631731344225 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.000764759865402 mol",
+      "substitution": "Substitution: 1 * 0.5 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.05 g",
+      "substitution": "Substitution: min(0.1, 0.0007647598654022638 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.05 g",
+      "substitution": "Substitution: 0.1 - 0.05",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0007647598654022638)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.0084704802692 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.0015295197308045276)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.000764759865402 mol",
+      "substitution": "Substitution: 0.0007647598654022638",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.000764759865402 mol",
+      "substitution": "Substitution: 0.0007647598654022638",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 2 * 0.0007647598654022638",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.000018958068443 m3",
+      "substitution": "Substitution: 0.0007647598654022638 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 18.958068443 mL",
+      "substitution": "Substitution: 0.000018958068442967182 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 18.958068443 mL",
+      "substitution": "Substitution: min(18.958068442967182, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 18.958068442967182 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.000764759865402 mol",
+      "substitution": "Substitution: 18.958068442967182 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0007647598654022638 - 0.0007647598654022638)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0.5 1",
+      "substitution": "Substitution: 0.0007647598654022638 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.15295197308 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.008470480269195472 + 2 * 0.0007647598654022638",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0007647598654022638 + 0.0007647598654022638",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.008470480269195472 + 2 * 0.0007647598654022638",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * min(0, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "No initial metal; conversion is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "No initial acid; conversion is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0 mol equivalents",
+      "substitution": "Substitution: 0 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: 0 mol equivalents",
+      "substitution": "Substitution: -0",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.01 L",
+      "substitution": "Substitution: 10 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.2 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0.05 * 0.01",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 0.0005 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 1 * min(0.003059039461609055, 0.0005 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 1 * 1 * 0.00025",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.016345 g",
+      "substitution": "Substitution: min(0.2, 0.00025 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.183655 g",
+      "substitution": "Substitution: 0.2 - 0.016345",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: min(0.0005, 2 * 0.00025)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0005 - 0.0005)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 0.00025",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 0.00025",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 2 * 0.00025",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.00000619739257401 m3",
+      "substitution": "Substitution: 0.00025 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 6.19739257401 mL",
+      "substitution": "Substitution: 0.000006197392574005971 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 6.19739257401 mL",
+      "substitution": "Substitution: min(6.197392574005971, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 6.197392574005971 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.00025 mol",
+      "substitution": "Substitution: 6.197392574005971 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.00025 - 0.00025)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0.081725 1",
+      "substitution": "Substitution: 0.00025 / 0.003059039461609055",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0005 / 0.0005",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0.0005",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.0005 mol equivalents",
+      "substitution": "Substitution: 0 + 2 * 0.00025",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.0005 mol equivalents",
+      "substitution": "Substitution: -0.0005",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.003059039461609055",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.002809039461609055 + 0.00025",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0.0005",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0 + 2 * 0.00025",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0.0005",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.0005 mol",
+      "substitution": "Substitution: 0.0005",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.2 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.05 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 1 * min(0.003059039461609055, 0.05 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 1 * 1 * 0.003059039461609055",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.2 g",
+      "substitution": "Substitution: min(0.2, 0.003059039461609055 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.2 - 0.2",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00611807892322 mol",
+      "substitution": "Substitution: min(0.05, 2 * 0.003059039461609055)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.0438819210768 mol",
+      "substitution": "Substitution: max(0, 0.05 - 0.00611807892321811)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.003059039461609055",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.003059039461609055",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00611807892322 mol",
+      "substitution": "Substitution: 2 * 0.003059039461609055",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000758322737719 m3",
+      "substitution": "Substitution: 0.003059039461609055 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 75.8322737719 mL",
+      "substitution": "Substitution: 0.00007583227377186873 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 75.8322737719 mL",
+      "substitution": "Substitution: min(75.83227377186873, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 75.83227377186873 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 75.83227377186873 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.003059039461609055 - 0.003059039461609055)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.003059039461609055",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.122361578464 1",
+      "substitution": "Substitution: 0.00611807892321811 / 0.05",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.05 mol equivalents",
+      "substitution": "Substitution: 0.04388192107678189 + 2 * 0.003059039461609055",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.05 mol equivalents",
+      "substitution": "Substitution: -0.05",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0.003059039461609055",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 0 + 0.003059039461609055",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.04388192107678189 + 2 * 0.003059039461609055",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 0.2 / 55.845",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.05 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 1 * min(0.0035813412122840007, 0.05 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0035813412122840007",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.2 g",
+      "substitution": "Substitution: min(0.2, 0.0035813412122840007 * 55.845)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.2 - 0.2",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00716268242457 mol",
+      "substitution": "Substitution: min(0.05, 2 * 0.0035813412122840007)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.0428373175754 mol",
+      "substitution": "Substitution: max(0, 0.05 - 0.0071626824245680015)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 0.0035813412122840007",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 0.0035813412122840007",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00716268242457 mol",
+      "substitution": "Substitution: 2 * 0.0035813412122840007",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.000088779909736 m3",
+      "substitution": "Substitution: 0.0035813412122840007 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 88.779909736 mL",
+      "substitution": "Substitution: 0.00008877990973596162 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 20 mL",
+      "substitution": "Substitution: min(88.77990973596162, 20)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 68.779909736 mL",
+      "substitution": "Substitution: max(0, 88.77990973596162 - 20)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.000806790910902 mol",
+      "substitution": "Substitution: 20 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0.00277455030138 mol",
+      "substitution": "Substitution: max(0, 0.0035813412122840007 - 0.0008067909109020699)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0035813412122840007 / 0.0035813412122840007",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.143253648491 1",
+      "substitution": "Substitution: 0.0071626824245680015 / 0.05",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.05 mol equivalents",
+      "substitution": "Substitution: 0.042837317575432 + 2 * 0.0035813412122840007",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.05 mol equivalents",
+      "substitution": "Substitution: -0.05",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 0.0035813412122840007",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.00358134121228 mol",
+      "substitution": "Substitution: 0 + 0.0035813412122840007",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.042837317575432 + 2 * 0.0035813412122840007",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 20 mL",
+      "substitution": "Substitution: min(37.916136885934364, 20)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 17.9161368859 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 20)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.000806790910902 mol",
+      "substitution": "Substitution: 20 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0.000722728819902 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0008067909109020699)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 288.15 K",
+      "substitution": "Substitution: 15 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000366444234234 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 288.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 36.6444234234 mL",
+      "substitution": "Substitution: 0.000036644423423384154 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 36.6444234234 mL",
+      "substitution": "Substitution: min(36.644423423384154, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 36.644423423384154 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 36.644423423384154 / 1000000 * 100000 / (8.31446261815324 * 288.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 308.15 K",
+      "substitution": "Substitution: 35 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000391878503485 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 308.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 39.1878503485 mL",
+      "substitution": "Substitution: 0.00003918785034848457 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 39.1878503485 mL",
+      "substitution": "Substitution: min(39.18785034848457, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 39.18785034848457 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 39.18785034848457 / 1000000 * 100000 / (8.31446261815324 * 308.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 90000 Pa",
+      "substitution": "Substitution: 90 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000421290409844 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 90000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 42.1290409844 mL",
+      "substitution": "Substitution: 0.00004212904098437152 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 42.1290409844 mL",
+      "substitution": "Substitution: min(42.12904098437152, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 42.12904098437152 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 42.12904098437152 / 1000000 * 90000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 110000 Pa",
+      "substitution": "Substitution: 110 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000344692153508 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 110000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 34.4692153508 mL",
+      "substitution": "Substitution: 0.00003446921535084942 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 34.4692153508 mL",
+      "substitution": "Substitution: min(34.469215350849424, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 34.469215350849424 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 34.469215350849424 / 1000000 * 110000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.01 L",
+      "substitution": "Substitution: 10 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.5 * 0.01",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.0025 mol",
+      "substitution": "Substitution: 0.005 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.005 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.005, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00194096053839 mol",
+      "substitution": "Substitution: max(0, 0.005 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.611807892322 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.005",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.005 mol equivalents",
+      "substitution": "Substitution: 0.001940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.005 mol equivalents",
+      "substitution": "Substitution: -0.005",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.001940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.5 * 0.05",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.0125 mol",
+      "substitution": "Substitution: 0.025 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.025 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.025, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.0219409605384 mol",
+      "substitution": "Substitution: max(0, 0.025 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.122361578464 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.025",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.025",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.025 mol equivalents",
+      "substitution": "Substitution: 0.021940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.025 mol equivalents",
+      "substitution": "Substitution: -0.025",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.025",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.021940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.025",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.025 mol",
+      "substitution": "Substitution: 0.025",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 0 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 0 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 0 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.1, 0 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: 0.1 - 0",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0 m3",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(0, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276 + 0",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01 + 2 * 0",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0000254919955134 mol",
+      "substitution": "Substitution: 1 * 0.016666666666666666 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.00166666666667 g",
+      "substitution": "Substitution: min(0.1, 0.000025491995513408793 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0.0983333333333 g",
+      "substitution": "Substitution: 0.1 - 0.0016666666666666668",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.0000509839910268 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.000025491995513408793)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00994901600897 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.000050983991026817585)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0000254919955134 mol",
+      "substitution": "Substitution: 0.000025491995513408793",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0000254919955134 mol",
+      "substitution": "Substitution: 0.000025491995513408793",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.0000509839910268 mol",
+      "substitution": "Substitution: 2 * 0.000025491995513408793",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 6.31935614766e-7 m3",
+      "substitution": "Substitution: 0.000025491995513408793 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 0.631935614766 mL",
+      "substitution": "Substitution: 6.319356147655726e-7 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 0.631935614766 mL",
+      "substitution": "Substitution: min(0.6319356147655726, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 0.6319356147655726 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0000254919955134 mol",
+      "substitution": "Substitution: 0.6319356147655726 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.000025491995513408793 - 0.000025491995513408793)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 0.0166666666667 1",
+      "substitution": "Substitution: 0.000025491995513408793 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.00509839910268 1",
+      "substitution": "Substitution: 0.000050983991026817585 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.009949016008973183 + 2 * 0.000025491995513408793",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015040277352911188 + 0.000025491995513408793",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.009949016008973183 + 2 * 0.000025491995513408793",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.02 L",
+      "substitution": "Substitution: 20 / 1000",
+      "title": "Solution volume in litres"
+    },
+    {
+      "formula": "nM = m / M",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.1 / 65.38",
+      "title": "Initial metal amount"
+    },
+    {
+      "formula": "nH = cH × VL",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.5 * 0.02",
+      "title": "Initial acid amount"
+    },
+    {
+      "formula": "xH = nH / 2",
+      "reason": "Two acid hydrogen ions are consumed for each hydrogen molecule.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.01 / 2",
+      "title": "Acid-limited extent"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nM, nH / 2)",
+      "reason": "The selected dilute-HCl model allows Zn/Fe, not Cu. This is not a general rule for all acids.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * min(0.0015295197308045276, 0.01 / 2)",
+      "title": "Maximum selected extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Controlled extent, not a rate law or laboratory reaction time.",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0015295197308045276",
+      "title": "Prescribed reacted extent"
+    },
+    {
+      "formula": "mdissolved = min(m, x × M)",
+      "reason": "",
+      "result": "Result: 0.1 g",
+      "substitution": "Substitution: min(0.1, 0.0015295197308045276 * 65.38)",
+      "title": "Original metal dissolved"
+    },
+    {
+      "formula": "mremaining = m - mdissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.1 - 0.1",
+      "title": "Original metal remaining"
+    },
+    {
+      "formula": "nH,used = min(nH, 2 × x)",
+      "reason": "",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: min(0.01, 2 * 0.0015295197308045276)",
+      "title": "Acid consumed"
+    },
+    {
+      "formula": "nH,remaining = max(0, nH - nH,used)",
+      "reason": "",
+      "result": "Result: 0.00694096053839 mol",
+      "substitution": "Substitution: max(0, 0.01 - 0.003059039461609055)",
+      "title": "Acid remaining"
+    },
+    {
+      "formula": "nM2+ = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Dissolved divalent metal"
+    },
+    {
+      "formula": "nH2 = x",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Generated hydrogen"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No free electrons in solution or external power supply is implied.",
+      "result": "Result: 0.00305903946161 mol",
+      "substitution": "Substitution: 2 * 0.0015295197308045276",
+      "title": "Formal interfacial transfer"
+    },
+    {
+      "formula": "TK = TC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Absolute collection temperature"
+    },
+    {
+      "formula": "PPa = PkPa × 1000",
+      "reason": "",
+      "result": "Result: 100000 Pa",
+      "substitution": "Substitution: 100 * 1000",
+      "title": "Collection pressure in SI"
+    },
+    {
+      "formula": "Vm3 = nH2 × R × TK / PPa",
+      "reason": "R in J/(mol K); dry-equivalent compensated reference, not a raw wet-gas reading.",
+      "result": "Result: 0.0000379161368859 m3",
+      "substitution": "Substitution: 0.0015295197308045276 * 8.31446261815324 * 298.15 / 100000",
+      "title": "Dry-equivalent generated gas"
+    },
+    {
+      "formula": "Vml = Vm3 × 1000000",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: 0.000037916136885934365 * 1000000",
+      "title": "Generated gas in millilitres"
+    },
+    {
+      "formula": "Vretained = min(Vml, Vcapacity)",
+      "reason": "",
+      "result": "Result: 37.9161368859 mL",
+      "substitution": "Substitution: min(37.916136885934364, 100)",
+      "title": "Gas retained in collector"
+    },
+    {
+      "formula": "Voverflow = max(0, Vml - Vcapacity)",
+      "reason": "Excess gas is accounted outside the ideal relieved collector; pressure does not increase in this model.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: max(0, 37.916136885934364 - 100)",
+      "title": "Gas exported through relief"
+    },
+    {
+      "formula": "nretained = Vretained / 1000000 × PPa / (R × TK)",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 37.916136885934364 / 1000000 * 100000 / (8.31446261815324 * 298.15)",
+      "title": "Retained hydrogen amount"
+    },
+    {
+      "formula": "noverflow = max(0, nH2 - nretained)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0015295197308045276 - 0.0015295197308045276)",
+      "title": "Exported hydrogen amount"
+    },
+    {
+      "formula": "fM = x / nM",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0015295197308045276 / 0.0015295197308045276",
+      "title": "Metal conversion fraction"
+    },
+    {
+      "formula": "fH = nH,used / nH",
+      "reason": "",
+      "result": "Result: 0.305903946161 1",
+      "substitution": "Substitution: 0.003059039461609055 / 0.01",
+      "title": "Acid conversion fraction"
+    },
+    {
+      "formula": "nCl = nH,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Spectator chloride"
+    },
+    {
+      "formula": "positiveEq = nH,remaining + 2 × nM2+",
+      "reason": "",
+      "result": "Result: 0.01 mol equivalents",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Positive solution charge"
+    },
+    {
+      "formula": "negativeEq = -nCl",
+      "reason": "",
+      "result": "Result: -0.01 mol equivalents",
+      "substitution": "Substitution: -0.01",
+      "title": "Negative solution charge"
+    },
+    {
+      "formula": "nM,initial = nM",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0.0015295197308045276",
+      "title": "Initial metal atoms"
+    },
+    {
+      "formula": "nM,final = nM,remaining + nM2+",
+      "reason": "",
+      "result": "Result: 0.0015295197308 mol",
+      "substitution": "Substitution: 0 + 0.0015295197308045276",
+      "title": "Final metal atoms"
+    },
+    {
+      "formula": "nH,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial acid hydrogen atoms"
+    },
+    {
+      "formula": "nH,final = nH,remaining + 2 × nH2",
+      "reason": "Water is unchanged and excluded from both sides of this acid-hydrogen account. Include retained and overflow hydrogen.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.006940960538390945 + 2 * 0.0015295197308045276",
+      "title": "Final accounted hydrogen atoms"
+    },
+    {
+      "formula": "nCl,initial = nH",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Initial chlorine atoms"
+    },
+    {
+      "formula": "nCl,final = nCl",
+      "reason": "",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 0.01",
+      "title": "Final chlorine atoms"
+    }
+  ]
+]

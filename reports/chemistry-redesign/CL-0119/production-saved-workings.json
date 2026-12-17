@@ -1,0 +1,3725 @@
+[
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 5.5e-8 S/cm",
+      "substitution": "Substitution: 0.0000055 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 0.055 µS/cm",
+      "substitution": "Substitution: 0.0000055 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 0.0000055 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 18181818.1818 Ω",
+      "substitution": "Substitution: 1 / 5.4999999999999996e-8",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 5.4999999999999996e-8",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0.00275 µA",
+      "substitution": "Substitution: 2.75e-9 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 1.375e-10 W",
+      "substitution": "Substitution: 0.05 * 2.75e-9",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 3.88908729653e-9 A",
+      "substitution": "Substitution: 1.4142135623730951 * 2.75e-9",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 3.88908729653e-9 A",
+      "substitution": "Substitution: 3.889087296526012e-9 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 7.07106781187 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.0000275 A/m²",
+      "substitution": "Substitution: 0.0000055 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0.0000388908729653 A/m²",
+      "substitution": "Substitution: 0.0000055 * 7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.000027499999999999998 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 2.75e-9 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.0000055 S/m",
+      "substitution": "Substitution: 5.4999999999999996e-8 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.0000055 - 0.0000055",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 0.0000055 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 2.75e-9 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 2.75e-9 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 5.5e-8 S/cm",
+      "substitution": "Substitution: 0.0000055 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 0.055 µS/cm",
+      "substitution": "Substitution: 0.0000055 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 0.0000055 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 18181818.1818 Ω",
+      "substitution": "Substitution: 1 / 5.4999999999999996e-8",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 5.4999999999999996e-8",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0.00275 µA",
+      "substitution": "Substitution: 2.75e-9 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 1.375e-10 W",
+      "substitution": "Substitution: 0.05 * 2.75e-9",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 3.88908729653e-9 A",
+      "substitution": "Substitution: 1.4142135623730951 * 2.75e-9",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 3.88908729653e-9 A",
+      "substitution": "Substitution: 3.889087296526012e-9 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 7.07106781187 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.0000275 A/m²",
+      "substitution": "Substitution: 0.0000055 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0.0000388908729653 A/m²",
+      "substitution": "Substitution: 0.0000055 * 7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.000027499999999999998 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 2.75e-9 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.0000055 S/m",
+      "substitution": "Substitution: 5.4999999999999996e-8 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.0000055 - 0.0000055",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 0.0000055 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 2.75e-9 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 2.75e-9 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.00140823 S",
+      "substitution": "Substitution: 0.140823 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 710.111274437 Ω",
+      "substitution": "Substitution: 1 / 0.0014082300000000001",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.0000704115 A",
+      "substitution": "Substitution: 0.05 * 0.0014082300000000001",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 70.4115 µA",
+      "substitution": "Substitution: 0.00007041150000000001 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.000003520575 W",
+      "substitution": "Substitution: 0.05 * 0.00007041150000000001",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.000099576898247 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00007041150000000001",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.000099576898247 A",
+      "substitution": "Substitution: 0.0000995768982470332 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 7.07106781187 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.704115 A/m²",
+      "substitution": "Substitution: 0.140823 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0.99576898247 A/m²",
+      "substitution": "Substitution: 0.140823 * 7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.0000704115 A",
+      "substitution": "Substitution: 0.704115 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.00140823 S",
+      "substitution": "Substitution: 0.00007041150000000001 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.0014082300000000001 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.00007041150000000001 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00007040875 A",
+      "substitution": "Substitution: 0.00007041150000000001 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.0128246 S/cm",
+      "substitution": "Substitution: 1.28246 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 12824.6 µS/cm",
+      "substitution": "Substitution: 1.28246 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 1.28246 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 77.9751415249 Ω",
+      "substitution": "Substitution: 1 / 0.012824599999999999",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 0.05 * 0.012824599999999999",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 641.23 µA",
+      "substitution": "Substitution: 0.00064123 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000320615 W",
+      "substitution": "Substitution: 0.05 * 0.00064123",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0009068361626 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00064123",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0009068361626 A",
+      "substitution": "Substitution: 0.0009068361626004999 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 7.07106781187 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 6.4123 A/m²",
+      "substitution": "Substitution: 1.28246 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 9.068361626 A/m²",
+      "substitution": "Substitution: 1.28246 * 7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 6.4123 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 0.00064123 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 1.28246 S/m",
+      "substitution": "Substitution: 0.0128246 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 1.28246 - 1.28246",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 1.28246 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 0.00064123 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00064122725 A",
+      "substitution": "Substitution: 0.00064123 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.10862 S/cm",
+      "substitution": "Substitution: 10.862 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 108620 µS/cm",
+      "substitution": "Substitution: 10.862 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.10862 S",
+      "substitution": "Substitution: 10.862 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 9.20640765973 Ω",
+      "substitution": "Substitution: 1 / 0.10862000000000001",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.005431 A",
+      "substitution": "Substitution: 0.05 * 0.10862000000000001",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 5431 µA",
+      "substitution": "Substitution: 0.005431000000000001 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.00027155 W",
+      "substitution": "Substitution: 0.05 * 0.005431000000000001",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.00768059385725 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.005431000000000001",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.00768059385725 A",
+      "substitution": "Substitution: 0.007680593857248281 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 7.07106781187 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 54.31 A/m²",
+      "substitution": "Substitution: 10.862 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 76.8059385725 A/m²",
+      "substitution": "Substitution: 10.862 * 7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.005431 A",
+      "substitution": "Substitution: 54.31 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.10862 S",
+      "substitution": "Substitution: 0.005431000000000001 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 10.862 S/m",
+      "substitution": "Substitution: 0.10862000000000001 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 10.862 - 10.862",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1974909.09091 dimensionless",
+      "substitution": "Substitution: 10.862 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 1974909.09091 dimensionless",
+      "substitution": "Substitution: 0.005431000000000001 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00543099725 A",
+      "substitution": "Substitution: 0.005431000000000001 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.005 m",
+      "substitution": "Substitution: 0.5 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 50 m⁻¹",
+      "substitution": "Substitution: 0.005 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.00281646 S",
+      "substitution": "Substitution: 0.140823 * 0.0001 / 0.005",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 355.055637218 Ω",
+      "substitution": "Substitution: 1 / 0.0028164600000000002",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.000140823 A",
+      "substitution": "Substitution: 0.05 * 0.0028164600000000002",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 140.823 µA",
+      "substitution": "Substitution: 0.00014082300000000002 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.00000704115 W",
+      "substitution": "Substitution: 0.05 * 0.00014082300000000002",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.000199153796494 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00014082300000000002",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.000199153796494 A",
+      "substitution": "Substitution: 0.0001991537964940664 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 10 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.005",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 14.1421356237 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.005",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 1.40823 A/m²",
+      "substitution": "Substitution: 0.140823 * 10",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 1.99153796494 A/m²",
+      "substitution": "Substitution: 0.140823 * 14.142135623730953",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.000140823 A",
+      "substitution": "Substitution: 1.40823 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.00281646 S",
+      "substitution": "Substitution: 0.00014082300000000002 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.0028164600000000002 * 50",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 5.5e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.005",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.00014082300000000002 / 5.5e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.0001408175 A",
+      "substitution": "Substitution: 0.00014082300000000002 - 5.5e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.03 m",
+      "substitution": "Substitution: 3 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 300 m⁻¹",
+      "substitution": "Substitution: 0.03 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.00046941 S",
+      "substitution": "Substitution: 0.140823 * 0.0001 / 0.03",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 2130.33382331 Ω",
+      "substitution": "Substitution: 1 / 0.00046941",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.0000234705 A",
+      "substitution": "Substitution: 0.05 * 0.00046941",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 23.4705 µA",
+      "substitution": "Substitution: 0.000023470500000000002 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.000001173525 W",
+      "substitution": "Substitution: 0.05 * 0.000023470500000000002",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0000331922994157 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.000023470500000000002",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0000331922994157 A",
+      "substitution": "Substitution: 0.000033192299415677734 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 1.66666666667 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.03",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 2.35702260396 V/m",
+      "substitution": "Substitution: 1 * 0.07071067811865477 / 0.03",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.234705 A/m²",
+      "substitution": "Substitution: 0.140823 * 1.6666666666666667",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0.331922994157 A/m²",
+      "substitution": "Substitution: 0.140823 * 2.357022603955159",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.0000234705 A",
+      "substitution": "Substitution: 0.23470500000000002 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.00046941 S",
+      "substitution": "Substitution: 0.000023470500000000002 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.00046941 * 300",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 9.16666666667e-10 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.03",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.000023470500000000002 / 9.166666666666666e-10",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.0000234695833333 A",
+      "substitution": "Substitution: 0.000023470500000000002 - 9.166666666666666e-10",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.02 m",
+      "substitution": "Substitution: 2 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.03 m",
+      "substitution": "Substitution: 3 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0006 m²",
+      "substitution": "Substitution: 0.02 * 0.03",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 16.6666666667 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0006",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.00844938 S",
+      "substitution": "Substitution: 0.140823 * 0.0006 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 118.351879073 Ω",
+      "substitution": "Substitution: 1 / 0.00844938",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.1 V",
+      "substitution": "Substitution: 1 * 0.1",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.000844938 A",
+      "substitution": "Substitution: 0.1 * 0.00844938",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 844.938 µA",
+      "substitution": "Substitution: 0.0008449379999999999 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000844938 W",
+      "substitution": "Substitution: 0.1 * 0.0008449379999999999",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.141421356237 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.1",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.00119492277896 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.0008449379999999999",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.141421356237 V",
+      "substitution": "Substitution: 0.14142135623730953 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.00119492277896 A",
+      "substitution": "Substitution: 0.0011949227789643981 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 10 V/m",
+      "substitution": "Substitution: 1 * 0.1 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 14.1421356237 V/m",
+      "substitution": "Substitution: 1 * 0.14142135623730953 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 1.40823 A/m²",
+      "substitution": "Substitution: 0.140823 * 10",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 1.99153796494 A/m²",
+      "substitution": "Substitution: 0.140823 * 14.142135623730953",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.000844938 A",
+      "substitution": "Substitution: 1.40823 * 0.0006",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.00844938 S",
+      "substitution": "Substitution: 0.0008449379999999999 / 0.1",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.00844938 * 16.666666666666668",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 3.3e-8 A",
+      "substitution": "Substitution: 0.1 * 0.0000055 * 0.0006 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.0008449379999999999 / 3.3e-8",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.000844905 A",
+      "substitution": "Substitution: 0.0008449379999999999 - 3.3e-8",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0 m",
+      "substitution": "Substitution: 0 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0 m²",
+      "substitution": "Substitution: 0.01 * 0",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": "Electrodes not immersed; division by zero is not evaluated.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: A = 0",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0 S",
+      "substitution": "Substitution: 0.140823 * 0 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": "No wetted bulk conduction path.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: Gbulk = 0",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0.05 * 0",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0 µA",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0 W",
+      "substitution": "Substitution: 0.05 * 0",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 0 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 0 * 0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.140823 * 0",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.140823 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": "Electrodes not immersed — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no valid excitation/immersion",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": "Electrodes not immersed — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": "Electrodes not immersed — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": "No valid comparison-current ratio.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: water comparison current = 0",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 5.5e-8 S/cm",
+      "substitution": "Substitution: 0.0000055 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 0.055 µS/cm",
+      "substitution": "Substitution: 0.0000055 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 0.0000055 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 18181818.1818 Ω",
+      "substitution": "Substitution: 1 / 5.4999999999999996e-8",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 5.4999999999999996e-8",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0 µA",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0 W",
+      "substitution": "Substitution: 0 * 0",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.0000055 * 0",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.0000055 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": "Source disconnected — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no valid excitation/immersion",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": "Source disconnected — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": "Source disconnected — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 0.0000055 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": "No valid comparison-current ratio.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: water comparison current = 0",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.10862 S/cm",
+      "substitution": "Substitution: 10.862 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 108620 µS/cm",
+      "substitution": "Substitution: 10.862 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.10862 S",
+      "substitution": "Substitution: 10.862 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 9.20640765973 Ω",
+      "substitution": "Substitution: 1 / 0.10862000000000001",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 1 * 0",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0.10862000000000001",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0 µA",
+      "substitution": "Substitution: 0 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0 W",
+      "substitution": "Substitution: 0 * 0",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0 * 1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 10.862 * 0",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 10.862 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": "Zero excitation — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no valid excitation/immersion",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": "Zero excitation — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": "Zero excitation — no conductivity reading",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: no conductivity reading",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1974909.09091 dimensionless",
+      "substitution": "Substitution: 10.862 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": "No valid comparison-current ratio.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated: water comparison current = 0",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.0128246 S/cm",
+      "substitution": "Substitution: 1.28246 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 12824.6 µS/cm",
+      "substitution": "Substitution: 1.28246 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 1.28246 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 77.9751415249 Ω",
+      "substitution": "Substitution: 1 / 0.012824599999999999",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 0.05 * 0.012824599999999999",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 641.23 µA",
+      "substitution": "Substitution: 0.00064123 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000320615 W",
+      "substitution": "Substitution: 0.05 * 0.00064123",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0009068361626 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00064123",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: -0.0707106781187 V",
+      "substitution": "Substitution: 0.07071067811865477 * -1",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: -0.0009068361626 A",
+      "substitution": "Substitution: 0.0009068361626004999 * -1",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: -7.07106781187 V/m",
+      "substitution": "Substitution: 1 * -0.07071067811865477 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 6.4123 A/m²",
+      "substitution": "Substitution: 1.28246 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: -9.068361626 A/m²",
+      "substitution": "Substitution: 1.28246 * -7.071067811865476",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 6.4123 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 0.00064123 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 1.28246 S/m",
+      "substitution": "Substitution: 0.0128246 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 1.28246 - 1.28246",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 1.28246 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 0.00064123 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00064122725 A",
+      "substitution": "Substitution: 0.00064123 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.0128246 S/cm",
+      "substitution": "Substitution: 1.28246 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 12824.6 µS/cm",
+      "substitution": "Substitution: 1.28246 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 1.28246 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 77.9751415249 Ω",
+      "substitution": "Substitution: 1 / 0.012824599999999999",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 0.05 * 0.012824599999999999",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 641.23 µA",
+      "substitution": "Substitution: 0.00064123 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000320615 W",
+      "substitution": "Substitution: 0.05 * 0.00064123",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0009068361626 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00064123",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0.07071067811865477 * 0",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0.0009068361626004999 * 0",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 6.4123 A/m²",
+      "substitution": "Substitution: 1.28246 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 1.28246 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 6.4123 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 0.00064123 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 1.28246 S/m",
+      "substitution": "Substitution: 0.0128246 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 1.28246 - 1.28246",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 1.28246 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 0.00064123 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00064122725 A",
+      "substitution": "Substitution: 0.00064123 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.0128246 S/cm",
+      "substitution": "Substitution: 1.28246 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 12824.6 µS/cm",
+      "substitution": "Substitution: 1.28246 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 1.28246 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 77.9751415249 Ω",
+      "substitution": "Substitution: 1 / 0.012824599999999999",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 0.05 * 0.012824599999999999",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 641.23 µA",
+      "substitution": "Substitution: 0.00064123 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000320615 W",
+      "substitution": "Substitution: 0.05 * 0.00064123",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0009068361626 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00064123",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0.07071067811865477 * 0",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0.0009068361626004999 * 0",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 6.4123 A/m²",
+      "substitution": "Substitution: 1.28246 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 1.28246 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.00064123 A",
+      "substitution": "Substitution: 6.4123 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.0128246 S",
+      "substitution": "Substitution: 0.00064123 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 1.28246 S/m",
+      "substitution": "Substitution: 0.0128246 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 1.28246 - 1.28246",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 1.28246 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 233174.545455 dimensionless",
+      "substitution": "Substitution: 0.00064123 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00064122725 A",
+      "substitution": "Substitution: 0.00064123 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.00140823 S",
+      "substitution": "Substitution: 0.140823 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 710.111274437 Ω",
+      "substitution": "Substitution: 1 / 0.0014082300000000001",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.0000704115 A",
+      "substitution": "Substitution: 0.05 * 0.0014082300000000001",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 70.4115 µA",
+      "substitution": "Substitution: 0.00007041150000000001 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.000003520575 W",
+      "substitution": "Substitution: 0.05 * 0.00007041150000000001",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.000099576898247 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00007041150000000001",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0.07071067811865477 * 0",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 0.0000995768982470332 * 0",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.704115 A/m²",
+      "substitution": "Substitution: 0.140823 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.140823 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.0000704115 A",
+      "substitution": "Substitution: 0.704115 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.00140823 S",
+      "substitution": "Substitution: 0.00007041150000000001 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.0014082300000000001 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.00007041150000000001 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.00007040875 A",
+      "substitution": "Substitution: 0.00007041150000000001 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.012 m",
+      "substitution": "Substitution: 1.2 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 120 m⁻¹",
+      "substitution": "Substitution: 0.012 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 0.00140823 S/cm",
+      "substitution": "Substitution: 0.140823 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 1408.23 µS/cm",
+      "substitution": "Substitution: 0.140823 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 0.001173525 S",
+      "substitution": "Substitution: 0.140823 * 0.0001 / 0.012",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 852.133529324 Ω",
+      "substitution": "Substitution: 1 / 0.0011735250000000001",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 0.00005867625 A",
+      "substitution": "Substitution: 0.05 * 0.0011735250000000001",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 58.67625 µA",
+      "substitution": "Substitution: 0.00005867625000000001 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 0.0000029338125 W",
+      "substitution": "Substitution: 0.05 * 0.00005867625000000001",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 0.0000829807485392 A",
+      "substitution": "Substitution: 1.4142135623730951 * 0.00005867625000000001",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 0.07071067811865477 * 0.7071067811865475",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0.00005867625 A",
+      "substitution": "Substitution: 0.00008298074853919434 * 0.7071067811865475",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 4.16666666667 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.012",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 4.16666666667 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.012",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.5867625 A/m²",
+      "substitution": "Substitution: 0.140823 * 4.166666666666667",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0.5867625 A/m²",
+      "substitution": "Substitution: 0.140823 * 4.166666666666667",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 0.00005867625 A",
+      "substitution": "Substitution: 0.5867625000000001 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 0.001173525 S",
+      "substitution": "Substitution: 0.00005867625000000001 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.140823 S/m",
+      "substitution": "Substitution: 0.0011735250000000001 * 120",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.140823 - 0.140823",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.29166666667e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.012",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.140823 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 25604.1818182 dimensionless",
+      "substitution": "Substitution: 0.00005867625000000001 / 2.2916666666666665e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0.0000586739583333 A",
+      "substitution": "Substitution: 0.00005867625000000001 - 2.2916666666666665e-9",
+      "title": "Current difference from matched water"
+    }
+  ],
+  [
+    {
+      "formula": "l = gapCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Electrode-facing gap"
+    },
+    {
+      "formula": "w = widthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Facing width"
+    },
+    {
+      "formula": "h = depthCm / 100",
+      "reason": null,
+      "result": "Result: 0.01 m",
+      "substitution": "Substitution: 1 / 100",
+      "title": "Immersed depth"
+    },
+    {
+      "formula": "A = w * h",
+      "reason": null,
+      "result": "Result: 0.0001 m²",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Wetted facing area"
+    },
+    {
+      "formula": "Kcell = l / A",
+      "reason": null,
+      "result": "Result: 100 m⁻¹",
+      "substitution": "Substitution: 0.01 / 0.0001",
+      "title": "Cell constant"
+    },
+    {
+      "formula": "κ(S/cm) = κ(S/m) / 100",
+      "reason": null,
+      "result": "Result: 5.5e-8 S/cm",
+      "substitution": "Substitution: 0.0000055 / 100",
+      "title": "Conductivity unit conversion"
+    },
+    {
+      "formula": "κ(µS/cm) = κ(S/m) * 10000",
+      "reason": null,
+      "result": "Result: 0.055 µS/cm",
+      "substitution": "Substitution: 0.0000055 * 10000",
+      "title": "Microsiemens conductivity conversion"
+    },
+    {
+      "formula": "Gbulk = κ * A / l",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 0.0000055 * 0.0001 / 0.01",
+      "title": "Ideal bulk conductance"
+    },
+    {
+      "formula": "Rbulk = 1 / Gbulk",
+      "reason": null,
+      "result": "Result: 18181818.1818 Ω",
+      "substitution": "Substitution: 1 / 5.4999999999999996e-8",
+      "title": "Ideal bulk resistance"
+    },
+    {
+      "formula": "Vcell = sourceConnectedFlag * Vconfigured",
+      "reason": null,
+      "result": "Result: 0.05 V",
+      "substitution": "Substitution: 1 * 0.05",
+      "title": "Applied RMS cell voltage"
+    },
+    {
+      "formula": "Irms = Vcell * Gbulk",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 5.4999999999999996e-8",
+      "title": "RMS bulk current"
+    },
+    {
+      "formula": "I(µA) = I(A) * 1000000",
+      "reason": null,
+      "result": "Result: 0.00275 µA",
+      "substitution": "Substitution: 2.75e-9 * 1000000",
+      "title": "Current in microamperes"
+    },
+    {
+      "formula": "Pmean = Vrms * Irms",
+      "reason": null,
+      "result": "Result: 1.375e-10 W",
+      "substitution": "Substitution: 0.05 * 2.75e-9",
+      "title": "Mean bulk dissipation"
+    },
+    {
+      "formula": "Vpeak = sqrt(2) * Vrms",
+      "reason": null,
+      "result": "Result: 0.0707106781187 V",
+      "substitution": "Substitution: 1.4142135623730951 * 0.05",
+      "title": "Voltage peak"
+    },
+    {
+      "formula": "Ipeak = sqrt(2) * Irms",
+      "reason": null,
+      "result": "Result: 3.88908729653e-9 A",
+      "substitution": "Substitution: 1.4142135623730951 * 2.75e-9",
+      "title": "Current peak"
+    },
+    {
+      "formula": "v = Vpeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 V",
+      "substitution": "Substitution: 0.07071067811865477 * 0",
+      "title": "Instantaneous voltage"
+    },
+    {
+      "formula": "i = Ipeak * sinPhase",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 3.889087296526012e-9 * 0",
+      "title": "Instantaneous current"
+    },
+    {
+      "formula": "Ebulk,rms = wettedFlag * Vrms / l",
+      "reason": null,
+      "result": "Result: 5 V/m",
+      "substitution": "Substitution: 1 * 0.05 / 0.01",
+      "title": "RMS bulk electric field"
+    },
+    {
+      "formula": "Ebulk = wettedFlag * v / l",
+      "reason": null,
+      "result": "Result: 0 V/m",
+      "substitution": "Substitution: 1 * 0 / 0.01",
+      "title": "Instantaneous bulk electric field"
+    },
+    {
+      "formula": "Jrms = κ * Erms",
+      "reason": null,
+      "result": "Result: 0.0000275 A/m²",
+      "substitution": "Substitution: 0.0000055 * 5",
+      "title": "RMS bulk current density"
+    },
+    {
+      "formula": "J = κ * E",
+      "reason": null,
+      "result": "Result: 0 A/m²",
+      "substitution": "Substitution: 0.0000055 * 0",
+      "title": "Instantaneous bulk current density"
+    },
+    {
+      "formula": "Irms = Jrms * A",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.000027499999999999998 * 0.0001",
+      "title": "Current from current density"
+    },
+    {
+      "formula": "Greading = Irms / Vrms",
+      "reason": null,
+      "result": "Result: 5.5e-8 S",
+      "substitution": "Substitution: 2.75e-9 / 0.05",
+      "title": "Ideal-channel conductance reading"
+    },
+    {
+      "formula": "κreading = Greading * Kcell",
+      "reason": null,
+      "result": "Result: 0.0000055 S/m",
+      "substitution": "Substitution: 5.4999999999999996e-8 * 100",
+      "title": "Reconstructed conductivity"
+    },
+    {
+      "formula": "Difference = κreading - κreference",
+      "reason": null,
+      "result": "Result: 0 S/m",
+      "substitution": "Substitution: 0.0000055 - 0.0000055",
+      "title": "Reconstruction difference"
+    },
+    {
+      "formula": "T = 1 / f",
+      "reason": null,
+      "result": "Result: 0.001 s",
+      "substitution": "Substitution: 1 / 1000",
+      "title": "Physical AC cycle"
+    },
+    {
+      "formula": "Mtime = display cycle / physical cycle",
+      "reason": null,
+      "result": "Result: 4000 dimensionless",
+      "substitution": "Substitution: 4 / 0.001",
+      "title": "Display time magnification"
+    },
+    {
+      "formula": "Iwater = Vcell * κwater * A / l",
+      "reason": null,
+      "result": "Result: 2.75e-9 A",
+      "substitution": "Substitution: 0.05 * 0.0000055 * 0.0001 / 0.01",
+      "title": "Matched ideal-water RMS current"
+    },
+    {
+      "formula": "rκ = κselected / κwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 0.0000055 / 0.0000055",
+      "title": "Selected-to-water conductivity ratio"
+    },
+    {
+      "formula": "rI = Iselected / Iwater",
+      "reason": null,
+      "result": "Result: 1 dimensionless",
+      "substitution": "Substitution: 2.75e-9 / 2.75e-9",
+      "title": "Selected-to-water current ratio"
+    },
+    {
+      "formula": "ΔI = Iselected - Iwater",
+      "reason": null,
+      "result": "Result: 0 A",
+      "substitution": "Substitution: 2.75e-9 - 2.75e-9",
+      "title": "Current difference from matched water"
+    }
+  ]
+]

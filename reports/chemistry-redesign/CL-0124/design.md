@@ -1,0 +1,3 @@
+# CL-0124 — Follow metal, acid and hydrogen accounts
+
+Keep canonical finite-stock divalent Zn/Fe+dilute non-oxidizingHCl model; Cucontrol.120smanual controlledextent0–1 and original150sguide; no kinetic timeclaim. Rebuild enlarged apparatus with actual whole/reactor/collector camera choices, shared2D/3Dselection, pressure-compensatedcollector scale and capacityrelief. Generated=retained+overflow is prominent. Gas tint identifiesvolumeaccount;hydrogencolourless. Inputsstartfreshreferences; exactanimatedextentstepany. Original4tables/report/records retained; saved-trialformula substitution added. No flame-test or sealed-overpressuremodel. Normalizedcouponshape not physicaldensity. Inspectcell andcollector independently with on-demandnativefittedcamera.

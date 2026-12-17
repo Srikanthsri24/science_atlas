@@ -1,0 +1,15 @@
+{ t: 7, r: 81, c: 5, u: '-1.73472347598e-18', v: '1.73472347598e-18' }
+{ t: 7, r: 81, c: 6, u: '0', v: '6.93889390391e-18' }
+{ t: 7, r: 81, c: 7, u: '-2.22044604925e-16', v: '-2.15105711021e-16' }
+{
+  tables: 9,
+  capturedFields: 12060,
+  auditedFields: 12000,
+  excludedInputValueCells: 60,
+  exact: 11997,
+  tolerated: 3,
+  writingFields: 60,
+  writingVerification: 'Exact in downloaded report; DOM table extraction mistakenly read textContent of input cells and omitted their value. Re-extract actual input values after browser reconnect.',
+  summaryFullPrecision: true,
+  comparison: 'Only atom-conservation residual cells accept absolute 1e-12 cross-V8 rounding tolerance.'
+}

@@ -1,0 +1,231 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0102 · CLASS7 · PRECIPITATION
+  - heading "Two clear solutions. Where does the solid come from?" [level=1]
+  - paragraph: Deliver. Observe. Account for every ion.
+  - paragraph: Transfer finite silver-nitrate and sodium-chloride aliquots into a water receiver. Compare the silver-chloride solid with ions that remain dissolved. This virtual experiment uses an ideal uncomplexed-ion equilibrium at25°C.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Salt precipitation presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate finite-stock precipitation ·120s"
+  - text: Inspect
+  - combobox "Salt precipitation 2D inspection":
+    - option "Two burettes and receiver" [selected]
+    - option "Receiver close-up"
+    - option "Ion and material accounts"
+  - button "Labels" [pressed]
+  - img "Two finite burettes feed separate salt aliquots into one receiver":
+    - generic: TWO CLEAR STOCKS · A FINITE PRECIPITATE
+    - generic: "10"
+    - generic: "20"
+    - generic: "30"
+    - generic: "40"
+    - generic: "50"
+    - generic: AgNO₃ · 30mL
+    - generic: "10"
+    - generic: "20"
+    - generic: "30"
+    - generic: "40"
+    - generic: "50"
+    - generic: NaCl · 30mL
+    - generic: 20mL mixture
+    - generic: Finite stocks
+    - generic: "Ag delivered: 0mol"
+    - generic: "Cl delivered: 0mol"
+    - generic: Receiver accounts
+    - generic: "AgCl solid: 0g"
+    - generic: "Liquid: 20mL"
+    - generic: Na⁺ and NO₃⁻ stay dissolved.
+    - generic: Volume-derived fills · solid volume is not calibrated cloudiness.
+  - generic "Salt precipitation live readings":
+    - article:
+      - strong: Finite source stocks
+      - generic: Silver stock remaining 30 mL
+      - generic: Chloride stock remaining 30 mL
+      - generic: Delivered Ag 0 mol
+      - generic: Delivered Cl 0 mol
+    - article:
+      - strong: Receiver phases
+      - generic: water-only · neither-ion-delivered
+      - generic: AgCl solid 0 g
+      - generic: Aqueous phase 20 mL
+      - generic: Solid material 0 mL
+      - generic: Total mixture 20 mL
+    - article:
+      - strong: Dissolved ions remain
+      - generic: Free Ag⁺ 0 mol
+      - generic: Free Cl⁻ 0 mol
+      - generic: Spectator Na⁺ 0 mol
+      - generic: Spectator NO₃⁻ 0 mol
+      - generic: Final ion product 0 (mol/L)²
+    - paragraph: Ideal uncomplexed-ion model at25°C · Ksp1.8e−10. Initial ion product 0 (mol/L)². Tracked mass residual 0 g. Markers are not calibrated turbidity or physical grain counts.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Change preparation or delivery fractions. Record before and after mixing;compare solid with dissolved material.
+  - generic: 120-second guide:inspect,deliver silver stock for40s,inspect,deliver chloride stock for40s,and interpret. Time stages the explanation;it is not a precipitation-rate or settling model.
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Salt precipitation guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Prepare and deliver" [level=2]
+    - text: "Receiver water: 20 mL"
+    - slider "Salt precipitation receiverMl": "20"
+    - text: "Silver stock volume: 30 mL"
+    - slider "Salt precipitation silverStockMl": "30"
+    - text: "Chloride stock volume: 30 mL"
+    - slider "Salt precipitation chlorideStockMl": "30"
+    - text: "Silver stock concentration: 0.01 mol/L"
+    - slider "Salt precipitation silverMolL": "0.01"
+    - text: "Chloride stock concentration: 0.01 mol/L"
+    - slider "Salt precipitation chlorideMolL": "0.01"
+    - paragraph: Changing preparation reconstructs both stocks and resets deliveries. A zero-concentration stock is water and still transfers liquid.
+    - text: "Silver-stock delivery: 0%"
+    - slider "Salt precipitation silverFraction": "0"
+    - text: "Chloride-stock delivery: 0%"
+    - slider "Salt precipitation chlorideFraction": "0"
+    - button "Matched0.01M stocks"
+    - button "Water controls"
+    - button "Silver excess"
+    - button "Chloride excess"
+    - button "Maximum filled system"
+    - button "Deliver silver stock only"
+    - button "Deliver both stocks"
+    - button "Record salt-precipitation observation"
+    - status: "Notebook: 0 observations · 0 worked calculations."
+    - paragraph: Only the inputs are stored;all calculated observations and reports are recomputed from the same equilibrium model.
+  - heading "Observations and exam-style practical" [level=2]
+  - list:
+    - listitem: Write an aim and prediction. Identify the two separate stock solutions and the pure-water receiver. This record describes a supervised virtual investigation.
+    - listitem: Record stock volumes,formal concentrations,receiver water and the delivered fraction from each burette. Zero concentration means a water-control stock that still transfers liquid.
+    - listitem: Deliver silver-nitrate stock first. Note that one reactive ion alone does not produce AgCl solid;the nitrate remains in the receiver.
+    - listitem: Add sodium-chloride stock and compare both delivered amounts. Record precipitate,remaining free ions and spectator sodium/nitrate.
+    - listitem: Calculate the pre-precipitation ion product and compare it with the stated Ksp. Use the coupled phase-volume equilibrium model;do not assume every delivered ion becomes solid.
+    - listitem: Repeat with a reagent in excess,dilute stocks and a zero-concentration control. Apply the formulas using your recorded values and write a result,conclusion and limitations.
+  - text: Aim and prediction
+  - textbox "Salt precipitation practical plan"
+  - region "Salt precipitation preparation observations":
+    - table "Salt precipitation preparation observations":
+      - caption: Salt precipitation preparation observations
+      - rowgroup:
+        - row "Trial Receiver water mL AgNO₃ stock mL NaCl stock mL AgNO₃ mol/L NaCl mol/L Silver-stock fraction Chloride-stock fraction Student observation":
+          - columnheader "Trial"
+          - columnheader "Receiver water mL"
+          - columnheader "AgNO₃ stock mL"
+          - columnheader "NaCl stock mL"
+          - columnheader "AgNO₃ mol/L"
+          - columnheader "NaCl mol/L"
+          - columnheader "Silver-stock fraction"
+          - columnheader "Chloride-stock fraction"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Finite stock and delivery accounts":
+    - table "Finite stock and delivery accounts":
+      - caption: Finite stock and delivery accounts
+      - rowgroup:
+        - row "Trial Initial silver mol Initial chloride mol Delivered silver-stock mL Delivered chloride-stock mL Delivered silver mol Delivered chloride mol Silver-stock remaining mL Chloride-stock remaining mL Silver-stock remaining mol Chloride-stock remaining mol Initial silver-stock water g Initial chloride-stock water g Remaining silver-stock water g Remaining chloride-stock water g":
+          - columnheader "Trial"
+          - columnheader "Initial silver mol"
+          - columnheader "Initial chloride mol"
+          - columnheader "Delivered silver-stock mL"
+          - columnheader "Delivered chloride-stock mL"
+          - columnheader "Delivered silver mol"
+          - columnheader "Delivered chloride mol"
+          - columnheader "Silver-stock remaining mL"
+          - columnheader "Chloride-stock remaining mL"
+          - columnheader "Silver-stock remaining mol"
+          - columnheader "Chloride-stock remaining mol"
+          - columnheader "Initial silver-stock water g"
+          - columnheader "Initial chloride-stock water g"
+          - columnheader "Remaining silver-stock water g"
+          - columnheader "Remaining chloride-stock water g"
+      - rowgroup
+  - region "Receiver equilibrium and phases":
+    - table "Receiver equilibrium and phases":
+      - caption: Receiver equilibrium and phases
+      - rowgroup:
+        - row "Trial Nominal mixture mL Analytical silver mol/L before precipitation Analytical chloride mol/L before precipitation Initial ion product (mol/L)² AgCl solid mol AgCl solid g True solid volume mL Nominal aqueous volume mL Receiver water g Dissolved ions g Liquid contents g Teaching category Stoichiometric limiting account":
+          - columnheader "Trial"
+          - columnheader "Nominal mixture mL"
+          - columnheader "Analytical silver mol/L before precipitation"
+          - columnheader "Analytical chloride mol/L before precipitation"
+          - columnheader "Initial ion product (mol/L)²"
+          - columnheader "AgCl solid mol"
+          - columnheader "AgCl solid g"
+          - columnheader "True solid volume mL"
+          - columnheader "Nominal aqueous volume mL"
+          - columnheader "Receiver water g"
+          - columnheader "Dissolved ions g"
+          - columnheader "Liquid contents g"
+          - columnheader "Teaching category"
+          - columnheader "Stoichiometric limiting account"
+      - rowgroup
+  - region "Dissolved ions and spectator material":
+    - table "Dissolved ions and spectator material":
+      - caption: Dissolved ions and spectator material
+      - rowgroup:
+        - row "Trial Free silver mol Free chloride mol Free silver mol/L Free chloride mol/L Nitrate mol Sodium mol Nitrate mol/L Sodium mol/L Final ion product (mol/L)²":
+          - columnheader "Trial"
+          - columnheader "Free silver mol"
+          - columnheader "Free chloride mol"
+          - columnheader "Free silver mol/L"
+          - columnheader "Free chloride mol/L"
+          - columnheader "Nitrate mol"
+          - columnheader "Sodium mol"
+          - columnheader "Nitrate mol/L"
+          - columnheader "Sodium mol/L"
+          - columnheader "Final ion product (mol/L)²"
+      - rowgroup
+  - region "Whole contents and closure checks":
+    - table "Whole contents and closure checks":
+      - caption: Whole contents and closure checks
+      - rowgroup:
+        - row "Trial Initial contents g Final contents g Mass residual g Silver residual mol Chloride residual mol Sodium residual mol Nitrate residual mol Charge residual mol Nominal volume residual mL":
+          - columnheader "Trial"
+          - columnheader "Initial contents g"
+          - columnheader "Final contents g"
+          - columnheader "Mass residual g"
+          - columnheader "Silver residual mol"
+          - columnheader "Chloride residual mol"
+          - columnheader "Sodium residual mol"
+          - columnheader "Nitrate residual mol"
+          - columnheader "Charge residual mol"
+          - columnheader "Nominal volume residual mL"
+      - rowgroup
+  - paragraph: Pause the guide or use the delivery controls,then record a trial. Compare initial water,one-stock delivery,and both-stock delivery.
+  - generic "Advanced formulas,substitution and worked calculations"
+  - option "Stocks and transfers ·14" [selected]
+  - option "Precipitation equilibrium ·7"
+  - option "Phase quantities ·4"
+  - option "Dissolved ions ·9"
+  - option "Contents mass ·5"
+  - option "Conservation checks ·7"
+  - option "All46 worked results"
+  - text: Student result and conclusion
+  - textbox "Salt precipitation practical conclusion"
+  - list:
+    - listitem: Ideal uncomplexed Ag⁺,Cl⁻,Na⁺,NO₃⁻ and AgCl(s) equilibrium at25°C. Activity corrections,chloride complexes,ion pairs,contaminants and photodecomposition are omitted. This is not a full silver-speciation prediction.
+    - listitem: Nominal initial stock density is1g/mL. Total receiver-mixture volume is assumed additive;true solid material volume is subtracted to obtain the aqueous volume used for concentration. Real partial molar volumes and final aqueous density are not certified by this model.
+    - listitem: Ksp=1.8e−10 uses the selected concentration convention. Precipitation is determined by finite inventory and ion product,not by assuming complete conversion of the limiting salt. Both spectator ions remain accounted.
+    - listitem: Guide timing is controlled delivery choreography,not precipitation,nucleation,mixing or settling kinetics. Flow markers are not extra uncounted liquid. Zero-concentration stocks remain water deliveries.
+    - listitem: Equivalent solid markers retain material volume at nominal true density5.56g/mL. They are not physical grain counts,bulk powder packing or calibrated turbidity. A tiny positive computed solid amount does not guarantee visible cloudiness.
+    - listitem: Floating-point subtraction near the saturation threshold can lose relative digits in tiny precipitate quantities. Rounded constants and displayed computation digits do not establish experimental measurement precision.
+    - listitem: Chemical contents exclude apparatus tare. Physical silver/nitrate experiments require qualified supervision;this report records the virtual model. No pH or calibrated colour measurement is inferred.
+  - button "Download salt-precipitation practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

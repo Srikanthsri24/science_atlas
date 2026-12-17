@@ -1,0 +1,256 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0105 · CLASS 7 · PHASE AND CHEMICAL IDENTITY
+  - heading "A new phase, or a new substance?" [level=1]
+  - paragraph: Follow water through melting and refreezing. Compare a separate chemical material account.
+  - paragraph: Both ice and liquid are H₂O. Magnesium oxide is a different ionic substance. Reversibility alone does not define a physical or chemical change.
+  - paragraph:
+    - strong: "Cooled reaction reference:"
+    - text: the magnesium station assumes oxidation followed by cooling to 25 °C. It does not predict ignition, flame, chemical heat, or spontaneous room-temperature combustion.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Phase identity presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate phase and chemical identity · 120s"
+  - text: Inspect
+  - combobox "Phase identity 2D inspection":
+    - option "Separate reference stations" [selected]
+    - option "Water phase and displacement"
+    - option "Magnesium and oxygen account"
+  - button "Labels" [pressed]
+  - img "Water phase changes beside a separate cooled magnesium oxidation reference account":
+    - generic: PHASE CHANGE AND CHEMICAL IDENTITY
+    - generic: Different substances? Compare the material account.
+    - generic: H₂O · ice ↔ liquid · 0 °C
+    - generic: 20 g ice · 50 g liquid
+    - generic: Net heat 0 J
+    - generic: 2Mg + O₂ → 2MgO
+    - generic: Mg stock
+    - generic: O₂ left 0.01 mol
+    - generic: MgO 0 g · Mg left 0 g
+    - generic: Reaction account after assumed oxidation and cooling · no flame or kinetic prediction
+  - generic "Phase and identity live readings":
+    - article:
+      - strong: Water · same H₂O identity
+      - generic: Net phase energy 0 J
+      - generic: Ice 20 g · liquid 50 g
+      - generic: Waterline envelope 70 mL
+      - generic: Net liquid volume 50 mL
+      - generic: Ice displaced volume 20 mL
+      - generic: Temperature 0 °C · phase-only range
+      - generic: "Initial phase amounts restored: yes"
+    - article:
+      - strong: Oxidation account · cooled reference
+      - generic: Mg delivered 0 g
+      - generic: Mg stock left 0.4 g
+      - generic: Delivered Mg unreacted 0 g
+      - generic: MgO formed 0 g
+      - generic: O₂ left 0.01 mol
+      - generic: Absolute O₂ pressure 247.88 kPa
+      - generic: "Regime: not-fed"
+      - generic: "New substance calculated: no"
+    - paragraph: Two separate reference systems. The reaction account assumes oxidation followed by cooling to 25 °C; it does not simulate ignition, flame, reaction heat, or spontaneous room-temperature combustion. MgO is an ionic solid, counted in formula units.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Add or remove phase energy. Advance magnesium delivery, then return the water phases without resetting any chemical products.
+  - generic: "120-second guide: 10s preparation, 40s melting and prescribed metal delivery, 20s comparison, 40s refreezing, 10s interpretation. The reaction reference is a separate system; its chemical heat and kinetics are not simulated."
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Phase identity guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Observe identity and conserve material" [level=2]
+    - text: "Bath water: 50 g"
+    - slider "Phase identity bathWaterG": "50"
+    - text: "Initial ice: 20 g"
+    - slider "Phase identity initialIceG": "20"
+    - text: "Initial magnesium stock: 0.4 g"
+    - slider "Phase identity magnesiumG": "0.4"
+    - text: "Initial oxygen: 0.01 mol"
+    - slider "Phase identity oxygenMol": "0.01"
+    - paragraph: Changing a preparation makes fresh samples in both stations. This is a new experiment, not a chemical reversal.
+    - text: "Net melting-energy fraction: 0"
+    - slider "Phase identity phaseHeatFraction": "0"
+    - paragraph: "Mg stock delivered: 0%. Delivery advances only; use fresh samples to start again."
+    - button "Supply full melting energy"
+    - button "Return water phase energy only"
+    - button "Deliver next 25% Mg"
+    - button "Deliver remaining Mg"
+    - button "Fresh default samples"
+    - button "Fresh oxygen-absent control"
+    - button "Fresh oxygen-limited control"
+    - button "Fresh stoichiometric preparation"
+    - button "Record phase and identity observation"
+    - status: "Notebook: 0/40 observations · 0 worked calculations."
+    - paragraph: Pause the guide before recording. For the key comparison, record after melting and Mg delivery, return water phase energy only, then record again. Compare retained MgO with restored ice and liquid amounts.
+  - heading "Observation records and exam-style practical" [level=2]
+  - list:
+    - listitem: Write an aim comparing chemical identity in a phase-change station and a separate reaction-account station. Predict what returning the phase energy will change, and what it will leave unchanged.
+    - listitem: Record the bath water, initial ice, initial magnesium and initial oxygen. The water station is a 0 °C phase-only system. The reaction station reports a prescribed oxidation reference state after cooling to 298.15 K; ignition, reaction heat and kinetics are outside this model.
+    - listitem: Start at zero phase energy and zero delivered magnesium. Add net phase energy and record the ice/liquid amounts. Use Q=mL and the selected 334 J/g fusion heat; temperature stays 0 °C within this phase-only range.
+    - listitem: Advance magnesium delivery and record stock metal, unreacted delivered metal, oxygen consumed and MgO formed. Apply 2Mg+O₂→2MgO with the finite limiting-reagent extent. The feed reference does not predict spontaneous room-temperature oxidation.
+    - listitem: Record the floating ice displacement and constant waterline envelope. Net liquid volume excludes the submerged ice. MgO amounts refer to ionic-solid formula units; H₂O keeps the same molecular identity in ice and liquid.
+    - listitem: Remove the phase energy without resetting the chemical preparation. Record a before/after pair. The water phase amounts return, but the reference reaction products are retained. Preparing fresh reagents is a new trial, not chemical reversal.
+    - listitem: "Repeat with oxygen absent and with oxygen limiting. Do not claim a chemical change merely because material entered the reaction apparatus: the calculated new-substance flag is false when no MgO forms."
+    - listitem: Complete the energy, geometry, reactant, product and conservation tables. Show formula substitution with units, then write a result and student conclusion. Use chemical identity as the classification criterion; reversibility alone is not its definition.
+  - text: Aim and prediction
+  - textbox "Phase identity practical plan"
+  - region "Phase and identity preparation observations":
+    - table "Phase and identity preparation observations":
+      - caption: Phase and identity preparation observations
+      - rowgroup:
+        - row "Trial Bath water g Initial ice g Initial Mg stock g Initial O₂ mol Net phase-heat fraction Mg fraction delivered Student observation":
+          - columnheader "Trial"
+          - columnheader "Bath water g"
+          - columnheader "Initial ice g"
+          - columnheader "Initial Mg stock g"
+          - columnheader "Initial O₂ mol"
+          - columnheader "Net phase-heat fraction"
+          - columnheader "Mg fraction delivered"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Phase energy and material observations":
+    - table "Phase energy and material observations":
+      - caption: Phase energy and material observations
+      - rowgroup:
+        - row "Trial Full melting energy J Net phase energy J Melted initial ice g Current ice g Current liquid water g Remaining fusion energy J Heat to return initial partition J At initial phase partition":
+          - columnheader "Trial"
+          - columnheader "Full melting energy J"
+          - columnheader "Net phase energy J"
+          - columnheader "Melted initial ice g"
+          - columnheader "Current ice g"
+          - columnheader "Current liquid water g"
+          - columnheader "Remaining fusion energy J"
+          - columnheader "Heat to return initial partition J"
+          - columnheader "At initial phase partition"
+      - rowgroup
+  - region "Floating ice geometry and buoyancy":
+    - table "Floating ice geometry and buoyancy":
+      - caption: Floating ice geometry and buoyancy
+      - rowgroup:
+        - row "Trial True ice mL Net liquid mL Submerged ice mL Ice above water mL Liquid envelope mL Water plus ice material mL Equivalent ice edge cm Ice draft cm Ice freeboard cm Ice weight N Buoyancy N Force residual N":
+          - columnheader "Trial"
+          - columnheader "True ice mL"
+          - columnheader "Net liquid mL"
+          - columnheader "Submerged ice mL"
+          - columnheader "Ice above water mL"
+          - columnheader "Liquid envelope mL"
+          - columnheader "Water plus ice material mL"
+          - columnheader "Equivalent ice edge cm"
+          - columnheader "Ice draft cm"
+          - columnheader "Ice freeboard cm"
+          - columnheader "Ice weight N"
+          - columnheader "Buoyancy N"
+          - columnheader "Force residual N"
+      - rowgroup
+  - region "Water identity and phase mass closure":
+    - table "Water identity and phase mass closure":
+      - caption: Water identity and phase mass closure
+      - rowgroup:
+        - row "Trial Ice H₂O mol Liquid H₂O mol All H₂O mol Water amount residual mol Initial water-system g Final water-system g Water-system mass residual g":
+          - columnheader "Trial"
+          - columnheader "Ice H₂O mol"
+          - columnheader "Liquid H₂O mol"
+          - columnheader "All H₂O mol"
+          - columnheader "Water amount residual mol"
+          - columnheader "Initial water-system g"
+          - columnheader "Final water-system g"
+          - columnheader "Water-system mass residual g"
+      - rowgroup
+  - region "Magnesium transfer and oxide formation":
+    - table "Magnesium transfer and oxide formation":
+      - caption: Magnesium transfer and oxide formation
+      - rowgroup:
+        - row "Trial Initial Mg mol Mg delivered g Mg stock left g Mg delivered mol Reaction extent mol Mg reacted mol Mg reacted g Delivered Mg left g Delivered Mg left mol Mg stock left mol MgO formula-unit mol MgO formed g":
+          - columnheader "Trial"
+          - columnheader "Initial Mg mol"
+          - columnheader "Mg delivered g"
+          - columnheader "Mg stock left g"
+          - columnheader "Mg delivered mol"
+          - columnheader "Reaction extent mol"
+          - columnheader "Mg reacted mol"
+          - columnheader "Mg reacted g"
+          - columnheader "Delivered Mg left g"
+          - columnheader "Delivered Mg left mol"
+          - columnheader "Mg stock left mol"
+          - columnheader "MgO formula-unit mol"
+          - columnheader "MgO formed g"
+      - rowgroup
+  - region "Oxygen and new-substance evidence":
+    - table "Oxygen and new-substance evidence":
+      - caption: Oxygen and new-substance evidence
+      - rowgroup:
+        - row "Trial O₂ consumed mol O₂ left mol Initial O₂ g O₂ consumed g O₂ left g Calculated new substance formed Reference reaction regime":
+          - columnheader "Trial"
+          - columnheader "O₂ consumed mol"
+          - columnheader "O₂ left mol"
+          - columnheader "Initial O₂ g"
+          - columnheader "O₂ consumed g"
+          - columnheader "O₂ left g"
+          - columnheader "Calculated new substance formed"
+          - columnheader "Reference reaction regime"
+      - rowgroup
+  - region "Cooled reference volumes and absolute oxygen pressure":
+    - table "Cooled reference volumes and absolute oxygen pressure":
+      - caption: Cooled reference volumes and absolute oxygen pressure
+      - rowgroup:
+        - row "Trial Mg stock solid mL Unreacted delivered Mg mL MgO solid mL Reactor solid mL Reactor gas mL Initial absolute O₂ kPa Final absolute O₂ kPa":
+          - columnheader "Trial"
+          - columnheader "Mg stock solid mL"
+          - columnheader "Unreacted delivered Mg mL"
+          - columnheader "MgO solid mL"
+          - columnheader "Reactor solid mL"
+          - columnheader "Reactor gas mL"
+          - columnheader "Initial absolute O₂ kPa"
+          - columnheader "Final absolute O₂ kPa"
+      - rowgroup
+  - region "Chemical and whole-system conservation":
+    - table "Chemical and whole-system conservation":
+      - caption: Chemical and whole-system conservation
+      - rowgroup:
+        - row "Trial Reactor contents g Initial chemical-system g Final chemical-system g Chemical mass residual g Mg atom residual mol O atom residual mol Initial whole contents g Final whole contents g Whole mass residual g":
+          - columnheader "Trial"
+          - columnheader "Reactor contents g"
+          - columnheader "Initial chemical-system g"
+          - columnheader "Final chemical-system g"
+          - columnheader "Chemical mass residual g"
+          - columnheader "Mg atom residual mol"
+          - columnheader "O atom residual mol"
+          - columnheader "Initial whole contents g"
+          - columnheader "Final whole contents g"
+          - columnheader "Whole mass residual g"
+      - rowgroup
+  - paragraph: Record the initial state, a changed state, and the state after returning phase energy. Every record saves both stations under the selected preparation.
+  - generic "Formulas, substitution and worked calculations"
+  - option "Water phase · 26 results" [selected]
+  - option "Chemical account · 30 results"
+  - option "Whole-system conservation · 3 results"
+  - option "All 59 worked results"
+  - text: Student result and conclusion
+  - textbox "Phase identity practical conclusion"
+  - list:
+    - listitem: These are two separate reference systems, not a matched-heat experiment. Only the ice/water phase energy is calculated. Chemical ignition, reaction heat, heat-transfer rates, passivation and reaction kinetics are not predicted.
+    - listitem: The chemical account assumes oxidation of available delivered magnesium by the finite oxygen amount, followed by reference cooling to 298.15 K. It does not predict an instantaneous reaction at 25 °C. Oxygen is the only modeled reactor gas; air, nitrogen, moisture and side reactions are excluded.
+    - listitem: The ideal gas-isolated feeder transfers no extra gas and has no tracked in-flight inventory. Gas pressure is an ideal, cooled, absolute reference value using the headspace after true solid displacement; it is not a sensor trace or a hot-reaction pressure prediction.
+    - listitem: The phase station stays at 0 °C using rounded fusion heat 334 J/g, ice density 0.917 g/mL and water density 1 g/mL. Supercooling, nucleation, sensible heating, heat losses and exact crystal shapes are omitted. Refreezing restores the selected phase amounts, not a guaranteed identical microscopic structure.
+    - listitem: The equivalent ice cube floats with displaced-water weight equal to ice weight. Its visible liquid envelope contains submerged ice; subtract that displacement to obtain net liquid volume. Other solid geometries preserve material volume but do not predict powder packing or literal particle counts.
+    - listitem: Selected molar masses are H₂O 18.015, Mg 24.305, O₂ 31.998 and MgO 40.304 g/mol. Selected solid densities are Mg 1.74 and MgO 3.58 g/mL. Displayed computational digits are not measured precision. Near-stoichiometric leftover amounts and tiny numerical residuals may have limited floating-point precision.
+    - listitem: MgO is a new ionic substance in this reference reaction. Cooling alone is not a chemical reduction step restoring magnesium. The model does not establish that all chemical changes are irreversible or that all physical changes are readily reversible.
+    - listitem: Mass excludes apparatus tare. The report contains simulated observations and student-written interpretation, not physical measurements or instructions for constructing a sealed magnesium reaction apparatus.
+  - button "Download phase and identity practical" [disabled]
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

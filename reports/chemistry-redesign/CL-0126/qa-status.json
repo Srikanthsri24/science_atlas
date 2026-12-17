@@ -1,0 +1,42 @@
+{
+  "status": "verified",
+  "reviewScope": "Internal engineering and scientific-model verification, not independent expert or official curriculum certification",
+  "scientificTests": 16,
+  "manualInventorySamples": 3087,
+  "guidedTimelineSamples": 1801,
+  "productionNumeric": {
+    "cases": 26,
+    "observationCellsVerified": 1436,
+    "savedTrialWorkingsVerified": 416,
+    "liveReadingsExact": true,
+    "atomIdentityAndUnmatchedExact": true,
+    "movingMarkerIdentityExact": true,
+    "reportByteExact": true,
+    "reportSourceInputsExact": true,
+    "writingFields": 28,
+    "reloadExact": true,
+    "classReturnExact": true
+  },
+  "productionViewerLayouts": 56,
+  "productionNotebookLayouts": 3,
+  "legacyMigration": {
+    "tablesExact": true,
+    "writingExact": true,
+    "trials": 12,
+    "writingFields": 14,
+    "cells": 748
+  },
+  "playback": "Complete 120-second manual 3D and 180-second guided 2D runs at 1x without seeking; clean console. Same-camera 3D token motion changes 2840 image pixels while equation inventory stays fixed.",
+  "visualization": "Retained canonical molecular inventory and schematic connectivity. Fitted whole-equation and H2/O2/H2O close-ups; labelled atoms, identified molecular trays, unmatched-atom rings, correspondence paths and moving same-element tokens. Toggle visibility never changes inventory.",
+  "practical": "Four original observation tables, all 16 coefficient/count/reduction calculations, saved-observation selection, original byte-exact exam-style serializer. 26 production cases; 28 writing fields persist through reload and class navigation.",
+  "science": "a=c and c=2b independently verified for all 343 triples. Offered nonempty balanced solutions reduce to 2:1:2; equal total counts alone and empty equality rejected. Fixed subscripts; symbolic trajectories are not a physical reaction mechanism, kinetics, heat or yield. No hydrogen ignition.",
+  "controls": "Native orbit and wheel change camera, exact reset restores fit; keyboard water focus and atom selection, labels/paths/markers, recording gate, fullscreen theatre fallback and explanation overlay passed.",
+  "responsive": "Two inherited rules were corrected: reserved absolute-HUD padding and mobile minimum height. Final 56 production profiles all pass actual viewport, page overflow, HUD/scientific containment and >=65px scientific dimensions. Three notebook profiles, keyboard horizontal table scroll and both themes checked.",
+  "preservation": {
+    "legacyHashSlots": 971,
+    "protectedStagedBlobs": 146,
+    "redesign109Through125Unchanged": true,
+    "original126Unchanged": true
+  },
+  "build": "Final scoped strict TypeScript and production build passed; existing chunk advisory."
+}

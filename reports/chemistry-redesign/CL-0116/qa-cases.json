@@ -1,0 +1,2572 @@
+[
+  {
+    "target": {
+      "isotopeId": "Na-23",
+      "transfer": -1,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "Na-23",
+      "transfer": -1,
+      "transitDirection": "none",
+      "targetTransfer": -1,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Na-23",
+        "transfer": -1,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "Na-23",
+        "z": 11,
+        "a": 23,
+        "symbol": "Na",
+        "name": "Sodium",
+        "neutronTarget": 12,
+        "electronTarget": 11,
+        "shells": [
+          2,
+          8,
+          1
+        ],
+        "configuration": "1s2 2s2 2p6 3s1"
+      },
+      "protons": 11,
+      "neutrons": 12,
+      "massNumber": 23,
+      "initialAtomElectrons": 11,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 10,
+      "reservoirElectrons": 21,
+      "transitElectrons": 0,
+      "atomElectronChange": -1,
+      "reservoirElectronChange": 1,
+      "atomChargeUnits": 1,
+      "reservoirChargeUnits": -1,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.7623942974e-18,
+      "atomElectronChargeC": -1.602176634e-18,
+      "atomChargeC": 1.602176634e-19,
+      "reservoirChargeC": -1.602176634e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 31,
+      "initialTotalElectrons": 31,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Na+",
+      "chargeClass": "cation count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "11",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "23 - 11",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "11 + 12",
+        "result": "23 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "11 + -1 - 0",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - -1 - 0",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "10 - 11",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "21 - 20",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "11 - 10",
+        "result": "1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 21",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "1 + -1 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "11 * 1.6021766339999999e-19",
+        "result": "1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-10 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "10 + 21 + 0",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "31 - 31",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "11 + 12 - 23",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "11 - 1",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - -1",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(10 + 21 + 0)",
+        "result": "-31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "31 + -31",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "Cl-35",
+      "transfer": 1,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "Cl-35",
+      "transfer": 1,
+      "transitDirection": "none",
+      "targetTransfer": 1,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Cl-35",
+        "transfer": 1,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "Cl-35",
+        "z": 17,
+        "a": 35,
+        "symbol": "Cl",
+        "name": "Chlorine",
+        "neutronTarget": 18,
+        "electronTarget": 17,
+        "shells": [
+          2,
+          8,
+          7
+        ],
+        "configuration": "1s2 2s2 2p6 3s2 3p5"
+      },
+      "protons": 17,
+      "neutrons": 18,
+      "massNumber": 35,
+      "initialAtomElectrons": 17,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 18,
+      "reservoirElectrons": 19,
+      "transitElectrons": 0,
+      "atomElectronChange": 1,
+      "reservoirElectronChange": -1,
+      "atomChargeUnits": -1,
+      "reservoirChargeUnits": 1,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 2.7237002777999997e-18,
+      "atomElectronChargeC": -2.8839179411999997e-18,
+      "atomChargeC": -1.602176634e-19,
+      "reservoirChargeC": 1.602176634e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 37,
+      "initialTotalElectrons": 37,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Cl−",
+      "chargeClass": "anion count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "17",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "35 - 17",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "17 + 18",
+        "result": "35 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "17 + 1 - 0",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 1 - 0",
+        "result": "19 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "18 - 17",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "19 - 20",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "17 - 18",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 19",
+        "result": "1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "-1 + 1 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "17 * 1.6021766339999999e-19",
+        "result": "2.7237002777999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-18 * 1.6021766339999999e-19",
+        "result": "-2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "18 + 19 + 0",
+        "result": "37 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "17 + 20",
+        "result": "37 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "37 - 37",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "17 + 18 - 35",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "17 - -1",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 1",
+        "result": "19 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "17 + 20",
+        "result": "37 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(18 + 19 + 0)",
+        "result": "-37 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "37 + -37",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "Mg-24",
+      "transfer": -2,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "Mg-24",
+      "transfer": -2,
+      "transitDirection": "none",
+      "targetTransfer": -2,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Mg-24",
+        "transfer": -2,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "Mg-24",
+        "z": 12,
+        "a": 24,
+        "symbol": "Mg",
+        "name": "Magnesium",
+        "neutronTarget": 12,
+        "electronTarget": 12,
+        "shells": [
+          2,
+          8,
+          2
+        ],
+        "configuration": "1s2 2s2 2p6 3s2"
+      },
+      "protons": 12,
+      "neutrons": 12,
+      "massNumber": 24,
+      "initialAtomElectrons": 12,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 10,
+      "reservoirElectrons": 22,
+      "transitElectrons": 0,
+      "atomElectronChange": -2,
+      "reservoirElectronChange": 2,
+      "atomChargeUnits": 2,
+      "reservoirChargeUnits": -2,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.9226119607999998e-18,
+      "atomElectronChargeC": -1.602176634e-18,
+      "atomChargeC": 3.204353268e-19,
+      "reservoirChargeC": -3.204353268e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 32,
+      "initialTotalElectrons": 32,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Mg2+",
+      "chargeClass": "cation count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "12",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "24 - 12",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "12 + 12",
+        "result": "24 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "12 + -2 - 0",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - -2 - 0",
+        "result": "22 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "10 - 12",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "22 - 20",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "12 - 10",
+        "result": "2 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 22",
+        "result": "-2 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "2 + -2 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "12 * 1.6021766339999999e-19",
+        "result": "1.9226119607999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-10 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "2 * 1.6021766339999999e-19",
+        "result": "3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-2 * 1.6021766339999999e-19",
+        "result": "-3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "10 + 22 + 0",
+        "result": "32 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "12 + 20",
+        "result": "32 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "32 - 32",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "12 + 12 - 24",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "12 - 2",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - -2",
+        "result": "22 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "12 + 20",
+        "result": "32 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(10 + 22 + 0)",
+        "result": "-32 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "32 + -32",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "O-16",
+      "transfer": 2,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "O-16",
+      "transfer": 2,
+      "transitDirection": "none",
+      "targetTransfer": 2,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "O-16",
+        "transfer": 2,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "O-16",
+        "z": 8,
+        "a": 16,
+        "symbol": "O",
+        "name": "Oxygen",
+        "neutronTarget": 8,
+        "electronTarget": 8,
+        "shells": [
+          2,
+          6
+        ],
+        "configuration": "1s2 2s2 2p4"
+      },
+      "protons": 8,
+      "neutrons": 8,
+      "massNumber": 16,
+      "initialAtomElectrons": 8,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 10,
+      "reservoirElectrons": 18,
+      "transitElectrons": 0,
+      "atomElectronChange": 2,
+      "reservoirElectronChange": -2,
+      "atomChargeUnits": -2,
+      "reservoirChargeUnits": 2,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.2817413072e-18,
+      "atomElectronChargeC": -1.602176634e-18,
+      "atomChargeC": -3.204353268e-19,
+      "reservoirChargeC": 3.204353268e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 28,
+      "initialTotalElectrons": 28,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "O2−",
+      "chargeClass": "anion count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "16 - 8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "8 + 8",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "8 + 2 - 0",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 2 - 0",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "10 - 8",
+        "result": "2 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "18 - 20",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "8 - 10",
+        "result": "-2 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 18",
+        "result": "2 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "-2 + 2 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "8 * 1.6021766339999999e-19",
+        "result": "1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-10 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-2 * 1.6021766339999999e-19",
+        "result": "-3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "2 * 1.6021766339999999e-19",
+        "result": "3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "10 + 18 + 0",
+        "result": "28 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "8 + 20",
+        "result": "28 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "28 - 28",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "8 + 8 - 16",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "8 - -2",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 2",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "8 + 20",
+        "result": "28 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(10 + 18 + 0)",
+        "result": "-28 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "28 + -28",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "H-1",
+      "transfer": -1,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "H-1",
+      "transfer": -1,
+      "transitDirection": "none",
+      "targetTransfer": -1,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "H-1",
+        "transfer": -1,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "H-1",
+        "z": 1,
+        "a": 1,
+        "symbol": "H",
+        "name": "Hydrogen",
+        "neutronTarget": 0,
+        "electronTarget": 1,
+        "shells": [
+          1
+        ],
+        "configuration": "1s1"
+      },
+      "protons": 1,
+      "neutrons": 0,
+      "massNumber": 1,
+      "initialAtomElectrons": 1,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 0,
+      "reservoirElectrons": 21,
+      "transitElectrons": 0,
+      "atomElectronChange": -1,
+      "reservoirElectronChange": 1,
+      "atomChargeUnits": 1,
+      "reservoirChargeUnits": -1,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.602176634e-19,
+      "atomElectronChargeC": 0,
+      "atomChargeC": 1.602176634e-19,
+      "reservoirChargeC": -1.602176634e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 21,
+      "initialTotalElectrons": 21,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "H+",
+      "chargeClass": "cation count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "1 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "1 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "1 + -1 - 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - -1 - 0",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "0 - 1",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "21 - 20",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "1 - 0",
+        "result": "1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 21",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "1 + -1 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "0 + 21 + 0",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "1 + 20",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "21 - 21",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "1 + 0 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "1 - 1",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - -1",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "1 + 20",
+        "result": "21 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(0 + 21 + 0)",
+        "result": "-21 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "21 + -21",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "Na-23",
+      "transfer": 0,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "Na-23",
+      "transfer": 0,
+      "transitDirection": "none",
+      "targetTransfer": 0,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Na-23",
+        "transfer": 0,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "Na-23",
+        "z": 11,
+        "a": 23,
+        "symbol": "Na",
+        "name": "Sodium",
+        "neutronTarget": 12,
+        "electronTarget": 11,
+        "shells": [
+          2,
+          8,
+          1
+        ],
+        "configuration": "1s2 2s2 2p6 3s1"
+      },
+      "protons": 11,
+      "neutrons": 12,
+      "massNumber": 23,
+      "initialAtomElectrons": 11,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 11,
+      "reservoirElectrons": 20,
+      "transitElectrons": 0,
+      "atomElectronChange": 0,
+      "reservoirElectronChange": 0,
+      "atomChargeUnits": 0,
+      "reservoirChargeUnits": 0,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.7623942974e-18,
+      "atomElectronChargeC": -1.7623942974e-18,
+      "atomChargeC": 0,
+      "reservoirChargeC": 0,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 31,
+      "initialTotalElectrons": 31,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Na",
+      "chargeClass": "neutral",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "11",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "23 - 11",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "11 + 12",
+        "result": "23 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "11 + 0 - 0",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 0 - 0",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "11 - 11",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "20 - 20",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "11 - 11",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 20",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "0 + 0 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "11 * 1.6021766339999999e-19",
+        "result": "1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-11 * 1.6021766339999999e-19",
+        "result": "-1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "11 + 20 + 0",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "31 - 31",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "11 + 12 - 23",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "11 - 0",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 0",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(11 + 20 + 0)",
+        "result": "-31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "31 + -31",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "Ar-40",
+      "transfer": 3,
+      "transitDirection": "none"
+    },
+    "time": null,
+    "trial": {
+      "isotopeId": "Ar-40",
+      "transfer": 3,
+      "transitDirection": "none",
+      "targetTransfer": 3,
+      "guideSeconds": null,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Ar-40",
+        "transfer": 3,
+        "transitDirection": "none"
+      },
+      "target": {
+        "id": "Ar-40",
+        "z": 18,
+        "a": 40,
+        "symbol": "Ar",
+        "name": "Argon",
+        "neutronTarget": 22,
+        "electronTarget": 18,
+        "shells": [
+          2,
+          8,
+          8
+        ],
+        "configuration": "1s2 2s2 2p6 3s2 3p6"
+      },
+      "protons": 18,
+      "neutrons": 22,
+      "massNumber": 40,
+      "initialAtomElectrons": 18,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 21,
+      "reservoirElectrons": 17,
+      "transitElectrons": 0,
+      "atomElectronChange": 3,
+      "reservoirElectronChange": -3,
+      "atomChargeUnits": -3,
+      "reservoirChargeUnits": 3,
+      "transitChargeUnits": 0,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 2.8839179411999997e-18,
+      "atomElectronChargeC": -3.3645709313999998e-18,
+      "atomChargeC": -4.806529901999999e-19,
+      "reservoirChargeC": 4.806529901999999e-19,
+      "transitChargeC": 0,
+      "totalChargeC": 0,
+      "totalElectrons": 38,
+      "initialTotalElectrons": 38,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Ar3−",
+      "chargeClass": "anion count",
+      "transferComplete": true,
+      "status": "Completed formal bookkeeping reference"
+    },
+    "snapshotLabel": "Manual endpoint reference",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "18",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "40 - 18",
+        "result": "22 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "18 + 22",
+        "result": "40 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "18 + 3 - 0",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 3 - 0",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 0",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "21 - 18",
+        "result": "3 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "17 - 20",
+        "result": "-3 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "18 - 21",
+        "result": "-3 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 17",
+        "result": "3 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "-3 + 3 + 0",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "18 * 1.6021766339999999e-19",
+        "result": "2.8839179411999997e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-21 * 1.6021766339999999e-19",
+        "result": "-3.3645709313999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-3 * 1.6021766339999999e-19",
+        "result": "-4.8065299019999994e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "3 * 1.6021766339999999e-19",
+        "result": "4.8065299019999994e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "21 + 17 + 0",
+        "result": "38 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "18 + 20",
+        "result": "38 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "38 - 38",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "18 + 22 - 40",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "18 - -3",
+        "result": "21 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 3",
+        "result": "17 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "18 + 20",
+        "result": "38 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(21 + 17 + 0)",
+        "result": "-38 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "38 + -38",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "Na-23",
+      "transfer": -1,
+      "transitDirection": "none"
+    },
+    "time": 64,
+    "trial": {
+      "isotopeId": "Na-23",
+      "transfer": 0,
+      "transitDirection": "loss",
+      "targetTransfer": -1,
+      "guideSeconds": 50,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "Na-23",
+        "transfer": 0,
+        "transitDirection": "loss"
+      },
+      "target": {
+        "id": "Na-23",
+        "z": 11,
+        "a": 23,
+        "symbol": "Na",
+        "name": "Sodium",
+        "neutronTarget": 12,
+        "electronTarget": 11,
+        "shells": [
+          2,
+          8,
+          1
+        ],
+        "configuration": "1s2 2s2 2p6 3s1"
+      },
+      "protons": 11,
+      "neutrons": 12,
+      "massNumber": 23,
+      "initialAtomElectrons": 11,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 10,
+      "reservoirElectrons": 20,
+      "transitElectrons": 1,
+      "atomElectronChange": -1,
+      "reservoirElectronChange": 0,
+      "atomChargeUnits": 1,
+      "reservoirChargeUnits": 0,
+      "transitChargeUnits": -1,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.7623942974e-18,
+      "atomElectronChargeC": -1.602176634e-18,
+      "atomChargeC": 1.602176634e-19,
+      "reservoirChargeC": 0,
+      "transitChargeC": -1.602176634e-19,
+      "totalChargeC": 0,
+      "totalElectrons": 31,
+      "initialTotalElectrons": 31,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "Na+",
+      "chargeClass": "cation count",
+      "transferComplete": false,
+      "status": "Electron in transit — use all three charge accounts"
+    },
+    "snapshotLabel": "Guided transfer snapshot",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "11",
+        "result": "11 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "23 - 11",
+        "result": "12 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "11 + 12",
+        "result": "23 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "11 + 0 - 1",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 0 - 0",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "0 + 1",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "10 - 11",
+        "result": "-1 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "20 - 20",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "11 - 10",
+        "result": "1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 20",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-1",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "1 + 0 + -1",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "11 * 1.6021766339999999e-19",
+        "result": "1.7623942973999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-10 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "1 * 1.6021766339999999e-19",
+        "result": "1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "10 + 20 + 1",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "31 - 31",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "11 + 12 - 23",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "11 - 1",
+        "result": "10 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 0",
+        "result": "20 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "11 + 20",
+        "result": "31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(10 + 20 + 1)",
+        "result": "-31 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "31 + -31",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  },
+  {
+    "target": {
+      "isotopeId": "O-16",
+      "transfer": 2,
+      "transitDirection": "none"
+    },
+    "time": 112,
+    "trial": {
+      "isotopeId": "O-16",
+      "transfer": 1,
+      "transitDirection": "gain",
+      "targetTransfer": 2,
+      "guideSeconds": 82.72727272727272,
+      "note": ""
+    },
+    "state": {
+      "inputs": {
+        "isotopeId": "O-16",
+        "transfer": 1,
+        "transitDirection": "gain"
+      },
+      "target": {
+        "id": "O-16",
+        "z": 8,
+        "a": 16,
+        "symbol": "O",
+        "name": "Oxygen",
+        "neutronTarget": 8,
+        "electronTarget": 8,
+        "shells": [
+          2,
+          6
+        ],
+        "configuration": "1s2 2s2 2p4"
+      },
+      "protons": 8,
+      "neutrons": 8,
+      "massNumber": 16,
+      "initialAtomElectrons": 8,
+      "initialReservoirElectrons": 20,
+      "fixedReservoirPositiveUnits": 20,
+      "atomElectrons": 9,
+      "reservoirElectrons": 18,
+      "transitElectrons": 1,
+      "atomElectronChange": 1,
+      "reservoirElectronChange": -2,
+      "atomChargeUnits": -1,
+      "reservoirChargeUnits": 2,
+      "transitChargeUnits": -1,
+      "totalChargeUnits": 0,
+      "atomPositiveChargeC": 1.2817413072e-18,
+      "atomElectronChargeC": -1.4419589705999998e-18,
+      "atomChargeC": -1.602176634e-19,
+      "reservoirChargeC": 3.204353268e-19,
+      "transitChargeC": -1.602176634e-19,
+      "totalChargeC": 0,
+      "totalElectrons": 28,
+      "initialTotalElectrons": 28,
+      "electronResidual": 0,
+      "nucleonResidual": 0,
+      "formalNotation": "O−",
+      "chargeClass": "anion count",
+      "transferComplete": false,
+      "status": "Electron in transit — use all three charge accounts"
+    },
+    "snapshotLabel": "Guided transfer snapshot",
+    "workings": [
+      {
+        "key": "protons",
+        "title": "Fixed proton count",
+        "formula": "p = Z",
+        "substitution": "8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "neutrons",
+        "title": "Fixed neutron count",
+        "formula": "n = A - Z",
+        "substitution": "16 - 8",
+        "result": "8 count",
+        "unit": "count"
+      },
+      {
+        "key": "massNumber",
+        "title": "Nuclear mass-number check",
+        "formula": "A = p + n",
+        "substitution": "8 + 8",
+        "result": "16 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectrons",
+        "title": "Electrons in atomic account",
+        "formula": "eAtom = Z + completedGain - departingLossFlag",
+        "substitution": "8 + 1 - 0",
+        "result": "9 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectrons",
+        "title": "Electrons in reservoir account",
+        "formula": "eReservoir = 20 - completedGain - departingGainFlag",
+        "substitution": "20 - 1 - 1",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "transitElectrons",
+        "title": "Electrons in travelling account",
+        "formula": "eTransit = gainFlag + lossFlag",
+        "substitution": "1 + 0",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronChange",
+        "title": "Change in atomic electrons from neutral reference",
+        "formula": "delta eAtom = eAtom - Z",
+        "substitution": "9 - 8",
+        "result": "1 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronChange",
+        "title": "Change in reservoir electrons",
+        "formula": "delta eReservoir = eReservoir - 20",
+        "substitution": "18 - 20",
+        "result": "-2 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomChargeUnits",
+        "title": "Atomic net charge count",
+        "formula": "qAtom/e0 = Z - eAtom",
+        "substitution": "8 - 9",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "reservoirChargeUnits",
+        "title": "Reservoir net charge count",
+        "formula": "qReservoir/e0 = 20 - eReservoir",
+        "substitution": "20 - 18",
+        "result": "2 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "transitChargeUnits",
+        "title": "Travelling electron charge count",
+        "formula": "qTransit/e0 = -eTransit",
+        "substitution": "-1",
+        "result": "-1 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "totalChargeUnits",
+        "title": "Combined charge count",
+        "formula": "qTotal/e0 = qAtom/e0 + qReservoir/e0 + qTransit/e0",
+        "substitution": "-1 + 2 + -1",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "atomPositiveChargeC",
+        "title": "Fixed positive atomic charge",
+        "formula": "qPositive = Z * e0",
+        "substitution": "8 * 1.6021766339999999e-19",
+        "result": "1.2817413071999999e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomElectronChargeC",
+        "title": "Atomic electron charge",
+        "formula": "qElectrons = -eAtom * e0",
+        "substitution": "-9 * 1.6021766339999999e-19",
+        "result": "-1.4419589705999998e-18 C",
+        "unit": "C"
+      },
+      {
+        "key": "atomChargeC",
+        "title": "Atomic net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "reservoirChargeC",
+        "title": "Reservoir net charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "2 * 1.6021766339999999e-19",
+        "result": "3.2043532679999998e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "transitChargeC",
+        "title": "Travelling charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "-1 * 1.6021766339999999e-19",
+        "result": "-1.6021766339999999e-19 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalChargeC",
+        "title": "Combined charge in coulombs",
+        "formula": "Q = chargeUnits * e0",
+        "substitution": "0 * 1.6021766339999999e-19",
+        "result": "0 C",
+        "unit": "C"
+      },
+      {
+        "key": "totalElectrons",
+        "title": "Current total electron count",
+        "formula": "eTotal = eAtom + eReservoir + eTransit",
+        "substitution": "9 + 18 + 1",
+        "result": "28 count",
+        "unit": "count"
+      },
+      {
+        "key": "initialTotalElectrons",
+        "title": "Initial total electron count",
+        "formula": "eInitial = Z + 20",
+        "substitution": "8 + 20",
+        "result": "28 count",
+        "unit": "count"
+      },
+      {
+        "key": "electronResidual",
+        "title": "Electron conservation residual",
+        "formula": "difference = eTotal - eInitial",
+        "substitution": "28 - 28",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "nucleonResidual",
+        "title": "Nuclear identity residual",
+        "formula": "difference = p + n - A",
+        "substitution": "8 + 8 - 16",
+        "result": "0 count",
+        "unit": "count"
+      },
+      {
+        "key": "atomElectronsFromCharge",
+        "title": "Recover atomic electrons from charge count",
+        "formula": "eAtom = Z - qAtom/e0",
+        "substitution": "8 - -1",
+        "result": "9 count",
+        "unit": "count"
+      },
+      {
+        "key": "reservoirElectronsFromCharge",
+        "title": "Recover reservoir electrons from charge count",
+        "formula": "eReservoir = 20 - qReservoir/e0",
+        "substitution": "20 - 2",
+        "result": "18 count",
+        "unit": "count"
+      },
+      {
+        "key": "positiveUnits",
+        "title": "Combined fixed positive charge",
+        "formula": "positiveUnits = Z + 20",
+        "substitution": "8 + 20",
+        "result": "28 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "negativeUnits",
+        "title": "Combined electron charge",
+        "formula": "negativeUnits = -(eAtom + eReservoir + eTransit)",
+        "substitution": "-(9 + 18 + 1)",
+        "result": "-28 elementary-charge units",
+        "unit": "elementary-charge units"
+      },
+      {
+        "key": "chargeCrossCheck",
+        "title": "Check all fixed and electron charges",
+        "formula": "combinedUnits = positiveUnits + negativeUnits",
+        "substitution": "28 + -28",
+        "result": "0 elementary-charge units",
+        "unit": "elementary-charge units"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+@import './neutralizationCalorimeterStudio.css';
+.cx-zinc-evidence-studio .cx-zinc-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.cx-zinc-facts>div{padding:14px;border:1px solid var(--border);border-radius:12px;display:grid;gap:8px;overflow-wrap:anywhere}.cx-zinc-facts span{font-size:.8rem;opacity:.8}.cx-zinc-facts strong{font-size:.95rem}.cx-zinc-question{margin:24px 0;padding:24px;border:1px solid var(--border);border-radius:18px}.cx-zinc-question button{margin:5px;max-width:100%;white-space:normal}
+
+.cx-zinc-evidence-studio input[inputmode=decimal]{width:100%;min-width:0;padding:9px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px}
+/* Keep playback usable while the experiment remains visible. */
+.cx-zinc-evidence-studio .cx-viewer-theatre,.cx-zinc-evidence-studio .cx-viewer:fullscreen{padding-bottom:150px;scroll-padding-bottom:150px}
+.cx-zinc-evidence-studio .cx-viewer-theatre>.cx-transport,.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-transport{position:fixed;left:0;right:0;bottom:0;z-index:8;box-sizing:border-box;border-top:1px solid #496170;box-shadow:0 -8px 30px #08172255;background:#122935f7;backdrop-filter:blur(10px)}
+.cx-zinc-evidence-studio .cx-viewer-theatre .cx-cal-panel,.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-cal-panel{padding-bottom:150px}
+.cx-zinc-evidence-studio .cx-viewer-theatre>.cx-transport>button,.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-transport>button{min-width:44px;min-height:44px}
+.cx-zinc-evidence-studio .cx-viewer-theatre>.cx-transport input[type=range],.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-transport input[type=range]{min-height:28px}
+
+.cx-zinc-evidence-studio fieldset{min-width:0;border:1px solid var(--border);border-radius:12px;margin:14px 0;padding:12px}.cx-zinc-evidence-studio .cx-viewer:has(.cx-cal-live>svg) .cx-tools button[aria-label="Reset camera"]{display:none}
+
+.cx-zinc-evidence-studio:has(.cx-cal-live>svg) button[data-control=glass]{display:none}
+
+.cx-zinc-evidence-studio .cx-controls h2{font-size:20px;line-height:1.35;margin:12px 0 20px}.cx-zinc-evidence-studio .cx-controls label{display:grid;gap:9px;font-size:12px;line-height:1.5;margin:16px 0;min-width:0}.cx-zinc-evidence-studio .cx-controls label>strong{font-size:16px;font-weight:650}.cx-zinc-evidence-studio .cx-controls label>strong small{font-size:11px;font-weight:400}.cx-zinc-evidence-studio .cx-controls input[type=range]{width:100%;min-height:28px;accent-color:#9a86df}.cx-zinc-evidence-studio .cx-controls select{width:100%;min-height:44px}.cx-zinc-evidence-studio .cx-control-buttons,.cx-zinc-evidence-studio .cx-presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.cx-zinc-evidence-studio .cx-control-buttons button,.cx-zinc-evidence-studio .cx-presets button{padding:10px;border:1px solid var(--border);border-radius:9px;color:var(--purple);min-height:44px;white-space:normal}.cx-zinc-evidence-studio .cx-presets{display:grid}.cx-zinc-evidence-studio .cx-question{line-height:1.6;row-gap:6px}.cx-zinc-evidence-studio .cx-question>strong{font-size:15px}.cx-zinc-evidence-studio .cx-question>small{font-size:11px;line-height:1.7}
+
+
+
+/* Reserve the complete toolbar, format row and fixed transport above the scene. */
+@media(min-width:701px){.cx-zinc-evidence-studio .cx-viewer-theatre .cx-scene:not(.cx-portrait),.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-scene:not(.cx-portrait){width:min(100%,1400px,calc(max(180px,100dvh - 250px)*16/9))}}
+
+.cx-zinc-evidence-studio .cx-controls .cx-zinc-check{display:flex;align-items:center;gap:10px;font-size:12px}.cx-zinc-check input{width:20px;height:20px;flex:none}.cx-zinc-evidence-studio .cx-cal-panel>label+label{margin-top:12px}
+
+.cx-zinc-evidence-studio:has(.cx-cal-live>svg) button[data-control=support]{display:none}
+
+@media(max-height:500px) and (min-width:701px){
+ .cx-zinc-evidence-studio .cx-viewer-theatre>.cx-toolbar,.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-toolbar{padding:6px 12px}
+ .cx-zinc-evidence-studio .cx-viewer-theatre>.cx-scene-options,.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-scene-options{position:fixed;top:8px;right:150px;padding:0;z-index:5}
+ .cx-zinc-evidence-studio .cx-viewer-theatre>.cx-scene-options>span,.cx-zinc-evidence-studio .cx-viewer:fullscreen>.cx-scene-options>span{display:none}
+ .cx-zinc-evidence-studio .cx-viewer-theatre .cx-scene:not(.cx-portrait),.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-scene:not(.cx-portrait){width:100%;height:calc(100dvh - 160px);aspect-ratio:auto;flex:none;min-height:0}
+ .cx-zinc-evidence-studio .cx-viewer-theatre .cx-cal-frame:not(.portrait),.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-cal-frame:not(.portrait){height:100%;grid-template-columns:minmax(0,1fr) 270px;grid-template-rows:1fr}
+ .cx-zinc-evidence-studio .cx-viewer-theatre .cx-cal-frame:not(.portrait) .cx-cal-live,.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-cal-frame:not(.portrait) .cx-cal-live{height:100%;aspect-ratio:auto}
+ .cx-zinc-evidence-studio .cx-viewer-theatre .cx-cal-frame:not(.portrait) .cx-cal-panel,.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-cal-frame:not(.portrait) .cx-cal-panel{height:100%;max-height:none;overflow:auto}
+}
+
+.cx-zinc-evidence-studio .cx-zinc-player-selects{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin:10px 0}.cx-zinc-evidence-studio .cx-cal-panel h3{font-size:17px;line-height:1.3;margin:10px 0}.cx-zinc-evidence-studio .cx-tools button,.cx-zinc-evidence-studio input[inputmode=decimal],.cx-zinc-evidence-studio .cx-controls .cx-zinc-check{min-height:44px}.cx-zinc-evidence-studio .cx-viewer-theatre .cx-scene.cx-portrait,.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-scene.cx-portrait{width:min(100%,480px,calc(max(180px,100dvh - 300px)*9/16))}@media(max-width:600px){.cx-zinc-evidence-studio .cx-cal-panel h3{font-size:14px;margin:8px 0}}
+
+.cx-zinc-evidence-studio .cx-zinc-guidance{margin:10px 0;padding:10px;border-left:3px solid #a99be7;background:#112936;border-radius:6px}.cx-zinc-guidance>strong{font-size:13px;line-height:1.45;color:#d9d0ff}.cx-zinc-guidance>p{font-size:14px;line-height:1.5;color:#e2eff3;margin:8px 0 0}@media(max-width:600px){.cx-zinc-evidence-studio .cx-viewer-theatre .cx-scene.cx-portrait,.cx-zinc-evidence-studio .cx-viewer:fullscreen .cx-scene.cx-portrait{width:min(100%,480px,calc(max(180px,100dvh - 316px)*9/16))}}

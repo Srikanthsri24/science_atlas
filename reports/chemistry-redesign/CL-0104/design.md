@@ -1,0 +1,9 @@
+# CL-0104 · Grain surfaces and finite capacity
+
+Rebuild as a scene-first, matched preparation investigation. Individual graduated dissolution vessels, a paired bench, and separately labelled grain macros must show shrinking solid and outward transfer arrows tied to calculated dissolution. Grain arrows signify material transfer, not moving ions or molecular counts. Initial wireframes are size references, not extra salt. Preserve actual cube volumes, original spacing and embedded-solid mixture envelope. Explicitly state that fixed, separated, fully wetted grains omit gravity and contact shielding.
+
+Use initial area, current area and rate as distinct quantities. Compare reached-only additional-dissolution, changing-area and rate curves, and a material account which separates initially dissolved salt, newly dissolved salt and remaining added solid. A full vessel must not imply pure solution occupying the solid volume. Bulk reference capacity remains unchanged by grain count; zero flux is a kinetic control, not an equilibrium claim.
+
+120 s manual playback preserves the current model instant and advances the remaining interval to 300 model seconds. 240 s guide explains the changing surfaces, depleted fine grains, matched capacity, saturation and zero-flux controls. All 77 original worked blocks and 6 original observation tables are retained. Add calibrated vessel/true-grain-volume geometry with substitutions. Versioned notebook reads legacy records without overwriting their key; cache numeric table bundles per preparation to avoid repeatedly integrating 60 trajectories when editing student writing.
+
+Not verified until independent numerical checks, complete playback, every meaningful control, actual notebook/report persistence, responsive scenes and native camera interactions pass.

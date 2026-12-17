@@ -1,3 +1,4 @@
+import ChemistryPageBoundary from './ChemistryPageBoundary';
 import{chemistryLabDescriptions as labDescriptions,isChemistryLabImplemented}from'../../lib/chemistry/labPresentations';
 import {lazy,Suspense,useEffect,useState} from 'react';
 import {ArrowRight,ArrowLeft,FlaskConical,Download,Search,CheckCircle2,BookOpen,Layers} from 'lucide-react';
@@ -27,31 +28,31 @@ const OxygenBudgetLab=lazy(()=>import('./OxygenBudgetLab'));
 const FuelCalorimetryLab=lazy(()=>import('./FuelCalorimetryLab'));
 const CombustionChannelsLab=lazy(()=>import('./CombustionChannelsLab'));
 const CombustionTriangleLab=lazy(()=>import('./CombustionTriangleLab'));
-const AtomBalanceLab=lazy(()=>import('./AtomBalanceLab'));
-const OxideNeutralLab=lazy(()=>import('./OxideNeutralLab'));
-const MetalAcidLab=lazy(()=>import('./MetalAcidLab'));
-const MetalDisplacementLab=lazy(()=>import('./MetalDisplacementLab'));
-const CopperPlatingLab=lazy(()=>import('./CopperPlatingLab'));
-const WaterElectrolysisLab=lazy(()=>import('./WaterElectrolysisLab'));
-const IonicPhaseLab=lazy(()=>import('./IonicPhaseLab'));
-const SolutionConductivityLab=lazy(()=>import('./SolutionConductivityLab'));
-const ParticleArrangementsLab=lazy(()=>import('./ParticleArrangementsLab'));
-const ValencyMoleculesLab=lazy(()=>import('./ValencyMoleculesLab'));
-const SurfaceAreaLab=lazy(()=>import('./SurfaceAreaLab'));
-const PhaseIdentityLab=lazy(()=>import('./PhaseIdentityLab'));
-const SoapDetergentLab=lazy(()=>import('./SoapDetergentLab'));
-const CarbonateExposureLab=lazy(()=>import('./CarbonateExposureLab'));
-const FormalIonsLab=lazy(()=>import('./FormalIonsLab'));
-const NeutralAtomsLab=lazy(()=>import('./NeutralAtomsLab'));
-const WaterImpuritiesLab=lazy(()=>import('./WaterImpuritiesLab'));
-const StarchIodineLab=lazy(()=>import('./StarchIodineLab'));
-const FibreAbsorptionLab=lazy(()=>import('./FibreAbsorptionLab'));
-const SoapHardnessLab=lazy(()=>import('./SoapHardnessLab'));
-const ZincProtectionLab=lazy(()=>import('./ZincProtectionLab'));
-const SaltCorrosionLab=lazy(()=>import('./SaltCorrosionLab'));
-const CorrosionLab=lazy(()=>import('./CorrosionLab'));
-const ReactionSpeedLab=lazy(()=>import('./ReactionSpeedLab'));
-const SaltPrecipitationLab=lazy(()=>import('./SaltPrecipitationLab'));
+const AtomBalanceLab=lazy(()=>import('./studio/AtomConservationStudio'));
+const OxideNeutralLab=lazy(()=>import('./studio/OxideDemandStudio'));
+const MetalAcidLab=lazy(()=>import('./studio/AcidHydrogenStudio'));
+const MetalDisplacementLab=lazy(()=>import('./studio/MetalExchangeStudio'));
+const CopperPlatingLab=lazy(()=>import('./studio/CopperTransferStudio'));
+const WaterElectrolysisLab=lazy(()=>import('./studio/ElectrolysisCollectionStudio'));
+const IonicPhaseLab=lazy(()=>import('./studio/IonicMobilityStudio'));
+const SolutionConductivityLab=lazy(()=>import('./studio/ConductivityBenchStudio'));
+const ParticleArrangementsLab=lazy(()=>import('./studio/ParticleComparisonStudio'));
+const ValencyMoleculesLab=lazy(()=>import('./studio/MolecularConstructionStudio'));
+const SurfaceAreaLab=lazy(()=>import('./studio/GrainSurfaceStudio'));
+const PhaseIdentityLab=lazy(()=>import('./studio/PhaseMatterStudio'));
+const SoapDetergentLab=lazy(()=>import('./studio/DoseComparisonStudio'));
+const CarbonateExposureLab=lazy(()=>import('./studio/CarbonateFlowStudio'));
+const FormalIonsLab=lazy(()=>import('./studio/ChargeTransferStudio'));
+const NeutralAtomsLab=lazy(()=>import('./studio/AtomCountingStudio'));
+const WaterImpuritiesLab=lazy(()=>import('./studio/WaterSeparationStudio'));
+const StarchIodineLab=lazy(()=>import('./studio/IodineTransferStudio'));
+const FibreAbsorptionLab=lazy(()=>import('./studio/FibreProtocolStudio'));
+const SoapHardnessLab=lazy(()=>import('./studio/SoapDemandStudio'));
+const ZincProtectionLab=lazy(()=>import('./studio/ZincEvidenceStudio'));
+const SaltCorrosionLab=lazy(()=>import('./studio/SaltwaterEvidenceStudio'));
+const CorrosionLab=lazy(()=>import('./studio/CorrosionEvidenceStudio'));
+const ReactionSpeedLab=lazy(()=>import('./studio/ReactionPairStudio'));
+const SaltPrecipitationLab=lazy(()=>import('./studio/FinitePrecipitationStudio'));
 const FoodSolutionLab=lazy(()=>import('./studio/FoodProbeStudio'));
 const OxideWaterLab=lazy(()=>import('./studio/OxideStationsStudio'));
 const IndicatorDilutionLab=lazy(()=>import('./studio/PairedIndicatorDilutionStudio'));
@@ -154,7 +155,7 @@ const FloatingLab=lazy(()=>import('./studio/FloatingStudio'));
 const MagnetMaterialsLab=lazy(()=>import('./studio/MagnetMaterialsStudio'));
 const FlexibilityLab=lazy(()=>import('./studio/FlexibilityStudio'));
 
-export default function ChemistryHub({classId,labId,onExisting}:{classId?:string;labId?:string;onExisting:()=>void}){
+function ChemistryHubContent({classId,labId,onExisting}:{classId?:string;labId?:string;onExisting:()=>void}){
  const grade=chemistryClass(classId),[query,setQuery]=useState(''),[status,setStatus]=useState('all'),[limit,setLimit]=useState(36);
  useEffect(()=>setLimit(36),[grade,query,status]);
  if(labId==='CL-0001')return <Suspense fallback={<section className="panel">Preparing your material-sorting laboratory…</section>}><MaterialSortingLab/></Suspense>;
@@ -320,3 +321,5 @@ export default function ChemistryHub({classId,labId,onExisting}:{classId?:string
  {!filtered.length&&<section className="panel chem-empty"><Search size={30}/><h3>No investigations match these filters</h3><p>Try a different word or browse all classes.</p><button className="button secondary" onClick={()=>{setQuery('');setStatus('all')}}>Clear filters</button><a className="button primary" href="#chemistry">All classes</a></section>}{shown.length<filtered.length&&<button className="button secondary chem-show-more" onClick={()=>setLimit(n=>n+36)}>Show next {Math.min(36,filtered.length-shown.length)} investigations<ArrowRight size={16}/></button>}
  <p className="chem-catalog-note">The catalogue is the development programme. Planned entries are not counted as completed labs. Class paths are editorial learning recommendations; board alignment and independent scientific certification are tracked separately.</p></div>;
 }
+
+export default function ChemistryHub(props:Parameters<typeof ChemistryHubContent>[0]){return <ChemistryPageBoundary resetKey={props.labId?'lab:'+props.labId:props.classId?'class:'+props.classId:'catalog'}><ChemistryHubContent {...props}/></ChemistryPageBoundary>}

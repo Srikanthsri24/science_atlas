@@ -1,0 +1,29 @@
+✔ nominal reservoirs and conical filter envelopes preserve compartment volumes within capacity (116.64943ms)
+✔ filter paper transfer is continuous, clears glass funnel and precedes dry weighing eligibility (3.701012ms)
+✔ paused geometry is deterministic and rejects impossible current rinse stock (8.000345ms)
+✔ all four controls have complete observations and 192 distinct worked calculations (23.111344ms)
+✔ worked tare subtraction agrees with displayed gross and tare; mixed residues retain their separate contributions (20.412068ms)
+✔ report escapes text and reloads original inputs without accepting derived values (25.594334ms)
+✔ wet, empty and malformed trials cannot be saved as dry practical observations (9.811449ms)
+✔ trace rinse substitution uses expm1 and does not silently erase removed salt (4.940382ms)
+✔ unwashed finite aliquot independently balances retained salt, particles and water (12.820702ms)
+✔ finite rinse preserves pore carrier while removing trapped solute and adding tracked water (1.297232ms)
+✔ water and dissolved-only controls never invent suspended mass; incomplete retention contaminates dish residue (1.691395ms)
+✔ zero volume and zero hold-up controls have honest undefined ratios and no trapped salt (2.8535ms)
+✔ drying transfers only carrier to vapour and dry weighing is gated until its endpoint (1.140395ms)
+✔ parameter corners conserve each material independently and stay nonnegative (147.874361ms)
+✔ tiny positive rinsing is not erased by subtracting near-equal exponentials (0.760362ms)
+✔ 150second guide stages filtration then rinse then drying without calling presentation time kinetics (4.155899ms)
+✔ independent carrier, salt, particle and rinse accounts across1296preparations (128.222566ms)
+✔ two and four minute stories complete original150second protocol without replayed transfers (345.160258ms)
+✔ all polygonal liquid and cake envelopes invert to actual nominal volumes (0.993692ms)
+✔ retracted empty heads clear the complete lifted paper during lateral transfer (10.834521ms)
+✔ all192 original substitutions and four tables remain escaped and retained (14.938494ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2449.230038

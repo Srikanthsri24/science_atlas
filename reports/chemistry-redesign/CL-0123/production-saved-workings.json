@@ -1,0 +1,5090 @@
+[
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.5 / 65.38",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.0076475986540226375, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 65.38)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 65.38",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.0076475986540226375",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0.005000000000000001 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 65.38",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: (0.005000000000000001 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.3269",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8269 - 0.8269",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.012647598654 mol",
+      "substitution": "Substitution: 0.0076475986540226375 + 0.005000000000000001",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.012647598654 mol",
+      "substitution": "Substitution: 0.0076475986540226375 + 0.005000000000000001",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.5 / 65.38",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.0076475986540226375, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 65.38)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.1731 g",
+      "substitution": "Substitution: 0.5 - 0.3269",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: 0.005000000000000001 * 55.845",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.452325 g",
+      "substitution": "Substitution: 0.17309999999999998 + 0.27922500000000006",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.6538 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.0076475986540226375",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0.005000000000000001 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 55.845",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: (0.005000000000000001 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.45232500000000003 + 0.3269",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.7792250000000001 - 0.7792250000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.0076475986540226375 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.0026475986540226365 + 0.005000000000000001",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.5 / 65.38",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.0076475986540226375, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 65.38)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.1731 g",
+      "substitution": "Substitution: 0.5 - 0.3269",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.49083 g",
+      "substitution": "Substitution: 0.17309999999999998 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.6538 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.0076475986540226375",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0.005000000000000001 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: (0.005000000000000001 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.49083000000000004 + 0.3269",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.0076475986540226375 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00764759865402 mol",
+      "substitution": "Substitution: 0.0026475986540226365 + 0.005000000000000001",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 65.38",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0.005000000000000001 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 65.38",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: (0.005000000000000001 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.3269",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8269 - 0.8269",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 55.845",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 55.845",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.5 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.7792250000000001 - 0.7792250000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.0139533530307 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0.005000000000000001",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.0139533530307 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.220775 g",
+      "substitution": "Substitution: 0.5 - 0.27922500000000006",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.538505 g",
+      "substitution": "Substitution: 0.22077499999999994 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.55845 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.538505 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.00395335303071 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.5 / 63.546",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.007868315865672111, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 63.546)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 65.38",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.007868315865672111",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0.005000000000000001 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 65.38",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.3269 g",
+      "substitution": "Substitution: (0.005000000000000001 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.8269 g",
+      "substitution": "Substitution: 0.5 + 0.3269",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8269 - 0.8269",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.5 / 63.546",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.007868315865672111, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 63.546)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 55.845",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.007868315865672111",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 55.845",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.779225 g",
+      "substitution": "Substitution: 0.5 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.7792250000000001 - 0.7792250000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00786831586567 mol",
+      "substitution": "Substitution: 0.5 / 63.546",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * min(0.007868315865672111, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 63.546)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.007868315865672111",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.0128683158657 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.0128683158657 mol",
+      "substitution": "Substitution: 0.007868315865672111 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.0025 mol",
+      "substitution": "Substitution: 1 * 0.5 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.1396125 g",
+      "substitution": "Substitution: min(0.5, 0.0025000000000000005 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.3603875 g",
+      "substitution": "Substitution: 0.5 - 0.13961250000000003",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.158865 g",
+      "substitution": "Substitution: 0.0025000000000000005 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5192525 g",
+      "substitution": "Substitution: 0.36038749999999997 + 0.15886500000000003",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.0025 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.0025000000000000005)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 2 * 0.0025000000000000005",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0.5 1",
+      "substitution": "Substitution: 0.0025000000000000005 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.279225 1",
+      "substitution": "Substitution: 0.0025000000000000005 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.0025000000000000005 + 0.0025000000000000005)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.2984775 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.0025000000000000005 * 55.845) + (0.0025000000000000005 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5192525 + 0.29847750000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.006453353030710001 + 0.0025000000000000005",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.05 mol/L",
+      "substitution": "Substitution: 0.0025000000000000005 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.0025000000000000005 + 0.0025000000000000005",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.05 mol/L",
+      "substitution": "Substitution: 0.0025000000000000005 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * min(0, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "No initial coupon; conversion fraction is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.31773000000000007 - 0.31773000000000007",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 1 * 0",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "No initial target ions; conversion fraction is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: 0 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.5 - 0.5",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.1 L",
+      "substitution": "Substitution: 100 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.000895335303071 mol",
+      "substitution": "Substitution: 0.05 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.5 * 0.1",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.000895335303071 mol",
+      "substitution": "Substitution: 1 * min(0.0008953353030710002, 0.05)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.000895335303071 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0008953353030710002",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.05 g",
+      "substitution": "Substitution: min(0.05, 0.0008953353030710002 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.05 - 0.05",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.0568949771689 g",
+      "substitution": "Substitution: 0.0008953353030710002 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.0568949771689 g",
+      "substitution": "Substitution: 0 + 0.05689497716894978",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.0491046646969 mol",
+      "substitution": "Substitution: max(0, 0.05 - 0.0008953353030710002)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.00179067060614 mol",
+      "substitution": "Substitution: 2 * 0.0008953353030710002",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0.0179067060614 1",
+      "substitution": "Substitution: 0.0008953353030710002 / 0.05",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0008953353030710002 / 0.0008953353030710002",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.1 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.05",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.1 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.0008953353030710002 + 0.049104664696929)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.1 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.05",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 3.2273 g",
+      "substitution": "Substitution: 0.05 + 0.05 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 3.17040502283 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.0008953353030710002 * 55.845) + (0.049104664696929 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 3.2273 g",
+      "substitution": "Substitution: 0.05689497716894978 + 3.17040502283105",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 3.2273 - 3.2273",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.1",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.000895335303071 mol",
+      "substitution": "Substitution: 0.0008953353030710002 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.000895335303071 mol",
+      "substitution": "Substitution: 0 + 0.0008953353030710002",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol/L",
+      "substitution": "Substitution: 0.0008953353030710002 / 0.1",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0 + 0.05",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.0008953353030710002 + 0.049104664696929",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.491046646969 mol/L",
+      "substitution": "Substitution: 0.049104664696929 / 0.1",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.01 L",
+      "substitution": "Substitution: 10 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 2 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 0.01 * 0.01",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 1 * min(0.035813412122840005, 0.0001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 1 * 1 * 0.0001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.0055845 g",
+      "substitution": "Substitution: min(2, 0.0001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 1.9944155 g",
+      "substitution": "Substitution: 2 - 0.0055845",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.0063546 g",
+      "substitution": "Substitution: 0.0001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 2.0007701 g",
+      "substitution": "Substitution: 1.9944155 + 0.0063546",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.0001 - 0.0001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.0002 mol",
+      "substitution": "Substitution: 2 * 0.0001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.0001 / 0.0001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.00279225 1",
+      "substitution": "Substitution: 0.0001 / 0.035813412122840005",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 0.0001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.0002 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.0001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.0002 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.0001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.0002 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.0001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 2.0063546 g",
+      "substitution": "Substitution: 2 + 0.0001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.0055845 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.0001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 2.0063546 g",
+      "substitution": "Substitution: 2.0007701 + 0.0055845",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 2.0063546 - 2.0063546",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 0.035813412122840005 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 0.03571341212284 + 0.0001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.01 mol/L",
+      "substitution": "Substitution: 0.0001 / 0.01",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 0 + 0.0001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.0001 mol",
+      "substitution": "Substitution: 0.0001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.01",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.1 L",
+      "substitution": "Substitution: 100 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 2 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.5 * 0.1",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 1 * min(0.035813412122840005, 0.05)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 1 * 1 * 0.035813412122840005",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 2 g",
+      "substitution": "Substitution: min(2, 0.035813412122840005 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 2 - 2",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 2.27579908676 g",
+      "substitution": "Substitution: 0.035813412122840005 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 2.27579908676 g",
+      "substitution": "Substitution: 0 + 2.275799086757991",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.0141865878772 mol",
+      "substitution": "Substitution: max(0, 0.05 - 0.035813412122840005)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.0716268242457 mol",
+      "substitution": "Substitution: 2 * 0.035813412122840005",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0.716268242457 1",
+      "substitution": "Substitution: 0.035813412122840005 / 0.05",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.035813412122840005 / 0.035813412122840005",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.05",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.1 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.05",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.1 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.035813412122840005 + 0.014186587877159998)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.1 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.05",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 5.1773 g",
+      "substitution": "Substitution: 2 + 0.05 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 2.90150091324 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.035813412122840005 * 55.845) + (0.014186587877159998 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 5.1773 g",
+      "substitution": "Substitution: 2.275799086757991 + 2.901500913242009",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 5.177300000000001 - 5.177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.1",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 0.035813412122840005 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.0358134121228 mol",
+      "substitution": "Substitution: 0 + 0.035813412122840005",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.358134121228 mol/L",
+      "substitution": "Substitution: 0.035813412122840005 / 0.1",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0 + 0.05",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.05 mol",
+      "substitution": "Substitution: 0.035813412122840005 + 0.014186587877159998",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.141865878772 mol/L",
+      "substitution": "Substitution: 0.014186587877159998 / 0.1",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 * 0 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 0 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 1 * 0 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: min(0.5, 0 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 - 0",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.5 g",
+      "substitution": "Substitution: 0.5 + 0",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0 + 0.005000000000000001)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: (0 * 65.38) + (0 * 55.845) + (0.005000000000000001 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.31773000000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.0000833333333333 mol",
+      "substitution": "Substitution: 1 * 0.016666666666666666 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.00465375 g",
+      "substitution": "Substitution: min(0.5, 0.00008333333333333334 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.49534625 g",
+      "substitution": "Substitution: 0.5 - 0.004653750000000001",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.0052955 g",
+      "substitution": "Substitution: 0.00008333333333333334 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.50064175 g",
+      "substitution": "Substitution: 0.49534625 + 0.005295500000000001",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0.00491666666667 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.00008333333333333334)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.000166666666667 mol",
+      "substitution": "Substitution: 2 * 0.00008333333333333334",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 0.0166666666667 1",
+      "substitution": "Substitution: 0.00008333333333333334 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.0093075 1",
+      "substitution": "Substitution: 0.00008333333333333334 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.00008333333333333334 + 0.004916666666666667)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.31708825 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.00008333333333333334 * 55.845) + (0.004916666666666667 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.50064175 + 0.31708825000000007",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008870019697376668 + 0.00008333333333333334",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.00166666666667 mol/L",
+      "substitution": "Substitution: 0.00008333333333333334 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.00008333333333333334 + 0.004916666666666667",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.0983333333333 mol/L",
+      "substitution": "Substitution: 0.004916666666666667 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.220775 g",
+      "substitution": "Substitution: 0.5 - 0.27922500000000006",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.538505 g",
+      "substitution": "Substitution: 0.22077499999999994 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.55845 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.538505 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.00395335303071 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.220775 g",
+      "substitution": "Substitution: 0.5 - 0.27922500000000006",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.538505 g",
+      "substitution": "Substitution: 0.22077499999999994 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.55845 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.538505 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.00395335303071 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.220775 g",
+      "substitution": "Substitution: 0.5 - 0.27922500000000006",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.538505 g",
+      "substitution": "Substitution: 0.22077499999999994 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.55845 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.538505 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.00395335303071 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ],
+  [
+    {
+      "formula": "VL = VmL / 1000",
+      "reason": "",
+      "result": "Result: 0.05 L",
+      "substitution": "Substitution: 50 / 1000",
+      "title": "Convert solution volume"
+    },
+    {
+      "formula": "nA = mA / MA",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.5 / 55.845",
+      "title": "Initial coupon amount"
+    },
+    {
+      "formula": "nB = cB × VL",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.1 * 0.05",
+      "title": "Initial target-ion amount"
+    },
+    {
+      "formula": "xmax = allowedFlag × min(nA, nB)",
+      "reason": "The allowed flag encodes only the selected Zn > Fe > Cu divalent displacement channel.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * min(0.008953353030710001, 0.005000000000000001)",
+      "title": "Maximum selected reaction extent"
+    },
+    {
+      "formula": "x = contactFlag × progress × xmax",
+      "reason": "Progress is an explanatory control, not a measured reaction rate or elapsed laboratory time.",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 1 * 1 * 0.005000000000000001",
+      "title": "Controlled reacted extent"
+    },
+    {
+      "formula": "mA,dissolved = min(mA, x × MA)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: min(0.5, 0.005000000000000001 * 55.845)",
+      "title": "Original coupon dissolved"
+    },
+    {
+      "formula": "mA,remaining = mA - mA,dissolved",
+      "reason": "",
+      "result": "Result: 0.220775 g",
+      "substitution": "Substitution: 0.5 - 0.27922500000000006",
+      "title": "Original coupon remaining"
+    },
+    {
+      "formula": "mB,deposit = x × MB",
+      "reason": "",
+      "result": "Result: 0.31773 g",
+      "substitution": "Substitution: 0.005000000000000001 * 63.546",
+      "title": "Target metal deposited"
+    },
+    {
+      "formula": "msolid = mA,remaining + mB,deposit",
+      "reason": "Original coupon and deposited metal are separate material accounts.",
+      "result": "Result: 0.538505 g",
+      "substitution": "Substitution: 0.22077499999999994 + 0.31773000000000007",
+      "title": "Retained solid assembly"
+    },
+    {
+      "formula": "nB,remaining = max(0, nB - x)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: max(0, 0.005000000000000001 - 0.005000000000000001)",
+      "title": "Target cations remaining"
+    },
+    {
+      "formula": "ne = 2 × x",
+      "reason": "No solvated electrons or external electrical source is implied.",
+      "result": "Result: 0.01 mol",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Formal interfacial electron transfer"
+    },
+    {
+      "formula": "fB = x / nB",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.005000000000000001",
+      "title": "Target-ion conversion"
+    },
+    {
+      "formula": "fA = x / nA",
+      "reason": "",
+      "result": "Result: 0.55845 1",
+      "substitution": "Substitution: 0.005000000000000001 / 0.008953353030710001",
+      "title": "Original coupon conversion"
+    },
+    {
+      "formula": "nSO4 = nB,initial",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001",
+      "title": "Spectator sulfate amount"
+    },
+    {
+      "formula": "positiveEq = 2 × nB,initial",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * 0.005000000000000001",
+      "title": "Initial cation charge account"
+    },
+    {
+      "formula": "positiveEqFinal = 2 × sum(finalBathMol)",
+      "reason": "",
+      "result": "Result: 0.01 mol charge equivalents",
+      "substitution": "Substitution: 2 * (0 + 0.005000000000000001 + 0)",
+      "title": "Final cation charge account"
+    },
+    {
+      "formula": "negativeEq = -2 × nSO4",
+      "reason": "",
+      "result": "Result: -0.01 mol charge equivalents",
+      "substitution": "Substitution: -2 * 0.005000000000000001",
+      "title": "Spectator negative charge account"
+    },
+    {
+      "formula": "minitial = mA + nB × MB",
+      "reason": "Relevant-metal mass excludes unchanged water and sulfate; it is not total solution mass.",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.5 + 0.005000000000000001 * 63.546",
+      "title": "Initial relevant-metal mass"
+    },
+    {
+      "formula": "mbath = sum(finalBathMol × elementMolarMass)",
+      "reason": "",
+      "result": "Result: 0.279225 g",
+      "substitution": "Substitution: (0 * 65.38) + (0.005000000000000001 * 55.845) + (0 * 63.546)",
+      "title": "Final dissolved-metal mass"
+    },
+    {
+      "formula": "mfinal = msolid + mbath",
+      "reason": "",
+      "result": "Result: 0.81773 g",
+      "substitution": "Substitution: 0.538505 + 0.27922500000000006",
+      "title": "Final relevant-metal mass"
+    },
+    {
+      "formula": "residual = mfinal - minitial",
+      "reason": "Floating-point diagnostic only, not experimental error.",
+      "result": "Result: 0 g",
+      "substitution": "Substitution: 0.8177300000000001 - 0.8177300000000001",
+      "title": "Numerical mass-account residual"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 + 0",
+      "title": "Zn final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Zn final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.008953353030710001 + 0",
+      "title": "Fe initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.00895335303071 mol",
+      "substitution": "Substitution: 0.00395335303071 + 0.005000000000000001",
+      "title": "Fe final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0.1 mol/L",
+      "substitution": "Substitution: 0.005000000000000001 / 0.05",
+      "title": "Fe final bath concentration"
+    },
+    {
+      "formula": "ninitial = initialSolid + initialBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0 + 0.005000000000000001",
+      "title": "Cu initial element account"
+    },
+    {
+      "formula": "nfinal = finalSolid + finalBath",
+      "reason": "",
+      "result": "Result: 0.005 mol",
+      "substitution": "Substitution: 0.005000000000000001 + 0",
+      "title": "Cu final element account"
+    },
+    {
+      "formula": "cfinal = finalBath / VL",
+      "reason": "",
+      "result": "Result: 0 mol/L",
+      "substitution": "Substitution: 0 / 0.05",
+      "title": "Cu final bath concentration"
+    }
+  ]
+]

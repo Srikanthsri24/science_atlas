@@ -1,0 +1,238 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0103 · CLASS 7 · REACTION SPEED
+  - heading "More gas collected. Still reacting faster?" [level=1]
+  - paragraph: Compare the piston positions. Then compare their speeds.
+  - paragraph: Two matched virtual peroxide preparations feed freely moving gas syringes. Follow the same model clock, watch reactant depletion, and distinguish the total gas collected from the current rate of expansion. The independent first-order coefficients are assumed teaching values.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Reaction speed presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate paired reaction speeds · 120s"
+  - text: Inspect
+  - combobox "Reaction speed 2D inspection":
+    - option "Paired gas-syringe apparatus" [selected]
+    - option "Cumulative gas curves"
+    - option "Current gas-rate curves"
+  - button "Labels" [pressed]
+  - img "Two matched reaction vessels feed moving gas-syringe pistons":
+    - generic: REACTION SPEED · TWO MATCHED PREPARATIONS
+    - generic: "0"
+    - generic: "30"
+    - generic: "60"
+    - generic: "90"
+    - generic: "120"
+    - generic: "150"
+    - generic: Cell A
+    - generic: 0mL · 0.5284mL/s
+    - generic: k=0.018s⁻¹ · 0% converted
+    - generic: "0"
+    - generic: "30"
+    - generic: "60"
+    - generic: "90"
+    - generic: "120"
+    - generic: "150"
+    - generic: Cell B
+    - generic: 0mL · 0.1761mL/s
+    - generic: k=0.006s⁻¹ · 0% converted
+    - generic: Model clock 0s · gas increment,not pure O₂
+    - generic: Matched liquid volumes · piston displacement follows generated gas
+  - generic "Reaction speed live readings":
+    - article:
+      - strong: Cell A · k 0.018 s⁻¹
+      - generic: Syringe increment 0 mL
+      - generic: Current gas rate 0.52842 mL/s
+      - generic: Mean gas rate unavailable at initial instant
+      - generic: Peroxide converted 0%
+      - generic: Peroxide remaining 0.0024 mol
+      - generic: Generated oxygen 0 mol
+      - generic: Mixed-gas oxygen 20.95 mol%
+      - generic: Mass residual 0 g
+    - article:
+      - strong: Cell B · k 0.006 s⁻¹
+      - generic: Syringe increment 0 mL
+      - generic: Current gas rate 0.17614 mL/s
+      - generic: Mean gas rate unavailable at initial instant
+      - generic: Peroxide converted 0%
+      - generic: Peroxide remaining 0.0024 mol
+      - generic: Generated oxygen 0 mol
+      - generic: Mixed-gas oxygen 20.95 mol%
+      - generic: Mass residual 0 g
+    - article:
+      - strong: Common model clock · 0 s
+      - generic: "Greater total gas: equal"
+      - generic: "Greater current gas rate: A"
+      - generic: "Rate crossover: 91.551 s"
+      - generic: Gas 298.15 K · 101.33 kPa
+      - generic: Matched liquid 40 mL · 0.06 mol/L
+    - paragraph: Original air remains in the connected headspace and syringe. The measured increment follows added oxygen;the syringe is not filled with pure oxygen. Assumed first-order kinetics and ideal constant-pressure collection.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Choose a model time and compare both cells. Gas volume accumulates; the curve slope shows the current rate.
+  - generic: "120-second guide: 10s preparation, 100s advancement through 180 model seconds, and 10s interpretation. Read the separate model clock. The rate law and gas assumptions are stated in the practical."
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Reaction speed guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Match preparations. Vary rate." [level=2]
+    - text: "Liquid per cell: 40 mL"
+    - slider "Reaction speed volumeMl": "40"
+    - text: "Initial peroxide concentration: 0.06 mol/L"
+    - slider "Reaction speed concentrationMolL": "0.06"
+    - text: "Assumed cell A coefficient: 0.018 s⁻¹"
+    - slider "Reaction speed kA": "0.018"
+    - text: "Assumed cell B coefficient: 0.006 s⁻¹"
+    - slider "Reaction speed kB": "0.006"
+    - text: "Constant gas temperature: 298.15 K"
+    - slider "Reaction speed temperatureK": "298.15"
+    - text: "Constant external pressure: 101.33 kPa"
+    - slider "Reaction speed pressureKpa": "101.325"
+    - paragraph: Preparation changes reset model time. Gas temperature changes expansion only; it does not silently change the independently chosen coefficients.
+    - text: "Elapsed model time: 0 s"
+    - slider "Reaction speed elapsedS": "0"
+    - button "Matched preparations · A starts faster"
+    - button "Reverse the coefficients"
+    - button "Equal coefficients"
+    - button "Cell A zero-rate control"
+    - button "Water controls"
+    - button "Maximum gas expansion"
+    - button "Compare at 180 model seconds"
+    - button "Compare at 300 model seconds"
+    - button "Record reaction-speed observation"
+    - status: "Notebook: 0 paired observations · 0 worked calculations."
+    - paragraph: The original air and newly generated oxygen share the gas space. A syringe increment is not a measurement of a syringe containing pure oxygen.
+  - heading "Observations and exam-style practical" [level=2]
+  - list:
+    - listitem: "Write an aim: compare total gas collected and current rate in two matched virtual preparations. Predict whether one cell will always have the greater rate."
+    - listitem: Record liquid volume, initial concentration, both assumed coefficients, gas temperature and external pressure. Keep preparations matched; zero concentration is a water control.
+    - listitem: Start with zero syringe increments. Run the guide, pause at several model times, and record each paired observation. The 100-second moving part represents 180 model seconds; read the model clock rather than treating guide time as elapsed reaction time.
+    - listitem: Complete the paired state, gas and mass tables. Record the gas increment separately from original headspace. The syringe contains a gas mixture; generated oxygen amount refers to the whole connected gas space.
+    - listitem: Apply n₀=C₀V/1000, n_left=n₀exp(−kt), n_O₂=(n₀−n_left)/2 and ΔV=n_O₂RT/P. Show values, units and results. Compare the current gas slope with the mean gas increment divided by elapsed time.
+    - listitem: Repeat with equal, reversed and zero coefficients. Compare predictions at the calculated rate-crossover time where accessible. A greater accumulated gas volume does not guarantee a greater current rate.
+    - listitem: Write the result using recorded evidence, then explain depletion and conservation. Distinguish your observations from the assumed first-order model. Add limitations and a separate student conclusion.
+  - text: Aim and prediction
+  - textbox "Reaction speed practical plan"
+  - region "Reaction speed preparation observations":
+    - table "Reaction speed preparation observations":
+      - caption: Reaction speed preparation observations
+      - rowgroup:
+        - row "Trial Liquid mL per cell Initial peroxide mol/L kA s⁻¹ kB s⁻¹ Elapsed model s Gas K External kPa Student observation":
+          - columnheader "Trial"
+          - columnheader "Liquid mL per cell"
+          - columnheader "Initial peroxide mol/L"
+          - columnheader "kA s⁻¹"
+          - columnheader "kB s⁻¹"
+          - columnheader "Elapsed model s"
+          - columnheader "Gas K"
+          - columnheader "External kPa"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Paired reaction-state observations":
+    - table "Paired reaction-state observations":
+      - caption: Paired reaction-state observations
+      - rowgroup:
+        - row "Trial Cell Coefficient s⁻¹ Initial peroxide mol Remaining fraction Conversion fraction Remaining peroxide mol Consumed peroxide mol Reaction extent mol Remaining peroxide mol/L Peroxide disappearance mol/L/s Stoichiometric reaction rate mol/L/s Oxygen generation mol/s Coefficient half-life s Coefficient90% time s Gas-inferred k s⁻¹":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Coefficient s⁻¹"
+          - columnheader "Initial peroxide mol"
+          - columnheader "Remaining fraction"
+          - columnheader "Conversion fraction"
+          - columnheader "Remaining peroxide mol"
+          - columnheader "Consumed peroxide mol"
+          - columnheader "Reaction extent mol"
+          - columnheader "Remaining peroxide mol/L"
+          - columnheader "Peroxide disappearance mol/L/s"
+          - columnheader "Stoichiometric reaction rate mol/L/s"
+          - columnheader "Oxygen generation mol/s"
+          - columnheader "Coefficient half-life s"
+          - columnheader "Coefficient90% time s"
+          - columnheader "Gas-inferred k s⁻¹"
+      - rowgroup
+  - region "Gas collection and rates":
+    - table "Gas collection and rates":
+      - caption: Gas collection and rates
+      - rowgroup:
+        - row "Trial Cell Generated oxygen mol Original headspace mL Original air mol All gas mol Mixed-gas oxygen mole fraction All gas volume mL Syringe volume increment mL Maximum gas increment mL Current gas rate mL/s Mean gas rate mL/s":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Generated oxygen mol"
+          - columnheader "Original headspace mL"
+          - columnheader "Original air mol"
+          - columnheader "All gas mol"
+          - columnheader "Mixed-gas oxygen mole fraction"
+          - columnheader "All gas volume mL"
+          - columnheader "Syringe volume increment mL"
+          - columnheader "Maximum gas increment mL"
+          - columnheader "Current gas rate mL/s"
+          - columnheader "Mean gas rate mL/s"
+      - rowgroup
+  - region "Material mass and reactive-atom closure":
+    - table "Material mass and reactive-atom closure":
+      - caption: Material mass and reactive-atom closure
+      - rowgroup:
+        - row "Trial Cell Initial peroxide g Original solvent g Remaining peroxide g Created water mol Created water g Oxygen g Original air g Liquid contents g Gas contents g Initial contents g Final contents g Mass residual g Reactive hydrogen residual mol atoms Reactive oxygen residual mol atoms":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Initial peroxide g"
+          - columnheader "Original solvent g"
+          - columnheader "Remaining peroxide g"
+          - columnheader "Created water mol"
+          - columnheader "Created water g"
+          - columnheader "Oxygen g"
+          - columnheader "Original air g"
+          - columnheader "Liquid contents g"
+          - columnheader "Gas contents g"
+          - columnheader "Initial contents g"
+          - columnheader "Final contents g"
+          - columnheader "Mass residual g"
+          - columnheader "Reactive hydrogen residual mol atoms"
+          - columnheader "Reactive oxygen residual mol atoms"
+      - rowgroup
+  - region "Cumulative and instantaneous comparisons":
+    - table "Cumulative and instantaneous comparisons":
+      - caption: Cumulative and instantaneous comparisons
+      - rowgroup:
+        - row "Trial A−B gas increment mL A−B current gas rate mL/s Greater total gas Greater current rate Rate crossover s":
+          - columnheader "Trial"
+          - columnheader "A−B gas increment mL"
+          - columnheader "A−B current gas rate mL/s"
+          - columnheader "Greater total gas"
+          - columnheader "Greater current rate"
+          - columnheader "Rate crossover s"
+      - rowgroup
+  - paragraph: Pause the guide or choose an elapsed model time, then record. Each trial stores both cell observations under the same conditions.
+  - generic "Advanced formulas, substitution and worked calculations"
+  - option "Cell A · 38 results" [selected]
+  - option "Cell B · 38 results"
+  - option "Comparisons · 3 results"
+  - option "All 79 worked results"
+  - text: Student result and conclusion
+  - textbox "Reaction speed practical conclusion"
+  - list:
+    - listitem: Coefficients are zero or between1e−6 and0.04s⁻¹ within the supported numerical model. The independent coefficients are assumed teaching values, not measured peroxide catalyst calibrations. First-order behaviour is a stated approximation under fixed conditions; actual reaction orders and coefficients require experimental determination.
+    - listitem: Gas temperature is held constant and affects ideal expansion only. Changing it does not automatically change either chosen coefficient. No Arrhenius law, exothermic warming or heat transfer is predicted.
+    - listitem: The freely moving syringe maintains the specified external pressure. Initial dry air with an assumed 20.95% oxygen mole fraction fills the flask headspace, and newly generated oxygen mixes throughout the gas space. Syringe displacement measures added gas volume, not a syringe containing pure oxygen.
+    - listitem: Tubing hold-up, liquid vapour, leakage, piston friction, oxygen dissolution and gas-mixing delay are neglected. Moving hose markers indicate flux and are not an additional material inventory or a physical bubble-size prediction.
+    - listitem: Nominal initial liquid density is 1g/mL and liquid volume is held fixed while liquid mass changes. The model does not certify real density or reaction-volume changes. Initial air uses a fixed approximate molar mass.
+    - listitem: Half-life and 90% time characterize the coefficient even when no reactant is prepared; a water control has no observed reaction half-life. At the initial instant mean rate and inferred coefficient are unavailable. At zero coefficient the conversion times are unavailable.
+    - listitem: Mass includes liquid and the connected gas; apparatus tare is excluded. Reactive-atom balances track the peroxide and newly created products; unchanged original solvent is separately conserved. Computational display digits are not experimental precision.
+    - listitem: This is a supervised virtual investigation, not instructions for building a sealed peroxide apparatus. Reports contain model-derived observations and student-written interpretation, not physical measurements.
+  - button "Download reaction-speed practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

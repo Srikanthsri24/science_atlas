@@ -1,0 +1,263 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - button "Toggle navigation":
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 7 chemistry":
+    - /url: "#chemistry/7"
+  - generic: CL-0104 · CLASS 7 · SURFACE AREA AND DISSOLUTION
+  - heading "Smaller grains. More surface. More dissolved?" [level=1]
+  - paragraph: Keep the salt mass equal. Follow the changing surfaces.
+  - paragraph: Compare equal salt masses divided into different numbers of fully wetted grains. Watch the grains shrink, then compare current rate with available solvent capacity. The model separates initially dissolved salt from additional material entering solution.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Surface area presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate shrinking grain surfaces · 120s"
+  - text: Inspect
+  - combobox "Surface area 2D inspection":
+    - option "Matched dissolution cells" [selected]
+    - option "Cell A grain close-up"
+    - option "Cell B grain close-up"
+    - option "Additional dissolved salt curves"
+    - option "Exposed surface area curves"
+    - option "Current dissolution rate curves"
+  - button "Labels" [pressed]
+  - img "Matched salt dissolution cells showing front grain layers":
+    - generic: SURFACE AREA · SAME SALT MASS
+    - generic: Model time 0s · capacity 14.4g per cell
+    - generic: A · 1 prepared grain
+    - generic: 8g solid
+    - generic: B · 64 prepared grains
+    - generic: 8g solid
+    - generic: Cell A
+    - generic: Area 14.32cm²
+    - generic: New dissolved 0g
+    - generic: Rate 0.04296g/s
+    - generic: Cell B
+    - generic: Area 57.27cm²
+    - generic: New dissolved 0g
+    - generic: Rate 0.1718g/s
+    - generic: Front grain layer shown · depth layers represented in 3D
+  - generic "Surface area live readings":
+    - article:
+      - strong: Cell A · 1 prepared grain
+      - generic: Grain edge 1.5448 cm
+      - generic: Exposed area 14.319 cm²
+      - generic: Added solid remaining 8 g
+      - generic: Additional dissolved 0 g
+      - generic: Current rate 0.042956 g/s
+      - generic: Mean rate unavailable at initial instant
+      - generic: Current saturation 0%
+      - generic: "Condition: dissolving"
+    - article:
+      - strong: Cell B · 64 prepared grains
+      - generic: Grain edge 0.3862 cm
+      - generic: Exposed area 57.275 cm²
+      - generic: Added solid remaining 8 g
+      - generic: Additional dissolved 0 g
+      - generic: Current rate 0.17182 g/s
+      - generic: Mean rate unavailable at initial instant
+      - generic: Current saturation 0%
+      - generic: "Condition: dissolving"
+    - article:
+      - strong: Matched preparation · 0 model s
+      - generic: Total dissolved capacity 14.4 g
+      - generic: Initially dissolved 0 g
+      - generic: Equilibrium additional limit 8 g
+      - generic: "Greater additional amount: equal"
+      - generic: "Greater current rate: B"
+      - generic: Initial area B/A 4
+      - generic: Initial rate B/A 4
+    - paragraph: Changing grain count changes exposed area, not salt mass or solvent capacity. Fixed 25°C; fully wetted separated cubes and a chosen mass flux. Initially dissolved salt is separate from newly dissolved material.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Change grain counts while matching mass and water. Compare surface area, new dissolved salt and the remaining capacity at the same model time.
+  - generic: "120-second guide: 10s preparation, 100s advancement through 180 model seconds, and 10s interpretation. Follow guide reveals a magnified shrinking grain for 70s. Flux and fully wetted grain assumptions are stated in the practical."
+  - button "Watch how it works · 120 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Surface area guide timeline": "0"
+  - text: 0.0 / 120 s
+  - complementary:
+    - heading "Same material. Different grain size." [level=2]
+    - text: "Water per cell: 40 g"
+    - slider "Surface area waterG": "40"
+    - text: "Added solid per cell: 8 g"
+    - slider "Surface area saltG": "8"
+    - text: "Initial saturation fraction: 0 fraction"
+    - slider "Surface area initialSaturation": "0"
+    - text: "Chosen unsaturated flux: 0.003 g/cm²/s"
+    - slider "Surface area fluxGcm2S": "0.003"
+    - text: Cell A prepared grains
+    - combobox "Surface area grainsA":
+      - option "1 equal grain" [selected]
+      - option "8 equal grains"
+      - option "27 equal grains"
+      - option "64 equal grains"
+      - option "125 equal grains"
+      - option "216 equal grains"
+    - text: Cell B prepared grains
+    - combobox "Surface area grainsB":
+      - option "1 equal grain"
+      - option "8 equal grains"
+      - option "27 equal grains"
+      - option "64 equal grains" [selected]
+      - option "125 equal grains"
+      - option "216 equal grains"
+    - paragraph: Preparation changes reset model time. A greater count means smaller initial grains at the same added mass. Initial saturation controls the salt already dissolved before the added grains enter the comparison.
+    - text: "Elapsed model time: 0 s"
+    - slider "Surface area elapsedS": "0"
+    - button "One grain versus 64"
+    - button "Reverse grain counts"
+    - button "Equal grain counts"
+    - button "Initially saturated water"
+    - button "Nearly saturated water"
+    - button "Limited remaining capacity"
+    - button "Critical capacity loading"
+    - button "Zero-flux control"
+    - button "Fine grains exhaust first"
+    - button "Compare at 180 model seconds"
+    - button "Compare at 300 model seconds"
+    - button "Record surface-area observation"
+    - status: "Notebook: 0 paired observations · 0 worked calculations."
+    - paragraph: Capacity is a limit; it does not guarantee that the full amount has dissolved at the selected time. All observations here are calculated from the stated virtual model.
+  - heading "Observations and exam-style practical" [level=2]
+  - list:
+    - listitem: "Write the aim: compare equal added salt masses split into different numbers of grains. Predict which will dissolve more quickly and whether the final capacity will change."
+    - listitem: Record water mass, added solid mass, initial saturation fraction, both grain counts, chosen flux and model time. Both cells share all preparation conditions except the grain count.
+    - listitem: "Record the initial edges and exposed areas before starting. Compare one grain with 64 equal grains: for equal mass the smaller edges give more total exposed area. The fully wetted, separated-grain assumption is part of this model."
+    - listitem: Run the guide and pause at several model times. Record remaining solid, additional dissolved salt, current area, capacity and rates for both cells. The moving 100-second guide interval represents 180 model seconds; use the model clock.
+    - listitem: Apply capacity=0.36×water mass and a₀=cbrt(m₀/(ρN)). Calculate area=6Na², driving fraction=max(0,1−d_total/capacity), and rate=flux×area×driving fraction. Use the numerical edge-loss result for the current shrinking shape; do not substitute initial area as if it never changed.
+    - listitem: Repeat with equal or reversed grain counts, pre-saturated water, excess solid and zero flux. Separate the equilibrium limit from the amount actually dissolved by the selected time. A faster start does not guarantee a greater rate after the finer sample is depleted.
+    - listitem: Check dissolved plus remaining salt against the original salt account. Include the initially dissolved salt in the total; it is not newly dissolved from the added grains. Write the result, a student conclusion, and the model limitations.
+  - text: Aim and prediction
+  - textbox "Surface area practical plan"
+  - region "Surface area preparation observations":
+    - table "Surface area preparation observations":
+      - caption: Surface area preparation observations
+      - rowgroup:
+        - row "Trial Water g per cell Added solid g per cell Initial saturation fraction Cell A grains Cell B grains Chosen flux g/cm²/s Elapsed model s Student observation":
+          - columnheader "Trial"
+          - columnheader "Water g per cell"
+          - columnheader "Added solid g per cell"
+          - columnheader "Initial saturation fraction"
+          - columnheader "Cell A grains"
+          - columnheader "Cell B grains"
+          - columnheader "Chosen flux g/cm²/s"
+          - columnheader "Elapsed model s"
+          - columnheader "Student observation"
+      - rowgroup
+  - region "Grain geometry and exposed area":
+    - table "Grain geometry and exposed area":
+      - caption: Grain geometry and exposed area
+      - rowgroup:
+        - row "Trial Cell Prepared grain count Fractional edge loss Initial edge cm Current edge cm Initial exposed area cm² Current exposed area cm² Initial solid volume mL Current solid volume mL":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Prepared grain count"
+          - columnheader "Fractional edge loss"
+          - columnheader "Initial edge cm"
+          - columnheader "Current edge cm"
+          - columnheader "Initial exposed area cm²"
+          - columnheader "Current exposed area cm²"
+          - columnheader "Initial solid volume mL"
+          - columnheader "Current solid volume mL"
+      - rowgroup
+  - region "Available capacity and equilibrium limits":
+    - table "Available capacity and equilibrium limits":
+      - caption: Available capacity and equilibrium limits
+      - rowgroup:
+        - row "Trial Cell Total dissolved capacity g Initially dissolved salt g Initially available capacity g Equilibrium additional dissolution g Equilibrium residual solid g Loading ratio alpha Initial driving fraction delta Limiting edge ratio":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Total dissolved capacity g"
+          - columnheader "Initially dissolved salt g"
+          - columnheader "Initially available capacity g"
+          - columnheader "Equilibrium additional dissolution g"
+          - columnheader "Equilibrium residual solid g"
+          - columnheader "Loading ratio alpha"
+          - columnheader "Initial driving fraction delta"
+          - columnheader "Limiting edge ratio"
+      - rowgroup
+  - region "Dissolved material, phases and mass closure":
+    - table "Dissolved material, phases and mass closure":
+      - caption: Dissolved material, phases and mass closure
+      - rowgroup:
+        - row "Trial Cell Additional dissolved salt g Remaining added solid g All dissolved salt g All salt accounted g Water volume mL Solution contents g Solution volume mL Solid material volume mL Mixture envelope mL Initial whole contents g Final whole contents g Mass residual g Salt residual g":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Additional dissolved salt g"
+          - columnheader "Remaining added solid g"
+          - columnheader "All dissolved salt g"
+          - columnheader "All salt accounted g"
+          - columnheader "Water volume mL"
+          - columnheader "Solution contents g"
+          - columnheader "Solution volume mL"
+          - columnheader "Solid material volume mL"
+          - columnheader "Mixture envelope mL"
+          - columnheader "Initial whole contents g"
+          - columnheader "Final whole contents g"
+          - columnheader "Mass residual g"
+          - columnheader "Salt residual g"
+      - rowgroup
+  - region "Dissolution rates and current condition":
+    - table "Dissolution rates and current condition":
+      - caption: Dissolution rates and current condition
+      - rowgroup:
+        - row "Trial Cell Shrinkage scale beta s⁻¹ Initial dissolution rate g/s Current dissolution rate g/s Mean dissolution rate g/s Added solid converted fraction Remaining driving fraction Current saturation fraction Edge shrink speed cm/s Added solid exhausted Model condition":
+          - columnheader "Trial"
+          - columnheader "Cell"
+          - columnheader "Shrinkage scale beta s⁻¹"
+          - columnheader "Initial dissolution rate g/s"
+          - columnheader "Current dissolution rate g/s"
+          - columnheader "Mean dissolution rate g/s"
+          - columnheader "Added solid converted fraction"
+          - columnheader "Remaining driving fraction"
+          - columnheader "Current saturation fraction"
+          - columnheader "Edge shrink speed cm/s"
+          - columnheader "Added solid exhausted"
+          - columnheader "Model condition"
+      - rowgroup
+  - region "Paired surface-area comparisons":
+    - table "Paired surface-area comparisons":
+      - caption: Paired surface-area comparisons
+      - rowgroup:
+        - row "Trial Initial area B/A Current area B/A Initial rate B/A B−A additional dissolved g B−A current rate g/s Greater additional dissolution Greater current rate":
+          - columnheader "Trial"
+          - columnheader "Initial area B/A"
+          - columnheader "Current area B/A"
+          - columnheader "Initial rate B/A"
+          - columnheader "B−A additional dissolved g"
+          - columnheader "B−A current rate g/s"
+          - columnheader "Greater additional dissolution"
+          - columnheader "Greater current rate"
+      - rowgroup
+  - paragraph: Pause the guide or choose a model time, then record. Each trial captures both cells under the same preparation conditions.
+  - generic "Advanced formulas, substitution and worked calculations"
+  - option "Cell A · 36 results" [selected]
+  - option "Cell B · 36 results"
+  - option "Comparisons · 5 results"
+  - option "All 77 worked results"
+  - text: Student result and conclusion
+  - textbox "Surface area practical conclusion"
+  - list:
+    - listitem: The chosen flux is a teaching parameter, not a measured sodium-chloride kinetic coefficient. Surface-area and saturation feedback are modeled at fixed 25°C; stirring, heat transfer and real diffusion-layer changes are not predicted.
+    - listitem: Capacity uses a rounded reference 0.36g salt per g water. The selected approximate solid density is 2.17g/cm³. These constants do not establish experimental precision or official curriculum certification.
+    - listitem: Equal cubes represent separated, fully wetted grains with all six faces exposed. Agglomeration, contact shielding, fragmentation, crystal defects, gravity and settling are omitted. Fixed positions are a schematic comparison, not a force-equilibrium prediction.
+    - listitem: Water density 1g/mL and apparent dissolved-salt volume 0.28mL/g are chosen drawing approximations. The mixture envelope includes embedded solid material; it must not be counted as another full volume of pure solution.
+    - listitem: The shrinking edge is computed by RK4 integration with a 0.05-second mesh and a final fractional step. A stable edge-loss variable retains very small transfers near saturation. Floating-point and integration errors remain; a numerically zero residual rate is not a measured equilibration time.
+    - listitem: Only additional dissolution counts as conversion of the added grains. Initially dissolved salt is included separately. Equal grain mass and solvent capacity remain matched; breaking grains changes exposed area rather than increasing the available capacity.
+    - listitem: Mean rate is unavailable at the initial instant. Area and initial-rate ratios are unavailable when their denominator vanishes. An initially saturated or zero-flux control retains the added grains; zero flux alone does not imply thermodynamic equilibrium.
+    - listitem: Reported mass excludes apparatus tare. Computational digits, model-derived observations and a virtual guide are not physical measurements. Physical experiments require suitable teacher supervision; this is a virtual investigation.
+  - button "Download surface-area practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

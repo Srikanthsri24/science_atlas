@@ -1,0 +1,3124 @@
+[
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "No gas has been generated; a measured ratio is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 1 * 0 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: (1 * 0 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "No gas has been generated; a measured ratio is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: (0 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "No gas has been generated; a measured ratio is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(50, 38.0349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 38.0349061748125 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: min(50, 19.01745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.01745308740625 - 19.01745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 19.01745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.380349061748 1",
+      "substitution": "Substitution: 19.01745308740625 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00621856179376 mol",
+      "substitution": "Substitution: 600 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 600 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 600 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 2 * 0.0015546404484393262",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 0.0031092808968786524 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 50 mL",
+      "substitution": "Substitution: min(50, 76.069812349625)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 26.0698123496 mL",
+      "substitution": "Substitution: 76.069812349625 - 50",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 50 + 26.069812349624996",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 50 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(50, 38.0349061748125)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 38.0349061748125 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 76.069812349625 / 38.0349061748125",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 1.31458192036 1",
+      "substitution": "Substitution: 50 / 38.0349061748125",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: 1 * 0.05 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 30 C",
+      "substitution": "Substitution: (1 * 0.05 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.000310928089688 mol",
+      "substitution": "Substitution: 30 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.000155464044844 mol",
+      "substitution": "Substitution: 30 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.000077732022422 mol",
+      "substitution": "Substitution: 30 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.000155464044844 mol",
+      "substitution": "Substitution: 2 * 0.00007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 3.80349061748 mL",
+      "substitution": "Substitution: 0.00015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 3.80349061748 mL",
+      "substitution": "Substitution: min(50, 3.80349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 3.80349061748125 - 3.80349061748125",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 3.80349061748 mL",
+      "substitution": "Substitution: 3.80349061748125 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.0760698123496 1",
+      "substitution": "Substitution: 3.80349061748125 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 1.90174530874 mL",
+      "substitution": "Substitution: 0.00007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 1.90174530874 mL",
+      "substitution": "Substitution: min(50, 1.901745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 1.901745308740625 - 1.901745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 1.90174530874 mL",
+      "substitution": "Substitution: 1.901745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.0380349061748 1",
+      "substitution": "Substitution: 1.901745308740625 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 3.80349061748125 / 1.901745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 3.80349061748125 / 1.901745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00621856179376 mol",
+      "substitution": "Substitution: 600 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 600 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 600 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 2 * 0.0015546404484393262",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 0.0031092808968786524 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 10 mL",
+      "substitution": "Substitution: min(10, 76.069812349625)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 66.0698123496 mL",
+      "substitution": "Substitution: 76.069812349625 - 10",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 10 + 66.069812349625",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 10 / 10",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 10 mL",
+      "substitution": "Substitution: min(10, 38.0349061748125)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 28.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 - 10",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 10 + 28.034906174812498",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 10 / 10",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 76.069812349625 / 38.0349061748125",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 10 / 10",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 25 mL",
+      "substitution": "Substitution: min(25, 38.0349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 13.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 - 25",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 25 + 13.034906174812498",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 25 / 25",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: min(25, 19.01745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.01745308740625 - 19.01745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 19.01745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 19.01745308740625 / 25",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 1.31458192036 1",
+      "substitution": "Substitution: 25 / 19.01745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: (1 * 1 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00621856179376 mol",
+      "substitution": "Substitution: 600 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 600 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 600 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 2 * 0.0015546404484393262",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 0.0031092808968786524 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: min(100, 76.069812349625)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 76.069812349625 - 76.069812349625",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 76.0698123496 mL",
+      "substitution": "Substitution: 76.069812349625 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 76.069812349625 / 100",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(100, 38.0349061748125)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.380349061748 1",
+      "substitution": "Substitution: 38.0349061748125 / 100",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 76.069812349625 / 38.0349061748125",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 76.069812349625 / 38.0349061748125",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 288.15 K",
+      "substitution": "Substitution: 15 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 36.7592091708 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 288.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 36.7592091708 mL",
+      "substitution": "Substitution: min(50, 36.759209170793966)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 36.759209170793966 - 36.759209170793966",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 36.7592091708 mL",
+      "substitution": "Substitution: 36.759209170793966 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.735184183416 1",
+      "substitution": "Substitution: 36.759209170793966 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 18.3796045854 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 288.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 18.3796045854 mL",
+      "substitution": "Substitution: min(50, 18.379604585396983)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 18.379604585396983 - 18.379604585396983",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 18.3796045854 mL",
+      "substitution": "Substitution: 18.379604585396983 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.367592091708 1",
+      "substitution": "Substitution: 18.379604585396983 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 36.759209170793966 / 18.379604585396983",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 36.759209170793966 / 18.379604585396983",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 308.15 K",
+      "substitution": "Substitution: 35 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 39.3106031788 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 308.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 39.3106031788 mL",
+      "substitution": "Substitution: min(50, 39.31060317883103)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 39.31060317883103 - 39.31060317883103",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 39.3106031788 mL",
+      "substitution": "Substitution: 39.31060317883103 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.786212063577 1",
+      "substitution": "Substitution: 39.31060317883103 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.6553015894 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 308.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.6553015894 mL",
+      "substitution": "Substitution: min(50, 19.655301589415515)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.655301589415515 - 19.655301589415515",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.6553015894 mL",
+      "substitution": "Substitution: 19.655301589415515 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.393106031788 1",
+      "substitution": "Substitution: 19.655301589415515 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 39.31060317883103 / 19.655301589415515",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 39.31060317883103 / 19.655301589415515",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 90000 Pa",
+      "substitution": "Substitution: 90 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 42.8209652018 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 90000 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 42.8209652018 mL",
+      "substitution": "Substitution: min(50, 42.82096520180974)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 42.82096520180974 - 42.82096520180974",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 42.8209652018 mL",
+      "substitution": "Substitution: 42.82096520180974 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.856419304036 1",
+      "substitution": "Substitution: 42.82096520180974 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 21.4104826009 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 90000 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 21.4104826009 mL",
+      "substitution": "Substitution: min(50, 21.41048260090487)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 21.41048260090487 - 21.41048260090487",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 21.4104826009 mL",
+      "substitution": "Substitution: 21.41048260090487 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.428209652018 1",
+      "substitution": "Substitution: 21.41048260090487 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 42.82096520180974 / 21.41048260090487",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 42.82096520180974 / 21.41048260090487",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 110000 Pa",
+      "substitution": "Substitution: 110 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 35.0353351651 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 110000 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 35.0353351651 mL",
+      "substitution": "Substitution: min(50, 35.03533516511706)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 35.03533516511706 - 35.03533516511706",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 35.0353351651 mL",
+      "substitution": "Substitution: 35.03533516511706 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.700706703302 1",
+      "substitution": "Substitution: 35.03533516511706 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 17.5176675826 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 110000 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 17.5176675826 mL",
+      "substitution": "Substitution: min(50, 17.51766758255853)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 17.51766758255853 - 17.51766758255853",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 17.5176675826 mL",
+      "substitution": "Substitution: 17.51766758255853 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.350353351651 1",
+      "substitution": "Substitution: 17.51766758255853 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 35.03533516511706 / 17.51766758255853",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 35.03533516511706 / 17.51766758255853",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 1800 s",
+      "substitution": "Substitution: 600 + 600 + 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0 * 0.5 * 600",
+      "title": "Charge in segment 2"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 600 C",
+      "substitution": "Substitution: 1 * 1 * 600",
+      "title": "Charge in segment 3"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 900 C",
+      "substitution": "Substitution: (1 * 0.5 * 600) + (0 * 0.5 * 600) + (1 * 1 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00932784269064 mol",
+      "substitution": "Substitution: 900 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00466392134532 mol",
+      "substitution": "Substitution: 900 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00233196067266 mol",
+      "substitution": "Substitution: 900 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00466392134532 mol",
+      "substitution": "Substitution: 2 * 0.0023319606726589894",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 114.104718524 mL",
+      "substitution": "Substitution: 0.004663921345317979 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 50 mL",
+      "substitution": "Substitution: min(50, 114.1047185244375)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 64.1047185244 mL",
+      "substitution": "Substitution: 114.1047185244375 - 50",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 114.104718524 mL",
+      "substitution": "Substitution: 50 + 64.1047185244375",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 50 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 57.0523592622 mL",
+      "substitution": "Substitution: 0.0023319606726589894 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 50 mL",
+      "substitution": "Substitution: min(50, 57.05235926221875)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 7.05235926222 mL",
+      "substitution": "Substitution: 57.05235926221875 - 50",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 57.0523592622 mL",
+      "substitution": "Substitution: 50 + 7.052359262218751",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 50 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 114.1047185244375 / 57.05235926221875",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 1 1",
+      "substitution": "Substitution: 50 / 50",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "No gas has been generated; a measured ratio is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 0 s",
+      "substitution": "Substitution: 0",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 0 C",
+      "substitution": "Substitution: 0",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 0 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0 mol",
+      "substitution": "Substitution: 2 * 0",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: min(50, 0)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 - 0",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 0 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0 1",
+      "substitution": "Substitution: 0 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "No gas has been generated; a measured ratio is unavailable.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: Unavailable",
+      "substitution": "Substitution: Not evaluated",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 166.666666667 s",
+      "substitution": "Substitution: 166.66666666666666",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 83.3333333333 C",
+      "substitution": "Substitution: 1 * 0.5 * 166.66666666666666",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 83.3333333333 C",
+      "substitution": "Substitution: (1 * 0.5 * 166.66666666666666)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.000863689138022 mol",
+      "substitution": "Substitution: 83.33333333333333 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.000431844569011 mol",
+      "substitution": "Substitution: 83.33333333333333 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.000215922284505 mol",
+      "substitution": "Substitution: 83.33333333333333 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.000431844569011 mol",
+      "substitution": "Substitution: 2 * 0.00021592228450546195",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 10.5652517152 mL",
+      "substitution": "Substitution: 0.0004318445690109239 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 10.5652517152 mL",
+      "substitution": "Substitution: min(50, 10.565251715225694)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 10.565251715225694 - 10.565251715225694",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 10.5652517152 mL",
+      "substitution": "Substitution: 10.565251715225694 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.211305034305 1",
+      "substitution": "Substitution: 10.565251715225694 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 5.28262585761 mL",
+      "substitution": "Substitution: 0.00021592228450546195 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 5.28262585761 mL",
+      "substitution": "Substitution: min(50, 5.282625857612847)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 5.282625857612847 - 5.282625857612847",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 5.28262585761 mL",
+      "substitution": "Substitution: 5.282625857612847 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.105652517152 1",
+      "substitution": "Substitution: 5.282625857612847 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 10.565251715225694 / 5.282625857612847",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 10.565251715225694 / 5.282625857612847",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 400 s",
+      "substitution": "Substitution: 400",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 200 C",
+      "substitution": "Substitution: 1 * 0.5 * 400",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 200 C",
+      "substitution": "Substitution: (1 * 0.5 * 400)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00207285393125 mol",
+      "substitution": "Substitution: 200 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00103642696563 mol",
+      "substitution": "Substitution: 200 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.000518213482813 mol",
+      "substitution": "Substitution: 200 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00103642696563 mol",
+      "substitution": "Substitution: 2 * 0.0005182134828131087",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 25.3566041165 mL",
+      "substitution": "Substitution: 0.0010364269656262175 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 25.3566041165 mL",
+      "substitution": "Substitution: min(50, 25.356604116541664)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 25.356604116541664 - 25.356604116541664",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 25.3566041165 mL",
+      "substitution": "Substitution: 25.356604116541664 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.507132082331 1",
+      "substitution": "Substitution: 25.356604116541664 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 12.6783020583 mL",
+      "substitution": "Substitution: 0.0005182134828131087 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 12.6783020583 mL",
+      "substitution": "Substitution: min(50, 12.678302058270832)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 12.678302058270832 - 12.678302058270832",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 12.6783020583 mL",
+      "substitution": "Substitution: 12.678302058270832 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.253566041165 1",
+      "substitution": "Substitution: 12.678302058270832 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 25.356604116541664 / 12.678302058270832",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 25.356604116541664 / 12.678302058270832",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(50, 38.0349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 38.0349061748125 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: min(50, 19.01745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.01745308740625 - 19.01745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 19.01745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.380349061748 1",
+      "substitution": "Substitution: 19.01745308740625 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(50, 38.0349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 38.0349061748125 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: min(50, 19.01745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.01745308740625 - 19.01745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 19.01745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.380349061748 1",
+      "substitution": "Substitution: 19.01745308740625 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ],
+  [
+    {
+      "formula": "t = sum(segment durations)",
+      "reason": "",
+      "result": "Result: 600 s",
+      "substitution": "Substitution: 600",
+      "title": "Elapsed physical time"
+    },
+    {
+      "formula": "Qsegment = connectedFlag × I × duration",
+      "reason": "",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: 1 * 0.5 * 600",
+      "title": "Charge in segment 1"
+    },
+    {
+      "formula": "Q = sum(connectedFlag × I × duration)",
+      "reason": "Source changes never rewrite earlier charge.",
+      "result": "Result: 300 C",
+      "substitution": "Substitution: (1 * 0.5 * 600)",
+      "title": "Total passed charge"
+    },
+    {
+      "formula": "ne = Q / F",
+      "reason": "",
+      "result": "Result: 0.00310928089688 mol",
+      "substitution": "Substitution: 300 / 96485.33212331001",
+      "title": "Electron amount"
+    },
+    {
+      "formula": "nH2 = Q / (2 × F)",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 300 / (2 * 96485.33212331001)",
+      "title": "Hydrogen generated at negative cathode"
+    },
+    {
+      "formula": "nO2 = Q / (4 × F)",
+      "reason": "",
+      "result": "Result: 0.00077732022422 mol",
+      "substitution": "Substitution: 300 / (4 * 96485.33212331001)",
+      "title": "Oxygen generated at positive anode"
+    },
+    {
+      "formula": "nH2O = 2 × nO2",
+      "reason": "",
+      "result": "Result: 0.00155464044844 mol",
+      "substitution": "Substitution: 2 * 0.0007773202242196631",
+      "title": "Net water consumption"
+    },
+    {
+      "formula": "T = temperatureC + 273.15",
+      "reason": "",
+      "result": "Result: 298.15 K",
+      "substitution": "Substitution: 25 + 273.15",
+      "title": "Convert gas temperature"
+    },
+    {
+      "formula": "P = pressureKPa × 1000",
+      "reason": "",
+      "result": "Result: 101325 Pa",
+      "substitution": "Substitution: 101.325 * 1000",
+      "title": "Convert gas pressure"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 0.0015546404484393262 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "H2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: min(50, 38.0349061748125)",
+      "title": "H2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 38.0349061748125 - 38.0349061748125",
+      "title": "H2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 38.0349061748 mL",
+      "substitution": "Substitution: 38.0349061748125 + 0",
+      "title": "H2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.760698123496 1",
+      "substitution": "Substitution: 38.0349061748125 / 50",
+      "title": "H2 compartment fill"
+    },
+    {
+      "formula": "VmL = n × R × T / P × 1000000",
+      "reason": "Ideal dry gas at common stated T/P; no vapour or hydrostatic correction is claimed.",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 0.0007773202242196631 * 8.31446261815324 * 298.15 / 101325 * 1000000",
+      "title": "O2 dry-equivalent volume"
+    },
+    {
+      "formula": "Vretained = min(capacity, Vgenerated)",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: min(50, 19.01745308740625)",
+      "title": "O2 retained volume"
+    },
+    {
+      "formula": "Voverflow = Vgenerated - Vretained",
+      "reason": "",
+      "result": "Result: 0 mL",
+      "substitution": "Substitution: 19.01745308740625 - 19.01745308740625",
+      "title": "O2 overflow account"
+    },
+    {
+      "formula": "Vgenerated = Vretained + Voverflow",
+      "reason": "",
+      "result": "Result: 19.0174530874 mL",
+      "substitution": "Substitution: 19.01745308740625 + 0",
+      "title": "O2 volume-account check"
+    },
+    {
+      "formula": "fill = Vretained / capacity",
+      "reason": "",
+      "result": "Result: 0.380349061748 1",
+      "substitution": "Substitution: 19.01745308740625 / 50",
+      "title": "O2 compartment fill"
+    },
+    {
+      "formula": "ratioGenerated = VH2generated / VO2generated",
+      "reason": "The ideal generated ratio is2 at common T/P.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Generated gas-volume ratio"
+    },
+    {
+      "formula": "ratioRetained = VH2retained / VO2retained",
+      "reason": "Finite tube capacity may change the retained ratio; keep overflow in the account.",
+      "result": "Result: 2 1",
+      "substitution": "Substitution: 38.0349061748125 / 19.01745308740625",
+      "title": "Retained gas-volume ratio"
+    }
+  ]
+]

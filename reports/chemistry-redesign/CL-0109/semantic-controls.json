@@ -1,0 +1,262 @@
+[
+  {
+    "name": "Fresh zero-dose controls",
+    "actual": {
+      "agitationCycles": 0,
+      "calciumMmolL": 1,
+      "deliveredMl": 0,
+      "magnesiumMmolL": 0.5,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "Compare 6 mL dose",
+    "actual": {
+      "agitationCycles": 30,
+      "calciumMmolL": 1,
+      "deliveredMl": 6,
+      "magnesiumMmolL": 0.5,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "Compare 15 mL dose",
+    "actual": {
+      "agitationCycles": 30,
+      "calciumMmolL": 1,
+      "deliveredMl": 15,
+      "magnesiumMmolL": 0.5,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "Compare 20 mL dose",
+    "actual": {
+      "agitationCycles": 30,
+      "calciumMmolL": 1,
+      "deliveredMl": 20,
+      "magnesiumMmolL": 0.5,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "Same dose, no agitation",
+    "actual": {
+      "agitationCycles": 0,
+      "calciumMmolL": 1,
+      "deliveredMl": 20,
+      "magnesiumMmolL": 0.5,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "No-hardness controls",
+    "actual": {
+      "agitationCycles": 30,
+      "calciumMmolL": 0,
+      "deliveredMl": 20,
+      "magnesiumMmolL": 0,
+      "sampleMl": 50,
+      "soapMolL": 0.01
+    },
+    "passed": true
+  },
+  {
+    "name": "Finite-stock shortfall",
+    "actual": {
+      "agitationCycles": 30,
+      "calciumMmolL": 5,
+      "deliveredMl": 20,
+      "magnesiumMmolL": 5,
+      "sampleMl": 100,
+      "soapMolL": 0.005
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject sampleMl \"19\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject calciumMmolL \"-1\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject magnesiumMmolL \"6\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject soapMolL \"0\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL",
+        "Exact soap soapMolL"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject deliveredMl \"21\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL",
+        "Exact soap soapMolL",
+        "Exact soap deliveredMl"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject agitationCycles \"31\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL",
+        "Exact soap soapMolL",
+        "Exact soap deliveredMl",
+        "Exact soap agitationCycles"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject soapMolL \"Infinity\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL",
+        "Exact soap soapMolL",
+        "Exact soap deliveredMl",
+        "Exact soap agitationCycles"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Reject sampleMl \"\"",
+    "sourceRetained": true,
+    "validation": {
+      "alerts": [],
+      "invalid": [
+        "Exact soap sampleMl",
+        "Exact soap calciumMmolL",
+        "Exact soap magnesiumMmolL",
+        "Exact soap soapMolL",
+        "Exact soap deliveredMl",
+        "Exact soap agitationCycles"
+      ],
+      "notice": ""
+    },
+    "passed": true
+  },
+  {
+    "name": "Keyboard range prepares a fresh55mL sample",
+    "passed": true
+  },
+  {
+    "name": "Contextual quiz feedback",
+    "passed": true
+  },
+  {
+    "name": "Alternate theme and restore preference",
+    "passed": true
+  },
+  {
+    "name": "Playback speed selection and restore1x",
+    "selected": "1.5",
+    "passed": true,
+    "restored": "1",
+    "note": "Native select value is a DOM property; the optional HTML value attribute is absent."
+  },
+  {
+    "name": "Keyboard timeline seek",
+    "time": "226.1",
+    "passed": true
+  },
+  {
+    "name": "Play/pause preserves seek and gates capture",
+    "captureDisabled": true,
+    "passed": true,
+    "duringPlay": {
+      "captureDisabled": true,
+      "playing": true
+    },
+    "afterPause": {
+      "captureDisabled": false,
+      "playing": false,
+      "time": 26.8
+    },
+    "note": "Verified after the resulting Play label became visible; immediate queued-input reads were not credited."
+  },
+  {
+    "name": "Replay prepares an identified zero-dose guide",
+    "passed": true
+  },
+  {
+    "name": "Manual transition and view selection retain paused source inputs",
+    "passed": true
+  },
+  {
+    "name": "Changing prepared solution resets dose and agitation explicitly",
+    "passed": true
+  },
+  {
+    "name": "Native fullscreen and Escape exit",
+    "passed": true
+  }
+]
