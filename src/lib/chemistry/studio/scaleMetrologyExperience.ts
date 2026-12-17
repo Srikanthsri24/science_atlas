@@ -1,0 +1,5 @@
+import{particleSizeState,type ParticleSizeInputs}from'../particleSizeScale';
+import{validateSizeRecord}from'../particleSizeRecord';
+export const scaleMetrologyChapters=[{time:0,title:'One physical field, three supplied references'},{time:30,title:'Change the field, keep the diameter'},{time:90,title:'Equal images need not mean equal sizes'},{time:120,title:'Return to a common scale'},{time:150,title:'Record units, ratios and limits'}];
+export function scaleMetrologyInitialRecord(current:string|null,legacy:string|null){for(const raw of[current,legacy])if(raw!==null){try{return validateSizeRecord(JSON.parse(raw))}catch{}}return validateSizeRecord(null)}
+export function scaleMetrologyAccounts(q:ParticleSizeInputs){const s=particleSizeState(q);return{state:s,references:s.references.map(r=>({...r,sharedFraction:r.diameterNm/(s.largestNm*q.fieldFactor),inspectionMagnification:s.largestNm*q.fieldFactor/r.fieldNm,logFieldNm:Math.log10(r.fieldNm)})),pairs:s.pairs.map(p=>({...p,logDiameterRatio:Math.log10(p.diameterRatio),logAreaRatio:Math.log10(p.areaRatio),logVolumeRatio:Math.log10(p.volumeRatio)}))}}

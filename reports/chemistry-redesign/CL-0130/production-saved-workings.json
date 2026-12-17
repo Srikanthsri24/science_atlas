@@ -1,0 +1,5002 @@
+[
+  {
+    "index": 0,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 1 / 2) * (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 1 / 2) * (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 1 = 519.312 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 1 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0 + 1 + 2 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.5 + 0 / 2) * (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.5 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 1 = 605.537 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0.5 + 0 + 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.5 + 0 + 2 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5 / 2) = 0.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5 - (1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5 / 1 = 0.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5 - 1) / 1 = -0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 0 + 0 + 0 = 1 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5 / 2) = 0.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0.25 = 0.25 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.75 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5 - (1 + 1 + 0 / 2) * (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0.25 = 0.25 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0.25 = 0.5 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0.25 = 200.573 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5 / 1 = 0.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5 - 1) / 1 = -0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.75 + 0.25 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.75 + 2 * 0.5 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.25 + 0 + 0.5 = 1 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 1 = 802.292 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 1 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 1 + 0 + 2 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "0 * 2 = 0 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(0, 2.5 / 2) = 0 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "0 - (1 * min(0, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(0, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (1 * min(0, 2.5 / (1 + 1 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "Undefined: no prepared fuel = Undefined mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 0 + 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0 / 1.5) = 0 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 0 / (1 + 0 + 1 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (1 * min(1, 0 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0 - (1 + 0 + 1 / 2) * (1 * min(1, 0 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0 / 1 = 0 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0 - 1) / 1 = -1 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0 + 0 + 0 = 0 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "2 * 1.5 = 3 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(2, 5 / 1.5) = 2 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "2 - (1 * min(2, 5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (1 * min(2, 5 / (1 + 0 + 1 / 2))) = 3 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "5 - (1 + 0 + 1 / 2) * (1 * min(2, 5 / (1 + 0 + 1 / 2))) = 2 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 2 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 2 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 2 = 4 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 2 = 1038.624 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "5 / 2 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(5 - 2) / 2 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "2 = 2 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 2 + 0 = 2 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 2 = 8 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 4 = 8 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 5 = 10 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2 + 2 * 0 + 2 + 4 = 10 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5 / 2) = 0.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5 - (1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5 / 1 = 0.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5 - 1) / 1 = -0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 0 + 0 + 0 = 1 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5 / 2) = 0.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5 - (1 + 1 + 0 / 2) * (0 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5 / 1 = 0.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5 - 1) / 1 = -0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 0 + 0 + 0 = 1 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5 / 2) = 0.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0.25 = 0.25 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.75 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5 - (1 + 1 + 0 / 2) * (1 * min(1, 0.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0.25 = 0.25 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0.25 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0.25 = 0.5 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0.25 = 200.573 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5 / 1 = 0.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5 - 1) / 1 = -0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.75 + 0.25 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.75 + 2 * 0.5 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.25 + 0 + 0.5 = 1 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 1 / 2) * (0 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 1 / 2) * (1 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 1 = 519.312 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 1 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0 + 1 + 2 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.5 + 0 / 2) * (0 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.5 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 1 = 605.537 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0.5 + 0 + 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.5 + 0 + 2 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 1 = 802.292 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 1 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 1 + 0 + 2 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (0 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 0 + 1 / 2) * (0 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (1 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 0 + 1 / 2) * (1 * min(1, 2.5 / (1 + 0 + 1 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 1 = 519.312 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 1 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1 + 2 * 0 + 1 + 2 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (0 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 0.5 + 0 / 2) * (0 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0 = 0.5 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0 / 2) * (1 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 0.5 + 0 / 2) * (1 * min(1, 2.5 / (1 + 0.5 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.537 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.537) * 1 = 605.537 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0.5 + 0 + 0.5 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1 + 2 * 0.5 + 0 + 2 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (0 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 2.5 + 2 * 0 + 0 + 0 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 2.5 / 2) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 2 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (1 * min(1, 2.5 / (1 + 1 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 1 = 802.292 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 1 = 2.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 1) / 1 = 1.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 = 0.5 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.5 / 0.5 = 1 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 1 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 1 + 0 + 2 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 2 = 2 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 0.5854933333317439 / 2) = 0.29274666666587196 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 0.29274666666587196 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 0.5854933333317439 / (1 + 1 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (0 * min(1, 0.5854933333317439 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0.5854933333317439 - (1 + 1 + 0 / 2) * (0 * min(1, 0.5854933333317439 / (1 + 1 + 0 / 2))) = 0.5854933333317439 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "0.5854933333317439 / 1 = 0.5854933333317439 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(0.5854933333317439 - 1) / 1 = -0.4145066666682561 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0.5854933333317439 = 1.1709866666634878 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5854933333317439 + 2 * 0 + 0 + 0 = 1.1709866666634878 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 0 = 1 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 0 / 2 = 1 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 0 / 2) * (1 * min(1, 1.5 / (1 + 0 + 0 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -408.782 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-408.782) * 1 = 408.782 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 0 + 1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.5 + 2 * 0 + 0 + 2 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "2 * 2 = 4 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(2, 2.5 / 2) = 1.25 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1.25 = 1.25 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "2 - (1 * min(2, 2.5 / (1 + 1 + 0 / 2))) = 0.75 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(2, 2.5 / (1 + 1 + 0 / 2))) = 2.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "2.5 - (1 + 1 + 0 / 2) * (1 * min(2, 2.5 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 1.25 = 1.25 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1.25 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 1.25 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1.25 = 2.5 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 1.25 = 1002.865 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "2.5 / 2 = 1.25 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(2.5 - 2) / 2 = 0.25 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.25 * 0.25 = 0.0625 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.0625 / 0.5 = 0.125 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "2 = 2 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.75 + 1.25 + 0 + 0 = 2 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 2 = 8 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.75 + 2 * 2.5 = 8 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 2.5 = 5 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 1.25 + 0 + 2.5 = 5 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 1 - 0 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 1 + 0 / 2 = 2 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "0 * 2 = 0 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(0, 0 / 2) = 0 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "0 - (1 * min(0, 0 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 1 + 0 / 2) * (1 * min(0, 0 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "0 - (1 + 1 + 0 / 2) * (1 * min(0, 0 / (1 + 1 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "1 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "1 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -802.292 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-802.292) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "Undefined: no prepared fuel = Undefined mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "Undefined: no prepared fuel = Undefined 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 0 + 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 0 = 0 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0 + 0 + 0 = 0 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 1 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 1 / 2 = 1.5 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.5 = 1.5 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.5) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0.5 * 1 = 0.5 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0.5 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0.5 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 1 / 2) * (0.5 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0.75 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0 + 1 / 2) * (0.5 * min(1, 1.5 / (1 + 0 + 1 / 2))) = 0.75 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 0.5 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "1 * 0.5 = 0.5 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0.5 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0.5 = 1 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 1 * (-110.53) + 2 * (-241.826) - (-74.87) = -519.312 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-519.312) * 0.5 = 259.656 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.5 + 0 + 0.5 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.5 + 2 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0.75 + 2 * 0 + 0.5 + 1 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.5 - 0.5 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.5 + 0.5 / 2 = 1.75 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.75 = 1.75 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.75) = 0.8571428571428571 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0.8571428571428571 = 0.8571428571428571 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0.5 + 0.5 / 2))) = 0.14285714285714285 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.5 + 0.5 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0.5 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.5 + 0.5 / 2) * (1 * min(1, 1.5 / (1 + 0.5 + 0.5 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.5 * 0.8571428571428571 = 0.42857142857142855 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.5 * 0.8571428571428571 = 0.42857142857142855 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0.8571428571428571 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0.8571428571428571 = 1.7142857142857142 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.5 * (-393.51) + 0.5 * (-110.53) + 2 * (-241.826) - (-74.87) = -660.802 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-660.802) * 0.8571428571428571 = 566.4017142857143 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.14285714285714285 + 0.42857142857142855 + 0.42857142857142855 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.14285714285714285 + 2 * 1.7142857142857142 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.42857142857142855 + 0.42857142857142855 + 1.7142857142857142 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.3 - 0.7 = 0 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.3 + 0.7 / 2 = 1.65 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.65 = 1.65 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.65) = 0.9090909090909091 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 0.9090909090909091 = 0.9090909090909091 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1.5 / (1 + 0.3 + 0.7 / 2))) = 0.09090909090909091 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.3 + 0.7 / 2) * (1 * min(1, 1.5 / (1 + 0.3 + 0.7 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.3 + 0.7 / 2) * (1 * min(1, 1.5 / (1 + 0.3 + 0.7 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.3 * 0.9090909090909091 = 0.2727272727272727 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.7 * 0.9090909090909091 = 0.6363636363636364 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0 * 0.9090909090909091 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0.9090909090909091 = 1.8181818181818181 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.3 * (-393.51) + 0.7 * (-110.53) + 2 * (-241.826) - (-74.87) = -604.206 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-604.206) * 0.9090909090909091 = 549.2781818181818 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0.09090909090909091 + 0.2727272727272727 + 0.6363636363636364 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0.09090909090909091 + 2 * 1.8181818181818181 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0.2727272727272727 + 0.6363636363636364 + 1.8181818181818181 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.293485 - 0.200005 = 0.50651 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.293485 + 0.200005 / 2 = 1.3934875 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.3934875 = 1.3934875 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.3934875) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.293485 + 0.200005 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.293485 + 0.200005 / 2) * (0 * min(1, 1.5 / (1 + 0.293485 + 0.200005 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.293485 + 0.200005 / 2) * (0 * min(1, 1.5 / (1 + 0.293485 + 0.200005 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.293485 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.200005 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.50651 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.293485 * (-393.51) + 0.200005 * (-110.53) + 2 * (-241.826) - (-74.87) = -546.377835 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-546.377835) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.198435 - 0.402513 = 0.399052 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.198435 + 0.402513 / 2 = 1.3996915 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.3996915 = 1.3996915 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.3996915) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.198435 + 0.402513 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.198435 + 0.402513 / 2) * (0 * min(1, 1.5 / (1 + 0.198435 + 0.402513 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.198435 + 0.402513 / 2) * (0 * min(1, 1.5 / (1 + 0.198435 + 0.402513 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.198435 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.402513 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.399052 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.198435 * (-393.51) + 0.402513 * (-110.53) + 2 * (-241.826) - (-74.87) = -531.35791874 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-531.35791874) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.236815 - 0.259601 = 0.503584 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.236815 + 0.259601 / 2 = 1.3666155 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.3666155 = 1.3666155 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.3666155) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.236815 + 0.259601 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.236815 + 0.259601 / 2) * (0 * min(1, 1.5 / (1 + 0.236815 + 0.259601 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.236815 + 0.259601 / 2) * (0 * min(1, 1.5 / (1 + 0.236815 + 0.259601 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.236815 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.259601 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.503584 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.236815 * (-393.51) + 0.259601 * (-110.53) + 2 * (-241.826) - (-74.87) = -530.66476918 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-530.66476918) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.393683 - 0.153948 = 0.452369 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.393683 + 0.153948 / 2 = 1.470657 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.470657 = 1.470657 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.470657) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.393683 + 0.153948 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.393683 + 0.153948 / 2) * (0 * min(1, 1.5 / (1 + 0.393683 + 0.153948 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.393683 + 0.153948 / 2) * (0 * min(1, 1.5 / (1 + 0.393683 + 0.153948 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.393683 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.153948 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.452369 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.393683 * (-393.51) + 0.153948 * (-110.53) + 2 * (-241.826) - (-74.87) = -580.71606977 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-580.71606977) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.443683 - 0.203948 = 0.352369 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.443683 + 0.203948 / 2 = 1.545657 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.545657 = 1.545657 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.545657) = 0.9704611048893771 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 0.9704611048893771 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.443683 + 0.203948 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.443683 + 0.203948 / 2) * (0 * min(1, 1.5 / (1 + 0.443683 + 0.203948 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.443683 + 0.203948 / 2) * (0 * min(1, 1.5 / (1 + 0.443683 + 0.203948 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.443683 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.203948 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.352369 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.443683 * (-393.51) + 0.203948 * (-110.53) + 2 * (-241.826) - (-74.87) = -605.91806977 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-605.91806977) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0.293062 - 0.204094 = 0.502844 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0.293062 + 0.204094 / 2 = 1.395109 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1.395109 = 1.395109 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1.5 / 1.395109) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (0 * min(1, 1.5 / (1 + 0.293062 + 0.204094 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0.293062 + 0.204094 / 2) * (0 * min(1, 1.5 / (1 + 0.293062 + 0.204094 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1.5 - (1 + 0.293062 + 0.204094 / 2) * (0 * min(1, 1.5 / (1 + 0.293062 + 0.204094 / 2))) = 1.5 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0.293062 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0.204094 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "0.502844 * 0 = 0 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 0 = 0 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0.293062 * (-393.51) + 0.204094 * (-110.53) + 2 * (-241.826) - (-74.87) = -546.66333744 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-546.66333744) * 0 = 0 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1.5 / 1 = 1.5 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1.5 - 1) / 1 = 0.5 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0.5 * 0.5 = 0.25 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0.25 / 0.5 = 0.5 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "1 + 0 + 0 + 0 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 1 + 2 * 0 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1.5 = 3 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 1.5 + 2 * 0 + 0 + 0 = 3 mmol atoms"
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "workings": [
+      {
+        "formula": "z = 1 − x − y",
+        "title": "Carbon-reference fraction",
+        "working": "1 - 0 - 0 = 1 1"
+      },
+      {
+        "formula": "r = 1 + x + y/2",
+        "title": "Oxygen needed per reacted methane",
+        "working": "1 + 0 + 0 / 2 = 1 mol/mol"
+      },
+      {
+        "formula": "Oall = F r",
+        "title": "Oxygen needed for all prepared fuel",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "ξmax = min(F, O/r)",
+        "title": "Permitted reaction capacity",
+        "working": "min(1, 1 / 1) = 1 mmol"
+      },
+      {
+        "formula": "ξ = f ξmax",
+        "title": "Actual prescribed extent",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "Fleft = F − f min(F,O/r); use original inputs near exhaustion",
+        "title": "Unreacted methane",
+        "working": "1 - (1 * min(1, 1 / (1 + 0 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "Oused = r ξ",
+        "title": "Oxygen consumed",
+        "working": "(1 + 0 + 0 / 2) * (1 * min(1, 1 / (1 + 0 + 0 / 2))) = 1 mmol"
+      },
+      {
+        "formula": "Oleft = O − r f min(F,O/r); use original inputs near exhaustion",
+        "title": "Oxygen left",
+        "working": "1 - (1 + 0 + 0 / 2) * (1 * min(1, 1 / (1 + 0 + 0 / 2))) = 0 mmol"
+      },
+      {
+        "formula": "nCO2 = x ξ",
+        "title": "Carbon dioxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nCO = y ξ",
+        "title": "Carbon monoxide product",
+        "working": "0 * 1 = 0 mmol"
+      },
+      {
+        "formula": "nC = z ξ",
+        "title": "Graphite-reference product",
+        "working": "1 * 1 = 1 mmol"
+      },
+      {
+        "formula": "nW = 2ξ",
+        "title": "Gas-water product",
+        "working": "2 * 1 = 2 mmol"
+      },
+      {
+        "formula": "ΔH° = xhCO2 + yhCO + 2hW − hCH4",
+        "title": "Mixture gas-water reaction reference",
+        "working": "0 * (-393.51) + 0 * (-110.53) + 2 * (-241.826) - (-74.87) = -408.782 kJ/mol"
+      },
+      {
+        "formula": "Q = −ΔH° ξ; mmol × kJ/mol = J",
+        "title": "Positive reference heat release",
+        "working": "-(-408.782) * 1 = 408.782 J"
+      },
+      {
+        "formula": "R = O/F",
+        "title": "Available oxygen per prepared methane",
+        "working": "1 / 1 = 1 mol/mol"
+      },
+      {
+        "formula": "b = (O − F)/F; x + y/2 ≤ b",
+        "title": "Full-fuel-conversion half-plane limit",
+        "working": "(1 - 1) / 1 = 0 1"
+      },
+      {
+        "formula": "A = 0 if b≤0; b² if 0 < b ≤ 0.5; 0.5−(1−b)² if 0.5 < b < 1; 0.5 if b ≥ 1",
+        "title": "Permitted-region geometric area",
+        "working": "0 = 0 1"
+      },
+      {
+        "formula": "g = A / 0.5 (not a probability)",
+        "title": "Geometric fraction of the full triangle",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "Cbefore = F",
+        "title": "Prepared carbon atoms",
+        "working": "1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Cafter = Fleft + nCO2 + nCO + nC",
+        "title": "Accounted carbon atoms",
+        "working": "0 + 0 + 0 + 1 = 1 mmol atoms"
+      },
+      {
+        "formula": "Hbefore = 4F",
+        "title": "Prepared hydrogen atoms",
+        "working": "4 * 1 = 4 mmol atoms"
+      },
+      {
+        "formula": "Hafter = 4Fleft + 2nW",
+        "title": "Accounted hydrogen atoms",
+        "working": "4 * 0 + 2 * 2 = 4 mmol atoms"
+      },
+      {
+        "formula": "Obefore = 2O",
+        "title": "Prepared oxygen atoms",
+        "working": "2 * 1 = 2 mmol atoms"
+      },
+      {
+        "formula": "Oafter = 2Oleft + 2nCO2 + nCO + nW",
+        "title": "Accounted oxygen atoms",
+        "working": "2 * 0 + 2 * 0 + 0 + 2 = 2 mmol atoms"
+      }
+    ]
+  }
+]

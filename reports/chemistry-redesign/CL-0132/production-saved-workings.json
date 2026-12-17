@@ -1,0 +1,4652 @@
+[
+  {
+    "trial": 0,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 0) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 0) = 1 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 0) = 10 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 0) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "10 + 0 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0 / 10 = 0 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 0) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 0) = 1 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 1 = 10 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 10 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0 / 10 = 0 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 40 = 0.6 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.6) = 25.118864315095802 %"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 60) = 0.9992534141916233 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 60) = 0.0007465858083766799 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.9992534141916233 = 4.620628658839702 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.0007465858083766799 = 5.379371341160299 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.379371341160299 / 0.25 = 21.517485364641196 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.379371341160299 * (1 - 0) = 5.379371341160299 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.379371341160299 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.620628658839702 * (1 - 0) = 4.620628658839702 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.620628658839702 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "5.379371341160299 + 0 + 4.620628658839702 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.620628658839702 / 0.5 = 9.241257317679404 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.620628658839702 / 10 = 0.46206286588397016 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.620628658839702 / 10 = 46.20628658839702 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 60) = 0.9992534141916233 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 60) = 0.0007465858083766799 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.9992534141916233 = 4.620628658839702 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.0007465858083766799 = 5.379371341160299 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.379371341160299 / 0.25 = 21.517485364641196 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0.1) = 225 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0.1 = 25 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.379371341160299 * (1 - 0.1) = 4.841434207044269 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.379371341160299 * 0.1 = 0.53793713411603 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0.1) = 0.45 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0.1 = 0.05 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.620628658839702 * (1 - 0.1) = 4.158565792955732 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.620628658839702 * 0.1 = 0.4620628658839702 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "4.841434207044269 + 0.53793713411603 + 4.158565792955732 + 0.4620628658839702 = 10.000000000000002 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10.000000000000002 - 10 = 1.7763568394002505e-15 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.620628658839702 / 0.5 = 9.241257317679404 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.620628658839702 / 10 = 0.46206286588397016 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.620628658839702 / 10 = 46.20628658839702 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.379371341160299 / 0.25 = 21.517485364641196 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 21.517485364641196 = 0.3227622804696179 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3227622804696179) = 47.55954811439304 %"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 60) = 0.9992534141916233 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 60) = 0.0007465858083766799 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.9992534141916233 = 4.620628658839702 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.0007465858083766799 = 5.379371341160299 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.379371341160299 / 0.25 = 21.517485364641196 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.379371341160299 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.379371341160299 * 1 = 5.379371341160299 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.620628658839702 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.620628658839702 * 1 = 4.620628658839702 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 5.379371341160299 + 0 + 4.620628658839702 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.620628658839702 / 0.5 = 9.241257317679404 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.620628658839702 / 10 = 0.46206286588397016 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.620628658839702 / 10 = 46.20628658839702 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.379371341160299 / 0.25 = 21.517485364641196 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 21.517485364641196 = 0.3227622804696179 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3227622804696179) = 47.55954811439304 %"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0 * 20 = 0 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (0 - 10) = -0.15000000000000002 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "-0.15000000000000002 * -0.15000000000000002 + 4 * 0.01 * 10 = 0.42250000000000004 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "40 = 40 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "0 * 0.04 * 40 / (1 + 0.04 * 40) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 40 = 10 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 0) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 0) = 1 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 0) = 10 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0 * (1 - 0) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 0) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "10 + 0 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "Undefined: no carbon = Undefined mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "Undefined: no site capacity = Undefined 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0 * 20 = 0 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (0 - 10) = -0.15000000000000002 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "-0.15000000000000002 * -0.15000000000000002 + 4 * 0.01 * 10 = 0.42250000000000004 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "40 = 40 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "0 * 0.04 * 40 / (1 + 0.04 * 40) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 40 = 10 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0.9726762775527075 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 + 0 * 0.02732372244729257 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 1 = 10 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0 * 1 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 10 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "Undefined: no carbon = Undefined mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "Undefined: no site capacity = Undefined 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 40 = 0.6 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.6) = 25.118864315095802 %"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0 = 0 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0 * 10 = 0.0625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "40 = 40 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0 * 40 / (1 + 0 * 40) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 40 = 10 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0.9726762775527075 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 + 0 * 0.02732372244729257 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 1 = 10 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 10 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0 / 10 = 0 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 40 = 0.6 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.6) = 25.118864315095802 %"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "2 * 20 = 40 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (40 - 10) = 1.45 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "1.45 * 1.45 + 4 * 0.01 * 10 = 2.5025 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (1.45 + sqrt(2.5025)) = 6.596460097781873 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "40 * 0.04 * 6.596460097781873 / (1 + 0.04 * 6.596460097781873) = 8.350884975554532 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 6.596460097781873 = 1.6491150244454682 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "8.350884975554532 * 0.9726762775527075 = 8.122707712293215 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "1.6491150244454682 + 8.350884975554532 * 0.02732372244729257 = 1.877292287706786 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "1.877292287706786 / 0.25 = 7.509169150827144 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "1.877292287706786 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "1.877292287706786 * 1 = 1.877292287706786 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "2 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "2 * 1 = 2 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "8.122707712293215 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "8.122707712293215 * 1 = 8.122707712293215 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 1.877292287706786 + 0 + 8.122707712293215 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "8.122707712293215 / 2 = 4.061353856146607 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "8.122707712293215 / 40 = 0.20306769280733036 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 8.122707712293215 / 10 = 81.22707712293214 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "1.877292287706786 / 0.25 = 7.509169150827144 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 7.509169150827144 = 0.11263753726240715 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.11263753726240715) = 77.15471346637788 %"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "0 * 0.25 = 0 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 0) = 0.65 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.65 * 0.65 + 4 * 0.01 * 0 = 0.42250000000000004 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "0 = 0 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 0 / (1 + 0.04 * 0) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 0 = 0 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0.9726762775527075 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "0 + 0 * 0.02732372244729257 = 0 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "0 / 0.25 = 0 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 0 + 0 + 0 = 0 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "0 - 0 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0 / 10 = 0 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "Undefined: no initial dye = Undefined %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "0 / 0.25 = 0 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 0 = 0 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0) = 100 %"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "100 * 0.25 = 25 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 0 = 0 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (0 - 25) = -0.75 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "-0.75 * -0.75 + 4 * 0.01 * 25 = 1.5625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "100 = 100 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "0 * 0.04 * 100 / (1 + 0.04 * 100) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 100 = 25 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0.9726762775527075 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "25 + 0 * 0.02732372244729257 = 25 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "25 / 0.25 = 100 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "25 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "25 * 1 = 25 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 25 + 0 + 0 = 25 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "25 - 25 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "Undefined: no site capacity = Undefined 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 25 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "25 / 0.25 = 100 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 100 = 1.5 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -1.5) = 3.162277660168379 %"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0 * 30) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0 * 30) = 1 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 1 = 10 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 10 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0 / 0.5 = 0 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0 / 10 = 0 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 40 = 0.6 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.6) = 25.118864315095802 %"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "50 / 1000 = 0.05 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.05 = 2 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.05 * 0.04 = 0.002 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.05 + 0.04 * (10 - 2) = 0.37 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.37 * 0.37 + 4 * 0.002 * 2 = 0.15289999999999998 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 2 / (0.37 + sqrt(0.15289999999999998)) = 5.256073980085759 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 5.256073980085759 / (1 + 0.04 * 5.256073980085759) = 1.737196300995712 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.05 * 5.256073980085759 = 0.26280369900428796 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "1.737196300995712 * 0.9726762775527075 = 1.689729631430842 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "0.26280369900428796 + 1.737196300995712 * 0.02732372244729257 = 0.31027036856915813 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "0.31027036856915813 / 0.05 = 6.205407371383163 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "50 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "50 * 1 = 50 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "0.31027036856915813 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "0.31027036856915813 * 1 = 0.31027036856915813 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "1.689729631430842 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "1.689729631430842 * 1 = 1.689729631430842 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 0.31027036856915813 + 0 + 1.689729631430842 = 2 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "2 - 2 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "1.689729631430842 / 0.5 = 3.379459262861684 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "1.689729631430842 / 10 = 0.16897296314308421 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 1.689729631430842 / 2 = 84.4864815715421 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "0.31027036856915813 / 0.05 = 6.205407371383163 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 6.205407371383163 = 0.09308111057074743 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.09308111057074743) = 80.70842818904642 %"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "500 / 1000 = 0.5 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.5 = 20 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.5 * 0.04 = 0.02 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.5 + 0.04 * (10 - 20) = 0.09999999999999998 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.09999999999999998 * 0.09999999999999998 + 4 * 0.02 * 20 = 1.61 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 20 / (0.09999999999999998 + sqrt(1.61)) = 29.2214438511238 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 29.2214438511238 / (1 + 0.04 * 29.2214438511238) = 5.389278074438101 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.5 * 29.2214438511238 = 14.6107219255619 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "5.389278074438101 * 0.9726762775527075 = 5.2420229361408754 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "14.6107219255619 + 5.389278074438101 * 0.02732372244729257 = 14.757977063859126 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "14.757977063859126 / 0.5 = 29.515954127718253 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "500 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "500 * 1 = 500 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "14.757977063859126 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "14.757977063859126 * 1 = 14.757977063859126 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "5.2420229361408754 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "5.2420229361408754 * 1 = 5.2420229361408754 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 14.757977063859126 + 0 + 5.2420229361408754 = 20 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "20 - 20 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "5.2420229361408754 / 0.5 = 10.484045872281751 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "5.2420229361408754 / 10 = 0.5242022936140875 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 5.2420229361408754 / 20 = 26.21011468070438 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "14.757977063859126 / 0.5 = 29.515954127718253 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 29.515954127718253 = 0.44273931191577376 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.44273931191577376) = 36.079514766733254 %"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "500 / 1000 = 0.5 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "100 * 0.5 = 50 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "5 * 40 = 200 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.5 * 0.2 = 0.1 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.5 + 0.2 * (200 - 50) = 30.5 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "30.5 * 30.5 + 4 * 0.1 * 50 = 950.25 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 50 / (30.5 + sqrt(950.25)) = 1.6306264179835221 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "200 * 0.2 * 1.6306264179835221 / (1 + 0.2 * 1.6306264179835221) = 49.18468679100823 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.5 * 1.6306264179835221 = 0.8153132089917611 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.5 * 60) = 0.9999999999999064 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.5 * 60) = 9.357622968840175e-14 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "49.18468679100823 * 0.9999999999999064 = 49.18468679100363 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "0.8153132089917611 + 49.18468679100823 * 9.357622968840175e-14 = 0.8153132089963636 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "0.8153132089963636 / 0.5 = 1.6306264179927272 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "500 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "500 * 1 = 500 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "0.8153132089963636 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "0.8153132089963636 * 1 = 0.8153132089963636 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "5 * 1 = 5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "49.18468679100363 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "49.18468679100363 * 1 = 49.18468679100363 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 0.8153132089963636 + 0 + 49.18468679100363 = 49.99999999999999 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "49.99999999999999 - 50 = -7.105427357601002e-15 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "49.18468679100363 / 5 = 9.836937358200725 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "49.18468679100363 / 200 = 0.24592343395501814 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 49.18468679100363 / 50 = 98.36937358200724 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "0.8153132089963636 / 0.5 = 1.6306264179927272 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 1.6306264179927272 = 0.024459396269890906 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.024459396269890906) = 94.5236761844152 %"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "50 / 1000 = 0.05 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "100 * 0.05 = 5 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "5 * 40 = 200 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.05 * 0.2 = 0.010000000000000002 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.05 + 0.2 * (200 - 5) = 39.05 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "39.05 * 39.05 + 4 * 0.010000000000000002 * 5 = 1525.1024999999997 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 5 / (39.05 + sqrt(1525.1024999999997)) = 0.12803677505358102 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "200 * 0.2 * 0.12803677505358102 / (1 + 0.2 * 0.12803677505358102) = 4.993598161247321 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.05 * 0.12803677505358102 = 0.006401838752679051 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.5 * 30) = 0.9999996940976795 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.5 * 30) = 3.059023205018258e-7 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.993598161247321 * 0.9999996940976795 = 4.993596633694056 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "0.006401838752679051 + 4.993598161247321 * 3.059023205018258e-7 = 0.006403366305944231 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "0.006403366305944231 / 0.05 = 0.1280673261188846 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "50 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "50 * 1 = 50 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "0.006403366305944231 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "0.006403366305944231 * 1 = 0.006403366305944231 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "5 * 1 = 5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.993596633694056 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.993596633694056 * 1 = 4.993596633694056 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 0.006403366305944231 + 0 + 4.993596633694056 = 5 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "5 - 5 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.993596633694056 / 5 = 0.9987193267388111 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.993596633694056 / 200 = 0.02496798316847028 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.993596633694056 / 5 = 99.8719326738811 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "0.006403366305944231 / 0.05 = 0.1280673261188846 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 0.1280673261188846 = 0.001921009891783269 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.001921009891783269) = 99.55864795932983 %"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "50 / 1000 = 0.05 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "100 * 0.05 = 5 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.1 * 40 = 4 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.05 * 0.2 = 0.010000000000000002 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.05 + 0.2 * (4 - 5) = -0.15000000000000002 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "-0.15000000000000002 * -0.15000000000000002 + 4 * 0.010000000000000002 * 5 = 0.22250000000000003 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "(sqrt(0.22250000000000003) - (-0.15000000000000002)) / (2 * 0.010000000000000002) = 31.084952830141503 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "4 * 0.2 * 31.084952830141503 / (1 + 0.2 * 31.084952830141503) = 3.4457523584929244 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.05 * 31.084952830141503 = 1.5542476415070752 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.5 * 30) = 0.9999996940976795 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.5 * 30) = 3.059023205018258e-7 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "3.4457523584929244 * 0.9999996940976795 = 3.4457513044292822 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "1.5542476415070752 + 3.4457523584929244 * 3.059023205018258e-7 = 1.5542486955707175 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "1.5542486955707175 / 0.05 = 31.084973911414348 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "50 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "50 * 1 = 50 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "1.5542486955707175 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "1.5542486955707175 * 1 = 1.5542486955707175 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.1 * 1 = 0.1 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "3.4457513044292822 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "3.4457513044292822 * 1 = 3.4457513044292822 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 1.5542486955707175 + 0 + 3.4457513044292822 = 5 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "5 - 5 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "3.4457513044292822 / 0.1 = 34.45751304429282 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "3.4457513044292822 / 4 = 0.8614378261073206 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 3.4457513044292822 / 5 = 68.91502608858565 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "1.5542486955707175 / 0.05 = 31.084973911414348 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 31.084973911414348 = 0.46627460867121523 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.46627460867121523) = 34.17632738995825 %"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 0.6) = 0.06946910418879426 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 0.6) = 0.9305308958112057 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.06946910418879426 = 0.3212307600453278 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.9305308958112057 = 9.678769239954672 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "9.678769239954672 / 0.25 = 38.71507695981869 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "9.678769239954672 * (1 - 0) = 9.678769239954672 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "9.678769239954672 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0.3212307600453278 * (1 - 0) = 0.3212307600453278 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0.3212307600453278 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "9.678769239954672 + 0 + 0.3212307600453278 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "0.3212307600453278 / 0.5 = 0.6424615200906556 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "0.3212307600453278 / 10 = 0.03212307600453278 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0.3212307600453278 / 10 = 3.212307600453278 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 6.6) = 0.5470619872234422 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 6.6) = 0.45293801277655776 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.5470619872234422 = 2.52965890376402 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.45293801277655776 = 7.47034109623598 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "7.47034109623598 / 0.25 = 29.88136438494392 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "7.47034109623598 * (1 - 0) = 7.47034109623598 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "7.47034109623598 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "2.52965890376402 * (1 - 0) = 2.52965890376402 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "2.52965890376402 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "7.47034109623598 + 0 + 2.52965890376402 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "2.52965890376402 / 0.5 = 5.05931780752804 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "2.52965890376402 / 10 = 0.252965890376402 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 2.52965890376402 / 10 = 25.2965890376402 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 12.6) = 0.779531400470984 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 12.6) = 0.22046859952901593 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.779531400470984 = 3.6046162848445857 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.22046859952901593 = 6.395383715155415 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "6.395383715155415 / 0.25 = 25.58153486062166 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "6.395383715155415 * (1 - 0) = 6.395383715155415 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "6.395383715155415 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "3.6046162848445857 * (1 - 0) = 3.6046162848445857 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "3.6046162848445857 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "6.395383715155415 + 0 + 3.6046162848445857 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "3.6046162848445857 / 0.5 = 7.2092325696891715 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "3.6046162848445857 / 10 = 0.36046162848445856 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 3.6046162848445857 / 10 = 36.04616284844586 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 18.6) = 0.892686411810916 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 18.6) = 0.10731358818908403 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.892686411810916 = 4.127854215146375 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.10731358818908403 = 5.872145784853626 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.872145784853626 / 0.25 = 23.488583139414505 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.872145784853626 * (1 - 0) = 5.872145784853626 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.872145784853626 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.127854215146375 * (1 - 0) = 4.127854215146375 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.127854215146375 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "5.872145784853626 + 0 + 4.127854215146375 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.127854215146375 / 0.5 = 8.25570843029275 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.127854215146375 / 10 = 0.4127854215146375 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.127854215146375 / 10 = 41.278542151463746 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0) = 250 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0 = 0 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 0) = 5.617458541875405 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 0 = 0 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0) = 0.5 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 0) = 4.382541458124596 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 0 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "5.617458541875405 + 0 + 4.382541458124596 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "Undefined: no clear filtrate = Undefined mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "Undefined: no clear filtrate = Undefined 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "Undefined: no clear filtrate = Undefined %"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0.01) = 247.5 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0.01 = 2.5 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 0.01) = 5.561283956456651 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 0.01 = 0.05617458541875405 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0.01) = 0.495 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0.01 = 0.005 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 0.01) = 4.33871604354335 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 0.01 = 0.04382541458124596 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "5.561283956456651 + 0.05617458541875405 + 4.33871604354335 + 0.04382541458124596 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.46983416750162 = 0.3370475125125243 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3370475125125243) = 46.020622352862155 %"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0.11) = 222.5 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0.11 = 27.5 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 0.11) = 4.999538102269111 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 0.11 = 0.6179204396062946 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0.11) = 0.445 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0.11 = 0.055 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 0.11) = 3.9004618977308905 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 0.11 = 0.48207956039370553 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "4.999538102269111 + 0.6179204396062946 + 3.9004618977308905 + 0.48207956039370553 = 10.000000000000002 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10.000000000000002 - 10 = 1.7763568394002505e-15 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.46983416750162 = 0.3370475125125243 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3370475125125243) = 46.020622352862155 %"
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0.21) = 197.5 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0.21 = 52.5 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 0.21) = 4.43779224808157 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 0.21 = 1.179666293793835 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0.21) = 0.395 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0.21 = 0.105 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 0.21) = 3.462207751918431 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 0.21 = 0.9203337062061651 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "4.43779224808157 + 1.179666293793835 + 3.462207751918431 + 0.9203337062061651 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.46983416750162 = 0.3370475125125243 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3370475125125243) = 46.020622352862155 %"
+      }
+    ]
+  },
+  {
+    "trial": 25,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 0.31) = 172.5 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 0.31 = 77.5 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 0.31) = 3.876046393894029 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 0.31 = 1.7414121479813756 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 0.31) = 0.345 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 0.31 = 0.155 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 0.31) = 3.023953606105971 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 0.31 = 1.3585878520186248 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "3.876046393894029 + 1.7414121479813756 + 3.023953606105971 + 1.3585878520186248 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.46983416750162 = 0.3370475125125243 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3370475125125243) = 46.020622352862155 %"
+      }
+    ]
+  },
+  {
+    "trial": 26,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 24.6) = 0.947764868853804 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 24.6) = 0.05223513114619603 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.947764868853804 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.05223513114619603 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.617458541875405 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.617458541875405 * 1 = 5.617458541875405 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.382541458124596 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.382541458124596 * 1 = 4.382541458124596 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 5.617458541875405 + 0 + 4.382541458124596 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.382541458124596 / 0.5 = 8.765082916249192 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.382541458124596 / 10 = 0.4382541458124596 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.382541458124596 / 10 = 43.82541458124596 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.617458541875405 / 0.25 = 22.46983416750162 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.46983416750162 = 0.3370475125125243 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.3370475125125243) = 46.020622352862155 %"
+      }
+    ]
+  },
+  {
+    "trial": 27,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0 * 20 = 0 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (0 - 10) = -0.15000000000000002 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "-0.15000000000000002 * -0.15000000000000002 + 4 * 0.01 * 10 = 0.42250000000000004 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "40 = 40 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "0 * 0.04 * 40 / (1 + 0.04 * 40) = 0 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 40 = 10 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "0 * 0.9726762775527075 = 0 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "10 + 0 * 0.02732372244729257 = 10 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "10 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "10 * 1 = 10 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0 * 1 = 0 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "0 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "0 * 1 = 0 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 10 + 0 + 0 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "Undefined: no carbon = Undefined mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "Undefined: no site capacity = Undefined 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "10 / 0.25 = 40 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 40 = 0.6 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.6) = 25.118864315095802 %"
+      }
+    ]
+  },
+  {
+    "trial": 28,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "0.5 * 20 = 10 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (10 - 10) = 0.25 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "0.25 * 0.25 + 4 * 0.01 * 10 = 0.4625 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (0.25 + sqrt(0.4625)) = 21.50367627183861 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "10 * 0.04 * 21.50367627183861 / (1 + 0.04 * 21.50367627183861) = 4.624080932040348 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 21.50367627183861 = 5.375919067959653 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "4.624080932040348 * 0.9726762775527075 = 4.49773382807946 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "5.375919067959653 + 4.624080932040348 * 0.02732372244729257 = 5.5022661719205415 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "5.5022661719205415 / 0.25 = 22.009064687682166 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "5.5022661719205415 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "5.5022661719205415 * 1 = 5.5022661719205415 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "0.5 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "0.5 * 1 = 0.5 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "4.49773382807946 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "4.49773382807946 * 1 = 4.49773382807946 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 5.5022661719205415 + 0 + 4.49773382807946 = 10.000000000000002 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10.000000000000002 - 10 = 1.7763568394002505e-15 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "4.49773382807946 / 0.5 = 8.99546765615892 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "4.49773382807946 / 10 = 0.44977338280794604 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 4.49773382807946 / 10 = 44.9773382807946 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "5.5022661719205415 / 0.25 = 22.009064687682166 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 22.009064687682166 = 0.33013597031523245 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.33013597031523245) = 46.75887241841804 %"
+      }
+    ]
+  },
+  {
+    "trial": 29,
+    "workings": [
+      {
+        "formula": "V = volume / 1000",
+        "title": "Liquid volume in litres",
+        "working": "250 / 1000 = 0.25 L"
+      },
+      {
+        "formula": "M0 = C0 V",
+        "title": "Initial dye inventory",
+        "working": "40 * 0.25 = 10 mg"
+      },
+      {
+        "formula": "S = m qmax",
+        "title": "Finite site capacity",
+        "working": "2 * 20 = 40 mg"
+      },
+      {
+        "formula": "a = V K",
+        "title": "Equilibrium quadratic coefficient a",
+        "working": "0.25 * 0.04 = 0.01 L2/mg"
+      },
+      {
+        "formula": "b = V + K(S−M0)",
+        "title": "Equilibrium quadratic coefficient b",
+        "working": "0.25 + 0.04 * (40 - 10) = 1.45 L"
+      },
+      {
+        "formula": "Δ = b² + 4aM0",
+        "title": "Positive-root discriminant",
+        "working": "1.45 * 1.45 + 4 * 0.01 * 10 = 2.5025 L2"
+      },
+      {
+        "formula": "aCe²+bCe−M0=0; stable positive root; Ce=C0 without capacity or affinity",
+        "title": "Finite-batch equilibrium concentration",
+        "working": "2 * 10 / (1.45 + sqrt(2.5025)) = 6.596460097781873 mg/L"
+      },
+      {
+        "formula": "Qeq = S K Ce/(1+KCe)",
+        "title": "Equilibrium dye retained on carbon",
+        "working": "40 * 0.04 * 6.596460097781873 / (1 + 0.04 * 6.596460097781873) = 8.350884975554532 mg"
+      },
+      {
+        "formula": "Deq = V Ce",
+        "title": "Equilibrium dissolved dye",
+        "working": "0.25 * 6.596460097781873 = 1.6491150244454682 mg"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Fraction of reference endpoint approached",
+        "working": "-expm1(-0.12 * 30) = 0.9726762775527075 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary reference approach factor",
+        "working": "exp(-0.12 * 30) = 0.02732372244729257 1"
+      },
+      {
+        "formula": "A = Qeq [1−exp(−kt)]",
+        "title": "Current carbon-retained dye",
+        "working": "8.350884975554532 * 0.9726762775527075 = 8.122707712293215 mg"
+      },
+      {
+        "formula": "D = Deq + Qeq exp(−kt); D=M0 when contact or rate is zero",
+        "title": "Current dissolved dye",
+        "working": "1.6491150244454682 + 8.350884975554532 * 0.02732372244729257 = 1.877292287706786 mg"
+      },
+      {
+        "formula": "C = D/V",
+        "title": "Dissolved dye concentration",
+        "working": "1.877292287706786 / 0.25 = 7.509169150827144 mg/L"
+      },
+      {
+        "formula": "Vdonor = V0(1−f)",
+        "title": "Liquid remaining in contact vessel",
+        "working": "250 * (1 - 1) = 0 mL"
+      },
+      {
+        "formula": "Vreceiver = V0 f",
+        "title": "Clear receiver liquid",
+        "working": "250 * 1 = 250 mL"
+      },
+      {
+        "formula": "Ddonor = D(1−f)",
+        "title": "Dissolved dye remaining in donor",
+        "working": "1.877292287706786 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Dreceiver = D f",
+        "title": "Dissolved dye in clear filtrate",
+        "working": "1.877292287706786 * 1 = 1.877292287706786 mg"
+      },
+      {
+        "formula": "mdonor = m(1−f)",
+        "title": "Carbon remaining in donor",
+        "working": "2 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "mfilter = m f",
+        "title": "Carbon retained by ideal filter",
+        "working": "2 * 1 = 2 g"
+      },
+      {
+        "formula": "Adonor = A(1−f)",
+        "title": "Adsorbed dye still in donor",
+        "working": "8.122707712293215 * (1 - 1) = 0 mg"
+      },
+      {
+        "formula": "Afilter = A f",
+        "title": "Adsorbed dye retained with filtered carbon",
+        "working": "8.122707712293215 * 1 = 8.122707712293215 mg"
+      },
+      {
+        "formula": "Mafter = Ddonor+Dreceiver+Adonor+Afilter",
+        "title": "Dye inventory after ideal separation",
+        "working": "0 + 1.877292287706786 + 0 + 8.122707712293215 = 10 mg"
+      },
+      {
+        "formula": "ε = Mafter−M0; floating roundoff may remain",
+        "title": "Dye balance residual",
+        "working": "10 - 10 = 0 mg"
+      },
+      {
+        "formula": "q = A/m",
+        "title": "Current loading per gram of carbon",
+        "working": "8.122707712293215 / 2 = 4.061353856146607 mg/g"
+      },
+      {
+        "formula": "θ = A/S",
+        "title": "Mean reference site coverage",
+        "working": "8.122707712293215 / 40 = 0.20306769280733036 1"
+      },
+      {
+        "formula": "P = 100 A/M0; adsorbed dye is retained, not destroyed",
+        "title": "Fraction of initial dye adsorbed",
+        "working": "100 * 8.122707712293215 / 10 = 81.22707712293214 %"
+      },
+      {
+        "formula": "Cf = Dreceiver/Vreceiver = D/V for nonzero clear filtrate",
+        "title": "Clear-filtrate concentration",
+        "working": "1.877292287706786 / 0.25 = 7.509169150827144 mg/L"
+      },
+      {
+        "formula": "Aopt = α l Cf; selected α=.015 L/(mg cm), l=1 cm",
+        "title": "Illustrative dissolved-phase absorbance",
+        "working": "0.015 * 1 * 7.509169150827144 = 0.11263753726240715 1"
+      },
+      {
+        "formula": "T = 100 × 10^(−Aopt)",
+        "title": "Illustrative dissolved-phase transmission",
+        "working": "100 * pow(10, -0.11263753726240715) = 77.15471346637788 %"
+      }
+    ]
+  }
+]

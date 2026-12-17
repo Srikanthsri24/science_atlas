@@ -1,0 +1,4137 @@
+[
+  {
+    "trial": 1,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 180.156 to 0.1 g mol⁻¹ grid = 180.2 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,180.2−0.1/2) = 180.15 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "180.2+0.1/2 (upper excluded) = 180.25 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 30.026 g mol⁻¹ = 6.0014654 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 30.026 g mol⁻¹ = 5.99980017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 30.026 g mol⁻¹ = 6.00313062 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H12O6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 180.156 to 0.1 g mol⁻¹ grid = 180.2 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,180.2−0.1/2) = 180.15 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "180.2+0.1/2 (upper excluded) = 180.25 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 30.026 g mol⁻¹ = 6.0014654 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 30.026 g mol⁻¹ = 5.99980017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 30.026 g mol⁻¹ = 6.00313062 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H12O6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.3312707044190262 mol = 1.00530489 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−1/2 = 39.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+1/2 (upper excluded) = 40.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7/100 = 0.7 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.7 g / 1.008 g mol⁻¹ = 0.694444444 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6944444444444444 mol / 0.3312707044190262 mol = 2.09630503 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7−1/2 = 6.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7+1/2 (upper excluded) = 7.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53/100 = 5.3 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.3 g / 15.999 g mol⁻¹ = 0.331270704 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.3312707044190262 mol / 0.3312707044190262 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53−1/2 = 52.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53+1/2 (upper excluded) = 53.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 7% + 53% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.7 g + 5.3 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "4 × 12.011 + 9 × 1.008 + 4 × 15.999 = 121.112 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C4H9O4: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 4 × 12.011 g mol⁻¹ / 121.112 g mol⁻¹ = 39.6690666 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 9 × 1.008 g mol⁻¹ / 121.112 g mol⁻¹ = 7.49058723 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 4 × 15.999 g mol⁻¹ / 121.112 g mol⁻¹ = 52.8403461 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: O predicted percentage"
+      },
+      {
+        "calculation": "5 × 12.011 + 11 × 1.008 + 5 × 15.999 = 151.138 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C5H11O5: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 5 × 12.011 g mol⁻¹ / 151.138 g mol⁻¹ = 39.7352089 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 151.138 g mol⁻¹ = 7.33634162 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 5 × 15.999 g mol⁻¹ / 151.138 g mol⁻¹ = 52.9284495 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 120 to 10 g mol⁻¹ grid = 120 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,120−10/2) = 115 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "120+10/2 (upper excluded) = 125 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "120 g mol⁻¹ / 30.026 g mol⁻¹ = 3.99653634 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "115 g mol⁻¹ / 30.026 g mol⁻¹ = 3.83001399 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "125 g mol⁻¹ / 30.026 g mol⁻¹ = 4.16305868 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "120 g mol⁻¹ / 121.112 g mol⁻¹ = 0.990818416 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C4H9O4: Approximate quotient"
+      },
+      {
+        "calculation": "115 g mol⁻¹ / 121.112 g mol⁻¹ = 0.949534315 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C4H9O4: Lower factor bound"
+      },
+      {
+        "calculation": "125 g mol⁻¹ / 121.112 g mol⁻¹ = 1.03210252 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C4H9O4: Upper factor bound"
+      },
+      {
+        "calculation": "120 g mol⁻¹ / 151.138 g mol⁻¹ = 0.793976366 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C5H11O5: Approximate quotient"
+      },
+      {
+        "calculation": "115 g mol⁻¹ / 151.138 g mol⁻¹ = 0.760894017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C5H11O5: Lower factor bound"
+      },
+      {
+        "calculation": "125 g mol⁻¹ / 151.138 g mol⁻¹ = 0.827058715 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C5H11O5: Upper factor bound"
+      },
+      {
+        "calculation": "4 × 30.026 g mol⁻¹ = 120.104 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C4H8O4: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "1 × 121.112 g mol⁻¹ = 121.112 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C4H9O4: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 2 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "Unresolved: released information does not select one empirical basis = Unresolved from released information (g mol⁻¹)",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (g)",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (mol)",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (1)",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (g)",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (mol)",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (1)",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (g)",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (mol)",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "Pending: elemental-analysis card has not been released = Pending release (1)",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "Not supplied: composition alone cannot choose the molecular multiplier = Not supplied (g mol⁻¹)",
+        "formula": "Mread = independently supplied information",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "Pending: analysis has not been released = Pending release (g mol⁻¹)",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.3312707044190262 mol = 1.00530489 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−1/2 = 39.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+1/2 (upper excluded) = 40.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7/100 = 0.7 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.7 g / 1.008 g mol⁻¹ = 0.694444444 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6944444444444444 mol / 0.3312707044190262 mol = 2.09630503 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7−1/2 = 6.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7+1/2 (upper excluded) = 7.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53/100 = 5.3 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.3 g / 15.999 g mol⁻¹ = 0.331270704 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.3312707044190262 mol / 0.3312707044190262 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53−1/2 = 52.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53+1/2 (upper excluded) = 53.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 7% + 53% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.7 g + 5.3 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "4 × 12.011 + 9 × 1.008 + 4 × 15.999 = 121.112 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C4H9O4: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 4 × 12.011 g mol⁻¹ / 121.112 g mol⁻¹ = 39.6690666 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 9 × 1.008 g mol⁻¹ / 121.112 g mol⁻¹ = 7.49058723 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 4 × 15.999 g mol⁻¹ / 121.112 g mol⁻¹ = 52.8403461 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: O predicted percentage"
+      },
+      {
+        "calculation": "5 × 12.011 + 11 × 1.008 + 5 × 15.999 = 151.138 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C5H11O5: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 5 × 12.011 g mol⁻¹ / 151.138 g mol⁻¹ = 39.7352089 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 151.138 g mol⁻¹ = 7.33634162 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 5 × 15.999 g mol⁻¹ / 151.138 g mol⁻¹ = 52.9284495 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Not supplied: composition alone cannot choose the molecular multiplier = Not supplied (g mol⁻¹)",
+        "formula": "Mread = independently supplied information",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "Unresolved: released information does not select one empirical basis = Unresolved from released information (g mol⁻¹)",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302081380086257 mol = 1.00002175 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.01/2 = 39.995 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.01/2 (upper excluded) = 40.005 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.71/100 = 0.671 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.671 g / 1.008 g mol⁻¹ = 0.665674603 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6656746031746031 mol / 0.33302081380086257 mol = 1.99889789 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.71−0.01/2 = 6.705 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.71+0.01/2 (upper excluded) = 6.715 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.28/100 = 5.328 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.328 g / 15.999 g mol⁻¹ = 0.333020814 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33302081380086257 mol / 0.33302081380086257 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.28−0.01/2 = 53.275 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.28+0.01/2 (upper excluded) = 53.285 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.71% + 53.28% = 99.99 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.671 g + 5.328 g = 9.999 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "9.999 g−10 g = -0.001 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 17 to 0.1 g mol⁻¹ grid = 17 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,17−0.1/2) = 16.95 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "17+0.1/2 (upper excluded) = 17.05 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "17 g mol⁻¹ / 30.026 g mol⁻¹ = 0.566175981 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "16.95 g mol⁻¹ / 30.026 g mol⁻¹ = 0.564510757 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "17.05 g mol⁻¹ / 30.026 g mol⁻¹ = 0.567841204 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 0 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "1 × 30.026 g mol⁻¹ = 30.026 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 60.052 to 0.1 g mol⁻¹ grid = 60.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,60.1−0.1/2) = 60.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "60.1+0.1/2 (upper excluded) = 60.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00159861 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 30.026 g mol⁻¹ = 1.99993339 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00326384 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Not supplied: composition alone cannot choose the molecular multiplier = Not supplied (g mol⁻¹)",
+        "formula": "Mread = independently supplied information",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "1 × 30.026 g mol⁻¹ = 30.026 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 5.93/100 = 0.593 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.593 g / 1.008 g mol⁻¹ = 0.588293651 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.5882936507936508 mol / 0.5879742483905244 mol = 1.00054323 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "5.93−0.01/2 = 5.925 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "5.93+0.01/2 (upper excluded) = 5.935 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 94.07/100 = 9.407 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "9.407 g / 15.999 g mol⁻¹ = 0.587974248 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.5879742483905244 mol / 0.5879742483905244 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "94.07−0.01/2 = 94.065 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "94.07+0.01/2 (upper excluded) = 94.075 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "5.93% + 94.07% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "0.593 g + 9.407 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 1.008 + 1 × 15.999 = 17.007 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate HO: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 17.007 g mol⁻¹ = 5.92697125 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 17.007 g mol⁻¹ = 94.0730288 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 34.014 to 0.1 g mol⁻¹ grid = 34 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,34−0.1/2) = 33.95 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "34+0.1/2 (upper excluded) = 34.05 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "34 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99917681 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval HO: Approximate quotient"
+      },
+      {
+        "calculation": "33.95 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99623684 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval HO: Lower factor bound"
+      },
+      {
+        "calculation": "34.05 g mol⁻¹ / 17.007 g mol⁻¹ = 2.00211678 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval HO: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts H2O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 5.9/100 = 0.59 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.59 g / 1.008 g mol⁻¹ = 0.58531746 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.5853174603174603 mol / 0.5853174603174603 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "5.9−0.1/2 = 5.85 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "5.9+0.1/2 (upper excluded) = 5.95 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 94.1/100 = 9.41 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "9.41 g / 15.999 g mol⁻¹ = 0.58816176 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.5881617601100069 mol / 0.5853174603174603 mol = 1.00485941 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "94.1−0.1/2 = 94.05 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "94.1+0.1/2 (upper excluded) = 94.15 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "5.9% + 94.1% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "0.59 g + 9.41 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 1.008 + 1 × 15.999 = 17.007 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate HO: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 17.007 g mol⁻¹ = 5.92697125 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 17.007 g mol⁻¹ = 94.0730288 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 34.014 to 0.1 g mol⁻¹ grid = 34 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,34−0.1/2) = 33.95 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "34+0.1/2 (upper excluded) = 34.05 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "34 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99917681 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval HO: Approximate quotient"
+      },
+      {
+        "calculation": "33.95 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99623684 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval HO: Lower factor bound"
+      },
+      {
+        "calculation": "34.05 g mol⁻¹ / 17.007 g mol⁻¹ = 2.00211678 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval HO: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts H2O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6/100 = 0.6 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.6 g / 1.008 g mol⁻¹ = 0.595238095 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.5952380952380952 mol / 0.5875367210450653 mol = 1.0131079 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6−1/2 = 5.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6+1/2 (upper excluded) = 6.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 94/100 = 9.4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "9.4 g / 15.999 g mol⁻¹ = 0.587536721 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.5875367210450653 mol / 0.5875367210450653 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "94−1/2 = 93.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "94+1/2 (upper excluded) = 94.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "6% + 94% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "0.6 g + 9.4 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 1.008 + 1 × 15.999 = 17.007 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate HO: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 17.007 g mol⁻¹ = 5.92697125 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 17.007 g mol⁻¹ = 94.0730288 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate HO: O predicted percentage"
+      },
+      {
+        "calculation": "11 × 1.008 + 10 × 15.999 = 171.078 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate H11O10: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 171.078 g mol⁻¹ = 6.48125416 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate H11O10: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 10 × 15.999 g mol⁻¹ / 171.078 g mol⁻¹ = 93.5187458 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate H11O10: O predicted percentage"
+      },
+      {
+        "calculation": "12 × 1.008 + 11 × 15.999 = 188.085 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate H12O11: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 12 × 1.008 g mol⁻¹ / 188.085 g mol⁻¹ = 6.43113486 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate H12O11: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 15.999 g mol⁻¹ / 188.085 g mol⁻¹ = 93.5688651 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate H12O11: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 34.014 to 0.1 g mol⁻¹ grid = 34 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,34−0.1/2) = 33.95 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "34+0.1/2 (upper excluded) = 34.05 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "34 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99917681 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval HO: Approximate quotient"
+      },
+      {
+        "calculation": "33.95 g mol⁻¹ / 17.007 g mol⁻¹ = 1.99623684 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval HO: Lower factor bound"
+      },
+      {
+        "calculation": "34.05 g mol⁻¹ / 17.007 g mol⁻¹ = 2.00211678 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval HO: Upper factor bound"
+      },
+      {
+        "calculation": "34 g mol⁻¹ / 171.078 g mol⁻¹ = 0.198739756 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval H11O10: Approximate quotient"
+      },
+      {
+        "calculation": "33.95 g mol⁻¹ / 171.078 g mol⁻¹ = 0.198447492 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval H11O10: Lower factor bound"
+      },
+      {
+        "calculation": "34.05 g mol⁻¹ / 171.078 g mol⁻¹ = 0.19903202 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval H11O10: Upper factor bound"
+      },
+      {
+        "calculation": "34 g mol⁻¹ / 188.085 g mol⁻¹ = 0.180769333 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval H12O11: Approximate quotient"
+      },
+      {
+        "calculation": "33.95 g mol⁻¹ / 188.085 g mol⁻¹ = 0.180503496 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval H12O11: Lower factor bound"
+      },
+      {
+        "calculation": "34.05 g mol⁻¹ / 188.085 g mol⁻¹ = 0.18103517 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval H12O11: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts H2O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 17.007 g mol⁻¹ = 34.014 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 85.63/100 = 8.563 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "8.563 g / 12.011 g mol⁻¹ = 0.712929814 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.7129298143368579 mol / 0.7129298143368579 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "85.63−0.01/2 = 85.625 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "85.63+0.01/2 (upper excluded) = 85.635 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 14.37/100 = 1.437 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "1.437 g / 1.008 g mol⁻¹ = 1.42559524 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "1.4255952380952381 mol / 0.7129298143368579 mol = 1.99962915 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "14.37−0.01/2 = 14.365 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "14.37+0.01/2 (upper excluded) = 14.375 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "85.63% + 14.37% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "8.563 g + 1.437 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 = 14.027 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 14.027 g mol⁻¹ = 85.627718 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 14.027 g mol⁻¹ = 14.372282 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 28.054 to 0.1 g mol⁻¹ grid = 28.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,28.1−0.1/2) = 28.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "28.1+0.1/2 (upper excluded) = 28.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "28.1 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00327939 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2: Approximate quotient"
+      },
+      {
+        "calculation": "28.05 g mol⁻¹ / 14.027 g mol⁻¹ = 1.99971484 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2: Lower factor bound"
+      },
+      {
+        "calculation": "28.15 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00684394 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 85.6/100 = 8.56 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "8.56 g / 12.011 g mol⁻¹ = 0.712680043 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.7126800432936475 mol / 0.7126800432936475 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "85.6−0.1/2 = 85.55 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "85.6+0.1/2 (upper excluded) = 85.65 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 14.4/100 = 1.44 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "1.44 g / 1.008 g mol⁻¹ = 1.42857143 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "1.4285714285714286 mol / 0.7126800432936475 mol = 2.00450601 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "14.4−0.1/2 = 14.35 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "14.4+0.1/2 (upper excluded) = 14.45 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "85.6% + 14.4% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "8.56 g + 1.44 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 = 14.027 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 14.027 g mol⁻¹ = 85.627718 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 14.027 g mol⁻¹ = 14.372282 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 28.054 to 0.1 g mol⁻¹ grid = 28.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,28.1−0.1/2) = 28.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "28.1+0.1/2 (upper excluded) = 28.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "28.1 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00327939 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2: Approximate quotient"
+      },
+      {
+        "calculation": "28.05 g mol⁻¹ / 14.027 g mol⁻¹ = 1.99971484 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2: Lower factor bound"
+      },
+      {
+        "calculation": "28.15 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00684394 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 86/100 = 8.6 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "8.6 g / 12.011 g mol⁻¹ = 0.716010324 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.716010323869786 mol / 0.716010323869786 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "86−1/2 = 85.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "86+1/2 (upper excluded) = 86.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 14/100 = 1.4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "1.4 g / 1.008 g mol⁻¹ = 1.38888889 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "1.3888888888888888 mol / 0.716010323869786 mol = 1.93976098 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "14−1/2 = 13.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "14+1/2 (upper excluded) = 14.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "86% + 14% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "8.6 g + 1.4 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 = 14.027 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 14.027 g mol⁻¹ = 85.627718 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 14.027 g mol⁻¹ = 14.372282 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 28.054 to 0.1 g mol⁻¹ grid = 28.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,28.1−0.1/2) = 28.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "28.1+0.1/2 (upper excluded) = 28.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "28.1 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00327939 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2: Approximate quotient"
+      },
+      {
+        "calculation": "28.05 g mol⁻¹ / 14.027 g mol⁻¹ = 1.99971484 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2: Lower factor bound"
+      },
+      {
+        "calculation": "28.15 g mol⁻¹ / 14.027 g mol⁻¹ = 2.00684394 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 14.027 g mol⁻¹ = 28.054 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 92.26/100 = 9.226 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "9.226 g / 12.011 g mol⁻¹ = 0.768129215 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.7681292148863542 mol / 0.7678571428571429 mol = 1.00035433 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "92.26−0.01/2 = 92.255 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "92.26+0.01/2 (upper excluded) = 92.265 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7.74/100 = 0.774 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.774 g / 1.008 g mol⁻¹ = 0.767857143 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.7678571428571429 mol / 0.7678571428571429 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7.74−0.01/2 = 7.735 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7.74+0.01/2 (upper excluded) = 7.745 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "92.26% + 7.74% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "9.226 g + 0.774 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 1 × 1.008 = 13.019 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 13.019 g mol⁻¹ = 92.2574699 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 13.019 g mol⁻¹ = 7.74253015 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 78.114 to 0.1 g mol⁻¹ grid = 78.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,78.1−0.1/2) = 78.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "78.1+0.1/2 (upper excluded) = 78.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "78.1 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99892465 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH: Approximate quotient"
+      },
+      {
+        "calculation": "78.05 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99508411 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH: Lower factor bound"
+      },
+      {
+        "calculation": "78.15 g mol⁻¹ / 13.019 g mol⁻¹ = 6.00276519 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 92.3/100 = 9.23 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "9.23 g / 12.011 g mol⁻¹ = 0.768462243 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.768462242943968 mol / 0.7638888888888888 mol = 1.00598694 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "92.3−0.1/2 = 92.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "92.3+0.1/2 (upper excluded) = 92.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7.7/100 = 0.77 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.77 g / 1.008 g mol⁻¹ = 0.763888889 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.7638888888888888 mol / 0.7638888888888888 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7.7−0.1/2 = 7.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7.7+0.1/2 (upper excluded) = 7.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "92.3% + 7.7% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "9.23 g + 0.77 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 1 × 1.008 = 13.019 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 13.019 g mol⁻¹ = 92.2574699 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 13.019 g mol⁻¹ = 7.74253015 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 78.114 to 0.1 g mol⁻¹ grid = 78.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,78.1−0.1/2) = 78.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "78.1+0.1/2 (upper excluded) = 78.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "78.1 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99892465 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH: Approximate quotient"
+      },
+      {
+        "calculation": "78.05 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99508411 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH: Lower factor bound"
+      },
+      {
+        "calculation": "78.15 g mol⁻¹ / 13.019 g mol⁻¹ = 6.00276519 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 92/100 = 9.2 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "9.2 g / 12.011 g mol⁻¹ = 0.765964533 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.7659645325118641 mol / 0.7659645325118641 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "92−1/2 = 91.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "92+1/2 (upper excluded) = 92.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 8/100 = 0.8 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.8 g / 1.008 g mol⁻¹ = 0.793650794 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.7936507936507936 mol / 0.7659645325118641 mol = 1.03614562 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "8−1/2 = 7.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "8+1/2 (upper excluded) = 8.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "92% + 8% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "9.2 g + 0.8 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 1 × 1.008 = 13.019 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 13.019 g mol⁻¹ = 92.2574699 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 1.008 g mol⁻¹ / 13.019 g mol⁻¹ = 7.74253015 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH: H predicted percentage"
+      },
+      {
+        "calculation": "10 × 12.011 + 11 × 1.008 = 131.198 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C10H11: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 10 × 12.011 g mol⁻¹ / 131.198 g mol⁻¹ = 91.5486517 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C10H11: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 131.198 g mol⁻¹ = 8.45134834 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C10H11: H predicted percentage"
+      },
+      {
+        "calculation": "11 × 12.011 + 12 × 1.008 = 144.217 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C11H12: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 11 × 12.011 g mol⁻¹ / 144.217 g mol⁻¹ = 91.6126393 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C11H12: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 12 × 1.008 g mol⁻¹ / 144.217 g mol⁻¹ = 8.38736071 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C11H12: H predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 78.114 to 0.1 g mol⁻¹ grid = 78.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,78.1−0.1/2) = 78.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "78.1+0.1/2 (upper excluded) = 78.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "78.1 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99892465 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH: Approximate quotient"
+      },
+      {
+        "calculation": "78.05 g mol⁻¹ / 13.019 g mol⁻¹ = 5.99508411 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH: Lower factor bound"
+      },
+      {
+        "calculation": "78.15 g mol⁻¹ / 13.019 g mol⁻¹ = 6.00276519 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH: Upper factor bound"
+      },
+      {
+        "calculation": "78.1 g mol⁻¹ / 131.198 g mol⁻¹ = 0.595283465 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C10H11: Approximate quotient"
+      },
+      {
+        "calculation": "78.05 g mol⁻¹ / 131.198 g mol⁻¹ = 0.594902361 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C10H11: Lower factor bound"
+      },
+      {
+        "calculation": "78.15 g mol⁻¹ / 131.198 g mol⁻¹ = 0.595664568 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C10H11: Upper factor bound"
+      },
+      {
+        "calculation": "78.1 g mol⁻¹ / 144.217 g mol⁻¹ = 0.541545033 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C11H12: Approximate quotient"
+      },
+      {
+        "calculation": "78.05 g mol⁻¹ / 144.217 g mol⁻¹ = 0.541198333 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C11H12: Lower factor bound"
+      },
+      {
+        "calculation": "78.15 g mol⁻¹ / 144.217 g mol⁻¹ = 0.541891733 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C11H12: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 13.019 g mol⁻¹ = 78.114 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302081380086257 mol = 1.00002175 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.01/2 = 39.995 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.01/2 (upper excluded) = 40.005 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.71/100 = 0.671 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.671 g / 1.008 g mol⁻¹ = 0.665674603 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6656746031746031 mol / 0.33302081380086257 mol = 1.99889789 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.71−0.01/2 = 6.705 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.71+0.01/2 (upper excluded) = 6.715 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.28/100 = 5.328 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.328 g / 15.999 g mol⁻¹ = 0.333020814 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33302081380086257 mol / 0.33302081380086257 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.28−0.01/2 = 53.275 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.28+0.01/2 (upper excluded) = 53.285 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.71% + 53.28% = 99.99 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.671 g + 5.328 g = 9.999 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "9.999 g−10 g = -0.001 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 180.156 to 0.1 g mol⁻¹ grid = 180.2 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,180.2−0.1/2) = 180.15 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "180.2+0.1/2 (upper excluded) = 180.25 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 30.026 g mol⁻¹ = 6.0014654 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 30.026 g mol⁻¹ = 5.99980017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 30.026 g mol⁻¹ = 6.00313062 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H12O6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 180.156 to 0.1 g mol⁻¹ grid = 180.2 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,180.2−0.1/2) = 180.15 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "180.2+0.1/2 (upper excluded) = 180.25 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 30.026 g mol⁻¹ = 6.0014654 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 30.026 g mol⁻¹ = 5.99980017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 30.026 g mol⁻¹ = 6.00313062 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H12O6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.3312707044190262 mol = 1.00530489 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−1/2 = 39.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+1/2 (upper excluded) = 40.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7/100 = 0.7 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.7 g / 1.008 g mol⁻¹ = 0.694444444 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6944444444444444 mol / 0.3312707044190262 mol = 2.09630503 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7−1/2 = 6.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7+1/2 (upper excluded) = 7.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53/100 = 5.3 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.3 g / 15.999 g mol⁻¹ = 0.331270704 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.3312707044190262 mol / 0.3312707044190262 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53−1/2 = 52.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53+1/2 (upper excluded) = 53.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 7% + 53% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.7 g + 5.3 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "4 × 12.011 + 9 × 1.008 + 4 × 15.999 = 121.112 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C4H9O4: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 4 × 12.011 g mol⁻¹ / 121.112 g mol⁻¹ = 39.6690666 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 9 × 1.008 g mol⁻¹ / 121.112 g mol⁻¹ = 7.49058723 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 4 × 15.999 g mol⁻¹ / 121.112 g mol⁻¹ = 52.8403461 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: O predicted percentage"
+      },
+      {
+        "calculation": "5 × 12.011 + 11 × 1.008 + 5 × 15.999 = 151.138 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C5H11O5: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 5 × 12.011 g mol⁻¹ / 151.138 g mol⁻¹ = 39.7352089 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 151.138 g mol⁻¹ = 7.33634162 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 5 × 15.999 g mol⁻¹ / 151.138 g mol⁻¹ = 52.9284495 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 180.156 to 0.1 g mol⁻¹ grid = 180.2 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,180.2−0.1/2) = 180.15 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "180.2+0.1/2 (upper excluded) = 180.25 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 30.026 g mol⁻¹ = 6.0014654 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 30.026 g mol⁻¹ = 5.99980017 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 30.026 g mol⁻¹ = 6.00313062 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 121.112 g mol⁻¹ = 1.48787899 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C4H9O4: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 121.112 g mol⁻¹ = 1.48746615 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C4H9O4: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 121.112 g mol⁻¹ = 1.48829183 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C4H9O4: Upper factor bound"
+      },
+      {
+        "calculation": "180.2 g mol⁻¹ / 151.138 g mol⁻¹ = 1.19228784 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C5H11O5: Approximate quotient"
+      },
+      {
+        "calculation": "180.15 g mol⁻¹ / 151.138 g mol⁻¹ = 1.19195702 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C5H11O5: Lower factor bound"
+      },
+      {
+        "calculation": "180.25 g mol⁻¹ / 151.138 g mol⁻¹ = 1.19261867 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C5H11O5: Upper factor bound"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C6H12O6: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "6 × 30.026 g mol⁻¹ = 180.156 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302081380086257 mol = 1.00002175 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.01/2 = 39.995 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.01/2 (upper excluded) = 40.005 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.71/100 = 0.671 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.671 g / 1.008 g mol⁻¹ = 0.665674603 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6656746031746031 mol / 0.33302081380086257 mol = 1.99889789 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.71−0.01/2 = 6.705 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.71+0.01/2 (upper excluded) = 6.715 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.28/100 = 5.328 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.328 g / 15.999 g mol⁻¹ = 0.333020814 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33302081380086257 mol / 0.33302081380086257 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.28−0.01/2 = 53.275 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.28+0.01/2 (upper excluded) = 53.285 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.71% + 53.28% = 99.99 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.671 g + 5.328 g = 9.999 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "9.999 g−10 g = -0.001 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 60.052 to 0.1 g mol⁻¹ grid = 60.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,60.1−0.1/2) = 60.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "60.1+0.1/2 (upper excluded) = 60.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00159861 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 30.026 g mol⁻¹ = 1.99993339 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00326384 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.33302805761385396 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−0.1/2 = 39.95 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+0.1/2 (upper excluded) = 40.05 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 6.7/100 = 0.67 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.67 g / 1.008 g mol⁻¹ = 0.66468254 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6646825396825397 mol / 0.33302805761385396 mol = 1.9958755 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "6.7−0.1/2 = 6.65 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "6.7+0.1/2 (upper excluded) = 6.75 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53.3/100 = 5.33 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.33 g / 15.999 g mol⁻¹ = 0.333145822 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.33314582161385087 mol / 0.33302805761385396 mol = 1.00035362 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53.3−0.1/2 = 53.25 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53.3+0.1/2 (upper excluded) = 53.35 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 6.7% + 53.3% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.67 g + 5.33 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 1 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 60.052 to 0.1 g mol⁻¹ grid = 60.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,60.1−0.1/2) = 60.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "60.1+0.1/2 (upper excluded) = 60.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00159861 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 30.026 g mol⁻¹ = 1.99993339 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00326384 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "workings": [
+      {
+        "calculation": "10 g = 10 g",
+        "formula": "m₀ = supplied sample mass",
+        "key": "Assigned data: Sample mass"
+      },
+      {
+        "calculation": "C: 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: C molar contribution"
+      },
+      {
+        "calculation": "10 g × 40/100 = 4 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: C Reported elemental mass"
+      },
+      {
+        "calculation": "4 g / 12.011 g mol⁻¹ = 0.333028058 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: C Elemental amount"
+      },
+      {
+        "calculation": "0.33302805761385396 mol / 0.3312707044190262 mol = 1.00530489 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: C Normalized molar ratio"
+      },
+      {
+        "calculation": "40−1/2 = 39.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: C Percentage lower bound"
+      },
+      {
+        "calculation": "40+1/2 (upper excluded) = 40.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: C Percentage upper bound"
+      },
+      {
+        "calculation": "H: 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: H molar contribution"
+      },
+      {
+        "calculation": "10 g × 7/100 = 0.7 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: H Reported elemental mass"
+      },
+      {
+        "calculation": "0.7 g / 1.008 g mol⁻¹ = 0.694444444 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: H Elemental amount"
+      },
+      {
+        "calculation": "0.6944444444444444 mol / 0.3312707044190262 mol = 2.09630503 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: H Normalized molar ratio"
+      },
+      {
+        "calculation": "7−1/2 = 6.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: H Percentage lower bound"
+      },
+      {
+        "calculation": "7+1/2 (upper excluded) = 7.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: H Percentage upper bound"
+      },
+      {
+        "calculation": "O: 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi = declared elemental molar contribution",
+        "key": "Declared contributions: O molar contribution"
+      },
+      {
+        "calculation": "10 g × 53/100 = 5.3 g",
+        "formula": "mi = m₀ pi/100",
+        "key": "Released analysis: O Reported elemental mass"
+      },
+      {
+        "calculation": "5.3 g / 15.999 g mol⁻¹ = 0.331270704 mol",
+        "formula": "ni = mi/Mi",
+        "key": "Released analysis: O Elemental amount"
+      },
+      {
+        "calculation": "0.3312707044190262 mol / 0.3312707044190262 mol = 1 1",
+        "formula": "ri = ni/min(nj)",
+        "key": "Released analysis: O Normalized molar ratio"
+      },
+      {
+        "calculation": "53−1/2 = 52.5 %",
+        "formula": "plo = pread−g/2",
+        "key": "Reporting cells: O Percentage lower bound"
+      },
+      {
+        "calculation": "53+1/2 (upper excluded) = 53.5 %",
+        "formula": "phi = pread+g/2",
+        "key": "Reporting cells: O Percentage upper bound"
+      },
+      {
+        "calculation": "40% + 7% + 53% = 100 %",
+        "formula": "Σpi",
+        "key": "Rounded data budget: Reported percentage sum"
+      },
+      {
+        "calculation": "4 g + 0.7 g + 5.3 g = 10 g",
+        "formula": "Σmi",
+        "key": "Rounded data budget: Derived elemental mass sum"
+      },
+      {
+        "calculation": "10 g−10 g = 0 g",
+        "formula": "Δm = Σmi−m₀",
+        "key": "Rounded data budget: Rounding mass difference"
+      },
+      {
+        "calculation": "1 × 12.011 + 2 × 1.008 + 1 × 15.999 = 30.026 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate CH2O: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 1 × 12.011 g mol⁻¹ / 30.026 g mol⁻¹ = 40.0019983 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 2 × 1.008 g mol⁻¹ / 30.026 g mol⁻¹ = 6.71418104 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 1 × 15.999 g mol⁻¹ / 30.026 g mol⁻¹ = 53.2838207 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate CH2O: O predicted percentage"
+      },
+      {
+        "calculation": "4 × 12.011 + 9 × 1.008 + 4 × 15.999 = 121.112 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C4H9O4: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 4 × 12.011 g mol⁻¹ / 121.112 g mol⁻¹ = 39.6690666 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 9 × 1.008 g mol⁻¹ / 121.112 g mol⁻¹ = 7.49058723 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 4 × 15.999 g mol⁻¹ / 121.112 g mol⁻¹ = 52.8403461 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C4H9O4: O predicted percentage"
+      },
+      {
+        "calculation": "5 × 12.011 + 11 × 1.008 + 5 × 15.999 = 151.138 g mol⁻¹",
+        "formula": "Memp = ΣνiMi",
+        "key": "Empirical candidate C5H11O5: Empirical molar mass"
+      },
+      {
+        "calculation": "100 × 5 × 12.011 g mol⁻¹ / 151.138 g mol⁻¹ = 39.7352089 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: C predicted percentage"
+      },
+      {
+        "calculation": "100 × 11 × 1.008 g mol⁻¹ / 151.138 g mol⁻¹ = 7.33634162 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: H predicted percentage"
+      },
+      {
+        "calculation": "100 × 5 × 15.999 g mol⁻¹ / 151.138 g mol⁻¹ = 52.9284495 %",
+        "formula": "pi,pred = 100νiMi/Memp",
+        "key": "Empirical candidate C5H11O5: O predicted percentage"
+      },
+      {
+        "calculation": "Positive subscripts 1–12; gcd = 1; lower ≤ predicted percentage < upper = 3 candidate count",
+        "formula": "Nemp = count of primitive vectors fitting every reporting cell",
+        "key": "Bounded search: Compatible primitive candidate count"
+      },
+      {
+        "calculation": "Positive half-up rounding of 60.052 to 0.1 g mol⁻¹ grid = 60.1 g mol⁻¹",
+        "formula": "Mread = g Q(Minput/g)",
+        "key": "Independent information: Supplied molar-mass readout"
+      },
+      {
+        "calculation": "max(0,60.1−0.1/2) = 60.05 g mol⁻¹",
+        "formula": "Mlo = max(0,Mread−g/2)",
+        "key": "Independent information: Molar-mass lower cell bound"
+      },
+      {
+        "calculation": "60.1+0.1/2 (upper excluded) = 60.15 g mol⁻¹",
+        "formula": "Mhi = Mread+g/2",
+        "key": "Independent information: Molar-mass upper cell bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00159861 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval CH2O: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 30.026 g mol⁻¹ = 1.99993339 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval CH2O: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 30.026 g mol⁻¹ = 2.00326384 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval CH2O: Upper factor bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 121.112 g mol⁻¹ = 0.49623489 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C4H9O4: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 121.112 g mol⁻¹ = 0.495822049 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C4H9O4: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 121.112 g mol⁻¹ = 0.496647731 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C4H9O4: Upper factor bound"
+      },
+      {
+        "calculation": "60.1 g mol⁻¹ / 151.138 g mol⁻¹ = 0.39764983 1",
+        "formula": "kapprox = Mread/Memp",
+        "key": "Multiplier interval C5H11O5: Approximate quotient"
+      },
+      {
+        "calculation": "60.05 g mol⁻¹ / 151.138 g mol⁻¹ = 0.397319006 1",
+        "formula": "klo = Mlo/Memp",
+        "key": "Multiplier interval C5H11O5: Lower factor bound"
+      },
+      {
+        "calculation": "60.15 g mol⁻¹ / 151.138 g mol⁻¹ = 0.397980653 1",
+        "formula": "khi = Mhi/Memp",
+        "key": "Multiplier interval C5H11O5: Upper factor bound"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mpred = k Memp",
+        "key": "Compatible molecular counts C2H4O2: Molar mass from integer multiplier"
+      },
+      {
+        "calculation": "Multipliers 1–12; Mlo ≤ kMemp < Mhi; compatible counts are not structural identification = 1 candidate count",
+        "formula": "Nmol = count of compatible primitive-vector/multiplier pairs",
+        "key": "Bounded search: Compatible molecular candidate count"
+      },
+      {
+        "calculation": "2 × 30.026 g mol⁻¹ = 60.052 g mol⁻¹",
+        "formula": "Mproposal = kproposal Memp",
+        "key": "Proposed counts: Proposed molar mass"
+      }
+    ]
+  }
+]

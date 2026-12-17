@@ -1,0 +1,2322 @@
+[
+  {
+    "label": "Default · Inspect empty receiver tare",
+    "graph": [
+      {
+        "height": "53.86412992163156",
+        "id": "A-source",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "0",
+        "id": "A-received",
+        "y": "250"
+      },
+      {
+        "height": "190",
+        "id": "B-source",
+        "y": "60"
+      },
+      {
+        "height": "0",
+        "id": "B-received",
+        "y": "250"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 0
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Pending",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 0 = 0"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 10 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 0 = 0",
+          "O nuclei: 1 × 0 = 0"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 10 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect first material in flight",
+    "graph": [
+      {
+        "height": "53.86412992163156",
+        "id": "A-source",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "0",
+        "id": "A-received",
+        "y": "250"
+      },
+      {
+        "height": "190",
+        "id": "B-source",
+        "y": "60"
+      },
+      {
+        "height": "0",
+        "id": "B-received",
+        "y": "250"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 30.375
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Pending",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 0 = 0"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 9.953125 / 0.046875 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 0 = 0",
+          "O nuclei: 1 × 0 = 0"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 9.953125 / 0.046875 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect halfway transfer",
+    "graph": [
+      {
+        "height": "53.86412992163156",
+        "id": "A-source",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "26.427088742800493",
+        "id": "A-received",
+        "y": "223.5729112571995"
+      },
+      {
+        "height": "190",
+        "id": "B-source",
+        "y": "60"
+      },
+      {
+        "height": "93.21875",
+        "id": "B-received",
+        "y": "156.78125"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 70
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Pending",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 4.649565 × 10²² = 4.649565 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 5 / 0.09375 / 4.90625 g",
+          "0.077207849 mol / 4.649565 × 10²²",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 1.640085 × 10²³ = 3.280170 × 10²³",
+          "O nuclei: 1 × 1.640085 × 10²³ = 1.640085 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 5 / 0.09375 / 4.90625 g",
+          "0.27234249 mol / 1.640085 × 10²³",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect completed delivery",
+    "graph": [
+      {
+        "height": "53.86412992163156",
+        "id": "A-source",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "53.86412992163156",
+        "id": "A-received",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "190",
+        "id": "B-source",
+        "y": "60"
+      },
+      {
+        "height": "190",
+        "id": "B-received",
+        "y": "60"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 110.75
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Pending",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect before settled readings",
+    "graph": [
+      {
+        "height": "53.86412992163156",
+        "id": "A-source",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "53.86412992163156",
+        "id": "A-received",
+        "y": "196.13587007836844"
+      },
+      {
+        "height": "190",
+        "id": "B-source",
+        "y": "60"
+      },
+      {
+        "height": "190",
+        "id": "B-received",
+        "y": "60"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 124.9
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Pending",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "Pending",
+          "Pending",
+          "Pending"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect first settled readings",
+    "graph": [
+      {
+        "height": "53.86143684978907",
+        "id": "A-source",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-received",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-observed",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-observed",
+        "y": "60.0094995250237"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 125
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B 0.28349542",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Default · Inspect final entity comparison",
+    "graph": [
+      {
+        "height": "53.86143684978907",
+        "id": "A-source",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-received",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-observed",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-observed",
+        "y": "60.0094995250237"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B 0.28349542",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Equal mass copper / copper",
+    "graph": [
+      {
+        "height": "189.99050047497624",
+        "id": "A-source",
+        "y": "60.009499525023756"
+      },
+      {
+        "height": "189.99050047497624",
+        "id": "A-received",
+        "y": "60.009499525023756"
+      },
+      {
+        "height": "189.99050047497624",
+        "id": "A-observed",
+        "y": "60.009499525023756"
+      },
+      {
+        "height": "189.99050047497624",
+        "id": "B-source",
+        "y": "60.009499525023756"
+      },
+      {
+        "height": "189.99050047497624",
+        "id": "B-received",
+        "y": "60.009499525023756"
+      },
+      {
+        "height": "189.99050047497624",
+        "id": "B-observed",
+        "y": "60.009499525023756"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Equal mass copper / carbon",
+    "graph": [
+      {
+        "height": "35.91061437706449",
+        "id": "A-source",
+        "y": "214.0893856229355"
+      },
+      {
+        "height": "35.91061437706449",
+        "id": "A-received",
+        "y": "214.0893856229355"
+      },
+      {
+        "height": "35.91061437706449",
+        "id": "A-observed",
+        "y": "214.0893856229355"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-observed",
+        "y": "60.009499525023784"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.18901268 · readout A/B 0.18901268",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "carbon"
+    }
+  },
+  {
+    "label": "Equal mass copper / water",
+    "graph": [
+      {
+        "height": "53.86143684978907",
+        "id": "A-source",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-received",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "A-observed",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-observed",
+        "y": "60.0094995250237"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B 0.28349542",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Equal mass copper / salt",
+    "graph": [
+      {
+        "height": "174.72383805667297",
+        "id": "A-source",
+        "y": "75.27616194332703"
+      },
+      {
+        "height": "174.72383805667297",
+        "id": "A-received",
+        "y": "75.27616194332703"
+      },
+      {
+        "height": "174.72383805667297",
+        "id": "A-observed",
+        "y": "75.27616194332703"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-source",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-received",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-observed",
+        "y": "60.00949952502373"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.91964513 · readout A/B 0.91964513",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      },
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "salt"
+    }
+  },
+  {
+    "label": "Equal mass carbon / copper",
+    "graph": [
+      {
+        "height": "189.99050047497622",
+        "id": "A-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-observed",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "35.91061437706449",
+        "id": "B-source",
+        "y": "214.0893856229355"
+      },
+      {
+        "height": "35.91061437706449",
+        "id": "B-received",
+        "y": "214.0893856229355"
+      },
+      {
+        "height": "35.91061437706449",
+        "id": "B-observed",
+        "y": "214.0893856229355"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 5.2906502 · readout A/B 5.2906502",
+    "samples": [
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "carbon",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Equal mass carbon / carbon",
+    "graph": [
+      {
+        "height": "189.99050047497622",
+        "id": "A-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-observed",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-observed",
+        "y": "60.009499525023784"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1",
+    "samples": [
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "carbon",
+      "materialB": "carbon"
+    }
+  },
+  {
+    "label": "Equal mass carbon / water",
+    "graph": [
+      {
+        "height": "189.99050047497622",
+        "id": "A-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-observed",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "126.6708798892556",
+        "id": "B-source",
+        "y": "123.3291201107444"
+      },
+      {
+        "height": "126.6708798892556",
+        "id": "B-received",
+        "y": "123.3291201107444"
+      },
+      {
+        "height": "126.6708798892556",
+        "id": "B-observed",
+        "y": "123.3291201107444"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1.4998751 · readout A/B 1.4998751",
+    "samples": [
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "carbon",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Equal mass carbon / salt",
+    "graph": [
+      {
+        "height": "189.99050047497622",
+        "id": "A-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "A-observed",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "B-source",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "B-received",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "B-observed",
+        "y": "210.9516613545922"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 4.8655207 · readout A/B 4.8655207",
+    "samples": [
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "carbon",
+      "materialB": "salt"
+    }
+  },
+  {
+    "label": "Equal mass water / copper",
+    "graph": [
+      {
+        "height": "189.9905004749763",
+        "id": "A-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-observed",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "B-source",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "B-received",
+        "y": "196.13856315021093"
+      },
+      {
+        "height": "53.86143684978907",
+        "id": "B-observed",
+        "y": "196.13856315021093"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 3.5273938 · readout A/B 3.5273938",
+    "samples": [
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "water",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Equal mass water / carbon",
+    "graph": [
+      {
+        "height": "126.6708798892556",
+        "id": "A-source",
+        "y": "123.3291201107444"
+      },
+      {
+        "height": "126.6708798892556",
+        "id": "A-received",
+        "y": "123.3291201107444"
+      },
+      {
+        "height": "126.6708798892556",
+        "id": "A-observed",
+        "y": "123.3291201107444"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-observed",
+        "y": "60.009499525023784"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.66672218 · readout A/B 0.66672218",
+    "samples": [
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "water",
+      "materialB": "carbon"
+    }
+  },
+  {
+    "label": "Equal mass water / water",
+    "graph": [
+      {
+        "height": "189.9905004749763",
+        "id": "A-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-observed",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-observed",
+        "y": "60.0094995250237"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1",
+    "samples": [
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "water",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Equal mass water / salt",
+    "graph": [
+      {
+        "height": "189.9905004749763",
+        "id": "A-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "A-observed",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "58.56763139597217",
+        "id": "B-source",
+        "y": "191.43236860402783"
+      },
+      {
+        "height": "58.56763139597217",
+        "id": "B-received",
+        "y": "191.43236860402783"
+      },
+      {
+        "height": "58.56763139597217",
+        "id": "B-observed",
+        "y": "191.43236860402783"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 3.2439506 · readout A/B 3.2439506",
+    "samples": [
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "water",
+      "materialB": "salt"
+    }
+  },
+  {
+    "label": "Equal mass salt / copper",
+    "graph": [
+      {
+        "height": "189.99050047497627",
+        "id": "A-source",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "A-received",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "A-observed",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "174.72383805667297",
+        "id": "B-source",
+        "y": "75.27616194332703"
+      },
+      {
+        "height": "174.72383805667297",
+        "id": "B-received",
+        "y": "75.27616194332703"
+      },
+      {
+        "height": "174.72383805667297",
+        "id": "B-observed",
+        "y": "75.27616194332703"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1.087376 · readout A/B 1.087376",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10²² = 9.476821 × 10²²"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.15736632 mol / 9.476821 × 10²²",
+          "9.476347 × 10²² to 9.477295 × 10²²"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Equal mass salt / carbon",
+    "graph": [
+      {
+        "height": "39.048338645407796",
+        "id": "A-source",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "A-received",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "A-observed",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-observed",
+        "y": "60.009499525023784"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.20552785 · readout A/B 0.20552785",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "carbon"
+    }
+  },
+  {
+    "label": "Equal mass salt / water",
+    "graph": [
+      {
+        "height": "58.56763139597217",
+        "id": "A-source",
+        "y": "191.43236860402783"
+      },
+      {
+        "height": "58.56763139597217",
+        "id": "A-received",
+        "y": "191.43236860402783"
+      },
+      {
+        "height": "58.56763139597217",
+        "id": "A-observed",
+        "y": "191.43236860402783"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-source",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-received",
+        "y": "60.0094995250237"
+      },
+      {
+        "height": "189.9905004749763",
+        "id": "B-observed",
+        "y": "60.0094995250237"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.3082661 · readout A/B 0.3082661",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10²³ = 6.685696 × 10²³",
+          "O nuclei: 1 × 3.342848 × 10²³ = 3.342848 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.55509298 mol / 3.342848 × 10²³",
+          "3.342681 × 10²³ to 3.343015 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Equal mass salt / salt",
+    "graph": [
+      {
+        "height": "189.99050047497627",
+        "id": "A-source",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "A-received",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "A-observed",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-source",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-received",
+        "y": "60.00949952502373"
+      },
+      {
+        "height": "189.99050047497627",
+        "id": "B-observed",
+        "y": "60.00949952502373"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "salt"
+    }
+  },
+  {
+    "label": "Equal amount endpoint",
+    "graph": [
+      {
+        "height": "189.97890880834768",
+        "id": "A-source",
+        "y": "60.02109119165232"
+      },
+      {
+        "height": "189.97890880834768",
+        "id": "A-received",
+        "y": "60.02109119165232"
+      },
+      {
+        "height": "189.97890880834768",
+        "id": "A-observed",
+        "y": "60.02109119165232"
+      },
+      {
+        "height": "189.97890880834768",
+        "id": "B-source",
+        "y": "60.02109119165232"
+      },
+      {
+        "height": "189.97890880834768",
+        "id": "B-received",
+        "y": "60.02109119165232"
+      },
+      {
+        "height": "189.98945440417384",
+        "id": "B-observed",
+        "y": "60.01054559582616"
+      }
+    ],
+    "inputs": {
+      "Amount of each source": 0.5,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 0.99994449",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 3.011070 × 10²³ = 3.011070 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "31.773 / 0 / 0 / 31.773 g",
+          "0.5 mol / 3.011070 × 10²³",
+          "0 g / 0 mol",
+          "51.773 / 31.773 g",
+          "0.5 mol / 3.011070 × 10²³",
+          "3.011023 × 10²³ to 3.011118 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.011070 × 10²³ = 6.022141 × 10²³",
+          "O nuclei: 1 × 3.011070 × 10²³ = 3.011070 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "9.0075 / 0 / 0 / 9.0075 g",
+          "0.5 mol / 3.011070 × 10²³",
+          "0 g / 0 mol",
+          "29.008 / 9.008 g",
+          "0.50002775 mol / 3.011238 × 10²³",
+          "3.011070 × 10²³ to 3.011405 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-amount",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Formula units versus atoms",
+    "graph": [
+      {
+        "height": "39.048338645407796",
+        "id": "A-source",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "A-received",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "39.048338645407796",
+        "id": "A-observed",
+        "y": "210.9516613545922"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-source",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-received",
+        "y": "60.009499525023784"
+      },
+      {
+        "height": "189.99050047497622",
+        "id": "B-observed",
+        "y": "60.009499525023784"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 10,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.20552785 · readout A/B 0.20552785",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 1.030487 × 10²³ = 1.030487 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.17111635 mol / 1.030487 × 10²³",
+          "1.030435 × 10²³ to 1.030538 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "C nuclei: 1 × 5.013855 × 10²³ = 5.013855 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "12.011 g/mol",
+          "10 / 0 / 0 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "0 g / 0 mol",
+          "30 / 10 g",
+          "0.83257014 mol / 5.013855 × 10²³",
+          "5.013604 × 10²³ to 5.014105 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "carbon"
+    }
+  },
+  {
+    "label": "Coarse unresolved control",
+    "graph": [
+      {
+        "height": "1.0772825984326175",
+        "id": "A-source",
+        "y": "248.92271740156738"
+      },
+      {
+        "height": "1.0772825984326175",
+        "id": "A-received",
+        "y": "248.92271740156738"
+      },
+      {
+        "height": "0",
+        "id": "A-observed",
+        "y": "250"
+      },
+      {
+        "height": "3.8000000000000114",
+        "id": "B-source",
+        "y": "246.2"
+      },
+      {
+        "height": "3.8000000000000114",
+        "id": "B-received",
+        "y": "246.2"
+      },
+      {
+        "height": "0",
+        "id": "B-observed",
+        "y": "250"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 0.001,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 0.28349542 · readout A/B Undefined",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 9.476821 × 10¹⁸ = 9.476821 × 10¹⁸"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "0.001 / 0 / 0 / 0.001 g",
+          "0.000015736632 mol / 9.476821 × 10¹⁸",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 4.738411 × 10²⁰"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.342848 × 10¹⁹ = 6.685696 × 10¹⁹",
+          "O nuclei: 1 × 3.342848 × 10¹⁹ = 3.342848 × 10¹⁹"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "0.001 / 0 / 0 / 0.001 g",
+          "0.000055509298 mol / 3.342848 × 10¹⁹",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 1.671424 × 10²¹"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.1",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "Empty references",
+    "graph": [
+      {
+        "height": "0",
+        "id": "A-source",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "A-received",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "A-observed",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-source",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-received",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-observed",
+        "y": "250"
+      }
+    ],
+    "inputs": {
+      "Mass of each source": 0,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B Undefined · readout A/B Undefined",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 0 = 0"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "0 / 0 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 4.738411 × 10¹⁸"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 0 = 0",
+          "O nuclei: 1 × 0 = 0"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "0 / 0 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 1.671424 × 10¹⁹"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-mass",
+      "gridG": "0.001",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  },
+  {
+    "label": "One mole formula units versus atoms",
+    "graph": [
+      {
+        "height": "189.99762430506243",
+        "id": "A-source",
+        "y": "60.00237569493757"
+      },
+      {
+        "height": "189.99762430506243",
+        "id": "A-received",
+        "y": "60.00237569493757"
+      },
+      {
+        "height": "189.9983744150033",
+        "id": "A-observed",
+        "y": "60.0016255849967"
+      },
+      {
+        "height": "189.99762430506243",
+        "id": "B-source",
+        "y": "60.00237569493757"
+      },
+      {
+        "height": "189.99762430506243",
+        "id": "B-received",
+        "y": "60.00237569493757"
+      },
+      {
+        "height": "189.99762430506243",
+        "id": "B-observed",
+        "y": "60.00237569493757"
+      }
+    ],
+    "inputs": {
+      "Amount of each source": 1,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1.0000039",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 6.022141 × 10²³ = 6.022141 × 10²³",
+          "Cl⁻ ions / Cl nuclei: 1 × 6.022141 × 10²³ = 6.022141 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "58.439769 / 0 / 0 / 58.439769 g",
+          "1 mol / 6.022141 × 10²³",
+          "0 g / 0 mol",
+          "78.44 / 58.44 g",
+          "1.0000039 mol / 6.022165 × 10²³",
+          "6.022113 × 10²³ to 6.022216 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 6.022141 × 10²³ = 6.022141 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "63.546 / 0 / 0 / 63.546 g",
+          "1 mol / 6.022141 × 10²³",
+          "0 g / 0 mol",
+          "83.546 / 63.546 g",
+          "1 mol / 6.022141 × 10²³",
+          "6.022093 × 10²³ to 6.022188 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-amount",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Zero amount references",
+    "graph": [
+      {
+        "height": "0",
+        "id": "A-source",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "A-received",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "A-observed",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-source",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-received",
+        "y": "250"
+      },
+      {
+        "height": "0",
+        "id": "B-observed",
+        "y": "250"
+      }
+    ],
+    "inputs": {
+      "Amount of each source": 0,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B Undefined · readout A/B Undefined",
+    "samples": [
+      {
+        "constituents": [
+          "Na⁺ ions / Na nuclei: 1 × 0 = 0",
+          "Cl⁻ ions / Cl nuclei: 1 × 0 = 0"
+        ],
+        "id": "A",
+        "values": [
+          "58.439769 g/mol",
+          "0 / 0 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 5.152434 × 10¹⁸"
+        ]
+      },
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 0 = 0"
+        ],
+        "id": "B",
+        "values": [
+          "63.546 g/mol",
+          "0 / 0 / 0 / 0 g",
+          "0 mol / 0",
+          "0 g / 0 mol",
+          "20 / 0 g",
+          "0 mol / 0",
+          "0 to 4.738411 × 10¹⁸"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-amount",
+      "gridG": "0.001",
+      "materialA": "salt",
+      "materialB": "copper"
+    }
+  },
+  {
+    "label": "Coarse equal-amount readout",
+    "graph": [
+      {
+        "height": "189.10773480662982",
+        "id": "A-source",
+        "y": "60.89226519337018"
+      },
+      {
+        "height": "189.10773480662982",
+        "id": "A-received",
+        "y": "60.89226519337018"
+      },
+      {
+        "height": "189.26843442076066",
+        "id": "A-observed",
+        "y": "60.731565579239344"
+      },
+      {
+        "height": "189.10773480662982",
+        "id": "B-source",
+        "y": "60.89226519337018"
+      },
+      {
+        "height": "189.10773480662982",
+        "id": "B-received",
+        "y": "60.89226519337018"
+      },
+      {
+        "height": "188.95027624309392",
+        "id": "B-observed",
+        "y": "61.049723756906076"
+      }
+    ],
+    "inputs": {
+      "Amount of each source": 0.5,
+      "Mole physical protocol time": 180
+    },
+    "ratios": "Reference A/B 1 · readout A/B 1.0016838",
+    "samples": [
+      {
+        "constituents": [
+          "Cu nuclei: 1 × 3.011070 × 10²³ = 3.011070 × 10²³"
+        ],
+        "id": "A",
+        "values": [
+          "63.546 g/mol",
+          "31.773 / 0 / 0 / 31.773 g",
+          "0.5 mol / 3.011070 × 10²³",
+          "0 g / 0 mol",
+          "51.8 / 31.8 g",
+          "0.50042489 mol / 3.013629 × 10²³",
+          "3.008891 × 10²³ to 3.018368 × 10²³"
+        ]
+      },
+      {
+        "constituents": [
+          "H nuclei: 2 × 3.011070 × 10²³ = 6.022141 × 10²³",
+          "O nuclei: 1 × 3.011070 × 10²³ = 3.011070 × 10²³"
+        ],
+        "id": "B",
+        "values": [
+          "18.015 g/mol",
+          "9.0075 / 0 / 0 / 9.0075 g",
+          "0.5 mol / 3.011070 × 10²³",
+          "0 g / 0 mol",
+          "29 / 9 g",
+          "0.49958368 mol / 3.008563 × 10²³",
+          "2.991849 × 10²³ to 3.025277 × 10²³"
+        ]
+      }
+    ],
+    "selects": {
+      "comparison": "equal-amount",
+      "gridG": "0.1",
+      "materialA": "copper",
+      "materialB": "water"
+    }
+  }
+]

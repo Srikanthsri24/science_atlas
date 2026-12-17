@@ -1,0 +1,5402 @@
+[
+  {
+    "observation": 1,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0) = 0.5 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0−0) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.5+0+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 2,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0) = 0.5 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0−0) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.5+0+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 3,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.004166666666666667) = 0.49791667 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.004166666666666667−0) = 0.0020833333 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.4979166666666667+0.0020833333333333333+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 4,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.5 = 0.0029759861 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.002975986079797971,0.005) = 0.0029759861 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.5083333333333333) = 0.24583333 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.5083333333333333−0.5) = 0.0041666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.5−0.002975986079797971 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.24583333333333335+0.004166666666666652+0 = 0.25 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.002975986079797971) × 36.458000000000006 = 0.0737915 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.002975986079797971 × 58.43976928000001 = 0.17391594 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.002975986079797971 × 18.015 = 0.053612389 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.002975986079797971 × 44.009 = 0.13097017 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.07379149950272558+0.25+0.17391593988388512+0.05361238922756045 = 25.36903 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.13097017138582892 = 0.72303071 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.36902982861417+0.7230307063098289 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.36902982861417−25.5 = -0.13097017 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.7230307063098289−0.592060534924 = 0.13097017 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.002975986079797971 × 8.31446261815324 × 298.15/(500/1000) = 14.754683 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+14.754683225028069 = 116.07968 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02341300834158603 × 8.31446261815324 × 298.15/(500/1000) = 116.07968 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.002975986079797971/0.005951972159595942 = 0.5 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 5,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.8400576927999999 = 0.005 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.8483910261333332) = 0.075804487 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.8483910261333332−0.8400576927999999) = 0.0041666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.8400576927999999−0.005 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.07580448693333341+0.004166666666666652+0 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000007+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.22004500000000002 = 0.81210553 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.8121055349240001 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.8121055349240001−0.592060534924 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(500/1000) = 24.78957 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+24.789570296023882 = 126.11457 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02543702226178806 × 8.31446261815324 × 298.15/(500/1000) = 126.11457 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 6,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.22004500000000002 = 0.81210553 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.8121055349240001 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.8121055349240001−0.592060534924 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(500/1000) = 24.78957 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+24.789570296023882 = 126.11457 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02543702226178806 × 8.31446261815324 × 298.15/(500/1000) = 126.11457 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 7,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.2/84.00576928 = 0.0023807889 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.5 × 25/1000 = 0.0125 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.0125) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.2 × (1−0) = 0.2 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.2 × (0−0) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.2 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.2+0+0 = 0.2 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.0125 × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.0125−0) × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.4557250000000001 = 24.544275 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.544275+0.4557250000000001+0.2+0+0 = 25.2 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.2 = 25.2 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.2 = 150.79206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.2+0.592060534924 = 150.79206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.792060534924−150.792060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.2−25.2 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.0023807888638383767 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 8,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.2/84.00576928 = 0.0023807889 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.5 × 25/1000 = 0.0125 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.0125) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.2 × (1−0.004166666666666667) = 0.19916667 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.2 × (0.004166666666666667−0) = 0.00083333333 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.2 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.1991666666666667+0.0008333333333333334+0 = 0.2 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.0125 × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.0125−0) × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.4557250000000001 = 24.544275 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.544275+0.4557250000000001+0.2+0+0 = 25.2 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.2 = 25.2 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.2 = 150.79206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.2+0.592060534924 = 150.79206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.792060534924−150.792060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.2−25.2 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.0023807888638383767 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 9,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.2/84.00576928 = 0.0023807889 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.5 × 25/1000 = 0.0125 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 0.5 = 0.0011903944 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.0011903944319191883,0.0125) = 0.0011903944 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.2 × (1−0.5083333333333333) = 0.098333333 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.2 × (0.5083333333333333−0.5) = 0.0016666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.2 × 0.5−0.0011903944319191883 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.09833333333333334+0.001666666666666661+0 = 0.1 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.0125 × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.0125−0.0011903944319191883) × 36.458000000000006 = 0.4123256 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.4557250000000001 = 24.544275 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.0011903944319191883 × 58.43976928000001 = 0.069566376 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.0011903944319191883 × 18.015 = 0.021444956 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.0011903944319191883 × 44.009 = 0.052388069 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.544275+0.4123255998010903+0.1+0.06956637595355404+0.02144495569102418 = 25.147612 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.05238806855433156 = 0.6444486 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.2 = 25.2 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.2 = 150.79206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.147611931445667+0.6444486034783315 = 150.79206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.792060534924−150.79206053492402 = -2.8421709e-14 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.147611931445667−25.2 = -0.052388069 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.6444486034783315−0.592060534924 = 0.052388069 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.0011903944319191883 × 8.31446261815324 × 298.15/(500/1000) = 5.9018733 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+5.901873290011227 = 107.22687 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.021627416693707248 × 8.31446261815324 × 298.15/(500/1000) = 107.22687 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.0011903944319191883/0.0023807888638383767 = 0.5 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 10,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.2/84.00576928 = 0.0023807889 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.5 × 25/1000 = 0.0125 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 1 = 0.0023807889 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.2 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.2 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.2 × 1−0.0023807888638383767 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0 = 0 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.0125 × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.0125−0.0023807888638383767) × 36.458000000000006 = 0.3689262 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.4557250000000001 = 24.544275 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 58.43976928000001 = 0.13913275 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 18.015 = 0.042889911 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 44.009 = 0.10477614 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.544275+0.36892619960218054+0+0.13913275190710808+0.04288991138204836 = 25.095224 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.10477613710866313 = 0.69683667 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.2 = 25.2 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.2 = 150.79206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.095223862891338+0.6968366720326631 = 150.79206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.792060534924−150.79206053492402 = -2.8421709e-14 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.095223862891338−25.2 = -0.10477614 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.6968366720326631−0.592060534924 = 0.10477614 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 8.31446261815324 × 298.15/(500/1000) = 11.803747 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+11.803746580022453 = 113.12875 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.022817811125626437 × 8.31446261815324 × 298.15/(500/1000) = 113.12875 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.0023807888638383767/0.0023807888638383767 = 1 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 11,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.2/84.00576928 = 0.0023807889 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.5 × 25/1000 = 0.0125 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 1 = 0.0023807889 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.0023807888638383767,0.0125) = 0.0023807889 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.2 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.2 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.2 × 1−0.0023807888638383767 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0 = 0 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.0125 × 36.458000000000006 = 0.455725 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.0125−0.0023807888638383767) × 36.458000000000006 = 0.3689262 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.4557250000000001 = 24.544275 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 58.43976928000001 = 0.13913275 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 18.015 = 0.042889911 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 44.009 = 0.10477614 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.544275+0.36892619960218054+0+0.13913275190710808+0.04288991138204836 = 25.095224 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.10477613710866313 = 0.69683667 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.2 = 25.2 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.2 = 150.79206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.095223862891338+0.6968366720326631 = 150.79206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.792060534924−150.79206053492402 = -2.8421709e-14 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.095223862891338−25.2 = -0.10477614 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.6968366720326631−0.592060534924 = 0.10477614 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.0023807888638383767 × 8.31446261815324 × 298.15/(500/1000) = 11.803747 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+11.803746580022453 = 113.12875 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.022817811125626437 × 8.31446261815324 × 298.15/(500/1000) = 113.12875 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.0023807888638383767/0.0023807888638383767 = 1 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 12,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0 × 25/1000 = 0 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0) = 0.5 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0−0) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.5+0+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0 × 36.458000000000006 = 0 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0−0) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0 = 25 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "25+0+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 13,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0 × 25/1000 = 0 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.004166666666666667) = 0.49791667 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.004166666666666667−0) = 0.0020833333 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.4979166666666667+0.0020833333333333333+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0 × 36.458000000000006 = 0 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0−0) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0 = 25 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "25+0+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 14,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0 × 25/1000 = 0 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.5 = 0.0029759861 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.002975986079797971,0) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.5083333333333333) = 0.24583333 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.5083333333333333−0.5) = 0.0041666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.5−0 × 84.00576928 = 0.25 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.24583333333333335+0.004166666666666652+0.25 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0 × 36.458000000000006 = 0 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0−0) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0 = 25 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "25+0+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 15,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0 × 25/1000 = 0 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0 × 84.00576928 = 0.5 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.5 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0 × 36.458000000000006 = 0 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0−0) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0 = 25 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "25+0+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 16,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0/84.00576928 = 0 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0 × 0.5 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0 × (1−0.5083333333333333) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0 × (0.5083333333333333−0.5) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0 × 0.5−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0 = 0 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0+0+0 = 25 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0 = 25 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25 = 150.59206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25+0.592060534924 = 150.59206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.592060534924−150.592060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25−25 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "Undefined: no starting bicarbonate = Undefined 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 17,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0/84.00576928 = 0 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0 × 1 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0 × 1−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0 = 0 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0+0+0 = 25 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0 = 25 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25 = 150.59206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25+0.592060534924 = 150.59206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.592060534924−150.592060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25−25 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "Undefined: no starting bicarbonate = Undefined 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 18,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0) = 0.5 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0−0) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.5+0+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 298.15) = 0.010218511 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.01021851113089403 × 28.97 = 0.29603027 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.296030267462+0 = 0.29603027 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.296030267462+25.5 = 150.79603 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.296030267462 = 150.79603 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.79603026746202−150.796030267462 = 2.8421709e-14 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.296030267462−0.296030267462 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(250/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.01021851113089403 × 8.31446261815324 × 298.15/(250/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 19,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.5 = 0.0029759861 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.002975986079797971,0.005) = 0.0029759861 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.5083333333333333) = 0.24583333 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.5083333333333333−0.5) = 0.0041666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.5−0.002975986079797971 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.24583333333333335+0.004166666666666652+0 = 0.25 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.002975986079797971) × 36.458000000000006 = 0.0737915 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.002975986079797971 × 58.43976928000001 = 0.17391594 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.002975986079797971 × 18.015 = 0.053612389 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.002975986079797971 × 44.009 = 0.13097017 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.07379149950272558+0.25+0.17391593988388512+0.05361238922756045 = 25.36903 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 298.15) = 0.010218511 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.01021851113089403 × 28.97 = 0.29603027 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.296030267462+0.13097017138582892 = 0.42700044 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.296030267462+25.5 = 150.79603 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.36902982861417+0.4270004388478289 = 150.79603 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.79603026746202−150.79603026746202 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.36902982861417−25.5 = -0.13097017 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.4270004388478289−0.296030267462 = 0.13097017 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.002975986079797971 × 8.31446261815324 × 298.15/(250/1000) = 29.509366 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+29.509366450056138 = 130.83437 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.013194497210692002 × 8.31446261815324 × 298.15/(250/1000) = 130.83437 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.002975986079797971/0.005951972159595942 = 0.5 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 20,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.8400576927999999 = 0.005 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.8483910261333332) = 0.075804487 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.8483910261333332−0.8400576927999999) = 0.0041666667 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.8400576927999999−0.005 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.07580448693333341+0.004166666666666652+0 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000007+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 298.15) = 0.010218511 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.01021851113089403 × 28.97 = 0.29603027 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.296030267462+0.22004500000000002 = 0.51607527 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.296030267462+25.5 = 150.79603 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.516075267462 = 150.79603 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.79603026746202−150.79603026746202 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.516075267462−0.296030267462 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(250/1000) = 49.579141 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+49.579140592047764 = 150.90414 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.015218511130894029 × 8.31446261815324 × 298.15/(250/1000) = 150.90414 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 21,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 298.15) = 0.010218511 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.01021851113089403 × 28.97 = 0.29603027 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.296030267462+0.22004500000000002 = 0.51607527 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.296030267462+25.5 = 150.79603 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.516075267462 = 150.79603 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.79603026746202−150.79603026746202 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.516075267462−0.296030267462 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(250/1000) = 49.579141 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+49.579140592047764 = 150.90414 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.015218511130894029 × 8.31446261815324 × 298.15/(250/1000) = 150.90414 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 22,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 313.15) = 0.0097290407 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.00972904069511753 × 28.97 = 0.28185031 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.28185030893755486+0.22004500000000002 = 0.50189531 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.28185030893755486+25.5 = 150.78185 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.5018953089375549 = 150.78185 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.78185030893755−150.78185030893755 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.5018953089375549−0.28185030893755486 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 313.15/(250/1000) = 52.073479 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+52.07347937749374 = 153.39848 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.014729040695117532 × 8.31446261815324 × 313.15/(250/1000) = 153.39848 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 23,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 293.15) = 0.010392799 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.010392799227958568 × 28.97 = 0.30107939 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.3010793936339597+0.22004500000000002 = 0.52112439 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.3010793936339597+25.5 = 150.80108 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.5211243936339597 = 150.80108 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "150.80107939363396−150.80107939363396 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.5211243936339597−0.3010793936339597 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 293.15/(250/1000) = 48.747694 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+48.74769433023244 = 150.07269 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.015392799227958567 × 8.31446261815324 × 293.15/(250/1000) = 150.07269 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 24,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0 = 0 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0,0.005) = 0 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.0125) = 0.49375 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.0125−0) = 0.00625 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0−0 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.49375+0.00625+0 = 0.5 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0) × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0 × 58.43976928000001 = 0 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0 × 18.015 = 0 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0 × 44.009 = 0 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.18229000000000004+0.5+0+0 = 25.5 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0 = 0.59206053 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.5+0.592060534924 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.5−25.5 = 0 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.592060534924−0.592060534924 = 0 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0 × 8.31446261815324 × 298.15/(500/1000) = 0 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+0 = 101.325 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02043702226178806 × 8.31446261815324 × 298.15/(500/1000) = 101.325 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0/0.005951972159595942 = 0 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 25,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.5 = 0.0029759861 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.002975986079797971,0.005) = 0.0029759861 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.525) = 0.2375 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.525−0.5) = 0.0125 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.5−0.002975986079797971 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.2375+0.012500000000000011+0 = 0.25 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.002975986079797971) × 36.458000000000006 = 0.0737915 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.002975986079797971 × 58.43976928000001 = 0.17391594 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.002975986079797971 × 18.015 = 0.053612389 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.002975986079797971 × 44.009 = 0.13097017 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.07379149950272558+0.25+0.17391593988388512+0.05361238922756045 = 25.36903 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.13097017138582892 = 0.72303071 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.36902982861417+0.7230307063098289 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.36902982861417−25.5 = -0.13097017 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.7230307063098289−0.592060534924 = 0.13097017 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.002975986079797971 × 8.31446261815324 × 298.15/(500/1000) = 14.754683 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+14.754683225028069 = 116.07968 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02341300834158603 × 8.31446261815324 × 298.15/(500/1000) = 116.07968 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.002975986079797971/0.005951972159595942 = 0.5 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 26,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.22004500000000002 = 0.81210553 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.8121055349240001 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.8121055349240001−0.592060534924 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(500/1000) = 24.78957 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+24.789570296023882 = 126.11457 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02543702226178806 × 8.31446261815324 × 298.15/(500/1000) = 126.11457 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 27,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 0.5 = 0.0029759861 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.002975986079797971,0.005) = 0.0029759861 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−0.505) = 0.2475 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (0.505−0.5) = 0.0025 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 0.5−0.002975986079797971 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0.2475+0.0025000000000000022+0 = 0.25 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.002975986079797971) × 36.458000000000006 = 0.0737915 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.002975986079797971 × 58.43976928000001 = 0.17391594 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.002975986079797971 × 18.015 = 0.053612389 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.002975986079797971 × 44.009 = 0.13097017 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0.07379149950272558+0.25+0.17391593988388512+0.05361238922756045 = 25.36903 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.13097017138582892 = 0.72303071 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.36902982861417+0.7230307063098289 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.36902982861417−25.5 = -0.13097017 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.7230307063098289−0.592060534924 = 0.13097017 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.002975986079797971 × 8.31446261815324 × 298.15/(500/1000) = 14.754683 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+14.754683225028069 = 116.07968 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02341300834158603 × 8.31446261815324 × 298.15/(500/1000) = 116.07968 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.002975986079797971/0.005951972159595942 = 0.5 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 28,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "0.5/84.00576928 = 0.0059519722 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "0.2 × 25/1000 = 0.005 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.005951972159595942 × 1 = 0.0059519722 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.005951972159595942,0.005) = 0.005 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "0.5 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "0.5 × 1−0.005 × 84.00576928 = 0.079971154 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.07997115360000001 = 0.079971154 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.005 × 36.458000000000006 = 0.18229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.005−0.005) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 25 = 25 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "25−0.18229000000000004 = 24.81771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.005 × 58.43976928000001 = 0.29219885 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.005 × 44.009 = 0.220045 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "24.81771+0+0.07997115360000001+0.29219884640000005+0.090075 = 25.279955 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (500/1000)/(8.31446261815324 × 298.15) = 0.020437022 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.02043702226178806 × 28.97 = 0.59206053 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.592060534924+0.22004500000000002 = 0.81210553 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "25+0.5 = 25.5 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.592060534924+25.5 = 151.09206 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+25.279955+0.8121055349240001 = 151.09206 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "151.092060534924−151.092060534924 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "25.279955−25.5 = -0.220045 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.8121055349240001−0.592060534924 = 0.220045 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.005 × 8.31446261815324 × 298.15/(500/1000) = 24.78957 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+24.789570296023882 = 126.11457 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.02543702226178806 × 8.31446261815324 × 298.15/(500/1000) = 126.11457 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.005/0.005951972159595942 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 29,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "1/84.00576928 = 0.011903944 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "1 × 50/1000 = 0.05 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.011903944319191884,0.05) = 0.011903944 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.011903944319191884 × 1 = 0.011903944 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.011903944319191884,0.05) = 0.011903944 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "1 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "1 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "1 × 1−0.011903944319191884 × 84.00576928 = 0 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0 = 0 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.05 × 36.458000000000006 = 1.8229 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.05−0.011903944319191884) × 36.458000000000006 = 1.388906 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 50 = 50 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "50−1.8229000000000004 = 48.1771 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.011903944319191884 × 58.43976928000001 = 0.69566376 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.011903944319191884 × 18.015 = 0.21444956 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.011903944319191884 × 44.009 = 0.52388069 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "48.1771+1.3889059980109026+0+0.6956637595355405+0.2144495569102418 = 50.476119 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (250/1000)/(8.31446261815324 × 298.15) = 0.010218511 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.01021851113089403 × 28.97 = 0.29603027 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "0.296030267462+0.5238806855433157 = 0.81991095 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "50+1 = 51 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+0.296030267462+51 = 176.29603 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+50.47611931445669+0.8199109530053157 = 176.29603 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "176.29603026746202−176.29603026746202 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "50.47611931445669−51 = -0.52388069 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "0.8199109530053157−0.296030267462 = 0.52388069 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.011903944319191884 × 8.31446261815324 × 298.15/(250/1000) = 118.03747 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+118.03746580022455 = 219.36247 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.022122455450085912 × 8.31446261815324 × 298.15/(250/1000) = 219.36247 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.011903944319191884/0.011903944319191884 = 1 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  },
+  {
+    "observation": 30,
+    "workings": [
+      {
+        "calculation": "22.98976928+1.008+12.011+3 × 15.999 = 84.005769 g mol⁻¹",
+        "formula": "M = Na+H+C+3O",
+        "key": "Bicarbonate molar mass"
+      },
+      {
+        "calculation": "1.008+35.45 = 36.458 g mol⁻¹",
+        "formula": "M = H+Cl",
+        "key": "HCl molar mass"
+      },
+      {
+        "calculation": "22.98976928+35.45 = 58.439769 g mol⁻¹",
+        "formula": "M = Na+Cl",
+        "key": "NaCl formula-unit molar mass"
+      },
+      {
+        "calculation": "2 × 1.008+15.999 = 18.015 g mol⁻¹",
+        "formula": "M = 2H+O",
+        "key": "Water molar mass"
+      },
+      {
+        "calculation": "12.011+2 × 15.999 = 44.009 g mol⁻¹",
+        "formula": "M = C+2O",
+        "key": "Carbon dioxide molar mass"
+      },
+      {
+        "calculation": "1/84.00576928 = 0.011903944 mol",
+        "formula": "nB = mB/MB",
+        "key": "Starting bicarbonate amount"
+      },
+      {
+        "calculation": "1 × 10/1000 = 0.01 mol",
+        "formula": "nH = cV/1000",
+        "key": "Starting acid amount"
+      },
+      {
+        "calculation": "min(0.011903944319191884,0.01) = 0.01 mol",
+        "formula": "ξmax = min(nB,nH)",
+        "key": "Maximum reaction extent"
+      },
+      {
+        "calculation": "0.011903944319191884 × 1 = 0.011903944 mol",
+        "formula": "narrived = nB × farrived",
+        "key": "Arrived bicarbonate amount"
+      },
+      {
+        "calculation": "min(0.011903944319191884,0.01) = 0.01 mol",
+        "formula": "ξ = min(narrived,nH)",
+        "key": "Current reaction extent"
+      },
+      {
+        "calculation": "1 × (1−1) = 0 g",
+        "formula": "mcup = mB(1−freleased)",
+        "key": "Bicarbonate remaining in cup"
+      },
+      {
+        "calculation": "1 × (1−1) = 0 g",
+        "formula": "mflight = mB(freleased−farrived)",
+        "key": "Bicarbonate in flight"
+      },
+      {
+        "calculation": "1 × 1−0.01 × 84.00576928 = 0.15994231 g",
+        "formula": "marrived,unreacted = mB farrived−ξMB",
+        "key": "Arrived unreacted bicarbonate"
+      },
+      {
+        "calculation": "0+0+0.15994230720000002 = 0.15994231 g",
+        "formula": "mB,remaining = mcup+mflight+marrived,unreacted",
+        "key": "All remaining bicarbonate"
+      },
+      {
+        "calculation": "0.01 × 36.458000000000006 = 0.36458 g",
+        "formula": "mH,initial = nH MH",
+        "key": "Starting acid mass"
+      },
+      {
+        "calculation": "(0.01−0.01) × 36.458000000000006 = 0 g",
+        "formula": "mH,remaining = (nH−ξ)MH",
+        "key": "Remaining acid mass"
+      },
+      {
+        "calculation": "1 × 10 = 10 g",
+        "formula": "msolution = ρV",
+        "key": "Starting solution mass"
+      },
+      {
+        "calculation": "10−0.36458000000000007 = 9.63542 g",
+        "formula": "mcarrier = msolution−mH,initial",
+        "key": "Carrier-water mass"
+      },
+      {
+        "calculation": "0.01 × 58.43976928000001 = 0.58439769 g",
+        "formula": "msalt = ξMNaCl",
+        "key": "Formed dissolved-salt inventory"
+      },
+      {
+        "calculation": "0.01 × 18.015 = 0.18015 g",
+        "formula": "mwater,formed = ξMwater",
+        "key": "Formed water"
+      },
+      {
+        "calculation": "0.01 × 44.009 = 0.44009 g",
+        "formula": "mCO2 = ξMCO2",
+        "key": "Retained carbon dioxide"
+      },
+      {
+        "calculation": "9.63542+0+0.15994230720000002+0.5843976928000001+0.18015 = 10.55991 g",
+        "formula": "mcondensed = mcarrier+mH,remaining+mB,remaining+msalt+mwater,formed",
+        "key": "Condensed inventory"
+      },
+      {
+        "calculation": "101.325 × (1000/1000)/(8.31446261815324 × 298.15) = 0.040874045 mol",
+        "formula": "nair = P0 Vgas/(RT)",
+        "key": "Starting carrier-gas amount"
+      },
+      {
+        "calculation": "0.04087404452357612 × 28.97 = 1.1841211 g",
+        "formula": "mair = nair Mair",
+        "key": "Starting carrier-gas mass"
+      },
+      {
+        "calculation": "1.184121069848+0.44009000000000004 = 1.6242111 g",
+        "formula": "mgas = mair+mCO2",
+        "key": "Total retained gas mass"
+      },
+      {
+        "calculation": "10+1 = 11 g",
+        "formula": "mreactants = msolution+mB",
+        "key": "Starting reactant-system mass"
+      },
+      {
+        "calculation": "125+1.184121069848+11 = 137.18412 g",
+        "formula": "m0 = mdry+mair+mreactants",
+        "key": "Starting whole-apparatus mass"
+      },
+      {
+        "calculation": "125+10.559909999999999+1.6242110698480001 = 137.18412 g",
+        "formula": "m = mdry+mcondensed+mgas",
+        "key": "Current whole-apparatus mass"
+      },
+      {
+        "calculation": "137.184121069848−137.184121069848 = 0 g",
+        "formula": "m0−m",
+        "key": "Whole-system conservation residual"
+      },
+      {
+        "calculation": "10.559909999999999−11 = -0.44009 g",
+        "formula": "Δmcondensed = mcondensed−mreactants",
+        "key": "Condensed inventory change"
+      },
+      {
+        "calculation": "1.6242110698480001−1.184121069848 = 0.44009 g",
+        "formula": "Δmgas = mgas−mair",
+        "key": "Gas inventory change"
+      },
+      {
+        "calculation": "0.01 × 8.31446261815324 × 298.15/(1000/1000) = 24.78957 kPa",
+        "formula": "PCO2 = ξRT/Vgas",
+        "key": "Carbon dioxide partial pressure"
+      },
+      {
+        "calculation": "101.325+24.789570296023882 = 126.11457 kPa",
+        "formula": "P = P0+PCO2",
+        "key": "Total absolute pressure"
+      },
+      {
+        "calculation": "0.05087404452357612 × 8.31446261815324 × 298.15/(1000/1000) = 126.11457 kPa",
+        "formula": "P = ngas RT/Vgas",
+        "key": "Gas equation check"
+      },
+      {
+        "calculation": "0.01/0.011903944319191884 = 0.84005769 1",
+        "formula": "χ = ξ/nB",
+        "key": "Bicarbonate conversion"
+      }
+    ]
+  }
+]

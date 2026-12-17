@@ -1,0 +1,7 @@
+# CL-0134 audit — not accepted
+
+Read all eight original sources fully. Preserve finite open Gaussian-chain model, exact conditional OU internal-mode updates, independent Brownian centre increments, mixed user seed, deterministic reproducibility and original sampled-coordinate records. Coarse statistical beads are not chemical repeat units or atomic bonds. Segment RMS length is not fixed bond length. Do not claim real polymer viscosity, strength, melting or material calibration.
+
+Rebuild with a common-scale paired chain view, fitted single-chain inspection, selectable statistical beads and end-to-end vector. Keep centre-following conformation separate from translation. Give projected Brownian paths a dedicated readable surface, distinguish XY4Dt from3D6Dt, and distinguish individual sampled size from ensemble expectation. Explain amplitude relaxation versus quadratic-stress time. Preserve all four observation tables, bead-coordinate appendix and60 substitutions per paired observation.
+
+Retain720 intervals, honest stored sample provenance and optional drawing interpolation; interpolation must not create recorded stochastic observations.120-second manual and180-second standard guide must be actually tested. Review maximum trajectory horizons, responsive legibility, mode controls, selection and exact seed/matched-count behavior. Original UI baseline and implementation still pending.

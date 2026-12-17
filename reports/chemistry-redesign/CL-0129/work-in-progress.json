@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "verifiedTotal": 129,
+  "remaining": 141,
+  "batch006Verified": 3,
+  "originalFilesRead": [
+    "src/lib/chemistry/fuelCalorimetry.ts",
+    "src/lib/chemistry/fuelCalorimetryGeometry.ts",
+    "src/lib/chemistry/fuelCalorimetryRecord.ts",
+    "src/components/chemistry/FuelCalorimetryLab.tsx",
+    "src/components/chemistry/FuelCalorimetryViewer.tsx",
+    "src/components/chemistry/fuelCalorimetry.css"
+  ],
+  "next": "Continue CL-0130. Push batch006 only after CL-0151 is verified.",
+  "implementation": [
+    "Topic-specific studio, actual 2D crops and fitted 3D apparatus scopes",
+    "120-second manual animation spanning 240 labelled physical seconds; original 180-second guide",
+    "Acquired temperature plot and conserved energy budget; equal-preparation counterfactual fuel cards",
+    "Original four tables, 32 workings and serializer with saved-observation calculation selector"
+  ],
+  "tests": {
+    "strictTypes": "passed",
+    "modelAndGeometryTests": 20,
+    "modelAndGeometryFailures": 0,
+    "legacyCellsExact": 720,
+    "legacyWritingFieldsExact": 22,
+    "productionBuildSeconds": 52.59
+  }
+}

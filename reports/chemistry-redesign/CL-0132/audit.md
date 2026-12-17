@@ -1,0 +1,9 @@
+# CL-0132 · Finite-batch carbon adsorption
+
+All six original sources read fully and hashed unchanged. Original browser baseline remains pending; no replacement routed or verified.
+
+Preserve stable finite-batch independent-site positive equilibrium root, zero-dye/capacity/affinity branches, prescribed exponential approach and complete donor/receiver/filter dye, carbon and liquid inventories. Adsorption transfers dye; it does not destroy dye. Capacity, affinity, rate and optical coefficient are illustrative inputs, not measured activated-carbon/dye calibration. Filtered/clear means particle-free in the ideal model, not necessarily colourless or safe to drink.
+
+Filtration freezes the chosen contact snapshot and retains all carbon, without further adsorption, holdup, liquid loss or solid leakage. Optical reading is unavailable until receiver liquid exists. Selected coefficient0.015 L/(mg cm), path1cm; A=αlC, T=100×10^(−A). Sites show mean occupancy by glyph area, not counted molecules or microscopy. Liquid height uses mL=cm³ and cylindrical radius3.5cm, ignoring carbon displacement. Metered pump explains transfer; no hydraulic/pressure prediction.
+
+Upgrade to a120-second manual sequence:80 seconds representing30 contact-model minutes, then40 seconds of staged separation at the frozen contact snapshot. Preserve original180-second guide and fresh no-carbon/high-dose comparisons. Add actual contact-vessel/filter/receiver/site inspections, readable inventory/optical panels, acquired-only contact trace and explicit mass closure. Keep original four tables,30 workings, max30 observations, report and legacy writing. Contact-time edits reset transfer; setup changes reset contact and transfer. Range step=any must retain continuous guided time/transfer values; quantize only explicit manual edits.

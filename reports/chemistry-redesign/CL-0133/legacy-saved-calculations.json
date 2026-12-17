@@ -1,0 +1,4627 @@
+[
+  {
+    "trial": 0,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(13.581538493807617, 102.58153849380761) = 13.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "13.581538493807617 - 13.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(13.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 13.581538493807617 - 3.581538493807618) = 10 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 10 = 89 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 13.581538493807617 = 26.3706390512429 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 10 + 89 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(13.581538493807617, 102.58153849380761) = 13.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "13.581538493807617 - 13.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(13.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 13.581538493807617 - 3.581538493807618) = 10 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 10 = 89 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 13.581538493807617 = 26.3706390512429 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 10 + 89 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 14.714349999995445) = 0.8289367657670775 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 14.714349999995445) = 0.17106323423292247 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.8289367657670775 = 4.973620594602465 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.17106323423292247 = 3.5263794053975346 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.5263794053975346 / 0.85 = 4.148681653408865 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 0 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 0) = 1 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "4.973620594602465 * 0 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "4.973620594602465 * (1 - 0) = 4.973620594602465 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 0 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "100 + 4.148681653408865 = 104.14868165340886 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 104.14868165340886) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 4.148681653408865) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 4.148681653408865) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "4.148681653408865 - 0 = 4.148681653408865 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 4.148681653408865 = 3.526379405397535 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 4.973620594602465 + 0 + 3.526379405397535 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 100 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 1 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(13.581538493807617, 102.58153849380761) = 13.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "13.581538493807617 - 13.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(13.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 13.581538493807617 - 3.581538493807618) = 10 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 10 = 89 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 13.581538493807617 = 26.3706390512429 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 10 + 89 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 0) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 0) = 1 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0 = 0 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 1 = 8.5 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "8.5 / 0.85 = 10 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 0 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 0) = 1 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "0 * 0 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "0 * (1 - 0) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 0 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "100 + 10 = 110 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 110) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 10) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 10) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "10 - 0 = 10 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 0 + 0 + 8.5 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 100 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 1 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 10) = 0.6988057880877979 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 10) = 0.30119421191220214 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.6988057880877979 = 4.192834728526788 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.30119421191220214 = 4.307165271473213 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "4.307165271473213 / 0.85 = 5.067253260556721 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 0 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 0) = 1 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "4.192834728526788 * 0 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "4.192834728526788 * (1 - 0) = 4.192834728526788 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 0 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "100 + 5.067253260556721 = 105.06725326055673 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 105.06725326055673) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 5.067253260556721) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 5.067253260556721) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "5.067253260556721 - 0 = 5.067253260556721 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 5.067253260556721 = 4.307165271473213 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 4.192834728526788 + 0 + 4.307165271473213 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 100 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 1 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 0 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 0) = 1 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 0 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 0) = 5.455692280263525 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 0 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "100 + 3.581538493807618 = 103.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 103.58153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 5.455692280263525 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 100 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 1 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 0.5 = 0.5 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 0.5) = 0.5 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 0.5 = 2.7278461401317626 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 0.5) = 2.7278461401317626 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 0.5 = 0.5 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0.5 = 99.5 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99.5 + 3.581538493807618 = 103.08153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 103.08153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99.5 - 0 = 99.5 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "2.7278461401317626 + 0 = 2.7278461401317626 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 2.7278461401317626 / 8.5 = 32.09230753096192 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 2.7278461401317626 / 8.5 = 32.09230753096192 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "2.7278461401317626 + 2.7278461401317626 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0.5 + 0 + 99.5 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0.5 + 0.5 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 102.58153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 0 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 102.58153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 0 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 102.58153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 0 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 102.58153849380761) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 0 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 0 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 0 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(1.790769246903809, 102.58153849380761) = 1.790769246903809 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "1.790769246903809 - 1.790769246903809 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(1.790769246903809, 3.581538493807618) = 1.790769246903809 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 1.790769246903809 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 1.790769246903809 = 1.790769246903809 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 1.790769246903809 = 1.5221538598682376 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 1.790769246903809 = 1.5221538598682376 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 1.790769246903809 / 1.790769246903809 = 100 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 1.5221538598682376 = 6.977846140131763 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 6.977846140131763 / 8.5 = 82.0923075309619 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 1.5221538598682376 + 1.5221538598682376 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(3.581538493807618, 102.58153849380761) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(3.581538493807618, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 3.581538493807618 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 3.581538493807618 = 100 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(9.581538493807617, 102.58153849380761) = 9.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "9.581538493807617 - 9.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(9.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 9.581538493807617 - 3.581538493807618) = 5.999999999999999 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 5.999999999999999 = 93 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 9.581538493807617 = 37.37957631879583 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 5.999999999999999 + 93 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(13.581538493807617, 102.58153849380761) = 13.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "13.581538493807617 - 13.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(13.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 13.581538493807617 - 3.581538493807618) = 10 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 10 = 89 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 13.581538493807617 = 26.3706390512429 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 10 + 89 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(3.581538493807618, 102.58153849380761) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(3.581538493807618, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 3.581538493807618 - 3.581538493807618) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 3.581538493807618 = 100 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 6) = 6 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "6 * 0.9092820467105875 = 5.455692280263525 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 6) + 6 * 0.09071795328941251 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "3.044307719736475 / 0.85 = 3.581538493807618 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "5.455692280263525 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "5.455692280263525 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 3.581538493807618 = 102.58153849380761 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(13.581538493807617, 102.58153849380761) = 13.581538493807617 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "13.581538493807617 - 13.581538493807617 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(13.581538493807617, 3.581538493807618) = 3.581538493807618 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 13.581538493807617 - 3.581538493807618) = 10 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "3.581538493807618 - 3.581538493807618 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 10 = 89 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 3.581538493807618 = 3.044307719736475 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 5.455692280263525 + 1 * 1 = 7.455692280263525 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "7.455692280263525 - 1 = 6.455692280263525 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "7.455692280263525 - 1 - 1 * 1 = 5.455692280263525 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 3.581538493807618 / 13.581538493807617 = 26.3706390512429 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "5.455692280263525 + 3.044307719736475 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 5.455692280263525 / 8.5 = 64.18461506192384 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "5.455692280263525 + 0 + 3.044307719736475 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 10 + 89 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "1 * 6 = 6 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(0, 6) = 0 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "0 * 0.9092820467105875 = 0 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(0 - 0) + 0 * 0.09071795328941251 = 0 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "0 / 0.85 = 0 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "1 * 1 = 1 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "1 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "0 * 1 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "0 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "1 * 1 * 1 = 1 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 1 = 99 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "99 + 0 = 99 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 99) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 0) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 0) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "99 - 0 = 99 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "1 + 0 + 1 * 1 = 2 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "2 - 1 = 1 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "2 - 1 - 1 * 1 = 0 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "Undefined: no initial oil = Undefined %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "Undefined: no initial oil = Undefined %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 0 + 0 + 0 = 0 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "0 - 0 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "1 + 0 + 99 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "1 + 0 = 1 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "1 - 1 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "0 * 6 = 0 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(8.5, 0) = 0 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.12 * 20) = 0.9092820467105875 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.12 * 20) = 0.09071795328941251 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "0 * 0.9092820467105875 = 0 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(8.5 - 0) + 0 * 0.09071795328941251 = 8.5 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "8.5 / 0.85 = 10 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "0 * 1 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "0 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "0 * 1 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "0 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "0 * 1 * 1 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "100 + 10 = 110 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(10, 110) = 10 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "10 - 10 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(10, 10) = 10 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 10 - 10) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "10 - 10 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "100 - 0 = 100 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 10 = 8.5 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "0 + 0 + 0 * 1 = 0 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "0 - 0 = 0 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "0 - 0 - 0 * 1 = 0 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 10 / 10 = 100 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 8.5 = 8.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 8.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 8.5 / 8.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 0 + 8.5 + 0 = 8.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "8.5 - 8.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 100 = 100 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "100 - 100 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "0 - 0 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "3 * 10 = 30 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(25.5, 30) = 25.5 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.3 * 0) = 0 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.3 * 0) = 1 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "25.5 * 0 = 0 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(25.5 - 25.5) + 25.5 * 1 = 25.5 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "25.5 / 0.85 = 30 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "3 * 0 = 0 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "3 * (1 - 0) = 3 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "0 * 0 = 0 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "0 * (1 - 0) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "3 * 3 * 0 = 0 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "150 - 0 = 150 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "150 + 30 = 180 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 180) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 30) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 30) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "30 - 0 = 30 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "150 - 0 = 150 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "Undefined: complete material recovery required = Undefined g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "0 + 0 = 0 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 0 / 25.5 = 0 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 0 / 25.5 = 0 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "0 + 0 + 0 + 25.5 = 25.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "25.5 - 25.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "0 + 0 + 150 = 150 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "150 - 150 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "0 + 3 = 3 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "3 - 3 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "3 * 10 = 30 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(25.5, 30) = 25.5 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.3 * 20) = 0.9975212478233336 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.3 * 20) = 0.0024787521766663585 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "25.5 * 0.9975212478233336 = 25.436791819495006 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(25.5 - 25.5) + 25.5 * 0.0024787521766663585 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "0.06320818050499215 / 0.85 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "3 * 1 = 3 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "3 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "25.436791819495006 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "25.436791819495006 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "3 * 3 * 1 = 9 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "150 - 9 = 141 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "141 + 0.07436256529999076 = 141.0743625653 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 141.0743625653) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 0.07436256529999076) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 0.07436256529999076) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "0.07436256529999076 - 0 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "141 - 0 = 141 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0.07436256529999076 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "3 + 25.436791819495006 + 9 * 1 = 37.43679181949501 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "37.43679181949501 - 3 = 34.43679181949501 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "37.43679181949501 - 3 - 9 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "25.436791819495006 + 0 = 25.436791819495006 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 25.436791819495006 / 25.5 = 99.75212478233335 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 25.436791819495006 / 25.5 = 99.75212478233335 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "25.436791819495006 + 0 + 0 + 0.06320818050499215 = 25.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "25.5 - 25.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "9 + 0 + 141 = 150 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "150 - 150 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "3 + 0 = 3 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "3 - 3 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "3 * 10 = 30 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(25.5, 30) = 25.5 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.3 * 20) = 0.9975212478233336 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.3 * 20) = 0.0024787521766663585 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "25.5 * 0.9975212478233336 = 25.436791819495006 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(25.5 - 25.5) + 25.5 * 0.0024787521766663585 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "0.06320818050499215 / 0.85 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "3 * 1 = 3 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "3 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "25.436791819495006 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "25.436791819495006 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "3 * 3 * 1 = 9 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "150 - 9 = 141 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "141 + 0.07436256529999076 = 141.0743625653 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(0, 141.0743625653) = 0 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "0 - 0 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(0, 0.07436256529999076) = 0 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 0 - 0.07436256529999076) = 0 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "0.07436256529999076 - 0 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "141 - 0 = 141 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0.07436256529999076 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "3 + 25.436791819495006 + 9 * 1 = 37.43679181949501 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "37.43679181949501 - 3 = 34.43679181949501 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "37.43679181949501 - 3 - 9 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "Undefined: empty receiver = Undefined %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "25.436791819495006 + 0 = 25.436791819495006 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 25.436791819495006 / 25.5 = 99.75212478233335 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 25.436791819495006 / 25.5 = 99.75212478233335 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "25.436791819495006 + 0 + 0 + 0.06320818050499215 = 25.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "25.5 - 25.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "9 + 0 + 141 = 150 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "150 - 150 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "3 + 0 = 3 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "3 - 3 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "3 * 10 = 30 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(25.5, 30) = 25.5 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.3 * 20) = 0.9975212478233336 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.3 * 20) = 0.0024787521766663585 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "25.5 * 0.9975212478233336 = 25.436791819495006 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(25.5 - 25.5) + 25.5 * 0.0024787521766663585 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "0.06320818050499215 / 0.85 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "3 * 1 = 3 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "3 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "25.436791819495006 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "25.436791819495006 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "3 * 3 * 1 = 9 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "150 - 9 = 141 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "141 + 0.07436256529999076 = 141.0743625653 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(180, 141.0743625653) = 141.0743625653 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "180 - 141.0743625653 = 38.92563743470001 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "0.07436256529999076 = 0.07436256529999076 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "141 = 141 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "0.07436256529999076 - 0.07436256529999076 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "141 - 141 = 0 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0.07436256529999076 = 0.06320818050499215 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "3 + 25.436791819495006 + 9 * 1 = 37.43679181949501 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "37.43679181949501 - 3 = 34.43679181949501 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "37.43679181949501 - 3 - 9 * 1 = 25.436791819495006 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 0.07436256529999076 / 141.0743625653 = 0.052711608224045726 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "25.436791819495006 + 0.06320818050499215 = 25.5 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 25.436791819495006 / 25.5 = 99.75212478233335 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 25.5 / 25.5 = 100 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "25.436791819495006 + 0 + 0.06320818050499215 + 0 = 25.5 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "25.5 - 25.5 = 0 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "9 + 141 + 0 = 150 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "150 - 150 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "3 + 0 = 3 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "3 - 3 = 0 g"
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "workings": [
+      {
+        "formula": "O0 = density × initial oil volume",
+        "title": "Initial oil mass",
+        "working": "0.85 * 30 = 25.5 g"
+      },
+      {
+        "formula": "S = dry mass × capacity per gram",
+        "title": "Selected surface capacity",
+        "working": "3 * 10 = 30 g"
+      },
+      {
+        "formula": "Aeq = min(O0,S)",
+        "title": "Finite reference endpoint",
+        "working": "min(25.5, 30) = 25.5 g"
+      },
+      {
+        "formula": "u = 1−exp(−kt)",
+        "title": "Endpoint approach fraction",
+        "working": "-expm1(-0.3 * 30) = 0.9998765901959134 1"
+      },
+      {
+        "formula": "v = exp(−kt)",
+        "title": "Complementary approach factor",
+        "working": "exp(-0.3 * 30) = 0.00012340980408667956 1"
+      },
+      {
+        "formula": "A = Aeq u",
+        "title": "Oil retained on all material",
+        "working": "25.5 * 0.9998765901959134 = 25.496853049995792 g"
+      },
+      {
+        "formula": "F = (O0−Aeq)+Aeq v",
+        "title": "Free oil mass",
+        "working": "(25.5 - 25.5) + 25.5 * 0.00012340980408667956 = 0.0031469500042103286 g"
+      },
+      {
+        "formula": "Vo = F / density",
+        "title": "Free oil volume",
+        "working": "0.0031469500042103286 / 0.85 = 0.0037022941226003865 mL"
+      },
+      {
+        "formula": "mr = m p",
+        "title": "Recovered dry material",
+        "working": "3 * 1 = 3 g"
+      },
+      {
+        "formula": "mi = m(1−p)",
+        "title": "Dry material still immersed",
+        "working": "3 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Ar = A p",
+        "title": "Oil on recovered material",
+        "working": "25.496853049995792 * 1 = 25.496853049995792 g"
+      },
+      {
+        "formula": "Ai = A(1−p)",
+        "title": "Oil on immersed material",
+        "working": "25.496853049995792 * (1 - 1) = 0 g"
+      },
+      {
+        "formula": "Wfilm = m film p",
+        "title": "Carried water film",
+        "working": "3 * 3 * 1 = 9 mL"
+      },
+      {
+        "formula": "Wfree = W0−Wfilm",
+        "title": "Free water remaining after material recovery",
+        "working": "150 - 9 = 141 mL"
+      },
+      {
+        "formula": "Vfree = Wfree+Vo",
+        "title": "Available free liquid",
+        "working": "141 + 0.0037022941226003865 = 141.0037022941226 mL"
+      },
+      {
+        "formula": "P = min(request,Vfree)",
+        "title": "Actual top-decanted volume",
+        "working": "min(50, 141.0037022941226) = 50 mL"
+      },
+      {
+        "formula": "U = request−P",
+        "title": "Unfilled request",
+        "working": "50 - 50 = 0 mL"
+      },
+      {
+        "formula": "Or = min(P,Vo); complete pour transfers exact free oil stock",
+        "title": "Oil collected first",
+        "working": "min(50, 0.0037022941226003865) = 0.0037022941226003865 mL"
+      },
+      {
+        "formula": "Wr = max(0,P−Vo); complete pour transfers exact free water stock",
+        "title": "Water carryover after oil endpoint",
+        "working": "max(0, 50 - 0.0037022941226003865) = 49.9962977058774 mL"
+      },
+      {
+        "formula": "Od = Vo−Or",
+        "title": "Free oil left in donor",
+        "working": "0.0037022941226003865 - 0.0037022941226003865 = 0 mL"
+      },
+      {
+        "formula": "Wd = Wfree−Wr",
+        "title": "Water left in donor",
+        "working": "141 - 49.9962977058774 = 91.0037022941226 mL"
+      },
+      {
+        "formula": "Mr = density Or",
+        "title": "Receiver oil mass",
+        "working": "0.85 * 0.0037022941226003865 = 0.0031469500042103286 g"
+      },
+      {
+        "formula": "Md = density Od",
+        "title": "Donor free oil mass",
+        "working": "0.85 * 0 = 0 g"
+      },
+      {
+        "formula": "Mwet = m+Ar+Wfilm × water density",
+        "title": "Wet balance after complete recovery",
+        "working": "3 + 25.496853049995792 + 9 * 1 = 37.49685304999579 g"
+      },
+      {
+        "formula": "Gapp = Mwet−m",
+        "title": "Uncorrected mass gain",
+        "working": "37.49685304999579 - 3 = 34.49685304999579 g"
+      },
+      {
+        "formula": "Gcorrected = Mwet−m−Wfilm × water density = Ar; result uses conserved stock to avoid cancellation",
+        "title": "Water-film-corrected oil gain",
+        "working": "37.49685304999579 - 3 - 9 * 1 = 25.496853049995792 g"
+      },
+      {
+        "formula": "x = 100 Or/P",
+        "title": "Receiver oil volume fraction",
+        "working": "100 * 0.0037022941226003865 / 50 = 0.007404588245200773 %"
+      },
+      {
+        "formula": "R = Ar+Mr",
+        "title": "Total oil collected outside donor",
+        "working": "25.496853049995792 + 0.0031469500042103286 = 25.500000000000004 g"
+      },
+      {
+        "formula": "Ps = 100 Ar/O0",
+        "title": "Initial oil recovered on material",
+        "working": "100 * 25.496853049995792 / 25.5 = 99.98765901959135 %"
+      },
+      {
+        "formula": "Pt = 100 R/O0",
+        "title": "Initial oil recovered by both methods",
+        "working": "100 * 25.500000000000004 / 25.5 = 100.00000000000001 %"
+      },
+      {
+        "formula": "Oafter = Ar+Ai+Mr+Md",
+        "title": "Oil inventory closure",
+        "working": "25.496853049995792 + 0 + 0.0031469500042103286 + 0 = 25.500000000000004 g"
+      },
+      {
+        "formula": "εo = Oafter−O0",
+        "title": "Oil balance residual",
+        "working": "25.500000000000004 - 25.5 = 3.552713678800501e-15 g"
+      },
+      {
+        "formula": "Wafter = Wfilm+Wr+Wd",
+        "title": "Water inventory closure",
+        "working": "9 + 49.9962977058774 + 91.0037022941226 = 150 mL"
+      },
+      {
+        "formula": "εw = Wafter−W0",
+        "title": "Water balance residual",
+        "working": "150 - 150 = 0 mL"
+      },
+      {
+        "formula": "mafter = mr+mi",
+        "title": "Dry material inventory closure",
+        "working": "3 + 0 = 3 g"
+      },
+      {
+        "formula": "εm = mafter−m",
+        "title": "Dry material balance residual",
+        "working": "3 - 3 = 0 g"
+      }
+    ]
+  }
+]

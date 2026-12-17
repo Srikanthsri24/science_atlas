@@ -1,0 +1,5097 @@
+[
+  {
+    "observation": 1,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−0) = 8.4 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (0−0) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 0 = 0 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 0 g = 0 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 0 g = 0 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 0 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "0 × (1 × 22.98976928/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 1.008/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 12.011/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "0 × (3 × 15.999/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 0 g = 12.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(0−30.8)/90)))/0.001+1/2) = 12500 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "12500 × 0.001 g = 12.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 2,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−0.0044444444444444444) = 8.36266667 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (0.0044444444444444444−0) = 0.0373333333 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 0 = 0 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 0 g = 0 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 0 g = 0 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 0 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "0 × (1 × 22.98976928/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 1.008/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 12.011/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "0 × (3 × 15.999/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 0 g = 12.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(30.4−30.8)/90)))/0.001+1/2) = 12500 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "12500 × 0.001 g = 12.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 3,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−0.5) = 4.2 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (0.5−0.4911111111111111) = 0.0746666667 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 0.4911111111111111 = 4.12533333 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 4.125333333333334 g = 4125.33333 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 4.125333333333334 g = 4.12533333 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 4.125333333333334 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "4.125333333333334 g / 84.00576928 g mol⁻¹ = 0.0491077383 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "4.125333333333334 × (1 × 22.98976928/84.00576928) = 1.12897557 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "4.125333333333334 × (1 × 1.008/84.00576928) = 0.0495006002 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "4.125333333333334 × (1 × 12.011/84.00576928) = 0.589833045 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "4.125333333333334 × (3 × 15.999/84.00576928) = 2.35702412 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 4.125333333333334 g = 16.6253333 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(75−30.8)/90)))/0.001+1/2) = 16625 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "16625 × 0.001 g = 16.625 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 4,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(120.8−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 5,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(134.9−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 6,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(135−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.09999313228121182 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/84.00576928 = 0.0999871803 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 7,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(170−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.09999313228121182 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/84.00576928 = 0.0999871803 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 8,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.09999313228121182 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/84.00576928 = 0.0999871803 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 9,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 35.45 g mol⁻¹ = 35.45 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Cl molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 35.45 = 58.4397693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 35.45 = 58.4397693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 58.43976928 g mol⁻¹ = 0.143737734 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/58.43976928) = 3.30449734 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 35.45/58.43976928) = 5.09550266 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Cl mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 58.43976928 g mol⁻¹ = 0.143737734 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/58.43976928 g mol⁻¹ = 0.143737734 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/58.43976928 g mol⁻¹ = 0.143737734 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.14373773379825364−0.14373773379825364 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.14373773379825364 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.14373773379825364−0.14373773379825364 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/58.43976928 = 0.143729178 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/58.43976928 = 0.14374629 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 58.43976928 g mol⁻¹ / 1 = 5.84397693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+5.843976928) to 0.001 g grid; subtract 12.5 g tare = 5.844 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 5.844 g / 58.43976928 g mol⁻¹ = 0.100000395 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000039479964216−0.1 = 3.94799642e-7 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 10,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 22.98976928/84.00576928) = 2.29881904 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 1.008/84.00576928) = 0.100793077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/84.00576928) = 1.20101751 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/84.00576928) = 4.79937037 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.09999313228121182 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/84.00576928 = 0.0999871803 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 11,
+    "workings": [
+      {
+        "calculation": "1 × 40.078 g mol⁻¹ = 40.078 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Ca molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 40.078 + 1 × 12.011 + 3 × 15.999 = 100.086 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 40.078 + 1 × 12.011 + 3 × 15.999 = 100.086 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 100.086 g mol⁻¹ = 0.0839278221 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 40.078/100.086) = 3.36365925 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Ca mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 12.011/100.086) = 1.00805707 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (3 × 15.999/100.086) = 4.02828368 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 100.086 g mol⁻¹ = 0.0839278221 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/100.086 g mol⁻¹ = 0.0839278221 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/100.086 g mol⁻¹ = 0.0839278221 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.0839278220730172−0.0839278220730172 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.0839278220730172 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.0839278220730172−0.0839278220730172 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/100.086 = 0.0839228264 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/100.086 = 0.0839328178 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 100.086 g mol⁻¹ / 1 = 10.0086 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+10.0086) to 0.001 g grid; subtract 12.5 g tare = 10.009 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 10.009 g / 100.086 g mol⁻¹ = 0.100003997 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000399656295586−0.1 = 0.00000399656296 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 12,
+    "workings": [
+      {
+        "calculation": "1 × 40.078 g mol⁻¹ = 40.078 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Ca molar contribution"
+      },
+      {
+        "calculation": "2 × 15.999 g mol⁻¹ = 31.998 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 40.078 + 2 × 15.999 + 2 × 1.008 = 74.092 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 40.078 + 2 × 15.999 + 2 × 1.008 = 74.092 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 74.092 g mol⁻¹ = 0.113372564 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 40.078/74.092) = 4.54374561 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Ca mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (2 × 15.999/74.092) = 3.6276953 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (2 × 1.008/74.092) = 0.228559089 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 74.092 g mol⁻¹ = 0.113372564 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/74.092 g mol⁻¹ = 0.113372564 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/74.092 g mol⁻¹ = 0.113372564 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.11337256383955083−0.11337256383955083 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.11337256383955083 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.11337256383955083−0.11337256383955083 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/74.092 = 0.113365815 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/74.092 = 0.113379312 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 74.092 g mol⁻¹ / 1 = 7.4092 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+7.4092) to 0.001 g grid; subtract 12.5 g tare = 7.409 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 7.409 g / 74.092 g mol⁻¹ = 0.0999973007 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.09999730065324192−0.1 = -0.00000269934676 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 13,
+    "workings": [
+      {
+        "calculation": "12 × 12.011 g mol⁻¹ = 144.132 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "22 × 1.008 g mol⁻¹ = 22.176 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "11 × 15.999 g mol⁻¹ = 175.989 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "12 × 12.011 + 22 × 1.008 + 11 × 15.999 = 342.297 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "12 × 12.011 + 22 × 1.008 + 11 × 15.999 = 342.297 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 342.297 g mol⁻¹ = 0.0245400924 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (12 × 12.011/342.297) = 3.53701259 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (22 × 1.008/342.297) = 0.544201089 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (11 × 15.999/342.297) = 4.31878632 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 342.297 g mol⁻¹ = 0.0245400924 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/342.297 g mol⁻¹ = 0.0245400924 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/342.297 g mol⁻¹ = 0.0245400924 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.024540092375919156−0.024540092375919156 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.024540092375919156 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.024540092375919156−0.024540092375919156 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/342.297 = 0.0245386317 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/342.297 = 0.0245415531 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 342.297 g mol⁻¹ / 1 = 34.2297 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+34.2297) to 0.001 g grid; subtract 12.5 g tare = 34.23 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 34.23 g / 342.297 g mol⁻¹ = 0.100000876 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000087643187057−0.1 = 8.76431871e-7 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 14,
+    "workings": [
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 18.015 g mol⁻¹ = 0.466278102 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (2 × 1.008/18.015) = 0.940016653 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 15.999/18.015) = 7.45998335 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 18.015 g mol⁻¹ = 0.466278102 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/18.015 g mol⁻¹ = 0.466278102 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/18.015 g mol⁻¹ = 0.466278102 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.466278101582015−0.466278101582015 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.466278101582015 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.466278101582015−0.466278101582015 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/18.015 = 0.466250347 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/18.015 = 0.466305856 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 18.015 g mol⁻¹ / 1 = 1.8015 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+1.8015) to 0.001 g grid; subtract 12.5 g tare = 1.802 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 1.802 g / 18.015 g mol⁻¹ = 0.100027755 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10002775464890369−0.1 = 0.0000277546489 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 15,
+    "workings": [
+      {
+        "calculation": "1 × 63.546 g mol⁻¹ = 63.546 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Cu molar contribution"
+      },
+      {
+        "calculation": "1 × 32.06 g mol⁻¹ = 32.06 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: S molar contribution"
+      },
+      {
+        "calculation": "4 × 15.999 g mol⁻¹ = 63.996 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 4 × 15.999 = 159.602 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 4 × 15.999 = 159.602 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 159.602 g mol⁻¹ = 0.0526309194 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 63.546/159.602) = 3.3444844 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Cu mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 32.06/159.602) = 1.68734728 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: S mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (4 × 15.999/159.602) = 3.36816832 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 159.602 g mol⁻¹ = 0.0526309194 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/159.602 g mol⁻¹ = 0.0526309194 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/159.602 g mol⁻¹ = 0.0526309194 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.052630919412037444−0.052630919412037444 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.052630919412037444 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.052630919412037444−0.052630919412037444 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/159.602 = 0.0526277866 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/159.602 = 0.0526340522 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 159.602 g mol⁻¹ / 1 = 15.9602 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+15.9602) to 0.001 g grid; subtract 12.5 g tare = 15.96 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 15.96 g / 159.602 g mol⁻¹ = 0.0999987469 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.09999874688287114−0.1 = -0.00000125311713 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 16,
+    "workings": [
+      {
+        "calculation": "1 × 63.546 g mol⁻¹ = 63.546 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Cu molar contribution"
+      },
+      {
+        "calculation": "1 × 32.06 g mol⁻¹ = 32.06 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: S molar contribution"
+      },
+      {
+        "calculation": "9 × 15.999 g mol⁻¹ = 143.991 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "10 × 1.008 g mol⁻¹ = 10.08 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 9 × 15.999 + 10 × 1.008 = 249.677 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 9 × 15.999 + 10 × 1.008 = 249.677 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.4 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.4 g / 249.677 g mol⁻¹ = 0.0336434674 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.4 × (1 × 63.546/249.677) = 2.13790778 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Cu mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (1 × 32.06/249.677) = 1.07860956 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: S mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (9 × 15.999/249.677) = 4.84435651 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "8.4 × (10 × 1.008/249.677) = 0.339126151 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "5 × 18.015 g mol⁻¹ = 90.075 g mol⁻¹",
+        "formula": "Mcw = h M(H₂O)",
+        "key": "Composition ledger: Crystal-water molar contribution"
+      },
+      {
+        "calculation": "0.0336434673598289 mol × 90.075 g mol⁻¹ = 3.03043532 g",
+        "formula": "mcw = nref Mcw",
+        "key": "Composition ledger: Crystal-water mass inventory"
+      },
+      {
+        "calculation": "8.4 g − 3.030435322436588 g = 5.36956468 g",
+        "formula": "mcore = mtarget−mcw",
+        "key": "Composition ledger: Formula-core mass inventory"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 249.677 g mol⁻¹ = 0.0336434674 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/249.677 g mol⁻¹ = 0.0336434674 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/249.677 g mol⁻¹ = 0.0336434674 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.0336434673598289−0.0336434673598289 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.0336434673598289 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.0336434673598289−0.0336434673598289 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 1/249.677 = 0.0336414648 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 1/249.677 = 0.0336454699 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 249.677 g mol⁻¹ / 1 = 24.9677 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+24.9677) to 0.001 g grid; subtract 12.5 g tare = 24.968 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 24.968 g / 249.677 g mol⁻¹ = 0.100001202 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.1000012015524057−0.1 = 0.00000120155241 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 17,
+    "workings": [
+      {
+        "calculation": "1 × 63.546 g mol⁻¹ = 63.546 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Cu molar contribution"
+      },
+      {
+        "calculation": "1 × 32.06 g mol⁻¹ = 32.06 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: S molar contribution"
+      },
+      {
+        "calculation": "9 × 15.999 g mol⁻¹ = 143.991 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "10 × 1.008 g mol⁻¹ = 10.08 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 9 × 15.999 + 10 × 1.008 = 249.677 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 63.546 g mol⁻¹ = 63.546 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: Cu molar contribution"
+      },
+      {
+        "calculation": "1 × 32.06 g mol⁻¹ = 32.06 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: S molar contribution"
+      },
+      {
+        "calculation": "4 × 15.999 g mol⁻¹ = 63.996 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 63.546 + 1 × 32.06 + 4 × 15.999 = 159.602 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "24.968 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "24.968 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "24.968 g × 1 = 24.968 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 24.968 g = 24968 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 24.968 g = 24.968 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 24.968 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "24.968 g / 249.677 g mol⁻¹ = 0.100001202 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "24.968 × (1 × 63.546/249.677) = 6.35467635 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Cu mass equivalent"
+      },
+      {
+        "calculation": "24.968 × (1 × 32.06/249.677) = 3.20603852 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: S mass equivalent"
+      },
+      {
+        "calculation": "24.968 × (9 × 15.999/249.677) = 14.399273 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "24.968 × (10 × 1.008/249.677) = 1.00801211 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "5 × 18.015 g mol⁻¹ = 90.075 g mol⁻¹",
+        "formula": "Mcw = h M(H₂O)",
+        "key": "Composition ledger: Crystal-water molar contribution"
+      },
+      {
+        "calculation": "0.1000012015524057 mol × 90.075 g mol⁻¹ = 9.00760823 g",
+        "formula": "mcw = nref Mcw",
+        "key": "Composition ledger: Crystal-water mass inventory"
+      },
+      {
+        "calculation": "24.968 g − 9.007608229832945 g = 15.9603918 g",
+        "formula": "mcore = mtarget−mcw",
+        "key": "Composition ledger: Formula-core mass inventory"
+      },
+      {
+        "calculation": "12.5 g + 24.968 g = 37.468 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+24.968 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 37468 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "37468 × 0.001 g = 37.468 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "37.468 g − 12.5 g = 24.968 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 24.968 g = 24.968 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "24.968 g / 249.677 g mol⁻¹ = 0.100001202 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(24968 mg / 1000 mg g⁻¹) × 1/249.677 g mol⁻¹ = 0.100001202 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "24.968 g × 1/159.602 g mol⁻¹ = 0.156439142 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.156439142366637−0.1000012015524057 = 0.0564379408 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0.0564379408142313/0.1000012015524057 = 56.4372627 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.1000012015524057−0.1000012015524057 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,24.968−0.001/2) × 1/249.677 = 0.099999199 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(24.968+0.001/2) × 1/249.677 = 0.100003204 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 249.677 g mol⁻¹ / 1 = 24.9677 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+24.9677) to 0.001 g grid; subtract 12.5 g tare = 24.968 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 24.968 g / 249.677 g mol⁻¹ = 0.100001202 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.1000012015524057−0.1 = 0.00000120155241 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 18,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 0.8 = 80 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−0.8) × 8.4 g = 1.68 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "6.72 × (1 × 22.98976928/84.00576928) = 1.83905523 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 1.008/84.00576928) = 0.0806344619 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 12.011/84.00576928) = 0.960814009 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (3 × 15.999/84.00576928) = 3.8394963 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 0.8/84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.07999450582496945 = 0.0199986265 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0.019998626456242362/0.07999450582496945 = 25 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.07999450582496945−0.07999450582496945 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 0.8/84.00576928 = 0.0799897442 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 0.8/84.00576928 = 0.0799992674 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 0.8 = 10.5007212 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+10.50072116) to 0.001 g grid; subtract 12.5 g tare = 10.501 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "0.8 × 10.501 g / 84.00576928 g mol⁻¹ = 0.100002655 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000265543666717−0.1 = 0.00000265543667 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 19,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 0.8 = 80 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−0.8) × 8.4 g = 1.68 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "6.72 × (1 × 22.98976928/84.00576928) = 1.83905523 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 1.008/84.00576928) = 0.0806344619 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 12.011/84.00576928) = 0.960814009 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (3 × 15.999/84.00576928) = 3.8394963 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 0.8/84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 0.8/84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.07999450582496945−0.07999450582496945 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.07999450582496945 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.07999450582496945−0.07999450582496945 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 0.8/84.00576928 = 0.0799897442 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 0.8/84.00576928 = 0.0799992674 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 0.8 = 10.5007212 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+10.50072116) to 0.001 g grid; subtract 12.5 g tare = 10.501 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "0.8 × 10.501 g / 84.00576928 g mol⁻¹ = 0.100002655 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000265543666717−0.1 = 0.00000265543667 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 20,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 0.8 = 80 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−0.8) × 8.4 g = 1.68 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "6.72 × (1 × 22.98976928/84.00576928) = 1.83905523 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 1.008/84.00576928) = 0.0806344619 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (1 × 12.011/84.00576928) = 0.960814009 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "6.72 × (3 × 15.999/84.00576928) = 3.8394963 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "0.8 × 8.4 g = 6.72 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "6.72 g / 84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 0.8/84.00576928 g mol⁻¹ = 0.0799945058 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 0.8/18.015 g mol⁻¹ = 0.373022481 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.373022481265612−0.07999450582496945 = 0.293027975 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0.2930279754406425/0.07999450582496945 = 366.310126 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.07999450582496945−0.07999450582496945 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 0.8/84.00576928 = 0.0799897442 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 0.8/84.00576928 = 0.0799992674 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 0.8 = 10.5007212 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+10.50072116) to 0.001 g grid; subtract 12.5 g tare = 10.501 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "0.8 × 10.501 g / 84.00576928 g mol⁻¹ = 0.100002655 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000265543666717−0.1 = 0.00000265543667 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 21,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 0 = 0 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "0 × 8.4 g = 0 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−0) × 8.4 g = 8.4 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "0 × (1 × 22.98976928/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 1.008/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 12.011/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "0 × (3 × 15.999/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "0 × 8.4 g = 0 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 0/84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 0/18.015 g mol⁻¹ = 0 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "Undefined: correct inferred amount is zero = Undefined / impossible as stated %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 0/84.00576928 = 0 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 0/84.00576928 = 0 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "Impossible: positive target with zero target-component fraction = Undefined / impossible as stated g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Undefined: target preparation is impossible = Undefined / impossible as stated g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "Undefined: no target mass = Undefined / impossible as stated mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "Undefined: no target preparation = Undefined / impossible as stated mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 22,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Ma,i = νa,i Mi",
+        "key": "Assumed formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 0 = 0 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.4 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.4 g × 1 = 8.4 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.4 g = 8400 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "0 × 8.4 g = 0 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−0) × 8.4 g = 8.4 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "0 × (1 × 22.98976928/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 1.008/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 12.011/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "0 × (3 × 15.999/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.4 g = 20.9 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.4 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20900 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20900 × 0.001 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "0 × 8.4 g = 0 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 0/84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 0/18.015 g mol⁻¹ = 0 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "Undefined: correct inferred amount is zero = Undefined / impossible as stated %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.001/2) × 0/84.00576928 = 0 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.001/2) × 0/84.00576928 = 0 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "Zero target: minimum required mass is 0 g = 0 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+0) to 0.001 g grid; subtract 12.5 g tare = 0 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "0 × 0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 23,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "0 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "0 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "0 g × 1 = 0 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 0 g = 0 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 0 g = 0 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 0 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "0 × (1 × 22.98976928/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 1.008/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "0 × (1 × 12.011/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "0 × (3 × 15.999/84.00576928) = 0 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 0 g = 12.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+0 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 12500 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "12500 × 0.001 g = 12.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "12.5 g − 12.5 g = 0 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 0 g = 0 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "0 g / 84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(0 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "0 g × 1/84.00576928 g mol⁻¹ = 0 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "Undefined: correct inferred amount is zero = Undefined / impossible as stated %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,0−0.001/2) × 1/84.00576928 = 0 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(0+0.001/2) × 1/84.00576928 = 0.00000595197216 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 24,
+    "workings": [
+      {
+        "calculation": "12 × 12.011 g mol⁻¹ = 144.132 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "22 × 1.008 g mol⁻¹ = 22.176 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "11 × 15.999 g mol⁻¹ = 175.989 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "12 × 12.011 + 22 × 1.008 + 11 × 15.999 = 342.297 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "12 × 12.011 + 22 × 1.008 + 11 × 15.999 = 342.297 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "50 g × 1 = 50 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 50 g = 50000 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 50 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "50 g / 342.297 g mol⁻¹ = 0.146071978 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "50 × (12 × 12.011/342.297) = 21.0536464 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "50 × (22 × 1.008/342.297) = 3.23929219 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "50 × (11 × 15.999/342.297) = 25.7070614 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 50 g = 62.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+50 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 62500 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "62500 × 0.001 g = 62.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "62.5 g − 12.5 g = 50 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "50 g / 342.297 g mol⁻¹ = 0.146071978 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(50000 mg / 1000 mg g⁻¹) × 1/342.297 g mol⁻¹ = 0.146071978 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "50 g × 1/342.297 g mol⁻¹ = 0.146071978 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.14607197842809022−0.14607197842809022 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.14607197842809022 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.14607197842809022−0.14607197842809022 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,50−0.001/2) × 1/342.297 = 0.146070518 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(50+0.001/2) × 1/342.297 = 0.146073439 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "1 mol × 342.297 g mol⁻¹ / 1 = 342.297 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+342.297) to 0.001 g grid; subtract 12.5 g tare = 342.297 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 342.297 g / 342.297 g mol⁻¹ = 1 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "1−1 = 0 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 25,
+    "workings": [
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "50 g × 1 = 50 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 50 g = 50000 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 50 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "50 g / 18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "50 × (2 × 1.008/18.015) = 5.59533722 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "50 × (1 × 15.999/18.015) = 44.4046628 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 50 g = 62.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+50 × max(0,min(1,(200−30.8)/90)))/0.1+1/2) = 625 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "625 × 0.1 g = 62.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "62.5 g − 12.5 g = 50 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "50 g / 18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(50000 mg / 1000 mg g⁻¹) × 1/18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "50 g × 1/18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "2.775464890369137−2.775464890369137 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/2.775464890369137 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "2.775464890369137−2.775464890369137 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,50−0.1/2) × 1/18.015 = 2.77268943 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(50+0.1/2) × 1/18.015 = 2.77824036 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.001 mol × 18.015 g mol⁻¹ / 1 = 0.018015 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+0.018015) to 0.1 g grid; subtract 12.5 g tare = 0 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 0 g / 18.015 g mol⁻¹ = 0 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0−0.001 = -0.001 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 26,
+    "workings": [
+      {
+        "calculation": "2 × 1.008 g mol⁻¹ = 2.016 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 15.999 g mol⁻¹ = 15.999 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "2 × 1.008 + 1 × 15.999 = 18.015 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "50 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "50 g × 1 = 50 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 50 g = 50000 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 50 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "50 g / 18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "50 × (2 × 1.008/18.015) = 5.59533722 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "50 × (1 × 15.999/18.015) = 44.4046628 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 50 g = 62.5 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+50 × max(0,min(1,(200−30.8)/90)))/0.1+1/2) = 625 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "625 × 0.1 g = 62.5 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "62.5 g − 12.5 g = 50 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 50 g = 50 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "50 g / 18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(50000 mg / 1000 mg g⁻¹) × 1/18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "50 g × 1/18.015 g mol⁻¹ = 2.77546489 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "2.775464890369137−2.775464890369137 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/2.775464890369137 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "2.775464890369137−2.775464890369137 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,50−0.1/2) × 1/18.015 = 2.77268943 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(50+0.1/2) × 1/18.015 = 2.77824036 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "Zero target: minimum required mass is 0 g = 0 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+0) to 0.1 g grid; subtract 12.5 g tare = 0 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 0 g / 18.015 g mol⁻¹ = 0 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0−0 = 0 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 27,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.401 g × 1 = 8.401 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.401 g = 8401 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.401 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.401 × (1 × 22.98976928/84.00576928) = 2.29909271 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 1.008/84.00576928) = 0.100805077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 12.011/84.00576928) = 1.20116049 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (3 × 15.999/84.00576928) = 4.79994172 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.401 g = 20.901 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.401 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20901 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20901 × 0.001 g = 20.901 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.901 g − 12.5 g = 8.401 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8401 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.401 g × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.10000503622553102 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.401−0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.401+0.001/2) × 1/84.00576928 = 0.100010988 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 28,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.401 g × 1 = 8.401 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.401 g = 8401 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.401 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.401 × (1 × 22.98976928/84.00576928) = 2.29909271 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 1.008/84.00576928) = 0.100805077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 12.011/84.00576928) = 1.20116049 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (3 × 15.999/84.00576928) = 4.79994172 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.401 g = 20.901 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.401 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20901 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20901 × 0.001 g = 20.901 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.901 g − 12.5 g = 8.401 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8401 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.401 g × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.10000503622553102 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.401−0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.401+0.001/2) × 1/84.00576928 = 0.100010988 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 29,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.401 g × 1 = 8.401 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.401 g = 8401 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.401 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.401 × (1 × 22.98976928/84.00576928) = 2.29909271 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 1.008/84.00576928) = 0.100805077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 12.011/84.00576928) = 1.20116049 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (3 × 15.999/84.00576928) = 4.79994172 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.401 g = 20.901 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.401 × max(0,min(1,(200−30.8)/90)))/0.001+1/2) = 20901 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "20901 × 0.001 g = 20.901 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.901 g − 12.5 g = 8.401 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8401 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.401 g × 1/84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.10000503622553102 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.10000503622553102−0.10000503622553102 = 0 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.401−0.001/2) × 1/84.00576928 = 0.0999990843 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.401+0.001/2) × 1/84.00576928 = 0.100010988 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.001 g grid; subtract 12.5 g tare = 8.401 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.10000503622553102−0.1 = 0.00000503622553 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  },
+  {
+    "observation": 30,
+    "workings": [
+      {
+        "calculation": "1 × 22.98976928 g mol⁻¹ = 22.9897693 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: Na molar contribution"
+      },
+      {
+        "calculation": "1 × 1.008 g mol⁻¹ = 1.008 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: H molar contribution"
+      },
+      {
+        "calculation": "1 × 12.011 g mol⁻¹ = 12.011 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: C molar contribution"
+      },
+      {
+        "calculation": "3 × 15.999 g mol⁻¹ = 47.997 g mol⁻¹",
+        "formula": "Mi,total = νi Mi",
+        "key": "Correct formula: O molar contribution"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "M = ΣνiMi",
+        "key": "Correct formula: Complete molar mass"
+      },
+      {
+        "calculation": "1 × 22.98976928 + 1 × 1.008 + 1 × 12.011 + 3 × 15.999 = 84.0057693 g mol⁻¹",
+        "formula": "Ma = Σνa,i Mi",
+        "key": "Assumed formula: Assumed complete molar mass"
+      },
+      {
+        "calculation": "100 × 1 = 100 %",
+        "formula": "w% = 100w",
+        "key": "Current inventory: Known target fraction as a percentage"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mstock = m₀(1−freleased)",
+        "key": "Current inventory: Stock mass"
+      },
+      {
+        "calculation": "8.401 g × (1−1) = 0 g",
+        "formula": "mflight = m₀(freleased−farrived)",
+        "key": "Current inventory: Mass in flight"
+      },
+      {
+        "calculation": "8.401 g × 1 = 8.401 g",
+        "formula": "mreceived = m₀ farrived",
+        "key": "Current inventory: Received specimen mass"
+      },
+      {
+        "calculation": "1000 mg g⁻¹ × 8.401 g = 8401 mg",
+        "formula": "mreceived,mg = 1000mreceived,g",
+        "key": "Current inventory: Received mass in milligrams"
+      },
+      {
+        "calculation": "1 × 8.401 g = 8.401 g",
+        "formula": "mtarget = w mreceived",
+        "key": "Current inventory: Target-component mass"
+      },
+      {
+        "calculation": "(1−1) × 8.401 g = 0 g",
+        "formula": "mimpurity = (1−w)mreceived",
+        "key": "Current inventory: Unspecified impurity mass"
+      },
+      {
+        "calculation": "8.401 g / 84.00576928 g mol⁻¹ = 0.100005036 mol",
+        "formula": "nref = mtarget/M",
+        "key": "Current inventory: Reference target amount"
+      },
+      {
+        "calculation": "8.401 × (1 × 22.98976928/84.00576928) = 2.29909271 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: Na mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 1.008/84.00576928) = 0.100805077 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: H mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (1 × 12.011/84.00576928) = 1.20116049 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: C mass equivalent"
+      },
+      {
+        "calculation": "8.401 × (3 × 15.999/84.00576928) = 4.79994172 g",
+        "formula": "melement = mtarget (νiMi/M)",
+        "key": "Composition ledger: O mass equivalent"
+      },
+      {
+        "calculation": "12.5 g + 8.401 g = 20.901 g",
+        "formula": "mgross = mtare+mreceived",
+        "key": "Weighing prediction: Current gross inventory"
+      },
+      {
+        "calculation": "floor((12.5+8.401 × max(0,min(1,(200−30.8)/90)))/0.01+1/2) = 2090 1",
+        "formula": "i = floor((mtare+mreceived)/g + 1/2)",
+        "key": "Weighing prediction: Current readout index"
+      },
+      {
+        "calculation": "2090 × 0.01 g = 20.9 g",
+        "formula": "mgross,read,pred = i g",
+        "key": "Weighing prediction: Quantized gross prediction"
+      },
+      {
+        "calculation": "20.9 g − 12.5 g = 8.4 g",
+        "formula": "mnet = mgross,read−mtare",
+        "key": "Settled observation: Net specimen mass"
+      },
+      {
+        "calculation": "1 × 8.4 g = 8.4 g",
+        "formula": "mtarget,read = w mnet",
+        "key": "Settled observation: Target mass from readout"
+      },
+      {
+        "calculation": "8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = mtarget,read/M",
+        "key": "Settled observation: Correct amount from readout"
+      },
+      {
+        "calculation": "(8400 mg / 1000 mg g⁻¹) × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ncorrect = (mnet,mg/1000)w/M",
+        "key": "Settled observation: Equivalent milligram calculation"
+      },
+      {
+        "calculation": "8.4 g × 1/84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "nassumed = mnet wa/Ma",
+        "key": "Assumption comparison: Amount under selected assumptions"
+      },
+      {
+        "calculation": "0.09999313228121182−0.09999313228121182 = 0 mol",
+        "formula": "Δnbasis = nassumed−ncorrect",
+        "key": "Assumption comparison: Basis bias"
+      },
+      {
+        "calculation": "100 × 0/0.09999313228121182 = 0 %",
+        "formula": "εbasis% = 100Δnbasis/ncorrect",
+        "key": "Assumption comparison: Relative basis bias"
+      },
+      {
+        "calculation": "0.09999313228121182−0.10000503622553102 = -0.0000119039443 mol",
+        "formula": "Δnquant = ncorrect−nref",
+        "key": "Assumption comparison: Quantization bias"
+      },
+      {
+        "calculation": "max(0,8.4−0.01/2) × 1/84.00576928 = 0.0999336126 mol",
+        "formula": "nlo = max(0,mnet−g/2)w/M",
+        "key": "Readout cells: Correct amount lower cell bound"
+      },
+      {
+        "calculation": "(8.4+0.01/2) × 1/84.00576928 = 0.100052652 mol",
+        "formula": "nhi = (mnet+g/2)w/M",
+        "key": "Readout cells: Correct amount upper cell bound"
+      },
+      {
+        "calculation": "0.1 mol × 84.00576928 g mol⁻¹ / 1 = 8.40057693 g",
+        "formula": "mrequired = ntarget M/w",
+        "key": "Target preparation: Required specimen mass"
+      },
+      {
+        "calculation": "Round(12.5+8.400576928) to 0.01 g grid; subtract 12.5 g tare = 8.4 g",
+        "formula": "mgrid = g Q((mtare+mrequired)/g)−mtare",
+        "key": "Target preparation: Nearest-grid net mass prediction"
+      },
+      {
+        "calculation": "1 × 8.4 g / 84.00576928 g mol⁻¹ = 0.0999931323 mol",
+        "formula": "ngrid = w mgrid/M",
+        "key": "Target preparation: Nearest-grid amount prediction"
+      },
+      {
+        "calculation": "0.09999313228121182−0.1 = -0.00000686771879 mol",
+        "formula": "Δntarget = ngrid−ntarget",
+        "key": "Target preparation: Nearest-grid target residual"
+      }
+    ]
+  }
+]

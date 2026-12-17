@@ -1,0 +1,5002 @@
+[
+  {
+    "trial": 0,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(488.9430400000168, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 488.9430400000168 - 180) = 308.9430400000168 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(488.9430400000168, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 488.9430400000168 - 180) = 308.9430400000168 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-308.9430400000168 / 68.77603381537357) = 0.000016608805094343732 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.000016608805094343732) / 1.5 = 0.000011072536729562487 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000011072536729562487 = 0.0011072536729562488 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.000011072536729562487 = 0.0005536268364781244 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.000011072536729562487) = 50.00055362683648 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.000011072536729562487 - 0.000016608805094343732) = -0.000005536268364781244 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.000011072536729562487 = 0.000005536268364781244 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.000005536268364781244 / 1 = -0.000005536268364781244 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.000005536268364781244 * -0.000005536268364781244 / (2 * 1) + 0.5 * 0.000011072536729562487 * 0.000011072536729562487 / 2) = 0.00004597540111031638 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 308.9430400000168 / 68.77603381537357))) = 0.7909874784152822 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.00004597540111031638 - 0.7909874784152822 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-420 / 68.77603381537357) = 0.0000033041210305928177 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.0000033041210305928177) / 1.5 = 0.000002202747353728545 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000002202747353728545 = 0.00022027473537285453 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.000002202747353728545 = 0.00011013736768642726 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.000002202747353728545) = 50.000110137367685 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.000002202747353728545 - 0.0000033041210305928177) = -0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.000002202747353728545 = 0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0000011013736768642726 / 1 = -0.0000011013736768642726 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0000011013736768642726 * -0.0000011013736768642726 / (2 * 1) + 0.5 * 0.000002202747353728545 * 0.000002202747353728545 / 2) = 0.0000018195359641342906 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 420 / 68.77603381537357))) = 0.7910316342804283 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.0000018195359641342906 - 0.7910316342804283 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-420 / 68.77603381537357) = 0.0000033041210305928177 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.0000033041210305928177) / 1.5 = 0.000002202747353728545 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000002202747353728545 = 0.00022027473537285453 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.000002202747353728545 = 0.00011013736768642726 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.000002202747353728545) = 50.000110137367685 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.000002202747353728545 - 0.0000033041210305928177) = -0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.000002202747353728545 = 0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0000011013736768642726 / 1 = -0.0000011013736768642726 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0000011013736768642726 * -0.0000011013736768642726 / (2 * 1) + 0.5 * 0.000002202747353728545 * 0.000002202747353728545 / 2) = 0.0000018195359641342906 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 420 / 68.77603381537357))) = 0.7910316342804283 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.0000018195359641342906 - 0.7910316342804283 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.00065 * 1000000 = 650 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "650 * 0.000008 = 0.0052 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0 = 2 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2 = 0.000325 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 120) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 120) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.00065 * 0 / 24.812638653678924 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.00065 + 2 * 0) / 2 = 0.000325 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000325 = 0.0325 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 0.000325 = 0.024374999999999997 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 0.000325) = 75.02437499999999 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (0.000325 - 0) = 0.00065 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.000325 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.00065 / 2 = 0.000325 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.00065 * 0.00065 / (2 * 2) + 0 * 0.000325 * 0.000325 / 2) = 0.105625 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00065 * 0.00065 * 0 / 24.812638653678924 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0 + 1.05625e-7) = 0.105625 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.105625 - 0.105625 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.00065 * 1000000 = 650 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "650 * 0.000008 = 0.0052 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0.7 = 2.7 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2.7 = 0.00024074074074074072 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "24.812638653678924 * 2.7 / (2 * 0.7) = 47.85294597495222 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 120) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 120) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.00065 / 0.7 * (-expm1(-0 / 47.85294597495222)) * exp(-0 / 47.85294597495222) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.00065 + 2 * 0) / 2.7 = 0.00024074074074074072 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.00024074074074074072 = 0.02407407407407407 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 0.00024074074074074072 = 0.018055555555555554 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 0.00024074074074074072) = 75.01805555555556 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (0.00024074074074074072 - 0) = 0.00048148148148148144 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.7 * 0.00024074074074074072 = 0.0001685185185185185 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.00048148148148148144 / 2 = 0.00024074074074074072 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.00048148148148148144 * 0.00048148148148148144 / (2 * 2) + 0.7 * 0.00024074074074074072 * 0.00024074074074074072 / 2) = 0.07824074074074074 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00048148148148148144 * 0.00048148148148148144 * 47.85294597495222 / (2 * 24.812638653678924) * (-expm1(-2 * 0 / 47.85294597495222) + (-expm1(-0 / 47.85294597495222)) * (-expm1(-0 / 47.85294597495222)) * (-expm1(-2 * 0 / 47.85294597495222))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0 + 7.824074074074073e-8) = 0.07824074074074074 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.07824074074074074 - 0.07824074074074074 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.00065 * 1000000 = 650 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "650 * 0.000008 = 0.0052 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0 = 2 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2 = 0.000325 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(70.08749999996736, 120) = 70.08749999996736 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 70.08749999996736 - 120) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.00065 * 70.08749999996736 / 24.812638653678924 = 0.0018360350801797595 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.00065 + 2 * 0.0018360350801797595) / 2 = 0.0021610350801797595 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0021610350801797595 = 0.21610350801797595 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 0.0021610350801797595 = 0.16207763101348197 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 0.0021610350801797595) = 75.16207763101347 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (0.0021610350801797595 - 0.0018360350801797595) = 0.00065 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.0021610350801797595 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.00065 / 2 = 0.000325 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.00065 * 0.00065 / (2 * 2) + 0 * 0.0021610350801797595 * 0.0021610350801797595 / 2) = 0.105625 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00065 * 0.00065 * 70.08749999996736 / 24.812638653678924 = 1.1934228021168438 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0.0018360350801797595 + 1.05625e-7) = 1.2990478021168435 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "1.2990478021168435 - 0.105625 - 1.1934228021168438 = -4.440892098500626e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.00065 * 1000000 = 650 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "650 * 0.000008 = 0.0052 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0.7 = 2.7 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2.7 = 0.00024074074074074072 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "24.812638653678924 * 2.7 / (2 * 0.7) = 47.85294597495222 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(70.08749999996736, 120) = 70.08749999996736 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 70.08749999996736 - 120) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.00065 / 0.7 * (-expm1(-70.08749999996736 / 47.85294597495222)) * exp(-0 / 47.85294597495222) = 0.0007139224710480728 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.00065 + 2 * 0.0007139224710480728) / 2.7 = 0.0007695722007763501 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0007695722007763501 = 0.07695722007763502 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 0.0007695722007763501 = 0.05771791505822626 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 0.0007695722007763501) = 75.05771791505822 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (0.0007695722007763501 - 0.0007139224710480728) = 0.00011129945945655485 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.7 * 0.0007695722007763501 = 0.0005387005405434451 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.00011129945945655485 / 2 = 0.000055649729728277427 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.00011129945945655485 * 0.00011129945945655485 / (2 * 2) + 0.7 * 0.0007695722007763501 * 0.0007695722007763501 / 2) = 0.21038137269154455 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00048148148148148144 * 0.00048148148148148144 * 47.85294597495222 / (2 * 24.812638653678924) * (-expm1(-2 * 70.08749999996736 / 47.85294597495222) + (-expm1(-70.08749999996736 / 47.85294597495222)) * (-expm1(-70.08749999996736 / 47.85294597495222)) * (-expm1(-2 * 0 / 47.85294597495222))) = 0.21159981707234232 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0.0005288314600356094 + 7.824074074074073e-8) = 0.4219811897638868 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.4219811897638868 - 0.21038137269154455 - 0.21159981707234232 = -5.551115123125783e-17 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000008 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0 = 2 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2 = 0.000325 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 120) = 120 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 120) = 480 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.00065 * 120 / 24.812638653678924 = 0.0031435592598062956 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 2 * 0.0031435592598062956) / 2 = 0.0031435592598062956 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0031435592598062956 = 0.31435592598062956 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 0.0031435592598062956 = 0.23576694448547217 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 0.0031435592598062956) = 75.23576694448548 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (0.0031435592598062956 - 0.0031435592598062956) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.0031435592598062956 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 2 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 2) + 0 * 0.0031435592598062956 * 0.0031435592598062956 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00065 * 0.00065 * 120 / 24.812638653678924 = 2.0433135188740925 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0.0031435592598062956 + 0) = 2.043313518874092 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "2.043313518874092 - 0 - 2.0433135188740925 = -4.440892098500626e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 35 = 35000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "35000 / 8.31446261815324 * (1 / 343 - 1 / 293.15) = -2.086964220058652 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "200 * exp(-2.086964220058652) = 24.812638653678924 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.65 / 1000 = 0.00065 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "8 / 1000000 = 0.000008 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000008 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "2 + 0.7 = 2.7 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.00065 / 2.7 = 0.00024074074074074072 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "24.812638653678924 / 2 = 12.406319326839462 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "24.812638653678924 * 2.7 / (2 * 0.7) = 47.85294597495222 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 120) = 120 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 120) = 480 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.00065 / 0.7 * (-expm1(-120 / 47.85294597495222)) * exp(-480 / 47.85294597495222) = 3.7551219497731936e-8 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 2 * 3.7551219497731936e-8) / 2.7 = 2.78157181464681e-8 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 2.78157181464681e-8 = 0.00000278157181464681 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "75 * 2.78157181464681e-8 = 0.0000020861788609851074 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "75 * (1 + 2.78157181464681e-8) = 75.00000208617887 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "2 * (2.78157181464681e-8 - 3.7551219497731936e-8) = -1.947100270252767e-8 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.7 * 2.78157181464681e-8 = 1.9471002702527667e-8 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-1.947100270252767e-8 / 2 = -9.735501351263835e-9 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-1.947100270252767e-8 * -1.947100270252767e-8 / (2 * 2) + 0.7 * 2.78157181464681e-8 * 2.78157181464681e-8 / 2) = 3.655799481617741e-10 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.00048148148148148144 * 0.00048148148148148144 * 47.85294597495222 / (2 * 24.812638653678924) * (-expm1(-2 * 120 / 47.85294597495222) + (-expm1(-120 / 47.85294597495222)) * (-expm1(-120 / 47.85294597495222)) * (-expm1(-2 * 480 / 47.85294597495222))) = 0.41067143541348927 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.00065 * 0.0006318022088908757 + 0) = 0.4106714357790692 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.4106714357790692 - 3.655799481617741e-10 - 0.41067143541348927 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 0 / 22.925344605124522 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1 = 0.0008 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0008 = 0.08 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0008 = 0.04 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0008) = 50.03999999999999 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0008 - 0) = 0.0008 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.0008 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0008 * 0.0008 / (2 * 1) + 0 * 0.0008 * 0.0008 / 2) = 0.32 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 0 / 22.925344605124522 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 3.2e-7) = 0.32 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.32 - 0.32 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-0 / 68.77603381537357)) * exp(-0 / 68.77603381537357) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0005333333333333334 = 0.05333333333333334 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0005333333333333334 = 0.02666666666666667 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0005333333333333334) = 50.026666666666664 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0005333333333333334 - 0) = 0.0005333333333333334 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.0005333333333333334 = 0.0002666666666666667 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0005333333333333334 / 1 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0005333333333333334 * 0.0005333333333333334 / (2 * 1) + 0.5 * 0.0005333333333333334 * 0.0005333333333333334 / 2) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 0 / 68.77603381537357) + (-expm1(-0 / 68.77603381537357)) * (-expm1(-0 / 68.77603381537357)) * (-expm1(-2 * 0 / 68.77603381537357))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 2.1333333333333334e-7) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.21333333333333337 - 0.21333333333333337 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(179, 180) = 179 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 179 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 179 / 22.925344605124522 = 0.006246361939876375 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0.006246361939876375) / 1 = 0.007046361939876376 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.007046361939876376 = 0.7046361939876375 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.007046361939876376 = 0.3523180969938188 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.007046361939876376) = 50.35231809699382 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.007046361939876376 - 0.006246361939876375) = 0.0008 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.007046361939876376 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0008 * 0.0008 / (2 * 1) + 0 * 0.007046361939876376 * 0.007046361939876376 / 2) = 0.32 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 179 / 22.925344605124522 = 4.9970895519011 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006246361939876375 + 3.2e-7) = 5.317089551901101 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.317089551901101 - 0.32 - 4.9970895519011 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(179, 180) = 179 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 179 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-179 / 68.77603381537357)) * exp(-0 / 68.77603381537357) = 0.001481476873728203 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0.001481476873728203) / 1.5 = 0.001520984582485469 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.001520984582485469 = 0.1520984582485469 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.001520984582485469 = 0.07604922912427345 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.001520984582485469) = 50.07604922912427 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.001520984582485469 - 0.001481476873728203) = 0.00003950770875726568 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.001520984582485469 = 0.0007604922912427344 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.00003950770875726568 / 1 = 0.00003950770875726568 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.00003950770875726568 * 0.00003950770875726568 / (2 * 1) + 0.5 * 0.001520984582485469 * 0.001520984582485469 / 2) = 0.5791289545652486 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 179 / 68.77603381537357) + (-expm1(-179 / 68.77603381537357)) * (-expm1(-179 / 68.77603381537357)) * (-expm1(-2 * 0 / 68.77603381537357))) = 0.4243253780897933 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009876512491521353 + 2.1333333333333334e-7) = 1.0034543326550416 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "1.0034543326550416 - 0.5791289545652486 - 0.4243253780897933 = -3.3306690738754696e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(180, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 180 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(180, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 180 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-0 / 68.77603381537357) = 0.0014831877259057359 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.0014831877259057359) / 1.5 = 0.0009887918172704906 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0009887918172704906 = 0.09887918172704906 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0009887918172704906 = 0.04943959086352453 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0009887918172704906) = 50.04943959086352 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0009887918172704906 - 0.0014831877259057359) = -0.0004943959086352453 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.0009887918172704906 = 0.0004943959086352453 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0004943959086352453 / 1 = -0.0004943959086352453 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0004943959086352453 * -0.0004943959086352453 / (2 * 1) + 0.5 * 0.0009887918172704906 * 0.0009887918172704906 / 2) = 0.36664097171290466 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 0 / 68.77603381537357))) = 0.4243924821034878 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.36664097171290466 - 0.4243924821034878 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-420 / 68.77603381537357) = 0.0000033041210305928177 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.0000033041210305928177) / 1.5 = 0.000002202747353728545 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000002202747353728545 = 0.00022027473537285453 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.000002202747353728545 = 0.00011013736768642726 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.000002202747353728545) = 50.000110137367685 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.000002202747353728545 - 0.0000033041210305928177) = -0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.000002202747353728545 = 0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0000011013736768642726 / 1 = -0.0000011013736768642726 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0000011013736768642726 * -0.0000011013736768642726 / (2 * 1) + 0.5 * 0.000002202747353728545 * 0.000002202747353728545 / 2) = 0.0000018195359641342906 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 420 / 68.77603381537357))) = 0.7910316342804283 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.0000018195359641342906 - 0.7910316342804283 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.001 * 1000000 = 1000 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "1000 * 0.000019999999999999998 = 0.02 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.5 = 0.002 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(299, 300) = 299 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 299 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.001 * 299 / 6.188749675395908 = 0.04831347455992754 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.001 + 0.5 * 0.04831347455992754) / 0.5 = 0.05031347455992754 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.05031347455992754 = 5.031347455992754 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.05031347455992754 = 5.031347455992754 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.05031347455992754) = 105.03134745599276 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.05031347455992754 - 0.04831347455992754) = 0.001 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.05031347455992754 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.001 / 0.5 = 0.002 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.001 * 0.001 / (2 * 0.5) + 0 * 0.05031347455992754 * 0.05031347455992754 / 2) = 1 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.001 * 0.001 * 299 / 6.188749675395908 = 48.313474559927535 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.04831347455992754 + 0.000001) = 49.313474559927535 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "49.313474559927535 - 1 - 48.313474559927535 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.001 * 1000000 = 1000 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "1000 * 0.000019999999999999998 = 0.02 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.6 = 0.0016666666666666668 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "6.188749675395908 * 0.6 / (0.5 * 0.1) = 74.26499610475088 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(299, 300) = 299 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 299 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.001 / 0.1 * (-expm1(-299 / 74.26499610475088)) * exp(-0 / 74.26499610475088) = 0.009821566230708715 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.001 + 0.5 * 0.009821566230708715) / 0.6 = 0.009851305192257263 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.009851305192257263 = 0.9851305192257264 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.009851305192257263 = 0.9851305192257264 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.009851305192257263) = 100.98513051922573 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.009851305192257263 - 0.009821566230708715) = 0.000014869480774273758 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0.009851305192257263 = 0.0009851305192257263 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.000014869480774273758 / 0.5 = 0.000029738961548547516 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.000014869480774273758 * 0.000014869480774273758 / (2 * 0.5) + 0.1 * 0.009851305192257263 * 0.009851305192257263 / 2) = 4.852631801008242 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008333333333333334 * 0.0008333333333333334 * 74.26499610475088 / (2 * 6.188749675395908) * (-expm1(-2 * 299 / 74.26499610475088) + (-expm1(-299 / 74.26499610475088)) * (-expm1(-299 / 74.26499610475088)) * (-expm1(-2 * 0 / 74.26499610475088))) = 4.165340057915688 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.008184638525590596 + 8.333333333333333e-7) = 9.017971858923929 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "9.017971858923929 - 4.852631801008242 - 4.165340057915688 = -8.881784197001252e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.5 = 0.002 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(300, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 300 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.001 * 300 / 6.188749675395908 = 0.048475058086883814 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0.048475058086883814) / 0.5 = 0.048475058086883814 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.048475058086883814 = 4.847505808688381 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.048475058086883814 = 4.847505808688381 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.048475058086883814) = 104.84750580868838 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.048475058086883814 - 0.048475058086883814) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.048475058086883814 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0 * 0.048475058086883814 * 0.048475058086883814 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.001 * 0.001 * 300 / 6.188749675395908 = 48.47505808688381 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.048475058086883814 + 0) = 48.47505808688381 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "48.47505808688381 - 0 - 48.47505808688381 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.6 = 0.0016666666666666668 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "6.188749675395908 * 0.6 / (0.5 * 0.1) = 74.26499610475088 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(300, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 300 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.001 / 0.1 * (-expm1(-300 / 74.26499610475088)) * exp(-0 / 74.26499610475088) = 0.009823952789935878 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0.009823952789935878) / 0.6 = 0.008186627324946565 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.008186627324946565 = 0.8186627324946565 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.008186627324946565 = 0.8186627324946565 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.008186627324946565) = 100.81866273249464 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.008186627324946565 - 0.009823952789935878) = -0.0008186627324946566 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0.008186627324946565 = 0.0008186627324946565 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0008186627324946566 / 0.5 = -0.0016373254649893131 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0008186627324946566 * -0.0008186627324946566 / (2 * 0.5) + 0.1 * 0.008186627324946565 * 0.008186627324946565 / 2) = 4.021252017453705 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008333333333333334 * 0.0008333333333333334 * 74.26499610475088 / (2 * 6.188749675395908) * (-expm1(-2 * 300 / 74.26499610475088) + (-expm1(-300 / 74.26499610475088)) * (-expm1(-300 / 74.26499610475088)) * (-expm1(-2 * 0 / 74.26499610475088))) = 4.16537530749286 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.008186627324946565 + 0) = 8.186627324946565 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "8.186627324946565 - 4.021252017453705 - 4.16537530749286 = 8.881784197001252e-16 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.5 = 0.002 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 300) = 300 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.001 * 300 / 6.188749675395908 = 0.048475058086883814 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0.048475058086883814) / 0.5 = 0.048475058086883814 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.048475058086883814 = 4.847505808688381 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.048475058086883814 = 4.847505808688381 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.048475058086883814) = 104.84750580868838 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.048475058086883814 - 0.048475058086883814) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.048475058086883814 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0 * 0.048475058086883814 * 0.048475058086883814 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.001 * 0.001 * 300 / 6.188749675395908 = 48.47505808688381 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.048475058086883814 + 0) = 48.47505808688381 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "48.47505808688381 - 0 - 48.47505808688381 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 0.6 = 0.0016666666666666668 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "6.188749675395908 * 0.6 / (0.5 * 0.1) = 74.26499610475088 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 300) = 300 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.001 / 0.1 * (-expm1(-300 / 74.26499610475088)) * exp(-300 / 74.26499610475088) = 0.00017294794804698595 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0.00017294794804698595) / 0.6 = 0.00014412329003915495 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.00014412329003915495 = 0.014412329003915496 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.00014412329003915495 = 0.014412329003915496 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.00014412329003915495) = 100.01441232900392 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0.00014412329003915495 - 0.00017294794804698595) = -0.000014412329003915498 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0.00014412329003915495 = 0.000014412329003915496 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.000014412329003915498 / 0.5 = -0.000028824658007830996 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.000014412329003915498 * -0.000014412329003915498 / (2 * 0.5) + 0.1 * 0.00014412329003915495 * 0.00014412329003915495 / 2) = 0.001246291363902623 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008333333333333334 * 0.0008333333333333334 * 74.26499610475088 / (2 * 6.188749675395908) * (-expm1(-2 * 300 / 74.26499610475088) + (-expm1(-300 / 74.26499610475088)) * (-expm1(-300 / 74.26499610475088)) * (-expm1(-2 * 300 / 74.26499610475088))) = 8.185381033582662 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.008186627324946565 + 0) = 8.186627324946565 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "8.186627324946565 - 0.001246291363902623 - 8.185381033582662 = 1.7763568394002505e-15 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 300) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0 * 0 / 6.188749675395908 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.5 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0) = 100 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 0 / 6.188749675395908 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.7824371107452683) = 6.188749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.6 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "6.188749675395908 / 0.5 = 12.377499350791815 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "6.188749675395908 * 0.6 / (0.5 * 0.1) = 74.26499610475088 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 300) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0 / 0.1 * (-expm1(-0 / 74.26499610475088)) * exp(-0 / 74.26499610475088) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.6 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0) = 100 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0.1 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 74.26499610475088 / (2 * 6.188749675395908) * (-expm1(-2 * 0 / 74.26499610475088) + (-expm1(-0 / 74.26499610475088)) * (-expm1(-0 / 74.26499610475088)) * (-expm1(-2 * 0 / 74.26499610475088))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 0 = 0 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "0 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = 0 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0) = 100 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100 / 0.5 = 200 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 300) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0 * 0 / 100 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.5 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0) = 100 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 0 / 100 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 0 = 0 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "0 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = 0 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0) = 100 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.6 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100 / 0.5 = 200 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "100 * 0.6 / (0.5 * 0.1) = 1200 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 300) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 300) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0 / 0.1 * (-expm1(-0 / 1200)) * exp(-0 / 1200) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.6 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0) = 100 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0.1 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 1200 / (2 * 100) * (-expm1(-2 * 0 / 1200) + (-expm1(-0 / 1200)) * (-expm1(-0 / 1200)) * (-expm1(-2 * 0 / 1200))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 293 - 1 / 293.15) = 0.006301164387672612 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0.006301164387672612) = 100.63210584873733 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100.63210584873733 / 1 = 100.63210584873733 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 0 / 100.63210584873733 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1 = 0.0008 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0008 = 0.08 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0008 = 0.04 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0008) = 50.03999999999999 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0008 - 0) = 0.0008 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.0008 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0008 * 0.0008 / (2 * 1) + 0 * 0.0008 * 0.0008 / 2) = 0.32 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 0 / 100.63210584873733 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 3.2e-7) = 0.32 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.32 - 0.32 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 293 - 1 / 293.15) = 0.006301164387672612 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0.006301164387672612) = 100.63210584873733 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100.63210584873733 / 1 = 100.63210584873733 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "100.63210584873733 * 1.5 / (1 * 0.5) = 301.896317546212 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-0 / 301.896317546212)) * exp(-0 / 301.896317546212) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0005333333333333334 = 0.05333333333333334 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0005333333333333334 = 0.02666666666666667 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0005333333333333334) = 50.026666666666664 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0005333333333333334 - 0) = 0.0005333333333333334 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.0005333333333333334 = 0.0002666666666666667 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0005333333333333334 / 1 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0005333333333333334 * 0.0005333333333333334 / (2 * 1) + 0.5 * 0.0005333333333333334 * 0.0005333333333333334 / 2) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 301.896317546212 / (2 * 100.63210584873733) * (-expm1(-2 * 0 / 301.896317546212) + (-expm1(-0 / 301.896317546212)) * (-expm1(-0 / 301.896317546212)) * (-expm1(-2 * 0 / 301.896317546212))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 2.1333333333333334e-7) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.21333333333333337 - 0.21333333333333337 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.086827833058951 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.086827833058951) = 12.408011502902562 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "12.408011502902562 / 1 = 12.408011502902562 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 0 / 12.408011502902562 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1 = 0.0008 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0008 = 0.08 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0008 = 0.04 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0008) = 50.03999999999999 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0008 - 0) = 0.0008 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.0008 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0008 * 0.0008 / (2 * 1) + 0 * 0.0008 * 0.0008 / 2) = 0.32 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 0 / 12.408011502902562 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 3.2e-7) = 0.32 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.32 - 0.32 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.086827833058951 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-2.086827833058951) = 12.408011502902562 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0.0008 * 1000000 = 800 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "800 * 0.000009999999999999999 = 0.008 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "12.408011502902562 / 1 = 12.408011502902562 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "12.408011502902562 * 1.5 / (1 * 0.5) = 37.22403450870769 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 180) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 180) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-0 / 37.22403450870769)) * exp(-0 / 37.22403450870769) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0.0008 + 1 * 0) / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.0005333333333333334 = 0.05333333333333334 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.0005333333333333334 = 0.02666666666666667 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.0005333333333333334) = 50.026666666666664 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.0005333333333333334 - 0) = 0.0005333333333333334 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.0005333333333333334 = 0.0002666666666666667 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0.0005333333333333334 / 1 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0.0005333333333333334 * 0.0005333333333333334 / (2 * 1) + 0.5 * 0.0005333333333333334 * 0.0005333333333333334 / 2) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 37.22403450870769 / (2 * 12.408011502902562) * (-expm1(-2 * 0 / 37.22403450870769) + (-expm1(-0 / 37.22403450870769)) * (-expm1(-0 / 37.22403450870769)) * (-expm1(-2 * 0 / 37.22403450870769))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0 + 2.1333333333333334e-7) = 0.21333333333333337 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.21333333333333337 - 0.21333333333333337 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 0 = 0 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "0 / 8.31446261815324 * (1 / 293 - 1 / 293.15) = 0 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0) = 100 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "1 / 1000000 = 0.000001 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000001 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0 = 0.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100 / 0.5 = 200 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 10) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 10) = 0 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0 * 0 / 100 = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.5 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "20 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "20 * (1 + 0) = 20 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 0 / 100 = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 0 = 0 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "0 / 8.31446261815324 * (1 / 293 - 1 / 293.15) = 0 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(0) = 100 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0 / 1000 = 0 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "1 / 1000000 = 0.000001 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000001 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "0.5 + 0.1 = 0.6 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0 / 0.6 = 0 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "100 / 0.5 = 200 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "100 * 0.6 / (0.5 * 0.1) = 1200 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(0, 10) = 0 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 0 - 10) = 0 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0 / 0.1 * (-expm1(-0 / 1200)) * exp(-0 / 1200) = 0 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 0.5 * 0) / 0.6 = 0 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0 = 0 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "20 * 0 = 0 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "20 * (1 + 0) = 20 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "0.5 * (0 - 0) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.1 * 0 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 0.5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 0.5) + 0.1 * 0 * 0 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0 * 0 * 1200 / (2 * 100) * (-expm1(-2 * 0 / 1200) + (-expm1(-0 / 1200)) * (-expm1(-0 / 1200)) * (-expm1(-2 * 0 / 1200))) = 0 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0 * 0 + 0) = 0 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0 - 0 - 0 = 0 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "10000 * exp(-2.7824371107452683) = 618.8749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "5 + 0 = 5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 5 = 0.0002 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "618.8749675395908 / 5 = 123.77499350791815 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 300) = 300 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.001 * 300 / 618.8749675395908 = 0.00048475058086883816 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 5 * 0.00048475058086883816) / 5 = 0.00048475058086883816 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.00048475058086883816 = 0.048475058086883814 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.00048475058086883816 = 0.048475058086883814 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.00048475058086883816) = 100.0484750580869 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "5 * (0.00048475058086883816 - 0.00048475058086883816) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.00048475058086883816 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 5 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 5) + 0 * 0.00048475058086883816 * 0.00048475058086883816 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.001 * 0.001 * 300 / 618.8749675395908 = 0.4847505808688381 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.00048475058086883816 + 0) = 0.4847505808688382 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.4847505808688382 - 0 - 0.4847505808688381 = 1.1102230246251565e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 40 = 40000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "40000 / 8.31446261815324 * (1 / 353 - 1 / 293.15) = -2.7824371107452683 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "10000 * exp(-2.7824371107452683) = 618.8749675395908 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "1 / 1000 = 0.001 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "20 / 1000000 = 0.000019999999999999998 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000019999999999999998 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "5 + 2 = 7 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.001 / 7 = 0.00014285714285714287 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "618.8749675395908 / 5 = 123.77499350791815 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "618.8749675395908 * 7 / (5 * 2) = 433.2124772777135 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 300) = 300 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 300) = 300 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.001 / 2 * (-expm1(-300 / 433.2124772777135)) * exp(-300 / 433.2124772777135) = 0.00012499994774507303 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 5 * 0.00012499994774507303) / 7 = 0.00008928567696076645 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.00008928567696076645 = 0.008928567696076646 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "100 * 0.00008928567696076645 = 0.008928567696076646 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "100 * (1 + 0.00008928567696076645) = 100.00892856769607 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "5 * (0.00008928567696076645 - 0.00012499994774507303) = -0.00017857135392153288 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "2 * 0.00008928567696076645 = 0.0001785713539215329 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.00017857135392153288 / 5 = -0.000035714270784306575 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.00017857135392153288 * -0.00017857135392153288 / (2 * 5) + 2 * 0.00008928567696076645 * 0.00008928567696076645 / 2) = 0.011160704954479277 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0007142857142857143 * 0.0007142857142857143 * 433.2124772777135 / (2 * 618.8749675395908) * (-expm1(-2 * 300 / 433.2124772777135) + (-expm1(-300 / 433.2124772777135)) * (-expm1(-300 / 433.2124772777135)) * (-expm1(-2 * 300 / 433.2124772777135))) = 0.16729526653177515 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.001 * 0.00017845597148625445 + 0) = 0.17845597148625444 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.17845597148625444 - 0.011160704954479277 - 0.16729526653177515 = 2.7755575615628914e-17 J/m3"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "workings": [
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0 = 1 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1 = 0.0008 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = σ0 u / η",
+        "title": "Accumulated terminal viscous strain",
+        "working": "0.0008 * 180 / 22.925344605124522 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.006281257816635462) / 1 = 0.006281257816635462 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.006281257816635462 = 0.6281257816635462 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.006281257816635462 = 0.3140628908317731 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.006281257816635462) = 50.31406289083177 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.006281257816635462 - 0.006281257816635462) = 0 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0 * 0.006281257816635462 = 0 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "0 / 1 = 0 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (0 * 0 / (2 * 1) + 0 * 0.006281257816635462 * 0.006281257816635462 / 2) = 0 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ σ0² u / η",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0008 * 0.0008 * 180 / 22.925344605124522 = 5.025006253308369 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.006281257816635462 + 0) = 5.02500625330837 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "5.02500625330837 - 0 - 5.025006253308369 = 8.881784197001252e-16 J/m3"
+      },
+      {
+        "formula": "Ea,J = 1000 Ea,kJ",
+        "title": "Activation energy in SI",
+        "working": "1000 * 30 = 30000 J/mol"
+      },
+      {
+        "formula": "a = Ea/R (1/T − 1/Tref)",
+        "title": "Selected temperature exponent",
+        "working": "30000 / 8.31446261815324 * (1 / 333 - 1 / 293.15) = -1.472927136110142 1"
+      },
+      {
+        "formula": "η(T) = ηref exp(a)",
+        "title": "Selected isothermal viscosity",
+        "working": "100 * exp(-1.472927136110142) = 22.925344605124522 MPa s"
+      },
+      {
+        "formula": "σ0,MPa = σ0,kPa / 1000",
+        "title": "Stress amplitude conversion",
+        "working": "0.8 / 1000 = 0.0008 MPa"
+      },
+      {
+        "formula": "σPa = σMPa × 10⁶",
+        "title": "Applied stress in SI",
+        "working": "0 * 1000000 = 0 Pa"
+      },
+      {
+        "formula": "Am² = Amm² × 10⁻⁶",
+        "title": "Cross-sectional area in SI",
+        "working": "10 / 1000000 = 0.000009999999999999999 m2"
+      },
+      {
+        "formula": "F = σPa A",
+        "title": "Applied force",
+        "working": "0 * 0.000009999999999999999 = 0 N"
+      },
+      {
+        "formula": "E0 = Em + Eeq",
+        "title": "Instantaneous modulus",
+        "working": "1 + 0.5 = 1.5 MPa"
+      },
+      {
+        "formula": "ε0 = σ0 / E0",
+        "title": "Initial elastic strain",
+        "working": "0.0008 / 1.5 = 0.0005333333333333334 1"
+      },
+      {
+        "formula": "τM = η / Em",
+        "title": "Arm relaxation time",
+        "working": "22.925344605124522 / 1 = 22.925344605124522 s"
+      },
+      {
+        "formula": "τc = η E0 / (Em Eeq)",
+        "title": "Network creep retardation",
+        "working": "22.925344605124522 * 1.5 / (1 * 0.5) = 68.77603381537357 s"
+      },
+      {
+        "formula": "u = min(t,h)",
+        "title": "Duration spent loaded",
+        "working": "min(600, 180) = 180 s"
+      },
+      {
+        "formula": "r = max(0,t−h)",
+        "title": "Duration after unloading",
+        "working": "max(0, 600 - 180) = 420 s"
+      },
+      {
+        "formula": "εv = (σ0/Eeq)(1−exp(−u/τc)) exp(−r/τc)",
+        "title": "Network dashpot strain",
+        "working": "0.0008 / 0.5 * (-expm1(-180 / 68.77603381537357)) * exp(-420 / 68.77603381537357) = 0.0000033041210305928177 1"
+      },
+      {
+        "formula": "ε = (σapplied + Em εv) / E0",
+        "title": "Total strain from force balance",
+        "working": "(0 + 1 * 0.0000033041210305928177) / 1.5 = 0.000002202747353728545 1"
+      },
+      {
+        "formula": "εpercent = 100 ε",
+        "title": "Strain percentage",
+        "working": "100 * 0.000002202747353728545 = 0.00022027473537285453 %"
+      },
+      {
+        "formula": "ΔL = L0 ε",
+        "title": "Physical extension",
+        "working": "50 * 0.000002202747353728545 = 0.00011013736768642726 mm"
+      },
+      {
+        "formula": "L = L0 (1+ε)",
+        "title": "Physical gauge length",
+        "working": "50 * (1 + 0.000002202747353728545) = 50.000110137367685 mm"
+      },
+      {
+        "formula": "q = Em (ε−εv)",
+        "title": "Stress in Maxwell arm",
+        "working": "1 * (0.000002202747353728545 - 0.0000033041210305928177) = -0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "σeq = Eeq ε",
+        "title": "Stress in permanent equilibrium spring",
+        "working": "0.5 * 0.000002202747353728545 = 0.0000011013736768642726 MPa"
+      },
+      {
+        "formula": "εarm = q / Em",
+        "title": "Elastic strain in Maxwell arm",
+        "working": "-0.0000011013736768642726 / 1 = -0.0000011013736768642726 1"
+      },
+      {
+        "formula": "U = 10⁶[q²/(2Em)+Eeq ε²/2]",
+        "title": "Stored elastic energy density",
+        "working": "1000000 * (-0.0000011013736768642726 * -0.0000011013736768642726 / (2 * 1) + 0.5 * 0.000002202747353728545 * 0.000002202747353728545 / 2) = 0.0000018195359641342906 J/m3"
+      },
+      {
+        "formula": "D = 10⁶ a² τc/(2η)[1−exp(−2u/τc)+(1−exp(−u/τc))²(1−exp(−2r/τc))]",
+        "title": "Integrated dashpot dissipation",
+        "working": "1000000 * 0.0005333333333333334 * 0.0005333333333333334 * 68.77603381537357 / (2 * 22.925344605124522) * (-expm1(-2 * 180 / 68.77603381537357) + (-expm1(-180 / 68.77603381537357)) * (-expm1(-180 / 68.77603381537357)) * (-expm1(-2 * 420 / 68.77603381537357))) = 0.7910316342804283 J/m3"
+      },
+      {
+        "formula": "W = 10⁶[σ0 εdelayed + loaded σ0²/(2E0)]",
+        "title": "External work including elastic stress steps",
+        "working": "1000000 * (0.0008 * 0.0009887918172704906 + 0) = 0.7910334538163926 J/m3"
+      },
+      {
+        "formula": "W − U − D",
+        "title": "Energy closure",
+        "working": "0.7910334538163926 - 0.0000018195359641342906 - 0.7910316342804283 = 1.1102230246251565e-16 J/m3"
+      }
+    ]
+  }
+]

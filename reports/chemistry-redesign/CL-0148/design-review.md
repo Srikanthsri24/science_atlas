@@ -1,0 +1,2 @@
+# Paired oxide references
+Preserve exact rational mass/readout calculations and every legacy record. Rebuild around physically mounted balance LCDs, separate sample/collector inspection, improved porous solid textures, visible boat travel and water packet transit. Add live complete-versus-incomplete residue accounts, correlated ratio bounds and eligible-only observed ratio chart. Keep hydrogen contribution to water explicit. Future final masses are predictions until195s cooled weighing; pending and unbounded are distinct. Guide180s and chosen120s retained.

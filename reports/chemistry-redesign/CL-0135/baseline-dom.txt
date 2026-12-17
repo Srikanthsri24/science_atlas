@@ -1,0 +1,1402 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Back to Class 8 chemistry":
+    - /url: "#chemistry/8"
+  - paragraph: CL-0135 · CLASS 8 · POLYMER NETWORKS
+  - heading "What do permanent connections change?" [level=1]
+  - paragraph: Apply the same small tensile stress to two selected references. Observe creep, unload the specimens and distinguish immediate recovery, delayed recovery and retained viscous extension.
+  - paragraph:
+    - strong: A cured thermoset can still soften and creep.
+    - text: The network in this investigation is already cured. Heating changes the selected viscosity; it does not erase permanent crosslinks.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Network presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate network comparison · 180s"
+  - button "Apparatus labels" [pressed]
+  - button "Chain topology inset" [pressed]
+  - text: Display displacement
+  - combobox "Network displacement magnification":
+    - option "Actual ×1"
+    - option "Magnified ×5"
+    - option "Magnified ×10" [selected]
+  - generic: Load held · 0 s
+  - generic: Physical force 0.008 N · 333 K
+  - generic: Displacement ×10 in both drawings
+  - img "Two load-controlled polymer creep specimens with permanent-network topology, equal displacement magnification and physical extension readouts":
+    - generic: POLYMER NETWORKS · CREEP AND RECOVERY
+    - generic: Same applied stress · isothermal 333 K · display displacement ×10
+    - generic: Terminal Maxwell reference
+    - generic: Separate chains · terminal-flow model
+    - generic: Load 0.008 N
+    - generic: Schematic topology
+    - generic: No permanent bridges shown
+    - generic: Physical extension 0.04 mm · strain 0.08%
+    - generic: Cured-network reference
+    - generic: Permanent connections remain
+    - generic: Load 0.008 N
+    - generic: Schematic topology
+    - generic: "Gold: permanent bridges"
+    - generic: Physical extension 0.02667 mm · strain 0.05333%
+    - generic: LOAD HELD · model time 0 s
+    - generic: Selected mechanical references · not a named-polymer, curing or melting prediction
+  - paragraph:
+    - strong: Terminal Maxwell reference
+    - text: · physical extension 0.04 mm · strain 0.08% · stored energy 0.32 J/m³ · dissipated work 0 J/m³
+  - paragraph:
+    - strong: Cured-network reference
+    - text: · physical extension 0.026667 mm · strain 0.053333% · stored energy 0.21333 J/m³ · dissipated work 0 J/m³
+  - generic: "Selected isothermal linear-viscoelastic references, not calibrated named polymers. The network is already cured: heating does not remove permanent crosslinks. Both materials may soften and creep; curing, glass transition, crystallization, degradation, thermal expansion and atomistic dynamics are omitted. Thermoplastic elastomers and adaptable networks require other models. Changing preparation starts a fresh run. At unloading time the state is right-continuous; instantaneous elastic recovery is a stress-step idealization. Strain and extension are physical reference values; any visualization magnification must be explicit and equal for both panels. Schematic chain topology under an affine illustration. Displacement magnification is equal for both panels; topology is not atomic geometry or a derivation of the selected mechanical moduli. Crosslinks persist at every model temperature. Apparent shape changes are driven by the computed macroscopic strain, not molecular dynamics."
+  - generic: YOUR INVESTIGATION
+  - paragraph: Load held at 0 model seconds. Both specimens receive 0.008 N; physical extensions are 0.04 and 0.0266667 mm.
+  - generic: 180-second explanation and120-second chosen-preparation experiment. Each run is isothermal. Scene displacement is equally magnified and labelled; the notebook uses physical readings. Instantaneous loading/unloading is an ideal stress step.
+  - button "Watch how it works · 180 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Network guide timeline": "0"
+  - text: 0.0 / 180 s
+  - complementary:
+    - heading "Prepare your investigation" [level=2]
+    - text: "Maxwell arm modulus / MPa: 1"
+    - slider "Network armModulusMPa": "1"
+    - text: "Permanent equilibrium modulus / MPa: 0.5"
+    - slider "Network networkModulusMPa": "0.5"
+    - text: "Reference viscosity / MPa s: 100"
+    - slider "Network viscosityRefMPaS": "100"
+    - text: "Selected activation energy / kJ mol⁻¹: 30"
+    - slider "Network activationKJMol": "30"
+    - text: "Isothermal temperature / K: 333"
+    - slider "Network temperatureK": "333"
+    - text: "Stress amplitude / kPa: 0.8"
+    - slider "Network stressKPa": "0.8"
+    - text: "Load-hold duration / s: 180"
+    - slider "Network holdSeconds": "180"
+    - text: "Original gauge length / mm: 50"
+    - slider "Network gaugeLengthMm": "50"
+    - text: "Cross-sectional area / mm²: 10"
+    - slider "Network areaMm2": "10"
+    - button "Standard creep comparison"
+    - button "Lower-temperature reference"
+    - button "Higher-temperature reference"
+    - button "Zero-load control"
+    - button "Temperature-independent viscosity control"
+    - button "Animate chosen preparation · 120s"
+    - text: "Model time / s: 0"
+    - slider "Network elapsedSeconds": "0"
+    - term: Selected viscosity
+    - definition: 22.9253 MPa s
+    - term: Arm relaxation / network creep retardation
+    - definition: 22.9253 / 68.776 s
+    - term: Force / phase
+    - definition: 0.008 N · Loaded
+    - button "Record network observation"
+    - status: 20/30 observations.
+  - heading "Observation record and exam-style practical" [level=2]
+  - list:
+    - listitem: State an aim and predict creep and recovery separately. This is an already cured network comparison, not a curing experiment.
+    - listitem: Fix both selected moduli, reference viscosity and activation energy. Select one constant temperature, stress amplitude, hold time, initial gauge and area. Changing preparation starts a fresh isothermal run.
+    - listitem: Apply the same stress to both specimens. Record t=0 elastic extension, at least two loaded times, the right-continuous unloading state and two recovery times.
+    - listitem: Record physical force, strain and millimetre extension. Displacement magnification affects drawings only and must not multiply the notebook measurements.
+    - listitem: Calculate viscosity, stress and area conversions, force, arm relaxation and network retardation times. Substitute actual recorded values into strain and extension formulas.
+    - listitem: Separate recoverable stored energy from nonnegative dashpot dissipation. Check force balance and W=U+D. Do not infer a real plastic melting point or strength from these parameters.
+    - listitem: Write the result, answer the prediction using observations, and state limitations. A thermoset can soften and creep; permanent crosslinking is not removed by the selected heating control.
+  - text: Prediction and plan
+  - textbox "Network practical plan": Compare fixed stress and temperature. Literal <network> & "units"; record loading and recovery.
+  - region "Preparation and stress-pulse provenance":
+    - table "Preparation and stress-pulse provenance":
+      - caption: Preparation and stress-pulse provenance
+      - rowgroup:
+        - row "Observation Em / MPa Eeq / MPa ηref / MPa s Ea / kJ mol−1 Temperature / K Stress amplitude / kPa Hold time / s Model time / s Gauge / mm Area / mm² Guide time / s Note":
+          - columnheader "Observation"
+          - columnheader "Em / MPa"
+          - columnheader "Eeq / MPa"
+          - columnheader "ηref / MPa s"
+          - columnheader "Ea / kJ mol−1"
+          - columnheader "Temperature / K"
+          - columnheader "Stress amplitude / kPa"
+          - columnheader "Hold time / s"
+          - columnheader "Model time / s"
+          - columnheader "Gauge / mm"
+          - columnheader "Area / mm²"
+          - columnheader "Guide time / s"
+          - columnheader "Note"
+      - rowgroup:
+        - row "1 1 0.5 100 30 333 0.8 180 488.9430400000168 50 10 160.168400000003 Paused recovery observation. Literal </script><b>network</b> & physical units.":
+          - cell "1"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "488.9430400000168"
+          - cell "50"
+          - cell "10"
+          - cell "160.168400000003"
+          - cell "Paused recovery observation. Literal </script><b>network</b> & physical units."
+        - row "2 1 0.5 100 30 333 0.8 180 600 50 10 180":
+          - cell "2"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "600"
+          - cell "50"
+          - cell "10"
+          - cell "180"
+          - cell
+        - row "3 1 0.5 100 30 333 0.8 180 600 50 10 180":
+          - cell "3"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "600"
+          - cell "50"
+          - cell "10"
+          - cell "180"
+          - cell
+        - row "4 2 0.7 200 35 343 0.65 120 0 75 8 Manual":
+          - cell "4"
+          - cell "2"
+          - cell "0.7"
+          - cell "200"
+          - cell "35"
+          - cell "343"
+          - cell "0.65"
+          - cell "120"
+          - cell "0"
+          - cell "75"
+          - cell "8"
+          - cell "Manual"
+          - cell
+        - row "5 2 0.7 200 35 343 0.65 120 70.08749999996736 75 8 Manual Custom isothermal preparation during held load. Compare physical extension, <creep> & strain.":
+          - cell "5"
+          - cell "2"
+          - cell "0.7"
+          - cell "200"
+          - cell "35"
+          - cell "343"
+          - cell "0.65"
+          - cell "120"
+          - cell "70.08749999996736"
+          - cell "75"
+          - cell "8"
+          - cell "Manual"
+          - cell "Custom isothermal preparation during held load. Compare physical extension, <creep> & strain."
+        - row "6 2 0.7 200 35 343 0.65 120 600 75 8 Manual":
+          - cell "6"
+          - cell "2"
+          - cell "0.7"
+          - cell "200"
+          - cell "35"
+          - cell "343"
+          - cell "0.65"
+          - cell "120"
+          - cell "600"
+          - cell "75"
+          - cell "8"
+          - cell "Manual"
+          - cell
+        - row "7 1 0.5 100 30 333 0.8 180 0 50 10 Manual":
+          - cell "7"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "0"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "8 1 0.5 100 30 333 0.8 180 179 50 10 Manual":
+          - cell "8"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "179"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "9 1 0.5 100 30 333 0.8 180 180 50 10 Manual":
+          - cell "9"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "180"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "10 1 0.5 100 30 333 0.8 180 600 50 10 Manual":
+          - cell "10"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "600"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "11 0.5 0.1 100 40 353 1 300 299 100 20 Manual":
+          - cell "11"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "40"
+          - cell "353"
+          - cell "1"
+          - cell "300"
+          - cell "299"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "12 0.5 0.1 100 40 353 1 300 300 100 20 Manual":
+          - cell "12"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "40"
+          - cell "353"
+          - cell "1"
+          - cell "300"
+          - cell "300"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "13 0.5 0.1 100 40 353 1 300 600 100 20 Manual":
+          - cell "13"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "40"
+          - cell "353"
+          - cell "1"
+          - cell "300"
+          - cell "600"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "14 0.5 0.1 100 40 353 0 300 0 100 20 Manual":
+          - cell "14"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "40"
+          - cell "353"
+          - cell "0"
+          - cell "300"
+          - cell "0"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "15 0.5 0.1 100 0 353 0 300 0 100 20 Manual":
+          - cell "15"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "0"
+          - cell "353"
+          - cell "0"
+          - cell "300"
+          - cell "0"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "16 1 0.5 100 30 293 0.8 180 0 50 10 Manual":
+          - cell "16"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "293"
+          - cell "0.8"
+          - cell "180"
+          - cell "0"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "17 1 0.5 100 30 353 0.8 180 0 50 10 Manual":
+          - cell "17"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "353"
+          - cell "0.8"
+          - cell "180"
+          - cell "0"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell
+        - row "18 0.5 0.1 100 0 293 0 10 0 20 1 Manual":
+          - cell "18"
+          - cell "0.5"
+          - cell "0.1"
+          - cell "100"
+          - cell "0"
+          - cell "293"
+          - cell "0"
+          - cell "10"
+          - cell "0"
+          - cell "20"
+          - cell "1"
+          - cell "Manual"
+          - cell
+        - row "19 5 2 10000 40 353 1 300 600 100 20 Manual":
+          - cell "19"
+          - cell "5"
+          - cell "2"
+          - cell "10000"
+          - cell "40"
+          - cell "353"
+          - cell "1"
+          - cell "300"
+          - cell "600"
+          - cell "100"
+          - cell "20"
+          - cell "Manual"
+          - cell
+        - row "20 1 0.5 100 30 333 0.8 180 600 50 10 Manual End of standard recovery. <stored> & dissipated energy must be distinguished.":
+          - cell "20"
+          - cell "1"
+          - cell "0.5"
+          - cell "100"
+          - cell "30"
+          - cell "333"
+          - cell "0.8"
+          - cell "180"
+          - cell "600"
+          - cell "50"
+          - cell "10"
+          - cell "Manual"
+          - cell "End of standard recovery. <stored> & dissipated energy must be distinguished."
+  - region "Paired physical creep and recovery readings":
+    - table "Paired physical creep and recovery readings":
+      - caption: Paired physical creep and recovery readings
+      - rowgroup:
+        - row "Observation Reference Phase Applied force / N Strain / 1 Physical extension / mm Physical length / mm Viscous strain / 1 Arm elastic strain / 1 Arm stress / MPa Equilibrium stress / MPa":
+          - columnheader "Observation"
+          - columnheader "Reference"
+          - columnheader "Phase"
+          - columnheader "Applied force / N"
+          - columnheader "Strain / 1"
+          - columnheader "Physical extension / mm"
+          - columnheader "Physical length / mm"
+          - columnheader "Viscous strain / 1"
+          - columnheader "Arm elastic strain / 1"
+          - columnheader "Arm stress / MPa"
+          - columnheader "Equilibrium stress / MPa"
+      - rowgroup:
+        - row "1 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "1"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "1 Cured-network reference Unloaded 0 0.000011072536729562487 0.0005536268364781244 50.00055362683648 0.000016608805094343732 -0.000005536268364781244 -0.000005536268364781244 0.000005536268364781244":
+          - cell "1"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.000011072536729562487"
+          - cell "0.0005536268364781244"
+          - cell "50.00055362683648"
+          - cell "0.000016608805094343732"
+          - cell "-0.000005536268364781244"
+          - cell "-0.000005536268364781244"
+          - cell "0.000005536268364781244"
+        - row "2 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "2"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "2 Cured-network reference Unloaded 0 0.000002202747353728545 0.00011013736768642726 50.000110137367685 0.0000033041210305928177 -0.0000011013736768642726 -0.0000011013736768642726 0.0000011013736768642726":
+          - cell "2"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.000002202747353728545"
+          - cell "0.00011013736768642726"
+          - cell "50.000110137367685"
+          - cell "0.0000033041210305928177"
+          - cell "-0.0000011013736768642726"
+          - cell "-0.0000011013736768642726"
+          - cell "0.0000011013736768642726"
+        - row "3 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "3"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "3 Cured-network reference Unloaded 0 0.000002202747353728545 0.00011013736768642726 50.000110137367685 0.0000033041210305928177 -0.0000011013736768642726 -0.0000011013736768642726 0.0000011013736768642726":
+          - cell "3"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.000002202747353728545"
+          - cell "0.00011013736768642726"
+          - cell "50.000110137367685"
+          - cell "0.0000033041210305928177"
+          - cell "-0.0000011013736768642726"
+          - cell "-0.0000011013736768642726"
+          - cell "0.0000011013736768642726"
+        - row "4 Terminal Maxwell reference Loaded 0.0052 0.000325 0.024374999999999997 75.02437499999999 0 0.000325 0.00065 0":
+          - cell "4"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.0052"
+          - cell "0.000325"
+          - cell "0.024374999999999997"
+          - cell "75.02437499999999"
+          - cell "0"
+          - cell "0.000325"
+          - cell "0.00065"
+          - cell "0"
+        - row "4 Cured-network reference Loaded 0.0052 0.00024074074074074072 0.018055555555555554 75.01805555555556 0 0.00024074074074074072 0.00048148148148148144 0.0001685185185185185":
+          - cell "4"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.0052"
+          - cell "0.00024074074074074072"
+          - cell "0.018055555555555554"
+          - cell "75.01805555555556"
+          - cell "0"
+          - cell "0.00024074074074074072"
+          - cell "0.00048148148148148144"
+          - cell "0.0001685185185185185"
+        - row "5 Terminal Maxwell reference Loaded 0.0052 0.0021610350801797595 0.16207763101348197 75.16207763101347 0.0018360350801797595 0.000325 0.00065 0":
+          - cell "5"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.0052"
+          - cell "0.0021610350801797595"
+          - cell "0.16207763101348197"
+          - cell "75.16207763101347"
+          - cell "0.0018360350801797595"
+          - cell "0.000325"
+          - cell "0.00065"
+          - cell "0"
+        - row "5 Cured-network reference Loaded 0.0052 0.0007695722007763501 0.05771791505822626 75.05771791505822 0.0007139224710480728 0.000055649729728277427 0.00011129945945655485 0.0005387005405434451":
+          - cell "5"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.0052"
+          - cell "0.0007695722007763501"
+          - cell "0.05771791505822626"
+          - cell "75.05771791505822"
+          - cell "0.0007139224710480728"
+          - cell "0.000055649729728277427"
+          - cell "0.00011129945945655485"
+          - cell "0.0005387005405434451"
+        - row "6 Terminal Maxwell reference Unloaded 0 0.0031435592598062956 0.23576694448547217 75.23576694448548 0.0031435592598062956 0 0 0":
+          - cell "6"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.0031435592598062956"
+          - cell "0.23576694448547217"
+          - cell "75.23576694448548"
+          - cell "0.0031435592598062956"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "6 Cured-network reference Unloaded 0 2.78157181464681e-8 0.0000020861788609851074 75.00000208617887 3.7551219497731936e-8 -9.735501351263835e-9 -1.947100270252767e-8 1.9471002702527667e-8":
+          - cell "6"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "2.78157181464681e-8"
+          - cell "0.0000020861788609851074"
+          - cell "75.00000208617887"
+          - cell "3.7551219497731936e-8"
+          - cell "-9.735501351263835e-9"
+          - cell "-1.947100270252767e-8"
+          - cell "1.9471002702527667e-8"
+        - row "7 Terminal Maxwell reference Loaded 0.008 0.0008 0.04 50.03999999999999 0 0.0008 0.0008 0":
+          - cell "7"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0008"
+          - cell "0.04"
+          - cell "50.03999999999999"
+          - cell "0"
+          - cell "0.0008"
+          - cell "0.0008"
+          - cell "0"
+        - row "7 Cured-network reference Loaded 0.008 0.0005333333333333334 0.02666666666666667 50.026666666666664 0 0.0005333333333333334 0.0005333333333333334 0.0002666666666666667":
+          - cell "7"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0005333333333333334"
+          - cell "0.02666666666666667"
+          - cell "50.026666666666664"
+          - cell "0"
+          - cell "0.0005333333333333334"
+          - cell "0.0005333333333333334"
+          - cell "0.0002666666666666667"
+        - row "8 Terminal Maxwell reference Loaded 0.008 0.007046361939876376 0.3523180969938188 50.35231809699382 0.006246361939876375 0.0008 0.0008 0":
+          - cell "8"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.007046361939876376"
+          - cell "0.3523180969938188"
+          - cell "50.35231809699382"
+          - cell "0.006246361939876375"
+          - cell "0.0008"
+          - cell "0.0008"
+          - cell "0"
+        - row "8 Cured-network reference Loaded 0.008 0.001520984582485469 0.07604922912427345 50.07604922912427 0.001481476873728203 0.00003950770875726568 0.00003950770875726568 0.0007604922912427344":
+          - cell "8"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.001520984582485469"
+          - cell "0.07604922912427345"
+          - cell "50.07604922912427"
+          - cell "0.001481476873728203"
+          - cell "0.00003950770875726568"
+          - cell "0.00003950770875726568"
+          - cell "0.0007604922912427344"
+        - row "9 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "9"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "9 Cured-network reference Unloaded 0 0.0009887918172704906 0.04943959086352453 50.04943959086352 0.0014831877259057359 -0.0004943959086352453 -0.0004943959086352453 0.0004943959086352453":
+          - cell "9"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.0009887918172704906"
+          - cell "0.04943959086352453"
+          - cell "50.04943959086352"
+          - cell "0.0014831877259057359"
+          - cell "-0.0004943959086352453"
+          - cell "-0.0004943959086352453"
+          - cell "0.0004943959086352453"
+        - row "10 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "10"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "10 Cured-network reference Unloaded 0 0.000002202747353728545 0.00011013736768642726 50.000110137367685 0.0000033041210305928177 -0.0000011013736768642726 -0.0000011013736768642726 0.0000011013736768642726":
+          - cell "10"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.000002202747353728545"
+          - cell "0.00011013736768642726"
+          - cell "50.000110137367685"
+          - cell "0.0000033041210305928177"
+          - cell "-0.0000011013736768642726"
+          - cell "-0.0000011013736768642726"
+          - cell "0.0000011013736768642726"
+        - row "11 Terminal Maxwell reference Loaded 0.02 0.05031347455992754 5.031347455992754 105.03134745599276 0.04831347455992754 0.002 0.001 0":
+          - cell "11"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.02"
+          - cell "0.05031347455992754"
+          - cell "5.031347455992754"
+          - cell "105.03134745599276"
+          - cell "0.04831347455992754"
+          - cell "0.002"
+          - cell "0.001"
+          - cell "0"
+        - row "11 Cured-network reference Loaded 0.02 0.009851305192257263 0.9851305192257264 100.98513051922573 0.009821566230708715 0.000029738961548547516 0.000014869480774273758 0.0009851305192257263":
+          - cell "11"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.02"
+          - cell "0.009851305192257263"
+          - cell "0.9851305192257264"
+          - cell "100.98513051922573"
+          - cell "0.009821566230708715"
+          - cell "0.000029738961548547516"
+          - cell "0.000014869480774273758"
+          - cell "0.0009851305192257263"
+        - row "12 Terminal Maxwell reference Unloaded 0 0.048475058086883814 4.847505808688381 104.84750580868838 0.048475058086883814 0 0 0":
+          - cell "12"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.048475058086883814"
+          - cell "4.847505808688381"
+          - cell "104.84750580868838"
+          - cell "0.048475058086883814"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "12 Cured-network reference Unloaded 0 0.008186627324946565 0.8186627324946565 100.81866273249464 0.009823952789935878 -0.0016373254649893131 -0.0008186627324946566 0.0008186627324946565":
+          - cell "12"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.008186627324946565"
+          - cell "0.8186627324946565"
+          - cell "100.81866273249464"
+          - cell "0.009823952789935878"
+          - cell "-0.0016373254649893131"
+          - cell "-0.0008186627324946566"
+          - cell "0.0008186627324946565"
+        - row "13 Terminal Maxwell reference Unloaded 0 0.048475058086883814 4.847505808688381 104.84750580868838 0.048475058086883814 0 0 0":
+          - cell "13"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.048475058086883814"
+          - cell "4.847505808688381"
+          - cell "104.84750580868838"
+          - cell "0.048475058086883814"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "13 Cured-network reference Unloaded 0 0.00014412329003915495 0.014412329003915496 100.01441232900392 0.00017294794804698595 -0.000028824658007830996 -0.000014412329003915498 0.000014412329003915496":
+          - cell "13"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.00014412329003915495"
+          - cell "0.014412329003915496"
+          - cell "100.01441232900392"
+          - cell "0.00017294794804698595"
+          - cell "-0.000028824658007830996"
+          - cell "-0.000014412329003915498"
+          - cell "0.000014412329003915496"
+        - row "14 Terminal Maxwell reference Loaded 0 0 0 100 0 0 0 0":
+          - cell "14"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "100"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "14 Cured-network reference Loaded 0 0 0 100 0 0 0 0":
+          - cell "14"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "100"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "15 Terminal Maxwell reference Loaded 0 0 0 100 0 0 0 0":
+          - cell "15"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "100"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "15 Cured-network reference Loaded 0 0 0 100 0 0 0 0":
+          - cell "15"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "100"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "16 Terminal Maxwell reference Loaded 0.008 0.0008 0.04 50.03999999999999 0 0.0008 0.0008 0":
+          - cell "16"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0008"
+          - cell "0.04"
+          - cell "50.03999999999999"
+          - cell "0"
+          - cell "0.0008"
+          - cell "0.0008"
+          - cell "0"
+        - row "16 Cured-network reference Loaded 0.008 0.0005333333333333334 0.02666666666666667 50.026666666666664 0 0.0005333333333333334 0.0005333333333333334 0.0002666666666666667":
+          - cell "16"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0005333333333333334"
+          - cell "0.02666666666666667"
+          - cell "50.026666666666664"
+          - cell "0"
+          - cell "0.0005333333333333334"
+          - cell "0.0005333333333333334"
+          - cell "0.0002666666666666667"
+        - row "17 Terminal Maxwell reference Loaded 0.008 0.0008 0.04 50.03999999999999 0 0.0008 0.0008 0":
+          - cell "17"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0008"
+          - cell "0.04"
+          - cell "50.03999999999999"
+          - cell "0"
+          - cell "0.0008"
+          - cell "0.0008"
+          - cell "0"
+        - row "17 Cured-network reference Loaded 0.008 0.0005333333333333334 0.02666666666666667 50.026666666666664 0 0.0005333333333333334 0.0005333333333333334 0.0002666666666666667":
+          - cell "17"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0.008"
+          - cell "0.0005333333333333334"
+          - cell "0.02666666666666667"
+          - cell "50.026666666666664"
+          - cell "0"
+          - cell "0.0005333333333333334"
+          - cell "0.0005333333333333334"
+          - cell "0.0002666666666666667"
+        - row "18 Terminal Maxwell reference Loaded 0 0 0 20 0 0 0 0":
+          - cell "18"
+          - cell "Terminal Maxwell reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "20"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "18 Cured-network reference Loaded 0 0 0 20 0 0 0 0":
+          - cell "18"
+          - cell "Cured-network reference"
+          - cell "Loaded"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "20"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "19 Terminal Maxwell reference Unloaded 0 0.00048475058086883816 0.048475058086883814 100.0484750580869 0.00048475058086883816 0 0 0":
+          - cell "19"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.00048475058086883816"
+          - cell "0.048475058086883814"
+          - cell "100.0484750580869"
+          - cell "0.00048475058086883816"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "19 Cured-network reference Unloaded 0 0.00008928567696076645 0.008928567696076646 100.00892856769607 0.00012499994774507303 -0.000035714270784306575 -0.00017857135392153288 0.0001785713539215329":
+          - cell "19"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.00008928567696076645"
+          - cell "0.008928567696076646"
+          - cell "100.00892856769607"
+          - cell "0.00012499994774507303"
+          - cell "-0.000035714270784306575"
+          - cell "-0.00017857135392153288"
+          - cell "0.0001785713539215329"
+        - row "20 Terminal Maxwell reference Unloaded 0 0.006281257816635462 0.3140628908317731 50.31406289083177 0.006281257816635462 0 0 0":
+          - cell "20"
+          - cell "Terminal Maxwell reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.006281257816635462"
+          - cell "0.3140628908317731"
+          - cell "50.31406289083177"
+          - cell "0.006281257816635462"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "20 Cured-network reference Unloaded 0 0.000002202747353728545 0.00011013736768642726 50.000110137367685 0.0000033041210305928177 -0.0000011013736768642726 -0.0000011013736768642726 0.0000011013736768642726":
+          - cell "20"
+          - cell "Cured-network reference"
+          - cell "Unloaded"
+          - cell "0"
+          - cell "0.000002202747353728545"
+          - cell "0.00011013736768642726"
+          - cell "50.000110137367685"
+          - cell "0.0000033041210305928177"
+          - cell "-0.0000011013736768642726"
+          - cell "-0.0000011013736768642726"
+          - cell "0.0000011013736768642726"
+  - region "Time scales, energy and closure":
+    - table "Time scales, energy and closure":
+      - caption: Time scales, energy and closure
+      - rowgroup:
+        - row "Observation Reference η(T) / MPa s Maxwell relaxation / s Creep retardation / s External work / J m−3 Stored energy / J m−3 Dissipated energy / J m−3 Energy residual / J m−3":
+          - columnheader "Observation"
+          - columnheader "Reference"
+          - columnheader "η(T) / MPa s"
+          - columnheader "Maxwell relaxation / s"
+          - columnheader "Creep retardation / s"
+          - columnheader "External work / J m−3"
+          - columnheader "Stored energy / J m−3"
+          - columnheader "Dissipated energy / J m−3"
+          - columnheader "Energy residual / J m−3"
+      - rowgroup:
+        - 'row "1 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "1"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "1 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.00004597540111031638 0.7909874784152822 1.1102230246251565e-16":
+          - cell "1"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.00004597540111031638"
+          - cell "0.7909874784152822"
+          - cell "1.1102230246251565e-16"
+        - 'row "2 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "2"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "2 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.0000018195359641342906 0.7910316342804283 1.1102230246251565e-16":
+          - cell "2"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.0000018195359641342906"
+          - cell "0.7910316342804283"
+          - cell "1.1102230246251565e-16"
+        - 'row "3 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "3"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "3 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.0000018195359641342906 0.7910316342804283 1.1102230246251565e-16":
+          - cell "3"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.0000018195359641342906"
+          - cell "0.7910316342804283"
+          - cell "1.1102230246251565e-16"
+        - 'row "4 Terminal Maxwell reference 24.812638653678924 12.406319326839462 Not applicable: terminal flow 0.105625 0.105625 0 0"':
+          - cell "4"
+          - cell "Terminal Maxwell reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0.105625"
+          - cell "0.105625"
+          - cell "0"
+          - cell "0"
+        - row "4 Cured-network reference 24.812638653678924 12.406319326839462 47.85294597495222 0.07824074074074074 0.07824074074074074 0 0":
+          - cell "4"
+          - cell "Cured-network reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - cell "47.85294597495222"
+          - cell "0.07824074074074074"
+          - cell "0.07824074074074074"
+          - cell "0"
+          - cell "0"
+        - 'row "5 Terminal Maxwell reference 24.812638653678924 12.406319326839462 Not applicable: terminal flow 1.2990478021168435 0.105625 1.1934228021168438 -4.440892098500626e-16"':
+          - cell "5"
+          - cell "Terminal Maxwell reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "1.2990478021168435"
+          - cell "0.105625"
+          - cell "1.1934228021168438"
+          - cell "-4.440892098500626e-16"
+        - row "5 Cured-network reference 24.812638653678924 12.406319326839462 47.85294597495222 0.4219811897638868 0.21038137269154455 0.21159981707234232 -5.551115123125783e-17":
+          - cell "5"
+          - cell "Cured-network reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - cell "47.85294597495222"
+          - cell "0.4219811897638868"
+          - cell "0.21038137269154455"
+          - cell "0.21159981707234232"
+          - cell "-5.551115123125783e-17"
+        - 'row "6 Terminal Maxwell reference 24.812638653678924 12.406319326839462 Not applicable: terminal flow 2.043313518874092 0 2.0433135188740925 -4.440892098500626e-16"':
+          - cell "6"
+          - cell "Terminal Maxwell reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "2.043313518874092"
+          - cell "0"
+          - cell "2.0433135188740925"
+          - cell "-4.440892098500626e-16"
+        - row "6 Cured-network reference 24.812638653678924 12.406319326839462 47.85294597495222 0.4106714357790692 3.655799481617741e-10 0.41067143541348927 0":
+          - cell "6"
+          - cell "Cured-network reference"
+          - cell "24.812638653678924"
+          - cell "12.406319326839462"
+          - cell "47.85294597495222"
+          - cell "0.4106714357790692"
+          - cell "3.655799481617741e-10"
+          - cell "0.41067143541348927"
+          - cell "0"
+        - 'row "7 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 0.32 0.32 0 0"':
+          - cell "7"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0.32"
+          - cell "0.32"
+          - cell "0"
+          - cell "0"
+        - row "7 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.21333333333333337 0.21333333333333337 0 0":
+          - cell "7"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.21333333333333337"
+          - cell "0.21333333333333337"
+          - cell "0"
+          - cell "0"
+        - 'row "8 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.317089551901101 0.32 4.9970895519011 8.881784197001252e-16"':
+          - cell "8"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.317089551901101"
+          - cell "0.32"
+          - cell "4.9970895519011"
+          - cell "8.881784197001252e-16"
+        - row "8 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 1.0034543326550416 0.5791289545652486 0.4243253780897933 -3.3306690738754696e-16":
+          - cell "8"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "1.0034543326550416"
+          - cell "0.5791289545652486"
+          - cell "0.4243253780897933"
+          - cell "-3.3306690738754696e-16"
+        - 'row "9 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "9"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "9 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.36664097171290466 0.4243924821034878 1.1102230246251565e-16":
+          - cell "9"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.36664097171290466"
+          - cell "0.4243924821034878"
+          - cell "1.1102230246251565e-16"
+        - 'row "10 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "10"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "10 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.0000018195359641342906 0.7910316342804283 1.1102230246251565e-16":
+          - cell "10"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.0000018195359641342906"
+          - cell "0.7910316342804283"
+          - cell "1.1102230246251565e-16"
+        - 'row "11 Terminal Maxwell reference 6.188749675395908 12.377499350791815 Not applicable: terminal flow 49.313474559927535 1 48.313474559927535 0"':
+          - cell "11"
+          - cell "Terminal Maxwell reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "49.313474559927535"
+          - cell "1"
+          - cell "48.313474559927535"
+          - cell "0"
+        - row "11 Cured-network reference 6.188749675395908 12.377499350791815 74.26499610475088 9.017971858923929 4.852631801008242 4.165340057915688 -8.881784197001252e-16":
+          - cell "11"
+          - cell "Cured-network reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - cell "74.26499610475088"
+          - cell "9.017971858923929"
+          - cell "4.852631801008242"
+          - cell "4.165340057915688"
+          - cell "-8.881784197001252e-16"
+        - 'row "12 Terminal Maxwell reference 6.188749675395908 12.377499350791815 Not applicable: terminal flow 48.47505808688381 0 48.47505808688381 0"':
+          - cell "12"
+          - cell "Terminal Maxwell reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "48.47505808688381"
+          - cell "0"
+          - cell "48.47505808688381"
+          - cell "0"
+        - row "12 Cured-network reference 6.188749675395908 12.377499350791815 74.26499610475088 8.186627324946565 4.021252017453705 4.16537530749286 8.881784197001252e-16":
+          - cell "12"
+          - cell "Cured-network reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - cell "74.26499610475088"
+          - cell "8.186627324946565"
+          - cell "4.021252017453705"
+          - cell "4.16537530749286"
+          - cell "8.881784197001252e-16"
+        - 'row "13 Terminal Maxwell reference 6.188749675395908 12.377499350791815 Not applicable: terminal flow 48.47505808688381 0 48.47505808688381 0"':
+          - cell "13"
+          - cell "Terminal Maxwell reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "48.47505808688381"
+          - cell "0"
+          - cell "48.47505808688381"
+          - cell "0"
+        - row "13 Cured-network reference 6.188749675395908 12.377499350791815 74.26499610475088 8.186627324946565 0.001246291363902623 8.185381033582662 1.7763568394002505e-15":
+          - cell "13"
+          - cell "Cured-network reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - cell "74.26499610475088"
+          - cell "8.186627324946565"
+          - cell "0.001246291363902623"
+          - cell "8.185381033582662"
+          - cell "1.7763568394002505e-15"
+        - 'row "14 Terminal Maxwell reference 6.188749675395908 12.377499350791815 Not applicable: terminal flow 0 0 0 0"':
+          - cell "14"
+          - cell "Terminal Maxwell reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "14 Cured-network reference 6.188749675395908 12.377499350791815 74.26499610475088 0 0 0 0":
+          - cell "14"
+          - cell "Cured-network reference"
+          - cell "6.188749675395908"
+          - cell "12.377499350791815"
+          - cell "74.26499610475088"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - 'row "15 Terminal Maxwell reference 100 200 Not applicable: terminal flow 0 0 0 0"':
+          - cell "15"
+          - cell "Terminal Maxwell reference"
+          - cell "100"
+          - cell "200"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "15 Cured-network reference 100 200 1200 0 0 0 0":
+          - cell "15"
+          - cell "Cured-network reference"
+          - cell "100"
+          - cell "200"
+          - cell "1200"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - 'row "16 Terminal Maxwell reference 100.63210584873733 100.63210584873733 Not applicable: terminal flow 0.32 0.32 0 0"':
+          - cell "16"
+          - cell "Terminal Maxwell reference"
+          - cell "100.63210584873733"
+          - cell "100.63210584873733"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0.32"
+          - cell "0.32"
+          - cell "0"
+          - cell "0"
+        - row "16 Cured-network reference 100.63210584873733 100.63210584873733 301.896317546212 0.21333333333333337 0.21333333333333337 0 0":
+          - cell "16"
+          - cell "Cured-network reference"
+          - cell "100.63210584873733"
+          - cell "100.63210584873733"
+          - cell "301.896317546212"
+          - cell "0.21333333333333337"
+          - cell "0.21333333333333337"
+          - cell "0"
+          - cell "0"
+        - 'row "17 Terminal Maxwell reference 12.408011502902562 12.408011502902562 Not applicable: terminal flow 0.32 0.32 0 0"':
+          - cell "17"
+          - cell "Terminal Maxwell reference"
+          - cell "12.408011502902562"
+          - cell "12.408011502902562"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0.32"
+          - cell "0.32"
+          - cell "0"
+          - cell "0"
+        - row "17 Cured-network reference 12.408011502902562 12.408011502902562 37.22403450870769 0.21333333333333337 0.21333333333333337 0 0":
+          - cell "17"
+          - cell "Cured-network reference"
+          - cell "12.408011502902562"
+          - cell "12.408011502902562"
+          - cell "37.22403450870769"
+          - cell "0.21333333333333337"
+          - cell "0.21333333333333337"
+          - cell "0"
+          - cell "0"
+        - 'row "18 Terminal Maxwell reference 100 200 Not applicable: terminal flow 0 0 0 0"':
+          - cell "18"
+          - cell "Terminal Maxwell reference"
+          - cell "100"
+          - cell "200"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "18 Cured-network reference 100 200 1200 0 0 0 0":
+          - cell "18"
+          - cell "Cured-network reference"
+          - cell "100"
+          - cell "200"
+          - cell "1200"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - 'row "19 Terminal Maxwell reference 618.8749675395908 123.77499350791815 Not applicable: terminal flow 0.4847505808688382 0 0.4847505808688381 1.1102230246251565e-16"':
+          - cell "19"
+          - cell "Terminal Maxwell reference"
+          - cell "618.8749675395908"
+          - cell "123.77499350791815"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "0.4847505808688382"
+          - cell "0"
+          - cell "0.4847505808688381"
+          - cell "1.1102230246251565e-16"
+        - row "19 Cured-network reference 618.8749675395908 123.77499350791815 433.2124772777135 0.17845597148625444 0.011160704954479277 0.16729526653177515 2.7755575615628914e-17":
+          - cell "19"
+          - cell "Cured-network reference"
+          - cell "618.8749675395908"
+          - cell "123.77499350791815"
+          - cell "433.2124772777135"
+          - cell "0.17845597148625444"
+          - cell "0.011160704954479277"
+          - cell "0.16729526653177515"
+          - cell "2.7755575615628914e-17"
+        - 'row "20 Terminal Maxwell reference 22.925344605124522 22.925344605124522 Not applicable: terminal flow 5.02500625330837 0 5.025006253308369 8.881784197001252e-16"':
+          - cell "20"
+          - cell "Terminal Maxwell reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - 'cell "Not applicable: terminal flow"'
+          - cell "5.02500625330837"
+          - cell "0"
+          - cell "5.025006253308369"
+          - cell "8.881784197001252e-16"
+        - row "20 Cured-network reference 22.925344605124522 22.925344605124522 68.77603381537357 0.7910334538163926 0.0000018195359641342906 0.7910316342804283 1.1102230246251565e-16":
+          - cell "20"
+          - cell "Cured-network reference"
+          - cell "22.925344605124522"
+          - cell "22.925344605124522"
+          - cell "68.77603381537357"
+          - cell "0.7910334538163926"
+          - cell "0.0000018195359641342906"
+          - cell "0.7910316342804283"
+          - cell "1.1102230246251565e-16"
+  - text: Observation 1 explanation
+  - textbox "Network observation note 1": Paused recovery observation. Literal </script><b>network</b> & physical units.
+  - text: Observation 2 explanation
+  - textbox "Network observation note 2"
+  - text: Observation 3 explanation
+  - textbox "Network observation note 3"
+  - text: Observation 4 explanation
+  - textbox "Network observation note 4"
+  - text: Observation 5 explanation
+  - textbox "Network observation note 5": Custom isothermal preparation during held load. Compare physical extension, <creep> & strain.
+  - text: Observation 6 explanation
+  - textbox "Network observation note 6"
+  - text: Observation 7 explanation
+  - textbox "Network observation note 7"
+  - text: Observation 8 explanation
+  - textbox "Network observation note 8"
+  - text: Observation 9 explanation
+  - textbox "Network observation note 9"
+  - text: Observation 10 explanation
+  - textbox "Network observation note 10"
+  - text: Observation 11 explanation
+  - textbox "Network observation note 11"
+  - text: Observation 12 explanation
+  - textbox "Network observation note 12"
+  - text: Observation 13 explanation
+  - textbox "Network observation note 13"
+  - text: Observation 14 explanation
+  - textbox "Network observation note 14"
+  - text: Observation 15 explanation
+  - textbox "Network observation note 15"
+  - text: Observation 16 explanation
+  - textbox "Network observation note 16"
+  - text: Observation 17 explanation
+  - textbox "Network observation note 17"
+  - text: Observation 18 explanation
+  - textbox "Network observation note 18"
+  - text: Observation 19 explanation
+  - textbox "Network observation note 19"
+  - text: Observation 20 explanation
+  - textbox "Network observation note 20": End of standard recovery. <stored> & dissipated energy must be distinguished.
+  - generic "Formulas and worked network substitutions"
+  - text: Result and conclusion
+  - textbox "Network practical conclusion": The terminal reference retains viscous extension; the selected permanent network recovers with time. These references do not establish real-polymer melting or strength.
+  - heading "Assumptions and limitations" [level=3]
+  - paragraph: "Selected isothermal linear-viscoelastic references, not calibrated named polymers. The network is already cured: heating does not remove permanent crosslinks. Both materials may soften and creep; curing, glass transition, crystallization, degradation, thermal expansion and atomistic dynamics are omitted. Thermoplastic elastomers and adaptable networks require other models. Changing preparation starts a fresh run. At unloading time the state is right-continuous; instantaneous elastic recovery is a stress-step idealization. Strain and extension are physical reference values; any visualization magnification must be explicit and equal for both panels."
+  - paragraph: Class paths are editorial; official board mapping and independent human expert certification are separate.
+  - button "Download network practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

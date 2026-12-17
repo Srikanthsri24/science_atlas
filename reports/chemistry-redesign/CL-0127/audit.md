@@ -1,0 +1,11 @@
+# CL-0127 · Controlled thermal feedback
+
+Status: audit and redesign in progress, not verified.
+
+All six original model/geometry/record/component/style files read completely and hashed. Original 2D and 3D screenshots and complete notebook DOM retained. The existing 19 observations must migrate exactly without modifying legacy storage.
+
+The canonical finite-stock event solver is stronger than the presentation: methane and oxygen consumption and complete-channel products conserve elements; an analytic thermal node separates igniter input, retained combustion heat, unretained export and integrated environmental loss. Later controls preserve prior exposure. A low-temperature cold control, igniter removal after establishment, fuel/oxygen access cuts and increased cooling demonstrate different conditions. Do not present the illustrative 498.15 K node threshold as real methane autoignition or node temperature as flame temperature. Reservoir amount gauges are not gas fill levels or pressure measurements. The gas-water enthalpy reference excludes liquid condensation and hot-product sensible enthalpy.
+
+Rebuild priorities: useful apparatus close-ups, readable stock and thermal controls, meaningful time-dependent flame and flow visualization, an acquired-only thermal history with explicit threshold, original nine guide chapters over180s, two-minute manual intervals, exact sequential history controls, saved-observation formula substitutions and four original observation tables/report. Preserve 32-row/600s capacity handling. Do not reverse committed history when changing a control. Original sources remain frozen.
+
+Internal thermochemistry check, 2026-12-17: NIST Chemistry WebBook methane entry https://webbook.nist.gov/cgi/cbook.cgi?ID=C74828&Mask=1E9F includes the selected Chase1998 formation value −74.87kJ/mol. The model explicitly selects gas-water formation references and gives −802.292kJ/mol for its stated reaction; the approximately−890.7kJ/mol liquid-water combustion reference is a different product-state convention. Thermal capacity, threshold, heat retention, rate and conductances remain illustrative. Numerical energy closure is an implementation check, not experimental calibration. Reference is kept in this internal audit, not in the learner interface.

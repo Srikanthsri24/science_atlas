@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "reviewScope": "Internal engineering and scientific-model verification, not independent expert or official curriculum certification",
+  "scientificTests": 31,
+  "productionNumeric": {
+    "cases": 32,
+    "observationCellsVerified": 2920,
+    "savedTrialWorkingsVerified": 1632,
+    "liveReadingsNumericallyVerified": true,
+    "rawValuesNumericallyVerified": true,
+    "crossEngineTolerance": 2e-12,
+    "maxNumericTokenAbsoluteDifference": 5.684341886080802e-14,
+    "flowEnablementExact": true,
+    "graphCurrentPointNumericallyVerified": true,
+    "reportByteExactFromObservedValues": true,
+    "reportMethod": "Canonical serializer structure rebuilt with browser-observed table and calculation values; all observed calculations independently compared with Node using tight cross-engine exponential tolerance.",
+    "reportSourceInputsExact": true,
+    "writingFields": 34,
+    "reloadExact": true,
+    "classReturnExact": true
+  },
+  "productionViewerLayouts": 56,
+  "heatedDefaultViewerLayouts": 16,
+  "notebookLayouts": 3,
+  "graphLayouts": 7,
+  "legacyMigration": {
+    "tablesExact": true,
+    "writingExact": true,
+    "trials": 19,
+    "writingFields": 21,
+    "cells": 3905
+  },
+  "playback": "Complete120s3Dmanual and180s2Dguide, final180sproduction3Dguide, final120sfirst-click heated-default production run; unseeked1x and clean console. Same-camera scientific scene moves11772pixels; glass visibility changes25087pixels. Heat-arrow path positions change during actual cooling.",
+  "default": "Visible1W igniter selected by default so Play heats and establishes the selected reaction. Separate explicit0W cold-control preparation. No hidden parameter change on Play.",
+  "visualization": "Demand-metered finite reservoirs on metallic supports, calibrated mmol amount gauges rather than gas fill levels; reference burner, igniter, removable glass walls and heat-removal fins. Whole/node/fuel/oxygen/cooling camera focuses in3D and diagram crops in2D. Native3Dfuel-valve clicks and2DSVGkeyboard valves preserve earlier material and energy. Amber normalized heat arrows distinguish additional heat loss from reactant flow.",
+  "graph": "Acquired-only analytic reference-node energy, including computed event endpoints and an explicitly illustrative4J threshold. Final53sample path independently checked at150.1s with5.684e-14maxcoordinate difference. Container-based620pxminimum scrolling graph readable across7sizes, keyboard scroll/no page overflow.",
+  "chronology": "600s physical exposure and32control rows enforced. A33rd control is rejected without changing existing history; the partially used32nd row can complete to120s, then advance controls disable while recording remains enabled.",
+  "science": "Canonical CH4+2O2\u2192CO2+2H2O(g) finite-stock analytic event solver unchanged. Material/element/energy accounts, explicit igniter and retained heat, illustrative node capacity/threshold/rate/conductance. No real autoignition, flame temperature, CFD, exhaust chemistry, pressure or firefighting prediction.",
+  "numericPrecision": "Chrome/Node Math.exp/expm1 differ by at most3.5527e-15J in raw observations. Calculated tokens verified to2e-12relative-or-absolute tolerance; max observed difference5.6843e-14. Inputs, formulas, units, notes, provenance exact. Report serializer structure reconstructed with exact browser-observed values and compared byte-for-byte; this is not a claim of cross-engine byte-identical floating-point outputs.",
+  "practical": "Four original tables and analytic interval calculations retained.32actual production cases2920cells1632savedworkings;34writingfieldsreload/classreturn.19legacyrecords3905cells21writingfields exact.",
+  "controls": "Nativecamera/orbit/wheel/exactreset,keyboardburnerfocus,all10inspectionmodes,actual3Dvalveclick,SVGEnter/Space,valveclosurepreservesrawaccounts;labels/glass/material/heatmarkers;recordinggate;fullscreenfallback/notes/exit;both themes.",
+  "validationScope": "32 numeric/report cases preceded added event trace samples, normalized heat markers, chapter-boundary jumps and the1W default selection. No canonical model/record changes. Subsequent final31tests/strictTS/build;9postboundary chapters,full acquired graph,heat marker visibility/motion,full180production3Dguide,56guided+16defaultviewer profiles and full120sfirst-click default tested after relevant refinements.",
+  "build": "Final heated-default build49.06s and scoped strict TypeScript passed; existing chunk advisory.",
+  "preservation": {
+    "legacyHashSlots": 971,
+    "protectedStagedBlobs": 146,
+    "redesign109Through126Unchanged": true,
+    "original127Unchanged": true
+  }
+}

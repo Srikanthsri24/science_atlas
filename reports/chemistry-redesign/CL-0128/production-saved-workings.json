@@ -1,0 +1,4082 @@
+[
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.001 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.0005 = 401.146 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0.0005 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0.0005 + 0 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.001 = 802.292 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0.001 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.001 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.001 / 2) = 0.0005 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.0005 * 1 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.0005 = 401.146 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0.0005 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.001 = 0.002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.0005 + 0 + 0.001 = 0.002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "4 / 1000 = 0.004 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.002, 0.004 / 2) = 0.002 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.002 * 1 = 0.002 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.002 = 0.004 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.004 - 0.004 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.002 = 0.002 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.002 = 0.004 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.002 = 1604.584 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.002 = 0.002 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0.002 + 0 + 0 = 0.002 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.002 = 0.008 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.004 = 0.008 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.004 = 0.008 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.002 + 0 + 0.004 = 0.008 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0.002 / 2) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0 / 2) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0 / 2) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.00001, 0.00001 / 2) = 0.000005 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.000005 * 1 = 0.000005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.000005 = 0.00001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.00001 - 0.000005 = 0.000005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.00001 - 0.00001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.000005 = 0.000005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.000005 = 0.00001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.000005 = 4.0114600000000005 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.00001 = 0.00001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.000005 + 0.000005 + 0 + 0 = 0.00001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.00001 = 0.00004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.000005 + 2 * 0.00001 = 0.00004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.00001 = 0.00002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.000005 + 0 + 0.00001 = 0.00002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00001 - 0.00001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00004 - 0.00004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00002 - 0.00002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.0005 = 0.00075 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.00075 = 0.00125 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.0005 = 259.656 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0 + 0.0005 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.00125 + 2 * 0 + 0.0005 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.001 = 0.0015 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.0015 = 0.0005 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.001 = 519.312 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0.001 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.0005 + 2 * 0 + 0.001 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.001 / 1.5) = 0.0006666666666666666 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.0006666666666666666 * 1 = 0.0006666666666666666 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.0006666666666666666 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0006666666666666666 = 0.0003333333333333334 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0006666666666666666 = 0.0006666666666666666 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0006666666666666666 = 0.0013333333333333333 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.0006666666666666666 = 346.20799999999997 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0003333333333333334 + 0 + 0.0006666666666666666 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0003333333333333334 + 2 * 0.0013333333333333333 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.001 = 0.002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0.0006666666666666666 + 0.0013333333333333333 = 0.002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "4 / 1000 = 0.004 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.002, 0.004 / 1.5) = 0.002 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.002 * 1 = 0.002 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.002 = 0.003 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.004 - 0.003 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.002 = 0.002 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.002 = 0.004 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.002 = 1038.624 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.002 = 0.002 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0.002 + 0 = 0.002 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.002 = 0.008 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.004 = 0.008 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.004 = 0.008 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0 + 0.002 + 0.004 = 0.008 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0.002 / 1.5) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0 / 1.5) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0 / 1.5) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.00001, 0.00001 / 1.5) = 0.0000066666666666666675 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.0000066666666666666675 * 1 = 0.0000066666666666666675 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.0000066666666666666675 = 0.00001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.00001 - 0.0000066666666666666675 = 0.0000033333333333333333 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.00001 - 0.00001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0000066666666666666675 = 0.0000066666666666666675 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0000066666666666666675 = 0.000013333333333333335 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.0000066666666666666675 = 3.4620800000000003 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.00001 = 0.00001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0000033333333333333333 + 0 + 0.0000066666666666666675 + 0 = 0.00001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.00001 = 0.00004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0000033333333333333333 + 2 * 0.000013333333333333335 = 0.00004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.00001 = 0.00002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0.0000066666666666666675 + 0.000013333333333333335 = 0.00002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00001 - 0.00001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00004 - 0.00004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00002 - 0.00002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.0005 = 0.0005 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.0005 = 0.0015 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.0005 = 204.391 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0 + 0 + 0.0005 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.0015 + 2 * 0 + 0 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.001 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.001 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.001 = 408.782 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.001 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.001 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.001 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.001 = 408.782 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.001 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.001 = 0.002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0.002 = 0.002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "4 / 1000 = 0.004 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.002, 0.004 / 1) = 0.002 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.002 * 1 = 0.002 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.002 = 0.002 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.004 - 0.002 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.002 = 0.002 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.002 = 0.004 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.002 = 817.564 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.002 = 0.002 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.002 = 0.002 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.002 = 0.008 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.004 = 0.008 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.004 = 0.008 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0.004 = 0.008 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.002 - 0.002 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.008 - 0.008 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0.002 / 1) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0 / 1) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0 / 1000 = 0 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0, 0 / 1) = 0 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0 * 1 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0 - 0 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0 = 0 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0 = 0 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0 = 0 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0 = 0 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0 = 0 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0 - 0 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "0.01 / 1000 = 0.00001 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.00001, 0.00001 / 1) = 0.00001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.00001 * 1 = 0.00001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.00001 = 0.00001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.00001 - 0.00001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.00001 - 0.00001 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.00001 = 0.00001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.00001 = 0.00002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.00001 = 4.087820000000001 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.00001 = 0.00001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.00001 = 0.00001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.00001 = 0.00004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.00002 = 0.00004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.00001 = 0.00002 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0 + 0 + 0.00002 = 0.00002 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00001 - 0.00001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00004 - 0.00004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.00002 - 0.00002 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.001 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.0005 = 401.146 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0.0005 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0.0005 + 0 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.001 = 802.292 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0.001 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.001 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 2) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.002 = 0 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-393.51 + 2 * (-241.826) - (-74.87) - 2 * 0 = -802.292 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-802.292) * 1000 * 0.001 = 802.292 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0.001 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0 + 2 * 0.001 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.0005 = 0.00075 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.00075 = 0.00125 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.0005 = 259.656 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0 + 0.0005 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.00125 + 2 * 0 + 0.0005 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.001 = 0.0015 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.0015 = 0.0005 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.001 = 519.312 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0.001 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.0005 + 2 * 0 + 0.001 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1.5) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1.5 * 0.001 = 0.0015 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.0015 = 0.0005 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "-110.53 + 2 * (-241.826) - (-74.87) - 1.5 * 0 = -519.312 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-519.312) * 1000 * 0.001 = 519.312 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0.001 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.0005 + 2 * 0 + 0.001 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0 = 0 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0 = 0 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0 = 0.001 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0 = 0.002 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0 = 0 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0 = 0 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0 = 0 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.001 + 0 + 0 + 0 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.001 + 2 * 0 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.002 + 2 * 0 + 0 + 0 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 0.5 = 0.0005 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.0005 = 0.0005 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.0005 = 0.0005 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.0005 = 0.0015 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.0005 = 0.0005 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.0005 = 0.001 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.0005 = 204.391 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0.0005 + 0 + 0 + 0.0005 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0.0005 + 2 * 0.001 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.0015 + 2 * 0 + 0 + 0.001 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.001 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.001 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.001 = 408.782 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.001 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ],
+  [
+    {
+      "formula": "nF = mF / 1000",
+      "substitution": "1 / 1000 = 0.001 mol",
+      "title": "Initial methane"
+    },
+    {
+      "formula": "nO = mO / 1000",
+      "substitution": "2 / 1000 = 0.002 mol",
+      "title": "Initial oxygen"
+    },
+    {
+      "formula": "ξmax = min(nF, nO / r)",
+      "substitution": "min(0.001, 0.002 / 1) = 0.001 mol",
+      "title": "Stoichiometric capacity"
+    },
+    {
+      "formula": "ξ = ξmax × f",
+      "substitution": "0.001 * 1 = 0.001 mol",
+      "title": "Selected reaction extent"
+    },
+    {
+      "formula": "nO,used = r × ξ",
+      "substitution": "1 * 0.001 = 0.001 mol",
+      "title": "Oxygen consumed"
+    },
+    {
+      "formula": "nF,left = nF − ξ",
+      "substitution": "0.001 - 0.001 = 0 mol",
+      "title": "Methane left"
+    },
+    {
+      "formula": "nO,left = nO − rξ",
+      "substitution": "0.002 - 0.001 = 0.001 mol",
+      "title": "Oxygen left"
+    },
+    {
+      "formula": "n(selected C product) = ξ",
+      "substitution": "0.001 = 0.001 mol",
+      "title": "Selected carbon product"
+    },
+    {
+      "formula": "nW = 2ξ",
+      "substitution": "2 * 0.001 = 0.002 mol",
+      "title": "Gas-water product"
+    },
+    {
+      "formula": "ΔH° = hC + 2hW − hF − rhO",
+      "substitution": "0 + 2 * (-241.826) - (-74.87) - 1 * 0 = -408.782 kJ/mol",
+      "title": "Standard reaction reference"
+    },
+    {
+      "formula": "Qrelease = −ΔH° × 1000 × ξ",
+      "substitution": "-(-408.782) * 1000 * 0.001 = 408.782 J",
+      "title": "Positive reference heat release"
+    },
+    {
+      "formula": "nC,before = nF",
+      "substitution": "0.001 = 0.001 mol atoms",
+      "title": "Initial carbon atoms"
+    },
+    {
+      "formula": "nC,after = nF,left + nCO2 + nCO + nC",
+      "substitution": "0 + 0 + 0 + 0.001 = 0.001 mol atoms",
+      "title": "Final carbon atoms"
+    },
+    {
+      "formula": "nH,before = 4nF",
+      "substitution": "4 * 0.001 = 0.004 mol atoms",
+      "title": "Initial hydrogen atoms"
+    },
+    {
+      "formula": "nH,after = 4nF,left + 2nW",
+      "substitution": "4 * 0 + 2 * 0.002 = 0.004 mol atoms",
+      "title": "Final hydrogen atoms"
+    },
+    {
+      "formula": "nO,before = 2nO",
+      "substitution": "2 * 0.002 = 0.004 mol atoms",
+      "title": "Initial oxygen atoms"
+    },
+    {
+      "formula": "nO,after = 2nO,left + 2nCO2 + nCO + nW",
+      "substitution": "2 * 0.001 + 2 * 0 + 0 + 0.002 = 0.004 mol atoms",
+      "title": "Final oxygen atoms"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.001 - 0.001 = 0 mol atoms",
+      "title": "C inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "H inventory residual"
+    },
+    {
+      "formula": "residual = after − before",
+      "substitution": "0.004 - 0.004 = 0 mol atoms",
+      "title": "O inventory residual"
+    }
+  ]
+]

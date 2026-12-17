@@ -1,0 +1,2567 @@
+[
+  {
+    "observation": 1,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.000016666666666666667 = 7.407407407407407e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-8 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0013561155555555553 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0013561155555555553) = 0.03682547427468593 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03682547427468593 = 0.07365094854937186 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03682547427468593 / 8 = 0.004603184284335741 1"
+      }
+    ]
+  },
+  {
+    "observation": 2,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.000016666666666666667 = 7.407407407407407e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-8 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0013561155555555553 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0013561155555555553) = 0.03682547427468593 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03682547427468593 = 0.07365094854937186 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03682547427468593 / 8 = 0.004603184284335741 1"
+      }
+    ]
+  },
+  {
+    "observation": 3,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.01 * 0.01 / 12 = 0.000008333333333333334 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.001 * 0.001 / 12 = 1.6666666666666665e-7 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "1.6666666666666665e-7 + 0.02 * 0.02 = 0.00040016666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 1.6666666666666665e-7 = 7.407407407407407e-10 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.000008333333333333334 = 3.333333333333334e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.000008333333333333334 = 8.533333333333335e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.000008333333333333334 = 0.0000023703703703703703 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-10 + 0.000001777777777777778 + 3.333333333333334e-7 + 8.533333333333335e-7 + 0.0000023703703703703703 + 0.0009985599999999997 = 0.0010038955555555552 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0010038955555555552) = 0.03168431087392552 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03168431087392552 = 0.06336862174785104 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03168431087392552 / 8 = 0.00396053885924069 1"
+      }
+    ]
+  },
+  {
+    "observation": 4,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.01 * 0.01 / 12 = 0.000008333333333333334 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.000016666666666666667 = 7.407407407407407e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.000008333333333333334 = 3.333333333333334e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.000008333333333333334 = 8.533333333333335e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.000008333333333333334 = 0.0000023703703703703703 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-8 + 0.000001777777777777778 + 3.333333333333334e-7 + 8.533333333333335e-7 + 0.0000023703703703703703 + 0.0009985599999999997 = 0.0010039688888888885 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0010039688888888885) = 0.03168546810272634 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03168546810272634 = 0.06337093620545269 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03168546810272634 / 8 = 0.003960683512840793 1"
+      }
+    ]
+  },
+  {
+    "observation": 5,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.4 - (1.4) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.01 * 0.01 / 12 = 0.000008333333333333334 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.1 * 0.1 / 12 = 0.001666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.001666666666666667 + 0.02 * 0.02 = 0.002066666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.001666666666666667 = 0.000007407407407407409 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.000008333333333333334 = 3.333333333333334e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.000008333333333333334 = 8.533333333333335e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.000008333333333333334 = 0.0000023703703703703703 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.000007407407407407409 + 0.000001777777777777778 + 3.333333333333334e-7 + 8.533333333333335e-7 + 0.0000023703703703703703 + 0.0009985599999999997 = 0.001011302222222222 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.001011302222222222) = 0.03180097832177843 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03180097832177843 = 0.06360195664355686 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03180097832177843 / 8 = 0.003975122290222304 1"
+      }
+    ]
+  },
+  {
+    "observation": 6,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121 - (1) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.01 * 0.01 / 12 = 0.000008333333333333334 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 1 * 1 / 12 = 0.16666666666666666 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.16666666666666666 + 0.02 * 0.02 = 0.16706666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.16666666666666666 = 0.0007407407407407407 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.000008333333333333334 = 3.333333333333334e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.000008333333333333334 = 8.533333333333335e-7 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.000008333333333333334 = 0.0000023703703703703703 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.0007407407407407407 + 0.000001777777777777778 + 3.333333333333334e-7 + 8.533333333333335e-7 + 0.0000023703703703703703 + 0.0009985599999999997 = 0.0017446355555555551 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0017446355555555551) = 0.04176883474021696 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.04176883474021696 = 0.08353766948043392 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.04176883474021696 / 8 = 0.00522110434252712 1"
+      }
+    ]
+  },
+  {
+    "observation": 7,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.001 * 0.001 / 12 = 1.6666666666666665e-7 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "1.6666666666666665e-7 + 0.02 * 0.02 = 0.00040016666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 1.6666666666666665e-7 = 7.407407407407407e-10 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-10 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.001356042222222222 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.001356042222222222) = 0.03682447857366377 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03682447857366377 = 0.07364895714732754 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03682447857366377 / 8 = 0.004603059821707971 1"
+      }
+    ]
+  },
+  {
+    "observation": 8,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.000016666666666666667 = 7.407407407407407e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-8 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0013561155555555553 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0013561155555555553) = 0.03682547427468593 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03682547427468593 = 0.07365094854937186 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03682547427468593 / 8 = 0.004603184284335741 1"
+      }
+    ]
+  },
+  {
+    "observation": 9,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.4 - (1.4) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.1 * 0.1 / 12 = 0.001666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.001666666666666667 + 0.02 * 0.02 = 0.002066666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.001666666666666667 = 0.000007407407407407409 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.000007407407407407409 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0013634488888888887 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0013634488888888887) = 0.03692490878646674 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03692490878646674 = 0.07384981757293348 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03692490878646674 / 8 = 0.004615613598308342 1"
+      }
+    ]
+  },
+  {
+    "observation": 10,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121 - (1) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 1 * 1 / 12 = 0.16666666666666666 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.16666666666666666 + 0.02 * 0.02 = 0.16706666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.16666666666666666 = 0.0007407407407407407 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.0007407407407407407 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0020967822222222217 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0020967822222222217) = 0.045790634656250634 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.045790634656250634 = 0.09158126931250127 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.045790634656250634 / 8 = 0.005723829332031329 1"
+      }
+    ]
+  },
+  {
+    "observation": 11,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40 - (0.2) = 39.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25 - (0.2) = 24.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15 - (0.2) = 14.8 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "39.8 * 24.8 * 14.8 / 1000 = 14.608192 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 14.608192 = 8.214568921328526 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8.214568921328526 = 8214.568921328526 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "1 * 1 / 12 = 0.08333333333333333 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.001 * 0.001 / 12 = 1.6666666666666665e-7 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "1.6666666666666665e-7 + 0.02 * 0.02 = 0.00040016666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 14.608192 = 0.06845474101107105 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8.214568921328526 / 39.8 = -0.20639620405348058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8.214568921328526 / 24.8 = -0.33123261779550506 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8.214568921328526 / 14.8 = -0.5550384406303058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8.214568921328526 * (1 / 39.8 + 1 / 24.8 + 1 / 14.8) = 1.0926672624792915 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 1.6666666666666665e-7 = 7.810085944821353e-10 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.02 * 0.02 = 0.000001874420626757125 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.20639620405348058) * (-0.20639620405348058) * 0.08333333333333333 = 0.003549949420640499 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.33123261779550506) * (-0.33123261779550506) * 0.08333333333333333 = 0.009142920590971926 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5550384406303058) * (-0.5550384406303058) * 0.08333333333333333 = 0.02567230588144346 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0926672624792915 * 1.0926672624792915 * 0.0009 = 0.00107452957184459 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.810085944821353e-10 + 0.000001874420626757125 + 0.003549949420640499 + 0.009142920590971926 + 0.02567230588144346 + 0.00107452957184459 = 0.03944158066653583 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.03944158066653583) = 0.1985990449789118 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.1985990449789118 = 0.3971980899578236 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.1985990449789118 / 8.214568921328526 = 0.024176441500571494 1"
+      }
+    ]
+  },
+  {
+    "observation": 12,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40 - (0.2) = 39.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25 - (0.2) = 24.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15 - (0.2) = 14.8 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "39.8 * 24.8 * 14.8 / 1000 = 14.608192 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 14.608192 = 8.214568921328526 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8.214568921328526 = 8214.568921328526 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "1 * 1 / 12 = 0.08333333333333333 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 14.608192 = 0.06845474101107105 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8.214568921328526 / 39.8 = -0.20639620405348058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8.214568921328526 / 24.8 = -0.33123261779550506 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8.214568921328526 / 14.8 = -0.5550384406303058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8.214568921328526 * (1 / 39.8 + 1 / 24.8 + 1 / 14.8) = 1.0926672624792915 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.000016666666666666667 = 7.810085944821354e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.02 * 0.02 = 0.000001874420626757125 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.20639620405348058) * (-0.20639620405348058) * 0.08333333333333333 = 0.003549949420640499 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.33123261779550506) * (-0.33123261779550506) * 0.08333333333333333 = 0.009142920590971926 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5550384406303058) * (-0.5550384406303058) * 0.08333333333333333 = 0.02567230588144346 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0926672624792915 * 1.0926672624792915 * 0.0009 = 0.00107452957184459 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.810085944821354e-8 + 0.000001874420626757125 + 0.003549949420640499 + 0.009142920590971926 + 0.02567230588144346 + 0.00107452957184459 = 0.03944165798638668 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.03944165798638668) = 0.19859923964201545 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.19859923964201545 = 0.3971984792840309 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.19859923964201545 / 8.214568921328526 = 0.02417646519787144 1"
+      }
+    ]
+  },
+  {
+    "observation": 13,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40 - (0.2) = 39.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25 - (0.2) = 24.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15 - (0.2) = 14.8 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.4 - (1.4) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "39.8 * 24.8 * 14.8 / 1000 = 14.608192 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 14.608192 = 8.214568921328526 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8.214568921328526 = 8214.568921328526 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "1 * 1 / 12 = 0.08333333333333333 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.1 * 0.1 / 12 = 0.001666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.001666666666666667 + 0.02 * 0.02 = 0.002066666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 14.608192 = 0.06845474101107105 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8.214568921328526 / 39.8 = -0.20639620405348058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8.214568921328526 / 24.8 = -0.33123261779550506 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8.214568921328526 / 14.8 = -0.5550384406303058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8.214568921328526 * (1 / 39.8 + 1 / 24.8 + 1 / 14.8) = 1.0926672624792915 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.001666666666666667 = 0.000007810085944821355 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.02 * 0.02 = 0.000001874420626757125 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.20639620405348058) * (-0.20639620405348058) * 0.08333333333333333 = 0.003549949420640499 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.33123261779550506) * (-0.33123261779550506) * 0.08333333333333333 = 0.009142920590971926 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5550384406303058) * (-0.5550384406303058) * 0.08333333333333333 = 0.02567230588144346 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0926672624792915 * 1.0926672624792915 * 0.0009 = 0.00107452957184459 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.000007810085944821355 + 0.000001874420626757125 + 0.003549949420640499 + 0.009142920590971926 + 0.02567230588144346 + 0.00107452957184459 = 0.03944938997147206 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.03944938997147206) = 0.198618704988911 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.198618704988911 = 0.397237409977822 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.198618704988911 / 8.214568921328526 = 0.02417883481057808 1"
+      }
+    ]
+  },
+  {
+    "observation": 14,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40 - (0.2) = 39.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25 - (0.2) = 24.8 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15 - (0.2) = 14.8 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121 - (1) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "39.8 * 24.8 * 14.8 / 1000 = 14.608192 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 14.608192 = 8.214568921328526 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8.214568921328526 = 8214.568921328526 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "1 * 1 / 12 = 0.08333333333333333 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 1 * 1 / 12 = 0.16666666666666666 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.16666666666666666 + 0.02 * 0.02 = 0.16706666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 14.608192 = 0.06845474101107105 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8.214568921328526 / 39.8 = -0.20639620405348058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8.214568921328526 / 24.8 = -0.33123261779550506 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8.214568921328526 / 14.8 = -0.5550384406303058 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8.214568921328526 * (1 / 39.8 + 1 / 24.8 + 1 / 14.8) = 1.0926672624792915 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.16666666666666666 = 0.0007810085944821353 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06845474101107105 * 0.06845474101107105 * 0.02 * 0.02 = 0.000001874420626757125 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.20639620405348058) * (-0.20639620405348058) * 0.08333333333333333 = 0.003549949420640499 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.33123261779550506) * (-0.33123261779550506) * 0.08333333333333333 = 0.009142920590971926 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5550384406303058) * (-0.5550384406303058) * 0.08333333333333333 = 0.02567230588144346 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0926672624792915 * 1.0926672624792915 * 0.0009 = 0.00107452957184459 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.0007810085944821353 + 0.000001874420626757125 + 0.003549949420640499 + 0.009142920590971926 + 0.02567230588144346 + 0.00107452957184459 = 0.04022258848000937 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.04022258848000937) = 0.20055569919603225 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.20055569919603225 = 0.4011113983920645 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.20055569919603225 / 8.214568921328526 = 0.024414634671249037 1"
+      }
+    ]
+  },
+  {
+    "observation": 15,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0) = 40.2 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0) = 25.2 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0) = 15.2 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40.2 * 25.2 * 15.2 / 1000 = 15.398208 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15.398208 = 7.793114627364431 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 7.793114627364431 = 7793.114627364431 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0 * 0 = 0 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15.398208 = 0.0649426218947036 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-7.793114627364431 / 40.2 = -0.1938585728200107 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-7.793114627364431 / 25.2 = -0.3092505804509695 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-7.793114627364431 / 15.2 = -0.5127049096950284 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "7.793114627364431 * (1 / 40.2 + 1 / 25.2 + 1 / 15.2) = 1.0158140629660086 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.0649426218947036 * 0.0649426218947036 * 0.000016666666666666667 = 7.029240230930726e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.0649426218947036 * 0.0649426218947036 * 0.02 * 0.02 = 0.000001687017655423374 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.1938585728200107) * (-0.1938585728200107) * 0.0008333333333333335 = 0.000031317621879842833 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.3092505804509695) * (-0.3092505804509695) * 0.0008333333333333335 = 0.00007969660125771797 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5127049096950284) * (-0.5127049096950284) * 0.0008333333333333335 = 0.00021905527035448935 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0158140629660086 * 1.0158140629660086 * 0 = 0 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.029240230930726e-8 + 0.000001687017655423374 + 0.000031317621879842833 + 0.00007969660125771797 + 0.00021905527035448935 + 0 = 0.00033182680354978283 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.00033182680354978283) = 0.018216113843237333 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.018216113843237333 = 0.036432227686474666 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.018216113843237333 / 7.793114627364431 = 0.0023374625825820653 1"
+      }
+    ]
+  },
+  {
+    "observation": 16,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "10 - (0.5) = 9.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "10 - (0.5) = 9.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "10 - (0.5) = 9.5 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "10 - (2) = 8 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "9.5 * 9.5 * 9.5 / 1000 = 0.857375 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "8 / 0.857375 = 9.330806239976672 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 9.330806239976672 = 9330.806239976671 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.1 * 0.1 = 0.010000000000000002 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.1 * 0.1 = 0.010016666666666669 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 0.857375 = 1.166350779997084 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-9.330806239976672 / 9.5 = -0.9821901305238603 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-9.330806239976672 / 9.5 = -0.9821901305238603 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-9.330806239976672 / 9.5 = -0.9821901305238603 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "9.330806239976672 * (1 / 9.5 + 1 / 9.5 + 1 / 9.5) = 2.9465703915715804 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "1.166350779997084 * 1.166350779997084 * 0.000016666666666666667 = 0.00002267290236666344 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "1.166350779997084 * 1.166350779997084 * 0.1 * 0.1 = 0.013603741419998067 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.9821901305238603) * (-0.9821901305238603) * 0.0008333333333333335 = 0.0008039145437487316 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.9821901305238603) * (-0.9821901305238603) * 0.0008333333333333335 = 0.0008039145437487316 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.9821901305238603) * (-0.9821901305238603) * 0.0008333333333333335 = 0.0008039145437487316 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "2.9465703915715804 * 2.9465703915715804 * 0.010000000000000002 = 0.08682277072486298 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "0.00002267290236666344 + 0.013603741419998067 + 0.0008039145437487316 + 0.0008039145437487316 + 0.0008039145437487316 + 0.08682277072486298 = 0.1028609286784739 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.1028609286784739) = 0.3207193924265789 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.3207193924265789 = 0.6414387848531578 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.3207193924265789 / 9.330806239976672 = 0.03437209863521726 1"
+      }
+    ]
+  },
+  {
+    "observation": 17,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "2000 - (-2) = 2002 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "80.5 * 80.5 * 80.5 / 1000 = 521.660125 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "2002 / 521.660125 = 3.837747805623441 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 3.837747805623441 = 3837.7478056234413 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.1 * 0.1 = 0.010000000000000002 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.1 * 0.1 = 0.010016666666666669 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 521.660125 = 0.0019169569458658546 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "3.837747805623441 * (1 / 80.5 + 1 / 80.5 + 1 / 80.5) = 0.1430216573524264 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.0019169569458658546 * 0.0019169569458658546 * 0.000016666666666666667 = 6.124539887172242e-11 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.0019169569458658546 * 0.0019169569458658546 * 0.1 * 0.1 = 3.6747239323033456e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "0.1430216573524264 * 0.1430216573524264 * 0.010000000000000002 = 0.00020455194471834866 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "6.124539887172242e-11 + 3.6747239323033456e-8 + 0.0000018939994881328576 + 0.0000018939994881328576 + 0.0000018939994881328576 + 0.00020455194471834866 = 0.00021027075166746913 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.00021027075166746913) = 0.014500715557084386 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.014500715557084386 = 0.029001431114168773 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.014500715557084386 / 3.837747805623441 = 0.0037784441009480947 1"
+      }
+    ]
+  },
+  {
+    "observation": 18,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "80 - (-0.5) = 80.5 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "2000 - (-2) = 2002 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "80.5 * 80.5 * 80.5 / 1000 = 521.660125 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "2002 / 521.660125 = 3.837747805623441 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 3.837747805623441 = 3837.7478056234413 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0 * 0 = 0 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0 * 0 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 521.660125 = 0.0019169569458658546 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-3.837747805623441 / 80.5 = -0.047673885784142125 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "3.837747805623441 * (1 / 80.5 + 1 / 80.5 + 1 / 80.5) = 0.1430216573524264 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.0019169569458658546 * 0.0019169569458658546 * 0.000016666666666666667 = 6.124539887172242e-11 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.0019169569458658546 * 0.0019169569458658546 * 0 * 0 = 0 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.047673885784142125) * (-0.047673885784142125) * 0.0008333333333333335 = 0.0000018939994881328576 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "0.1430216573524264 * 0.1430216573524264 * 0 = 0 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "6.124539887172242e-11 + 0 + 0.0000018939994881328576 + 0.0000018939994881328576 + 0.0000018939994881328576 + 0 = 0.000005682059709797445 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.000005682059709797445) = 0.0023837071359119276 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.0023837071359119276 = 0.004767414271823855 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.0023837071359119276 / 3.837747805623441 = 0.0006211213598817224 1"
+      }
+    ]
+  },
+  {
+    "observation": 19,
+    "workings": [
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected length",
+        "working": "40.2 - (0.2) = 40 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected width",
+        "working": "25.2 - (0.2) = 25 mm"
+      },
+      {
+        "formula": "d = displayed indication − common zero",
+        "title": "Corrected height",
+        "working": "15.2 - (0.2) = 15 mm"
+      },
+      {
+        "formula": "m = loaded − empty",
+        "title": "Specimen mass",
+        "working": "121.35 - (1.35) = 120 g"
+      },
+      {
+        "formula": "V = L × W × H / 1000",
+        "title": "Rectangular volume",
+        "working": "40 * 25 * 15 / 1000 = 15 cm³"
+      },
+      {
+        "formula": "ρ = m / V",
+        "title": "Density",
+        "working": "120 / 15 = 8 g cm⁻³"
+      },
+      {
+        "formula": "ρSI = 1000ρ",
+        "title": "SI density",
+        "working": "1000 * 8 = 8000 kg m⁻³"
+      },
+      {
+        "formula": "u²(dread) = step² / 12",
+        "title": "Independent length rounding variance",
+        "working": "0.1 * 0.1 / 12 = 0.0008333333333333335 mm²"
+      },
+      {
+        "formula": "u²(z) = uz²",
+        "title": "Common zero variance",
+        "working": "0.03 * 0.03 = 0.0009 mm²"
+      },
+      {
+        "formula": "u²(mround) = 2 step² / 12",
+        "title": "Mass rounding variance",
+        "working": "2 * 0.01 * 0.01 / 12 = 0.000016666666666666667 g²"
+      },
+      {
+        "formula": "u²(m) = u²(mround) + ucal²",
+        "title": "Combined mass variance",
+        "working": "0.000016666666666666667 + 0.02 * 0.02 = 0.0004166666666666667 g²"
+      },
+      {
+        "formula": "c(m) = 1/V",
+        "title": "Mass sensitivity",
+        "working": "1 / 15 = 0.06666666666666667 cm⁻³"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Length sensitivity",
+        "working": "-8 / 40 = -0.2 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Width sensitivity",
+        "working": "-8 / 25 = -0.32 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(d) = −ρ/d",
+        "title": "Height sensitivity",
+        "working": "-8 / 15 = -0.5333333333333333 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "c(z) = ρ(1/L + 1/W + 1/H)",
+        "title": "Shared-zero sensitivity",
+        "working": "8 * (1 / 40 + 1 / 25 + 1 / 15) = 1.0533333333333332 g cm⁻³ mm⁻¹"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Loaded and empty display rounding",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.000016666666666666667 = 7.407407407407407e-8 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Mass calibration standard uncertainty",
+        "working": "0.06666666666666667 * 0.06666666666666667 * 0.02 * 0.02 = 0.000001777777777777778 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Length display rounding",
+        "working": "(-0.2) * (-0.2) * 0.0008333333333333335 = 0.00003333333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Width display rounding",
+        "working": "(-0.32) * (-0.32) * 0.0008333333333333335 = 0.00008533333333333335 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Height display rounding",
+        "working": "(-0.5333333333333333) * (-0.5333333333333333) * 0.0008333333333333335 = 0.0002370370370370371 g² cm⁻⁶"
+      },
+      {
+        "formula": "variance contribution = sensitivity² × input variance",
+        "title": "Shared length zero correction",
+        "working": "1.0533333333333332 * 1.0533333333333332 * 0.0009 = 0.0009985599999999997 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc² = sum of independent-source contributions",
+        "title": "Combined density variance",
+        "working": "7.407407407407407e-8 + 0.000001777777777777778 + 0.00003333333333333335 + 0.00008533333333333335 + 0.0002370370370370371 + 0.0009985599999999997 = 0.0013561155555555553 g² cm⁻⁶"
+      },
+      {
+        "formula": "uc = √(uc²)",
+        "title": "Combined standard uncertainty",
+        "working": "sqrt(0.0013561155555555553) = 0.03682547427468593 g cm⁻³"
+      },
+      {
+        "formula": "U = k uc; selected k=2",
+        "title": "Expanded uncertainty",
+        "working": "2 * 0.03682547427468593 = 0.07365094854937186 g cm⁻³"
+      },
+      {
+        "formula": "urel = uc / ρ",
+        "title": "Relative standard uncertainty",
+        "working": "0.03682547427468593 / 8 = 0.004603184284335741 1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4657 @@
+[
+  {
+    "index": 0,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0) * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 33.42138016205674 = 20.052828097234045 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "20.052828097234045 + 9 = 29.052828097234045 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 33.42138016205674 = 13.368552064822698 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "20.052828097234045 / 0.6 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 20.052828097234045 / 36.666666666666664 = 54.68953117427468 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 29.052828097234045 / 36.666666666666664 = 79.23498571972922 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.007465858083766799 + 0 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0) * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 1.7426051663251663 = 1.0455630997950998 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.0455630997950998 + 9 = 10.0455630997951 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 1.7426051663251663 = 0.6970420665300665 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.0455630997950998 / 0.6 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.0455630997950998 / 36.666666666666664 = 2.8515357267139088 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 10.0455630997951 / 36.666666666666664 = 27.396990272168452 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "9.417645335842487 + 0 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 60) = 0.0000614421235332821 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0.08 * 60)) = 0.007404415960233517 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 33.42138016205674 = 30.07924214585107 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "30.07924214585107 + 3 = 33.07924214585107 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 33.42138016205674 = 3.3421380162056735 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "30.07924214585107 / 0.9 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 30.07924214585107 / 36.666666666666664 = 82.03429676141201 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 33.07924214585107 / 36.666666666666664 = 90.2161149432302 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0000614421235332821 + 0.007404415960233517 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 60) = 0.07750483891136692 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0.08 * 60)) = 9.34014049693112 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 1.7426051663251663 = 1.5683446496926496 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.5683446496926496 + 3 = 4.56834464969265 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 1.7426051663251663 = 0.1742605166325166 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.5683446496926496 / 0.9 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.5683446496926496 / 36.666666666666664 = 4.277303590070862 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.56834464969265 / 36.666666666666664 = 12.459121771889045 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.07750483891136692 + 9.34014049693112 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 60) = 0.0000614421235332821 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0.08 * 60)) = 0.007404415960233517 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 33.42138016205674 = 30.07924214585107 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "30.07924214585107 + 3 = 33.07924214585107 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 33.42138016205674 = 3.3421380162056735 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "30.07924214585107 / 0.9 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 30.07924214585107 / 36.666666666666664 = 82.03429676141201 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 33.07924214585107 / 36.666666666666664 = 90.2161149432302 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0000614421235332821 + 0.007404415960233517 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 60) = 0.07750483891136692 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0.08 * 60)) = 9.34014049693112 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 1.7426051663251663 = 1.5683446496926496 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.5683446496926496 + 3 = 4.56834464969265 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 1.7426051663251663 = 0.1742605166325166 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.5683446496926496 / 0.9 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.5683446496926496 / 36.666666666666664 = 4.277303590070862 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.56834464969265 / 36.666666666666664 = 12.459121771889045 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.07750483891136692 + 9.34014049693112 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.12 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 60) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 60) = 0.0012340980408667955 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 60) * (-expm1(-0.15 * 60)) = 9.998765901959134 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "60 * exp(-0 * 60) = 60 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 3 = 3 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 3 / 36.666666666666664 = 8.181818181818182 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0012340980408667955 + 9.998765901959134 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 60)) = 99.98765901959133 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.001 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 60) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 60) = 0.0012340980408667955 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 60) * (-expm1(-0.15 * 60)) = 9.998765901959134 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "60 * exp(-0 * 60) = 60 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 3 = 3 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 3 / 36.666666666666664 = 8.181818181818182 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0012340980408667955 + 9.998765901959134 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 60)) = 99.98765901959133 %"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0) * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 33.42138016205674 = 30.07924214585107 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "30.07924214585107 + 3 = 33.07924214585107 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 33.42138016205674 = 3.3421380162056735 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "30.07924214585107 / 0.9 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 30.07924214585107 / 36.666666666666664 = 82.03429676141201 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 33.07924214585107 / 36.666666666666664 = 90.2161149432302 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.007465858083766799 + 0 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0) * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 1.7426051663251663 = 1.5683446496926496 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.5683446496926496 + 3 = 4.56834464969265 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 1.7426051663251663 = 0.1742605166325166 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.5683446496926496 / 0.9 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.5683446496926496 / 36.666666666666664 = 4.277303590070862 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.56834464969265 / 36.666666666666664 = 12.459121771889045 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "9.417645335842487 + 0 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 60) = 0.0000614421235332821 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0.08 * 60)) = 0.007404415960233517 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 33.42138016205674 = 20.052828097234045 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "20.052828097234045 + 9 = 29.052828097234045 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 33.42138016205674 = 13.368552064822698 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "20.052828097234045 / 0.6 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 20.052828097234045 / 36.666666666666664 = 54.68953117427468 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 29.052828097234045 / 36.666666666666664 = 79.23498571972922 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0000614421235332821 + 0.007404415960233517 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 60) = 0.07750483891136692 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0.08 * 60)) = 9.34014049693112 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 1.7426051663251663 = 1.0455630997950998 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.0455630997950998 + 9 = 10.0455630997951 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 1.7426051663251663 = 0.6970420665300665 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.0455630997950998 / 0.6 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.0455630997950998 / 36.666666666666664 = 2.8515357267139088 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 10.0455630997951 / 36.666666666666664 = 27.396990272168452 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.07750483891136692 + 9.34014049693112 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "0 * exp(-0.12 * 60) = 0 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "0 * exp(-(0.12 + 0.08) * 60) = 0 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "0 * exp(-0.12 * 60) * (-expm1(-0.08 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "0 * (-expm1(-0.12 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 0 * 1.828358915702332 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 9 = 9 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.6 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0 + 0.03 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0 + 0 + 0 + 0 = 0 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "0 * exp(-0.001 * 60) = 0 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "0 * exp(-(0.001 + 0.08) * 60) = 0 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "0 * exp(-0.001 * 60) * (-expm1(-0.08 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "0 * (-expm1(-0.001 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 0 * 26.774677426298698 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 9 = 9 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.6 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 0 + 0.03 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0 + 0 + 0 + 0 = 0 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "Undefined: no initial material carbon = Undefined %"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.08 = 0.08 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "20 * exp(-0.12 * 60) = 0.014931716167533597 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "20 * exp(-(0.12 + 0.3) * 60) = 2.2740973478533477e-10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "20 * exp(-0.12 * 60) * (-expm1(-0.3 * 60)) = 0.014931715940123862 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "20 * (-expm1(-0.12 * 60)) = 19.985068283832465 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.08 = 0.039999999999999994 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.08 * 60) * (-expm1(-0.039999999999999994 * 60)) / 0.039999999999999994 = 0.18707903101608378 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.6 * 0.12 * 20 * 0.18707903101608378 = 0.26939380466316065 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "19.985068283832465 - 0.26939380466316065 = 19.715674479169305 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "19.715674479169305 * (44 / 12) = 72.29080642362078 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "20 * (44 / 12) = 73.33333333333333 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.5 * 72.29080642362078 = 36.14540321181039 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.2 * 60 = 12 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "36.14540321181039 + 12 = 48.14540321181039 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.5) * 72.29080642362078 = 36.14540321181039 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "36.14540321181039 / 0.5 = 72.29080642362078 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 19.715674479169305 / 20 = 98.57837239584653 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 36.14540321181039 / 73.33333333333333 = 49.289186197923264 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 48.14540321181039 / 73.33333333333333 = 65.65282256155963 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.6) * 0.12 * 0.014931716167533597 + 0.08 * 0.26939380466316065 = 0.022268226749094466 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "2.2740973478533477e-10 + 0.014931715940123862 + 0.26939380466316065 + 19.715674479169305 = 20 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "20 - 20 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.3 * 60)) = 99.99999847700202 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.08 = 0.08 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "20 * exp(-0.001 * 60) = 18.835290671684973 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "20 * exp(-(0.001 + 0.3) * 60) = 2.868610954155373e-7 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "20 * exp(-0.001 * 60) * (-expm1(-0.3 * 60)) = 18.835290384823878 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "20 * (-expm1(-0.001 * 60)) = 1.1647093283150258 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.08 - 0.001 = 0.079 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.079 * 60)) / 0.079 = 11.816896032091503 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.6 * 0.001 * 20 * 11.816896032091503 = 0.141802752385098 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "1.1647093283150258 - 0.141802752385098 = 1.0229065759299278 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "1.0229065759299278 * (44 / 12) = 3.750657445076402 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "20 * (44 / 12) = 73.33333333333333 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.5 * 3.750657445076402 = 1.875328722538201 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.2 * 60 = 12 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.875328722538201 + 12 = 13.875328722538201 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.5) * 3.750657445076402 = 1.875328722538201 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.875328722538201 / 0.5 = 3.750657445076402 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 1.0229065759299278 / 20 = 5.114532879649639 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.875328722538201 / 73.33333333333333 = 2.5572664398248195 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 13.875328722538201 / 73.33333333333333 = 18.920902803461185 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.6) * 0.001 * 18.835290671684973 + 0.08 * 0.141802752385098 = 0.01887833645948183 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "2.868610954155373e-7 + 18.835290384823878 + 0.141802752385098 + 1.0229065759299278 = 19.999999999999996 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "19.999999999999996 - 20 = -3.552713678800501e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.3 * 60)) = 99.99999847700202 %"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "20 * exp(-0.12 * 60) = 0.014931716167533597 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "20 * exp(-(0.12 + 0) * 60) = 0.014931716167533597 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "20 * exp(-0.12 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "20 * (-expm1(-0.12 * 60)) = 19.985068283832465 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0 = 0.12 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0 * 60) * (-expm1(-0.12 * 60)) / 0.12 = 8.327111784930194 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0 * 19.985068283832465 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "19.985068283832465 - 0 = 19.985068283832465 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "19.985068283832465 * (44 / 12) = 73.2785837073857 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "20 * (44 / 12) = 73.33333333333333 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "1 * 73.2785837073857 = 73.2785837073857 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0 * 60 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "73.2785837073857 + 0 = 73.2785837073857 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 1) * 73.2785837073857 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "73.2785837073857 / 1 = 73.2785837073857 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 19.985068283832465 / 20 = 99.92534141916232 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 73.2785837073857 / 73.33333333333333 = 99.92534141916234 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 73.2785837073857 / 73.33333333333333 = 99.92534141916234 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0) * 0.12 * 0.014931716167533597 + 0 * 0 = 0.0017918059401040316 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.014931716167533597 + 0 + 0 + 19.985068283832465 = 20 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "20 - 20 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "20 * exp(-0.001 * 60) = 18.835290671684973 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "20 * exp(-(0.001 + 0) * 60) = 18.835290671684973 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "20 * exp(-0.001 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "20 * (-expm1(-0.001 * 60)) = 1.1647093283150258 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.001 - 0 = 0.001 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0 * 60) * (-expm1(-0.001 * 60)) / 0.001 = 58.23546641575128 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0 * 1.1647093283150258 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "1.1647093283150258 - 0 = 1.1647093283150258 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "1.1647093283150258 * (44 / 12) = 4.270600870488428 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "20 * (44 / 12) = 73.33333333333333 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "1 * 4.270600870488428 = 4.270600870488428 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0 * 60 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "4.270600870488428 + 0 = 4.270600870488428 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 1) * 4.270600870488428 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "4.270600870488428 / 1 = 4.270600870488428 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 1.1647093283150258 / 20 = 5.823546641575129 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 4.270600870488428 / 73.33333333333333 = 5.823546641575129 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.270600870488428 / 73.33333333333333 = 5.823546641575129 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0) * 0.001 * 18.835290671684973 + 0 * 0 = 0.018835290671684973 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "18.835290671684973 + 0 + 0 + 1.1647093283150258 = 20 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "20 - 20 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 60) = 0.0000614421235332821 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0.08 * 60)) = 0.007404415960233517 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.001 = 0.119 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.119 * 60)) / 0.119 = 7.907713846856068 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 7.907713846856068 = 3.7957026464909127 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 3.7957026464909127 = 6.19683149542532 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "6.19683149542532 * (44 / 12) = 22.721715483226173 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 22.721715483226173 = 20.449543934903556 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "20.449543934903556 + 3 = 23.449543934903556 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 22.721715483226173 = 2.272171548322617 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "20.449543934903556 / 0.9 = 22.721715483226173 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 6.19683149542532 / 10 = 61.9683149542532 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 20.449543934903556 / 36.666666666666664 = 55.77148345882789 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 23.449543934903556 / 36.666666666666664 = 63.95330164064607 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.001 * 3.7957026464909127 = 0.004333244428522122 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0000614421235332821 + 0.007404415960233517 + 3.7957026464909127 + 6.19683149542532 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 60) = 0.07750483891136692 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0.08 * 60)) = 9.34014049693112 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.001 - 0.001 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "60 * exp(-0.001 * 60) = 56.505872015054926 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 56.505872015054926 = 0.2260234880602197 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.2260234880602197 = 0.3563311760972932 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.3563311760972932 * (44 / 12) = 1.306547645690075 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 1.306547645690075 = 1.1758928811210676 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 60 = 3 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.1758928811210676 + 3 = 4.175892881121068 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 1.306547645690075 = 0.1306547645690075 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.1758928811210676 / 0.9 = 1.306547645690075 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.3563311760972932 / 10 = 3.5633117609729323 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.1758928811210676 / 36.666666666666664 = 3.206980584875639 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.175892881121068 / 36.666666666666664 = 11.388798766693823 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.001 * 0.2260234880602197 = 0.005876610689565711 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.07750483891136692 + 9.34014049693112 + 0.2260234880602197 + 0.3563311760972932 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 60)) = 99.17702529509799 %"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 0) * (-expm1(-0.08 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 0) * (-expm1(-0.09 * 0)) / 0.09 = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 10 + 0.03 * 0 = 0.72 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 0)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 0) * (-expm1(-0.08 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 0) * (-expm1(-0.028999999999999998 * 0)) / 0.028999999999999998 = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 10 + 0.03 * 0 = 0.005999999999999999 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 0)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 30) = 0.2732372244729257 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 30) = 0.024787521766663587 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 30) * (-expm1(-0.08 * 30)) = 0.24844970270626213 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 30)) = 9.726762775527074 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 30) * (-expm1(-0.09 * 30)) / 0.09 = 4.213843747703407 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 4.213843747703407 = 2.0226449988976354 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.726762775527074 - 2.0226449988976354 = 7.704117776629439 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "7.704117776629439 * (44 / 12) = 28.248431847641275 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 28.248431847641275 = 25.423588662877147 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 30 = 1.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "25.423588662877147 + 1.5 = 26.923588662877147 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 28.248431847641275 = 2.8248431847641267 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "25.423588662877147 / 0.9 = 28.248431847641275 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 7.704117776629439 / 10 = 77.04117776629438 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 25.423588662877147 / 36.666666666666664 = 69.33705998966495 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 26.923588662877147 / 36.666666666666664 = 73.42796908057404 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.2732372244729257 + 0.03 * 2.0226449988976354 = 0.0803524301289797 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.024787521766663587 + 0.24844970270626213 + 2.0226449988976354 + 7.704117776629439 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 30)) = 90.92820467105875 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 30) = 9.70445533548508 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 30) = 0.8803683258237255 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 30) * (-expm1(-0.08 * 30)) = 8.824087009661357 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 30)) = 0.29554466451491823 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 30) * (-expm1(-0.028999999999999998 * 30)) / 0.028999999999999998 = 19.44399564854859 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 19.44399564854859 = 0.07777598259419437 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.29554466451491823 - 0.07777598259419437 = 0.21776868192072385 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.21776868192072385 * (44 / 12) = 0.798485167042654 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0.798485167042654 = 0.7186366503383886 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 30 = 1.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0.7186366503383886 + 1.5 = 2.2186366503383885 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0.798485167042654 = 0.07984851670426539 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0.7186366503383886 / 0.9 = 0.798485167042654 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.21776868192072385 / 10 = 2.1776868192072385 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0.7186366503383886 / 36.666666666666664 = 1.9599181372865144 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 2.2186366503383885 / 36.666666666666664 = 6.0508272281956055 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.70445533548508 + 0.03 * 0.07777598259419437 = 0.008155952679116878 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.8803683258237255 + 8.824087009661357 + 0.07777598259419437 + 0.21776868192072385 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 30)) = 90.92820467105875 %"
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 59) = 0.00841773148378549 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0.08) * 59) = 0.00007504557915076859 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 59) * (-expm1(-0.08 * 59)) = 0.008342685904634722 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 59)) = 9.991582268516215 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 59) * (-expm1(-0.09 * 59)) / 0.09 = 1.8832357297447877 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.8832357297447877 = 0.903953150277498 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.991582268516215 - 0.903953150277498 = 9.087629118238716 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.087629118238716 * (44 / 12) = 33.32130676687529 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 33.32130676687529 = 29.98917609018776 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 59 = 2.95 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "29.98917609018776 + 2.95 = 32.939176090187765 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 33.32130676687529 = 3.332130676687528 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "29.98917609018776 / 0.9 = 33.32130676687529 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.087629118238716 / 10 = 90.87629118238716 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 29.98917609018776 / 36.666666666666664 = 81.78866206414844 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 32.939176090187765 / 36.666666666666664 = 89.834116609603 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.00841773148378549 + 0.03 * 0.903953150277498 = 0.027724671175157495 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.00007504557915076859 + 0.008342685904634722 + 0.903953150277498 + 9.087629118238716 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 59)) = 99.10848214515605 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 59) = 9.427067691570997 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0.08) * 59) = 0.08404399165858131 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 59) * (-expm1(-0.08 * 59)) = 9.343023699912415 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 59)) = 0.5729323084290026 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 59) * (-expm1(-0.028999999999999998 * 59)) / 0.028999999999999998 = 26.633578632127254 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.633578632127254 = 0.10653431452850902 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5729323084290026 - 0.10653431452850902 = 0.4663979939004935 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4663979939004935 * (44 / 12) = 1.710125977635143 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 1.710125977635143 = 1.5391133798716288 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 59 = 2.95 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.5391133798716288 + 2.95 = 4.489113379871629 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 1.710125977635143 = 0.17101259776351427 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.5391133798716288 / 0.9 = 1.710125977635143 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4663979939004935 / 10 = 4.663979939004935 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.5391133798716288 / 36.666666666666664 = 4.197581945104442 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.489113379871629 / 36.666666666666664 = 12.243036490558989 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.427067691570997 + 0.03 * 0.10653431452850902 = 0.008852270050797868 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.08404399165858131 + 9.343023699912415 + 0.10653431452850902 + 0.4663979939004935 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.08 * 59)) = 99.10848214515605 %"
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.12 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 0) * (-expm1(-0.15 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "0 * exp(-0 * 0) = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 0)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.001 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 0) * (-expm1(-0.15 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "0 * exp(-0 * 0) = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 0)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.12 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 30) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 30) = 0.11108996538242306 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 30) * (-expm1(-0.15 * 30)) = 9.888910034617577 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 30)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "30 * exp(-0 * 30) = 30 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 30 = 1.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 1.5 = 1.5 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 1.5 / 36.666666666666664 = 4.090909090909091 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.11108996538242306 + 9.888910034617577 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 30)) = 98.88910034617578 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.001 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 30) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 30) = 0.11108996538242306 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 30) * (-expm1(-0.15 * 30)) = 9.888910034617577 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 30)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "30 * exp(-0 * 30) = 30 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 30 = 1.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 1.5 = 1.5 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 1.5 / 36.666666666666664 = 4.090909090909091 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.11108996538242306 + 9.888910034617577 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 30)) = 98.88910034617578 %"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.12 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 59) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 59) = 0.0014338173627629317 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 59) * (-expm1(-0.15 * 59)) = 9.998566182637237 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 59)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "59 * exp(-0 * 59) = 59 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 59 = 2.95 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 2.95 = 2.95 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 2.95 / 36.666666666666664 = 8.045454545454547 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0014338173627629317 + 9.998566182637237 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 59)) = 99.98566182637238 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "0 * 0.001 = 0 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "0 * 0.03 = 0 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0 * 59) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0 + 0.15) * 59) = 0.0014338173627629317 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0 * 59) * (-expm1(-0.15 * 59)) = 9.998566182637237 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0 * 59)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0 - 0 = 0 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "59 * exp(-0 * 59) = 59 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.9 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.05 * 59 = 2.95 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 2.95 = 2.95 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.9) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.9 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 2.95 / 36.666666666666664 = 8.045454545454547 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0 * 10 + 0 * 0 = 0 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.0014338173627629317 + 9.998566182637237 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0.15 * 59)) = 99.98566182637238 %"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 0) * (-expm1(-0 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 0) * (-expm1(-0.09 * 0)) / 0.09 = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.6 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 10 + 0.03 * 0 = 0.72 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 0)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0) * 0) = 10 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 0) * (-expm1(-0 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 0)) = 0 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 0) * (-expm1(-0.028999999999999998 * 0)) / 0.028999999999999998 = 0 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 0 = 0 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0 - 0 = 0 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0 * (44 / 12) = 0 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0 + 0 = 0 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 0 = 0 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0 / 0.6 = 0 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0 / 10 = 0 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 0 / 36.666666666666664 = 0 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 10 + 0.03 * 0 = 0.005999999999999999 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "10 + 0 + 0 + 0 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 0)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 30) = 0.2732372244729257 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0) * 30) = 0.2732372244729257 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 30) * (-expm1(-0 * 30)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 30)) = 9.726762775527074 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 30) * (-expm1(-0.09 * 30)) / 0.09 = 4.213843747703407 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 4.213843747703407 = 2.0226449988976354 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.726762775527074 - 2.0226449988976354 = 7.704117776629439 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "7.704117776629439 * (44 / 12) = 28.248431847641275 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 28.248431847641275 = 16.949059108584763 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 30 = 4.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "16.949059108584763 + 4.5 = 21.449059108584763 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 28.248431847641275 = 11.29937273905651 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "16.949059108584763 / 0.6 = 28.248431847641275 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 7.704117776629439 / 10 = 77.04117776629438 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 16.949059108584763 / 36.666666666666664 = 46.22470665977663 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 21.449059108584763 / 36.666666666666664 = 58.49743393250391 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.2732372244729257 + 0.03 * 2.0226449988976354 = 0.0803524301289797 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.2732372244729257 + 0 + 2.0226449988976354 + 7.704117776629439 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 30)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 30) = 9.70445533548508 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0) * 30) = 9.70445533548508 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 30) * (-expm1(-0 * 30)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 30)) = 0.29554466451491823 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 30) * (-expm1(-0.028999999999999998 * 30)) / 0.028999999999999998 = 19.44399564854859 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 19.44399564854859 = 0.07777598259419437 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.29554466451491823 - 0.07777598259419437 = 0.21776868192072385 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.21776868192072385 * (44 / 12) = 0.798485167042654 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 0.798485167042654 = 0.4790911002255924 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 30 = 4.5 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "0.4790911002255924 + 4.5 = 4.979091100225593 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 0.798485167042654 = 0.3193940668170616 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "0.4790911002255924 / 0.6 = 0.798485167042654 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.21776868192072385 / 10 = 2.1776868192072385 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 0.4790911002255924 / 36.666666666666664 = 1.306612091524343 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 4.979091100225593 / 36.666666666666664 = 13.579339364251616 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.70445533548508 + 0.03 * 0.07777598259419437 = 0.008155952679116878 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "9.70445533548508 + 0 + 0.07777598259419437 + 0.21776868192072385 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 30)) = 0 %"
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "workings": [
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.12 = 0.12 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.12 * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.12 + 0) * 60) = 0.007465858083766799 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.12 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.12 * 60)) = 9.992534141916233 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.12 - 0.03 = 0.09 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.03 * 60) * (-expm1(-0.09 * 60)) / 0.09 = 1.828358915702332 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.12 * 10 * 1.828358915702332 = 0.8776122795371194 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "9.992534141916233 - 0.8776122795371194 = 9.114921862379113 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "9.114921862379113 * (44 / 12) = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 33.42138016205674 = 20.052828097234045 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "20.052828097234045 + 9 = 29.052828097234045 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 33.42138016205674 = 13.368552064822698 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "20.052828097234045 / 0.6 = 33.42138016205674 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 9.114921862379113 / 10 = 91.14921862379113 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 20.052828097234045 / 36.666666666666664 = 54.68953117427468 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 29.052828097234045 / 36.666666666666664 = 79.23498571972922 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.12 * 0.007465858083766799 + 0.03 * 0.8776122795371194 = 0.02686591016814479 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "0.007465858083766799 + 0 + 0.8776122795371194 + 9.114921862379113 = 9.999999999999998 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "9.999999999999998 - 10 = -1.7763568394002505e-15 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      },
+      {
+        "formula": "k = a k0",
+        "title": "Effective substrate uptake rate",
+        "working": "1 * 0.001 = 0.001 1/day"
+      },
+      {
+        "formula": "d = a d0",
+        "title": "Effective biomass turnover",
+        "working": "1 * 0.03 = 0.03 1/day"
+      },
+      {
+        "formula": "S = C0 exp(−kt)",
+        "title": "Remaining material substrate",
+        "working": "10 * exp(-0.001 * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cc = C0 exp(−(k+f)t)",
+        "title": "Coarse substrate carbon",
+        "working": "10 * exp(-(0.001 + 0) * 60) = 9.417645335842487 mg C"
+      },
+      {
+        "formula": "Cf = C0 exp(−kt) [1−exp(−ft)]",
+        "title": "Fine substrate carbon",
+        "working": "10 * exp(-0.001 * 60) * (-expm1(-0 * 60)) = 0 mg C"
+      },
+      {
+        "formula": "U = C0 [1−exp(−kt)]",
+        "title": "Biologically consumed substrate",
+        "working": "10 * (-expm1(-0.001 * 60)) = 0.5823546641575129 mg C"
+      },
+      {
+        "formula": "g = |d−k|",
+        "title": "Absolute difference of biological rates",
+        "working": "0.03 - 0.001 = 0.028999999999999998 1/day"
+      },
+      {
+        "formula": "J = exp(−min(k,d)t) [1−exp(−|d−k|t)]/|d−k|; J=t exp(−kt) when k=d",
+        "title": "Biomass survival convolution",
+        "working": "exp(-0.001 * 60) * (-expm1(-0.028999999999999998 * 60)) / 0.028999999999999998 = 26.774677426298698 day"
+      },
+      {
+        "formula": "B = Y k C0 J; when d=0, B=YU",
+        "title": "Carbon retained in new biomass",
+        "working": "0.4 * 0.001 * 10 * 26.774677426298698 = 0.10709870970519479 mg C"
+      },
+      {
+        "formula": "R = U−B",
+        "title": "Respiratory carbon",
+        "working": "0.5823546641575129 - 0.10709870970519479 = 0.4752559544523181 mg C"
+      },
+      {
+        "formula": "mCO2 = R × 44/12; approximate classroom molar masses",
+        "title": "Material-derived carbon dioxide",
+        "working": "0.4752559544523181 * (44 / 12) = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "ThCO2 = C0 × 44/12",
+        "title": "Theoretical total carbon dioxide",
+        "working": "10 * (44 / 12) = 36.666666666666664 mg CO2"
+      },
+      {
+        "formula": "N = η mCO2",
+        "title": "Captured sample carbon dioxide",
+        "working": "0.6 * 1.7426051663251663 = 1.0455630997950998 mg CO2"
+      },
+      {
+        "formula": "Z = b t",
+        "title": "Matched background contribution",
+        "working": "0.15 * 60 = 9 mg CO2"
+      },
+      {
+        "formula": "G = N+Z",
+        "title": "Gross trap account",
+        "working": "1.0455630997950998 + 9 = 10.0455630997951 mg CO2"
+      },
+      {
+        "formula": "E = (1−η)mCO2",
+        "title": "Sample carbon dioxide not captured",
+        "working": "(1 - 0.6) * 1.7426051663251663 = 0.6970420665300665 mg CO2"
+      },
+      {
+        "formula": "mCO2 = (G−Z)/η = N/η; preserve the sample channel before rounded subtraction",
+        "title": "Blank and capture correction",
+        "working": "1.0455630997950998 / 0.6 = 1.7426051663251663 mg CO2"
+      },
+      {
+        "formula": "100 R/C0; biomass is not respiratory CO2",
+        "title": "Carbon mineralization percentage",
+        "working": "100 * 0.4752559544523181 / 10 = 4.752559544523181 %"
+      },
+      {
+        "formula": "100 N/ThCO2",
+        "title": "Blank-corrected but capture-uncorrected percentage",
+        "working": "100 * 1.0455630997950998 / 36.666666666666664 = 2.8515357267139088 %"
+      },
+      {
+        "formula": "100 G/ThCO2; background can bias this above 100%",
+        "title": "Uncorrected gross percentage",
+        "working": "100 * 10.0455630997951 / 36.666666666666664 = 27.396990272168452 %"
+      },
+      {
+        "formula": "R′ = (1−Y)kS+dB",
+        "title": "Instantaneous respiratory carbon rate",
+        "working": "(1 - 0.4) * 0.001 * 9.417645335842487 + 0.03 * 0.10709870970519479 = 0.008863548492661334 mg C/day"
+      },
+      {
+        "formula": "Caccounted = Cc+Cf+B+R",
+        "title": "Material carbon conservation",
+        "working": "9.417645335842487 + 0 + 0.10709870970519479 + 0.4752559544523181 = 10 mg C"
+      },
+      {
+        "formula": "ε = Caccounted−C0; floating display roundoff may remain",
+        "title": "Carbon balance residual",
+        "working": "10 - 10 = 0 mg C"
+      },
+      {
+        "formula": "100 Cf/S = 100 [1−exp(−ft)]; not mineralization",
+        "title": "Fine fraction of remaining substrate",
+        "working": "100 * (-expm1(-0 * 60)) = 0 %"
+      }
+    ]
+  }
+]
