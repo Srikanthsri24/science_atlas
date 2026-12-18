@@ -1,0 +1,51 @@
+{
+  "inputs": [
+    {
+      "label": "Initial pH",
+      "value": "13"
+    },
+    {
+      "label": "Reference pH",
+      "value": "7"
+    },
+    {
+      "label": "Initial sample volume /mL",
+      "value": "10"
+    },
+    {
+      "label": "Planned pure water /mL",
+      "value": "900"
+    },
+    {
+      "label": "Concentration practical position",
+      "value": "240"
+    }
+  ],
+  "naive": [
+    {
+      "id": "initial",
+      "pH": "13",
+      "x": "120",
+      "y": "498"
+    },
+    {
+      "id": "reference",
+      "pH": "7",
+      "x": "190",
+      "y": "294"
+    },
+    {
+      "id": "current",
+      "pH": "11.040958611274865",
+      "x": "260",
+      "y": "431.39259278334544"
+    },
+    {
+      "id": "naive",
+      "pH": "14.959041392321094",
+      "x": "330",
+      "y": "564.6074073389173"
+    }
+  ],
+  "probe": "Re-equilibrate waterpH 11.040958611 · pOH 2.9590413887H 9.0999999247e-12 · OH 0.001098901108 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1.0989010989e-15 mol/L · pH 14.959041392At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model."
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "Internal engineering and model verification; not independent expert certification or official board mapping",
+  "reviewed": "originalmodel/geometry/record/lab/viewer/CSS, reused immutable161constants/layoutandtag, prior internal primaryreference notes",
+  "referenceNotes": "reports/chemistry-expansion/CL-0162/research-notes.md",
+  "independentDefault": {
+    "initialMl": 232.8049533082907,
+    "targetMl": 299.3206542535166,
+    "slopeMlPerK": 0.831446261815324,
+    "targetWorkJ": 6.651570094522592,
+    "targetInternalEnergyJ": 9.977355141783889,
+    "targetHeatJ": 16.62892523630648
+  },
+  "limits": "monatomicideal-gas Cp5R/2andCv3R/2 optionalextension; prescribedbath andidealpressurecontroller, notheatrate/moleculardynamics/equipmentinference",
+  "keyChecks": "500variedstates; kelvin/Celsius distinctions; NAfinitequotientforzerochangeversus validanalytic1/T0; fixedpressure/forces,commonphysicalscale,returnenergyclosure andheatcue direction; target120/cycle180 release"
+}

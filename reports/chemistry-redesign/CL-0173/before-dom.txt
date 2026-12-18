@@ -1,0 +1,169 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Class 10 chemistry":
+    - /url: "#chemistry/10"
+  - paragraph: CL-0173 · Energy changes · Editorial class path
+  - heading "Follow the heat. Explain the temperature." [level=1]
+  - paragraph: Compare endothermic and exothermic processes in a calorimeter, then account for every joule.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Calorimetry presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate calorimetry · 240 s"
+  - button "Cup cutaway" [pressed]
+  - button "Apparatus labels" [pressed]
+  - strong: 25.000 °C · ΔT 0.000 K
+  - img "Calorimeter cutaway with model thermometer and signed energy transfer":
+    - generic: 0°C
+    - generic: 15°C
+    - generic: 30°C
+    - generic: 45°C
+    - generic: 60°C
+    - generic: 25.000 °C
+    - generic: Assigned process
+    - generic: "-40 kJ/mol"
+    - generic: Insulated cup + solution
+    - generic: Room heat
+    - generic: 0 W outward
+  - img "Temperature versus elapsed seconds; fixed 0 to 60 degree Celsius scale":
+    - generic: 0°C
+    - generic: 20°C
+    - generic: 40°C
+    - generic: 60°C
+    - generic: 0 s
+    - generic: 60 s
+    - generic: 120 s
+    - generic: 180 s
+    - generic: 240 s
+    - generic: Baseline → prescribed process → relaxation
+  - paragraph: qprocess 0 J · qsolution 0 J · qcup 0 J · qroom 0 J
+  - paragraph: "Arrow shows process energy direction, not particles. Temperature colour is a cue; probe and trace give values. Amber: process boundary. Mint: room boundary, signed outward. Liquid depth is schematic. Cup/solution share one temperature."
+  - generic: YOUR INVESTIGATION
+  - paragraph: Identify the process system and its thermal surroundings. Record their common initial temperature. A signed enthalpy is assigned; no process heat has yet been transferred.
+  - generic: 240-second teaching programme. Constant assigned process power from 60–180 s, followed by relaxation. Uniform-temperature model, not chemical kinetics. Enthalpy and heat capacities are assigned teaching values.
+  - button "Watch how it works · 240 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Calorimetry guide timeline": "0"
+  - text: 0.0 / 240 s
+  - complementary:
+    - heading "Prepare a controlled comparison" [level=2]
+    - paragraph: Assigned process values describe a virtual energy budget, not a named reagent or physical preparation.
+    - text: "Total solution mass /g:"
+    - strong: "100"
+    - slider "Total solution mass /g": "100"
+    - text: "Cup heat capacity /J K⁻¹:"
+    - strong: "25"
+    - slider "Cup heat capacity /J K⁻¹": "25"
+    - text: "Initial and room temperature /°C:"
+    - strong: "25"
+    - slider "Initial and room temperature /°C": "25"
+    - text: "Initial process amount /mol:"
+    - strong: "0.02"
+    - slider "Initial process amount /mol": "0.02"
+    - text: "Assigned enthalpy /kJ mol⁻¹:"
+    - strong: "-40"
+    - slider "Assigned enthalpy /kJ mol⁻¹": "-40"
+    - text: "Chosen conversion fraction:"
+    - strong: "1"
+    - slider "Chosen conversion fraction": "1"
+    - text: "Room conductance /W K⁻¹:"
+    - strong: "0"
+    - slider "Room conductance /W K⁻¹": "0"
+    - button "Isolated exothermic"
+    - button "Isolated endothermic"
+    - button "Exchange with room"
+    - button "No process control"
+    - text: "Observation position: 0.0 s"
+    - slider "Calorimetry practical position": "0"
+    - button "Inspect 0 s"
+    - button "Inspect 60 s"
+    - button "Inspect 120 s"
+    - button "Inspect 180 s"
+    - button "Inspect 210 s"
+    - button "Inspect 240 s"
+    - button "Run selected calorimetry · 240 s"
+    - button "Record calorimetry observation"
+    - status: 0/30 observations. Pause to record the current model state.
+    - button "Start a new practical"
+    - generic "Saved practical reports (1)"
+  - heading "Live formulas and substitutions" [level=2]
+  - paragraph: "Solution specific heat = 4.184 J/(g K), assigned. Energy residual: 0 J."
+  - generic "Open worked energy accounts"
+  - heading "Observation notebook and exam-style report" [level=2]
+  - list:
+    - listitem: Write a prediction. Record all preparation values and choose one variable to change.
+    - listitem: Record a baseline at 0 s, a mid-process reading at 120 s and readings at 180 and 240 s.
+    - listitem: Use ΔT = T − Tinitial. Calculate solution and cup heat separately; add the signed room heat.
+    - listitem: Compare positive and negative assigned enthalpies with identical preparation. Repeat with room conductance greater than zero.
+    - listitem: Conclude using signs, conservation and both enthalpy inferences. The corrected inference uses model-known room heat, not an independently measured correction.
+  - text: Prediction and controlled-variable plan
+  - textbox "Calorimetry practical plan"
+  - region "Calorimetry observations":
+    - table "Preparation, temperature and energy observations":
+      - caption: Preparation, temperature and energy observations
+      - rowgroup:
+        - row "Trial s Assigned ΔH /kJ mol⁻¹ Initial amount /mol Chosen conversion Initial /°C Solution /g Cup /J K⁻¹ Conductance /W K⁻¹ Extent /mol T /°C ΔT /K Process /J Solution /J Cup /J Room /J Corrected /kJ mol⁻¹":
+          - columnheader "Trial"
+          - columnheader "s"
+          - columnheader "Assigned ΔH /kJ mol⁻¹"
+          - columnheader "Initial amount /mol"
+          - columnheader "Chosen conversion"
+          - columnheader "Initial /°C"
+          - columnheader "Solution /g"
+          - columnheader "Cup /J K⁻¹"
+          - columnheader "Conductance /W K⁻¹"
+          - columnheader "Extent /mol"
+          - columnheader "T /°C"
+          - columnheader "ΔT /K"
+          - columnheader "Process /J"
+          - columnheader "Solution /J"
+          - columnheader "Cup /J"
+          - columnheader "Room /J"
+          - columnheader "Corrected /kJ mol⁻¹"
+      - rowgroup
+  - text: Result and conclusion
+  - textbox "Calorimetry conclusion"
+  - button "Download practical template"
+  - heading "Model boundaries" [level=2]
+  - paragraph: Constant pressure and heat capacities; a uniform cup/solution temperature; room fixed at initial temperature; prescribed conversion schedule. No named reagent data, phase changes, evaporation, probe lag, mixing heat or spatial gradients. Corrected enthalpy uses model-known room heat. Zero converted amount cannot determine molar enthalpy. This is an energy-accounting investigation, not a physical chemical-handling procedure.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

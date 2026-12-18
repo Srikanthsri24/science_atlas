@@ -1,0 +1,1492 @@
+[
+  {
+    "plan": {
+      "id": "water",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "H\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 2 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V100 H407.77777777777777V160 H450V160",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V220 H407.77777777777777V220 H450V220",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V220 H450V220",
+          "series": "arrived"
+        }
+      ],
+      "id": "water",
+      "liveCounts": [
+        "H\t2\t2\t0",
+        "O\t2\t1\t-1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 4\n\nRequired product slots: 3\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 2 + moving 1 + arrived 1 = 4\n\nSource surplus: 1\n\nEmpty required slots: 0\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "water",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "H\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 2 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V100 H407.77777777777777V160 H492.22222222222223V220 H576.6666666666666V220",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V220 H407.77777777777777V220 H492.22222222222223V220 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V220 H492.22222222222223V160 H576.6666666666666V100",
+          "series": "arrived"
+        }
+      ],
+      "id": "water",
+      "liveCounts": [
+        "H\t2\t2\t0",
+        "O\t2\t1\t-1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 4\n\nRequired product slots: 3\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 1 + moving 0 + arrived 3 = 4\n\nSource surplus: 1\n\nEmpty required slots: 0\n\nReleased arrivals: 3\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "water",
+      "c": [
+        2,
+        1,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        2,
+        1,
+        2
+      ],
+      "elements": [
+        "H\n\nReactants: 2 × 2 + 1 × 0 = 4\n\nProducts: 2 × 2 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "O\n\nReactants: 2 × 0 + 1 × 2 = 2\n\nProducts: 2 × 1 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V80 H365.55555555555554V120 H407.77777777777777V160 H450V200 H492.22222222222223V240 H534.4444444444445V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V240 H365.55555555555554V240 H407.77777777777777V240 H450V240 H492.22222222222223V240 H534.4444444444445V240 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H365.55555555555554V240 H407.77777777777777V200 H450V160 H492.22222222222223V120 H534.4444444444445V80 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "water",
+      "liveCounts": [
+        "H\t4\t4\t0",
+        "O\t2\t2\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 6\n\nRequired product slots: 6\n\nMatched same-element identities: 6\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 6 = 6\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 6\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "water",
+      "c": [
+        4,
+        2,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        4,
+        2,
+        4
+      ],
+      "elements": [
+        "H\n\nReactants: 4 × 2 + 2 × 0 = 8\n\nProducts: 4 × 2 = 8\n\nΔN = 8 − 8 = 0\n\nMatched 8 · surplus 0 · deficit 0",
+        "O\n\nReactants: 4 × 0 + 2 × 2 = 4\n\nProducts: 4 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V60 H344.44444444444446V80 H365.55555555555554V100 H386.6666666666667V120 H407.77777777777777V140 H428.88888888888886V160 H450V180 H471.11111111111114V200 H492.22222222222223V220 H513.3333333333334V240 H534.4444444444445V260 H555.5555555555555V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V260 H344.44444444444446V260 H365.55555555555554V260 H386.6666666666667V260 H407.77777777777777V260 H428.88888888888886V260 H450V260 H471.11111111111114V260 H492.22222222222223V260 H513.3333333333334V260 H534.4444444444445V260 H555.5555555555555V260 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H344.44444444444446V260 H365.55555555555554V240 H386.6666666666667V220 H407.77777777777777V200 H428.88888888888886V180 H450V160 H471.11111111111114V140 H492.22222222222223V120 H513.3333333333334V100 H534.4444444444445V80 H555.5555555555555V60 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "water",
+      "liveCounts": [
+        "H\t8\t8\t0",
+        "O\t4\t4\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 12\n\nRequired product slots: 12\n\nMatched same-element identities: 12\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 12 = 12\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 12\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "water",
+      "c": [
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "H\n\nReactants: 0 × 2 + 0 × 0 = 0\n\nProducts: 0 × 2 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "O\n\nReactants: 0 × 0 + 0 × 2 = 0\n\nProducts: 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "water",
+      "liveCounts": [
+        "H\t0\t0\t0",
+        "O\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  },
+  {
+    "plan": {
+      "id": "methane",
+      "c": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "C\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 + 1 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "H\n\nReactants: 1 × 4 + 1 × 0 = 4\n\nProducts: 1 × 0 + 1 × 2 = 2\n\nΔN = 2 − 4 = -2\n\nMatched 2 · surplus 2 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 2 + 1 × 1 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V74.2857142857143 H374V108.57142857142856 H424.6666666666667V142.85714285714286 H450V142.85714285714286",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V245.71428571428572 H374V245.71428571428572 H424.6666666666667V245.71428571428572 H450V245.71428571428572",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H374V245.71428571428572 H424.6666666666667V211.42857142857144 H450V211.42857142857144",
+          "series": "arrived"
+        }
+      ],
+      "id": "methane",
+      "liveCounts": [
+        "C\t1\t1\t0",
+        "H\t4\t2\t-2",
+        "O\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 7\n\nRequired product slots: 6\n\nMatched same-element identities: 5\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 4 + moving 1 + arrived 2 = 7\n\nSource surplus: 2\n\nEmpty required slots: 1\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "methane",
+      "c": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "C\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 + 1 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "H\n\nReactants: 1 × 4 + 1 × 0 = 4\n\nProducts: 1 × 0 + 1 × 2 = 2\n\nΔN = 2 − 4 = -2\n\nMatched 2 · surplus 2 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 2 + 1 × 1 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V74.2857142857143 H374V108.57142857142856 H424.6666666666667V142.85714285714286 H475.3333333333333V177.14285714285717 H526V211.42857142857144 H576.6666666666666V211.42857142857144",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V245.71428571428572 H374V245.71428571428572 H424.6666666666667V245.71428571428572 H475.3333333333333V245.71428571428572 H526V245.71428571428572 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H374V245.71428571428572 H424.6666666666667V211.42857142857144 H475.3333333333333V177.14285714285717 H526V142.85714285714286 H576.6666666666666V108.57142857142856",
+          "series": "arrived"
+        }
+      ],
+      "id": "methane",
+      "liveCounts": [
+        "C\t1\t1\t0",
+        "H\t4\t2\t-2",
+        "O\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 7\n\nRequired product slots: 6\n\nMatched same-element identities: 5\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 2 + moving 0 + arrived 5 = 7\n\nSource surplus: 2\n\nEmpty required slots: 1\n\nReleased arrivals: 5\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "methane",
+      "c": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "elements": [
+        "C\n\nReactants: 1 × 1 + 2 × 0 = 1\n\nProducts: 1 × 1 + 2 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "H\n\nReactants: 1 × 4 + 2 × 0 = 4\n\nProducts: 1 × 0 + 2 × 2 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 2 × 2 = 4\n\nProducts: 1 × 2 + 2 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V66.66666666666669 H351.4814814814815V93.33333333333334 H379.6296296296296V120 H407.77777777777777V146.66666666666666 H435.9259259259259V173.33333333333334 H464.07407407407413V200 H492.22222222222223V226.66666666666669 H520.3703703703703V253.33333333333334 H548.5185185185185V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V253.33333333333334 H351.4814814814815V253.33333333333334 H379.6296296296296V253.33333333333334 H407.77777777777777V253.33333333333334 H435.9259259259259V253.33333333333334 H464.07407407407413V253.33333333333334 H492.22222222222223V253.33333333333334 H520.3703703703703V253.33333333333334 H548.5185185185185V253.33333333333334 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H351.4814814814815V253.33333333333334 H379.6296296296296V226.66666666666669 H407.77777777777777V200 H435.9259259259259V173.33333333333334 H464.07407407407413V146.66666666666666 H492.22222222222223V120 H520.3703703703703V93.33333333333334 H548.5185185185185V66.66666666666669 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "methane",
+      "liveCounts": [
+        "C\t1\t1\t0",
+        "H\t4\t4\t0",
+        "O\t4\t4\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 9\n\nRequired product slots: 9\n\nMatched same-element identities: 9\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 9 = 9\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 9\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 1, 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "methane",
+      "c": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "elements": [
+        "C\n\nReactants: 2 × 1 + 4 × 0 = 2\n\nProducts: 2 × 1 + 4 × 0 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "H\n\nReactants: 2 × 4 + 4 × 0 = 8\n\nProducts: 2 × 0 + 4 × 2 = 8\n\nΔN = 8 − 8 = 0\n\nMatched 8 · surplus 0 · deficit 0",
+        "O\n\nReactants: 2 × 0 + 4 × 2 = 8\n\nProducts: 2 × 2 + 4 × 1 = 8\n\nΔN = 8 − 8 = 0\n\nMatched 8 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V53.33333333333334 H337.4074074074074V66.66666666666669 H351.4814814814815V80 H365.55555555555554V93.33333333333334 H379.6296296296296V106.66666666666666 H393.7037037037037V120 H407.77777777777777V133.33333333333331 H421.8518518518518V146.66666666666666 H435.9259259259259V160 H450V173.33333333333334 H464.07407407407413V186.66666666666669 H478.1481481481481V200 H492.22222222222223V213.33333333333331 H506.29629629629636V226.66666666666669 H520.3703703703703V240 H534.4444444444445V253.33333333333334 H548.5185185185185V266.6666666666667 H562.5925925925926V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V266.6666666666667 H337.4074074074074V266.6666666666667 H351.4814814814815V266.6666666666667 H365.55555555555554V266.6666666666667 H379.6296296296296V266.6666666666667 H393.7037037037037V266.6666666666667 H407.77777777777777V266.6666666666667 H421.8518518518518V266.6666666666667 H435.9259259259259V266.6666666666667 H450V266.6666666666667 H464.07407407407413V266.6666666666667 H478.1481481481481V266.6666666666667 H492.22222222222223V266.6666666666667 H506.29629629629636V266.6666666666667 H520.3703703703703V266.6666666666667 H534.4444444444445V266.6666666666667 H548.5185185185185V266.6666666666667 H562.5925925925926V266.6666666666667 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H337.4074074074074V266.6666666666667 H351.4814814814815V253.33333333333334 H365.55555555555554V240 H379.6296296296296V226.66666666666669 H393.7037037037037V213.33333333333331 H407.77777777777777V200 H421.8518518518518V186.66666666666669 H435.9259259259259V173.33333333333334 H450V160 H464.07407407407413V146.66666666666666 H478.1481481481481V133.33333333333331 H492.22222222222223V120 H506.29629629629636V106.66666666666666 H520.3703703703703V93.33333333333334 H534.4444444444445V80 H548.5185185185185V66.66666666666669 H562.5925925925926V53.33333333333334 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "methane",
+      "liveCounts": [
+        "C\t2\t2\t0",
+        "H\t8\t8\t0",
+        "O\t8\t8\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 18\n\nRequired product slots: 18\n\nMatched same-element identities: 18\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 18 = 18\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 18\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 1, 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "methane",
+      "c": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "C\n\nReactants: 0 × 1 + 0 × 0 = 0\n\nProducts: 0 × 1 + 0 × 0 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "H\n\nReactants: 0 × 4 + 0 × 0 = 0\n\nProducts: 0 × 0 + 0 × 2 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "O\n\nReactants: 0 × 0 + 0 × 2 = 0\n\nProducts: 0 × 2 + 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "methane",
+      "liveCounts": [
+        "C\t0\t0\t0",
+        "H\t0\t0\t0",
+        "O\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  },
+  {
+    "plan": {
+      "id": "ammonia",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "N\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0",
+        "H\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 3 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V100 H407.77777777777777V160 H450V160",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V220 H407.77777777777777V220 H450V220",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V220 H450V220",
+          "series": "arrived"
+        }
+      ],
+      "id": "ammonia",
+      "liveCounts": [
+        "N\t2\t1\t-1",
+        "H\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 4\n\nRequired product slots: 4\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 2 + moving 1 + arrived 1 = 4\n\nSource surplus: 1\n\nEmpty required slots: 1\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "ammonia",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "N\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0",
+        "H\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 3 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V100 H407.77777777777777V160 H492.22222222222223V220 H576.6666666666666V220",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V220 H407.77777777777777V220 H492.22222222222223V220 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V220 H492.22222222222223V160 H576.6666666666666V100",
+          "series": "arrived"
+        }
+      ],
+      "id": "ammonia",
+      "liveCounts": [
+        "N\t2\t1\t-1",
+        "H\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 4\n\nRequired product slots: 4\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 1 + moving 0 + arrived 3 = 4\n\nSource surplus: 1\n\nEmpty required slots: 1\n\nReleased arrivals: 3\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "ammonia",
+      "c": [
+        1,
+        3,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        3,
+        2
+      ],
+      "elements": [
+        "N\n\nReactants: 1 × 2 + 3 × 0 = 2\n\nProducts: 2 × 1 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "H\n\nReactants: 1 × 0 + 3 × 2 = 6\n\nProducts: 2 × 3 = 6\n\nΔN = 6 − 6 = 0\n\nMatched 6 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V70 H355V100 H386.6666666666667V130 H418.3333333333333V160 H450V190 H481.66666666666663V220 H513.3333333333334V250 H545V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V250 H355V250 H386.6666666666667V250 H418.3333333333333V250 H450V250 H481.66666666666663V250 H513.3333333333334V250 H545V250 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H355V250 H386.6666666666667V220 H418.3333333333333V190 H450V160 H481.66666666666663V130 H513.3333333333334V100 H545V70 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "ammonia",
+      "liveCounts": [
+        "N\t2\t2\t0",
+        "H\t6\t6\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 8\n\nRequired product slots: 8\n\nMatched same-element identities: 8\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 8 = 8\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 8\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 1, 3, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "ammonia",
+      "c": [
+        2,
+        6,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        2,
+        6,
+        4
+      ],
+      "elements": [
+        "N\n\nReactants: 2 × 2 + 6 × 0 = 4\n\nProducts: 4 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "H\n\nReactants: 2 × 0 + 6 × 2 = 12\n\nProducts: 4 × 3 = 12\n\nΔN = 12 − 12 = 0\n\nMatched 12 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V55 H339.1666666666667V70 H355V85 H370.8333333333333V100 H386.6666666666667V115 H402.5V130 H418.3333333333333V145 H434.1666666666667V160 H450V175 H465.83333333333337V190 H481.66666666666663V205 H497.5V220 H513.3333333333334V235 H529.1666666666666V250 H545V265 H560.8333333333334V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V265 H339.1666666666667V265 H355V265 H370.8333333333333V265 H386.6666666666667V265 H402.5V265 H418.3333333333333V265 H434.1666666666667V265 H450V265 H465.83333333333337V265 H481.66666666666663V265 H497.5V265 H513.3333333333334V265 H529.1666666666666V265 H545V265 H560.8333333333334V265 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H339.1666666666667V265 H355V250 H370.8333333333333V235 H386.6666666666667V220 H402.5V205 H418.3333333333333V190 H434.1666666666667V175 H450V160 H465.83333333333337V145 H481.66666666666663V130 H497.5V115 H513.3333333333334V100 H529.1666666666666V85 H545V70 H560.8333333333334V55 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "ammonia",
+      "liveCounts": [
+        "N\t4\t4\t0",
+        "H\t12\t12\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 16\n\nRequired product slots: 16\n\nMatched same-element identities: 16\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 16 = 16\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 16\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 1, 3, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "ammonia",
+      "c": [
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "N\n\nReactants: 0 × 2 + 0 × 0 = 0\n\nProducts: 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "H\n\nReactants: 0 × 0 + 0 × 2 = 0\n\nProducts: 0 × 3 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "ammonia",
+      "liveCounts": [
+        "N\t0\t0\t0",
+        "H\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  },
+  {
+    "plan": {
+      "id": "magnesium",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Mg\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V120 H450V200",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V200 H450V200",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H450V200",
+          "series": "arrived"
+        }
+      ],
+      "id": "magnesium",
+      "liveCounts": [
+        "Mg\t1\t1\t0",
+        "O\t2\t1\t-1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 3\n\nRequired product slots: 2\n\nMatched same-element identities: 2\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 1 + moving 1 + arrived 1 = 3\n\nSource surplus: 1\n\nEmpty required slots: 0\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "magnesium",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Mg\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V120 H450V200 H576.6666666666666V200",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V200 H450V200 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H450V200 H576.6666666666666V120",
+          "series": "arrived"
+        }
+      ],
+      "id": "magnesium",
+      "liveCounts": [
+        "Mg\t1\t1\t0",
+        "O\t2\t1\t-1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 3\n\nRequired product slots: 2\n\nMatched same-element identities: 2\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 1 + moving 0 + arrived 2 = 3\n\nSource surplus: 1\n\nEmpty required slots: 0\n\nReleased arrivals: 2\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "magnesium",
+      "c": [
+        2,
+        1,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        2,
+        1,
+        2
+      ],
+      "elements": [
+        "Mg\n\nReactants: 2 × 1 + 1 × 0 = 2\n\nProducts: 2 × 1 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "O\n\nReactants: 2 × 0 + 1 × 2 = 2\n\nProducts: 2 × 1 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V100 H386.6666666666667V160 H450V220 H513.3333333333334V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V220 H386.6666666666667V220 H450V220 H513.3333333333334V220 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H386.6666666666667V220 H450V160 H513.3333333333334V100 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "magnesium",
+      "liveCounts": [
+        "Mg\t2\t2\t0",
+        "O\t2\t2\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 4\n\nRequired product slots: 4\n\nMatched same-element identities: 4\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 4 = 4\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 4\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "magnesium",
+      "c": [
+        4,
+        2,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        4,
+        2,
+        4
+      ],
+      "elements": [
+        "Mg\n\nReactants: 4 × 1 + 2 × 0 = 4\n\nProducts: 4 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "O\n\nReactants: 4 × 0 + 2 × 2 = 4\n\nProducts: 4 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V70 H355V100 H386.6666666666667V130 H418.3333333333333V160 H450V190 H481.66666666666663V220 H513.3333333333334V250 H545V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V250 H355V250 H386.6666666666667V250 H418.3333333333333V250 H450V250 H481.66666666666663V250 H513.3333333333334V250 H545V250 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H355V250 H386.6666666666667V220 H418.3333333333333V190 H450V160 H481.66666666666663V130 H513.3333333333334V100 H545V70 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "magnesium",
+      "liveCounts": [
+        "Mg\t4\t4\t0",
+        "O\t4\t4\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 8\n\nRequired product slots: 8\n\nMatched same-element identities: 8\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 8 = 8\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 8\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "magnesium",
+      "c": [
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "Mg\n\nReactants: 0 × 1 + 0 × 0 = 0\n\nProducts: 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "O\n\nReactants: 0 × 0 + 0 × 2 = 0\n\nProducts: 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "magnesium",
+      "liveCounts": [
+        "Mg\t0\t0\t0",
+        "O\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  },
+  {
+    "plan": {
+      "id": "aluminium",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Al\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 2 = 2\n\nΔN = 2 − 1 = 1\n\nMatched 1 · surplus 0 · deficit 1",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 3 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V120 H407.77777777777777V200 H450V200",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V200 H407.77777777777777V200 H450V200",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V200 H450V200",
+          "series": "arrived"
+        }
+      ],
+      "id": "aluminium",
+      "liveCounts": [
+        "Al\t1\t2\t1",
+        "O\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 3\n\nRequired product slots: 5\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 1 + moving 1 + arrived 1 = 3\n\nSource surplus: 0\n\nEmpty required slots: 2\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "aluminium",
+      "c": [
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Al\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 2 = 2\n\nΔN = 2 − 1 = 1\n\nMatched 1 · surplus 0 · deficit 1",
+        "O\n\nReactants: 1 × 0 + 1 × 2 = 2\n\nProducts: 1 × 3 = 3\n\nΔN = 3 − 2 = 1\n\nMatched 2 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V120 H407.77777777777777V200 H492.22222222222223V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V200 H407.77777777777777V200 H492.22222222222223V200 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H407.77777777777777V200 H492.22222222222223V120 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "aluminium",
+      "liveCounts": [
+        "Al\t1\t2\t1",
+        "O\t2\t3\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 3\n\nRequired product slots: 5\n\nMatched same-element identities: 3\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 3 = 3\n\nSource surplus: 0\n\nEmpty required slots: 2\n\nReleased arrivals: 3\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "aluminium",
+      "c": [
+        4,
+        3,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        4,
+        3,
+        2
+      ],
+      "elements": [
+        "Al\n\nReactants: 4 × 1 + 3 × 0 = 4\n\nProducts: 2 × 2 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "O\n\nReactants: 4 × 0 + 3 × 2 = 6\n\nProducts: 2 × 3 = 6\n\nΔN = 6 − 6 = 0\n\nMatched 6 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V64 H348.66666666666663V88 H374V112 H399.33333333333337V136 H424.6666666666667V160 H450V184 H475.3333333333333V208 H500.66666666666663V232 H526V256 H551.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V256 H348.66666666666663V256 H374V256 H399.33333333333337V256 H424.6666666666667V256 H450V256 H475.3333333333333V256 H500.66666666666663V256 H526V256 H551.3333333333333V256 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H348.66666666666663V256 H374V232 H399.33333333333337V208 H424.6666666666667V184 H450V160 H475.3333333333333V136 H500.66666666666663V112 H526V88 H551.3333333333333V64 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "aluminium",
+      "liveCounts": [
+        "Al\t4\t4\t0",
+        "O\t6\t6\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 10\n\nRequired product slots: 10\n\nMatched same-element identities: 10\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 10 = 10\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 10\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 4, 3, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "aluminium",
+      "c": [
+        8,
+        6,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        8,
+        6,
+        4
+      ],
+      "elements": [
+        "Al\n\nReactants: 8 × 1 + 6 × 0 = 8\n\nProducts: 4 × 2 = 8\n\nΔN = 8 − 8 = 0\n\nMatched 8 · surplus 0 · deficit 0",
+        "O\n\nReactants: 8 × 0 + 6 × 2 = 12\n\nProducts: 4 × 3 = 12\n\nΔN = 12 − 12 = 0\n\nMatched 12 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V52 H336V64 H348.66666666666663V76 H361.33333333333337V88 H374V100 H386.6666666666667V112 H399.33333333333337V124 H412V136 H424.6666666666667V148 H437.3333333333333V160 H450V172 H462.6666666666667V184 H475.3333333333333V196 H488.00000000000006V208 H500.66666666666663V220 H513.3333333333334V232 H526V244 H538.6666666666667V256 H551.3333333333333V268 H564V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V268 H336V268 H348.66666666666663V268 H361.33333333333337V268 H374V268 H386.6666666666667V268 H399.33333333333337V268 H412V268 H424.6666666666667V268 H437.3333333333333V268 H450V268 H462.6666666666667V268 H475.3333333333333V268 H488.00000000000006V268 H500.66666666666663V268 H513.3333333333334V268 H526V268 H538.6666666666667V268 H551.3333333333333V268 H564V268 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H336V268 H348.66666666666663V256 H361.33333333333337V244 H374V232 H386.6666666666667V220 H399.33333333333337V208 H412V196 H424.6666666666667V184 H437.3333333333333V172 H450V160 H462.6666666666667V148 H475.3333333333333V136 H488.00000000000006V124 H500.66666666666663V112 H513.3333333333334V100 H526V88 H538.6666666666667V76 H551.3333333333333V64 H564V52 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "aluminium",
+      "liveCounts": [
+        "Al\t8\t8\t0",
+        "O\t12\t12\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 20\n\nRequired product slots: 20\n\nMatched same-element identities: 20\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 20 = 20\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 20\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 4, 3, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "aluminium",
+      "c": [
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "Al\n\nReactants: 0 × 1 + 0 × 0 = 0\n\nProducts: 0 × 2 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "O\n\nReactants: 0 × 0 + 0 × 2 = 0\n\nProducts: 0 × 3 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "aluminium",
+      "liveCounts": [
+        "Al\t0\t0\t0",
+        "O\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  },
+  {
+    "plan": {
+      "id": "neutralisation",
+      "c": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "t": 90
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Ca\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 + 1 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 0 + 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0",
+        "H\n\nReactants: 1 × 2 + 1 × 1 = 3\n\nProducts: 1 × 0 + 1 × 2 = 2\n\nΔN = 2 − 3 = -1\n\nMatched 2 · surplus 1 · deficit 0",
+        "Cl\n\nReactants: 1 × 0 + 1 × 1 = 1\n\nProducts: 1 × 2 + 1 × 0 = 2\n\nΔN = 2 − 1 = 1\n\nMatched 1 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V74.2857142857143 H374V108.57142857142856 H424.6666666666667V142.85714285714286 H450V142.85714285714286",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V245.71428571428572 H374V245.71428571428572 H424.6666666666667V245.71428571428572 H450V245.71428571428572",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H374V245.71428571428572 H424.6666666666667V211.42857142857144 H450V211.42857142857144",
+          "series": "arrived"
+        }
+      ],
+      "id": "neutralisation",
+      "liveCounts": [
+        "Ca\t1\t1\t0",
+        "O\t2\t1\t-1",
+        "H\t3\t2\t-1",
+        "Cl\t1\t2\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 7\n\nRequired product slots: 6\n\nMatched same-element identities: 5\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 4 + moving 1 + arrived 2 = 7\n\nSource surplus: 2\n\nEmpty required slots: 1\n\nReleased arrivals: Pending completed sweep\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "90",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "neutralisation",
+      "c": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Ca\n\nReactants: 1 × 1 + 1 × 0 = 1\n\nProducts: 1 × 1 + 1 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 2 + 1 × 0 = 2\n\nProducts: 1 × 0 + 1 × 1 = 1\n\nΔN = 1 − 2 = -1\n\nMatched 1 · surplus 1 · deficit 0",
+        "H\n\nReactants: 1 × 2 + 1 × 1 = 3\n\nProducts: 1 × 0 + 1 × 2 = 2\n\nΔN = 2 − 3 = -1\n\nMatched 2 · surplus 1 · deficit 0",
+        "Cl\n\nReactants: 1 × 0 + 1 × 1 = 1\n\nProducts: 1 × 2 + 1 × 0 = 2\n\nΔN = 2 − 1 = 1\n\nMatched 1 · surplus 0 · deficit 1"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V74.2857142857143 H374V108.57142857142856 H424.6666666666667V142.85714285714286 H475.3333333333333V177.14285714285717 H526V211.42857142857144 H576.6666666666666V211.42857142857144",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V245.71428571428572 H374V245.71428571428572 H424.6666666666667V245.71428571428572 H475.3333333333333V245.71428571428572 H526V245.71428571428572 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H374V245.71428571428572 H424.6666666666667V211.42857142857144 H475.3333333333333V177.14285714285717 H526V142.85714285714286 H576.6666666666666V108.57142857142856",
+          "series": "arrived"
+        }
+      ],
+      "id": "neutralisation",
+      "liveCounts": [
+        "Ca\t1\t1\t0",
+        "O\t2\t1\t-1",
+        "H\t3\t2\t-1",
+        "Cl\t1\t2\t1"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 7\n\nRequired product slots: 6\n\nMatched same-element identities: 5\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 2 + moving 0 + arrived 5 = 7\n\nSource surplus: 2\n\nEmpty required slots: 1\n\nReleased arrivals: 5\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: No\n\nGCD: 1\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom counts differ: adjust coefficients while preserving every chemical formula."
+    }
+  },
+  {
+    "plan": {
+      "id": "neutralisation",
+      "c": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "elements": [
+        "Ca\n\nReactants: 1 × 1 + 2 × 0 = 1\n\nProducts: 1 × 1 + 2 × 0 = 1\n\nΔN = 1 − 1 = 0\n\nMatched 1 · surplus 0 · deficit 0",
+        "O\n\nReactants: 1 × 2 + 2 × 0 = 2\n\nProducts: 1 × 0 + 2 × 1 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "H\n\nReactants: 1 × 2 + 2 × 1 = 4\n\nProducts: 1 × 0 + 2 × 2 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "Cl\n\nReactants: 1 × 0 + 2 × 1 = 2\n\nProducts: 1 × 2 + 2 × 0 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V66.66666666666669 H351.4814814814815V93.33333333333334 H379.6296296296296V120 H407.77777777777777V146.66666666666666 H435.9259259259259V173.33333333333334 H464.07407407407413V200 H492.22222222222223V226.66666666666669 H520.3703703703703V253.33333333333334 H548.5185185185185V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V253.33333333333334 H351.4814814814815V253.33333333333334 H379.6296296296296V253.33333333333334 H407.77777777777777V253.33333333333334 H435.9259259259259V253.33333333333334 H464.07407407407413V253.33333333333334 H492.22222222222223V253.33333333333334 H520.3703703703703V253.33333333333334 H548.5185185185185V253.33333333333334 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H351.4814814814815V253.33333333333334 H379.6296296296296V226.66666666666669 H407.77777777777777V200 H435.9259259259259V173.33333333333334 H464.07407407407413V146.66666666666666 H492.22222222222223V120 H520.3703703703703V93.33333333333334 H548.5185185185185V66.66666666666669 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "neutralisation",
+      "liveCounts": [
+        "Ca\t1\t1\t0",
+        "O\t2\t2\t0",
+        "H\t4\t4\t0",
+        "Cl\t2\t2\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 9\n\nRequired product slots: 9\n\nMatched same-element identities: 9\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 9 = 9\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 9\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 1\n\nReduced coefficients: 1, 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Balanced in the smallest positive whole-number ratio."
+    }
+  },
+  {
+    "plan": {
+      "id": "neutralisation",
+      "c": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        2,
+        4,
+        2,
+        4
+      ],
+      "elements": [
+        "Ca\n\nReactants: 2 × 1 + 4 × 0 = 2\n\nProducts: 2 × 1 + 4 × 0 = 2\n\nΔN = 2 − 2 = 0\n\nMatched 2 · surplus 0 · deficit 0",
+        "O\n\nReactants: 2 × 2 + 4 × 0 = 4\n\nProducts: 2 × 0 + 4 × 1 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0",
+        "H\n\nReactants: 2 × 2 + 4 × 1 = 8\n\nProducts: 2 × 0 + 4 × 2 = 8\n\nΔN = 8 − 8 = 0\n\nMatched 8 · surplus 0 · deficit 0",
+        "Cl\n\nReactants: 2 × 0 + 4 × 1 = 4\n\nProducts: 2 × 2 + 4 × 0 = 4\n\nΔN = 4 − 4 = 0\n\nMatched 4 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 40 H323.3333333333333V53.33333333333334 H337.4074074074074V66.66666666666669 H351.4814814814815V80 H365.55555555555554V93.33333333333334 H379.6296296296296V106.66666666666666 H393.7037037037037V120 H407.77777777777777V133.33333333333331 H421.8518518518518V146.66666666666666 H435.9259259259259V160 H450V173.33333333333334 H464.07407407407413V186.66666666666669 H478.1481481481481V200 H492.22222222222223V213.33333333333331 H506.29629629629636V226.66666666666669 H520.3703703703703V240 H534.4444444444445V253.33333333333334 H548.5185185185185V266.6666666666667 H562.5925925925926V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V266.6666666666667 H337.4074074074074V266.6666666666667 H351.4814814814815V266.6666666666667 H365.55555555555554V266.6666666666667 H379.6296296296296V266.6666666666667 H393.7037037037037V266.6666666666667 H407.77777777777777V266.6666666666667 H421.8518518518518V266.6666666666667 H435.9259259259259V266.6666666666667 H450V266.6666666666667 H464.07407407407413V266.6666666666667 H478.1481481481481V266.6666666666667 H492.22222222222223V266.6666666666667 H506.29629629629636V266.6666666666667 H520.3703703703703V266.6666666666667 H534.4444444444445V266.6666666666667 H548.5185185185185V266.6666666666667 H562.5925925925926V266.6666666666667 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H337.4074074074074V266.6666666666667 H351.4814814814815V253.33333333333334 H365.55555555555554V240 H379.6296296296296V226.66666666666669 H393.7037037037037V213.33333333333331 H407.77777777777777V200 H421.8518518518518V186.66666666666669 H435.9259259259259V173.33333333333334 H450V160 H464.07407407407413V146.66666666666666 H478.1481481481481V133.33333333333331 H492.22222222222223V120 H506.29629629629636V106.66666666666666 H520.3703703703703V93.33333333333334 H534.4444444444445V80 H548.5185185185185V66.66666666666669 H562.5925925925926V53.33333333333334 H576.6666666666666V40",
+          "series": "arrived"
+        }
+      ],
+      "id": "neutralisation",
+      "liveCounts": [
+        "Ca\t2\t2\t0",
+        "O\t4\t4\t0",
+        "H\t8\t8\t0",
+        "Cl\t4\t4\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 18\n\nRequired product slots: 18\n\nMatched same-element identities: 18\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 18 = 18\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 18\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: Yes\n\nEvery element equal: Yes\n\nGCD: 2\n\nReduced coefficients: 1, 2, 1, 2\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor."
+    }
+  },
+  {
+    "plan": {
+      "id": "neutralisation",
+      "c": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "t": 120
+    },
+    "view": {
+      "coefficients": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "elements": [
+        "Ca\n\nReactants: 0 × 1 + 0 × 0 = 0\n\nProducts: 0 × 1 + 0 × 0 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "O\n\nReactants: 0 × 2 + 0 × 0 = 0\n\nProducts: 0 × 0 + 0 × 1 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "H\n\nReactants: 0 × 2 + 0 × 1 = 0\n\nProducts: 0 × 0 + 0 × 2 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0",
+        "Cl\n\nReactants: 0 × 0 + 0 × 1 = 0\n\nProducts: 0 × 2 + 0 × 0 = 0\n\nΔN = 0 − 0 = 0\n\nMatched 0 · surplus 0 · deficit 0"
+      ],
+      "graph": [
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "rack"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "moving"
+        },
+        {
+          "path": "M70 280 H323.3333333333333V280 H576.6666666666666V280",
+          "series": "arrived"
+        }
+      ],
+      "id": "neutralisation",
+      "liveCounts": [
+        "Ca\t0\t0\t0",
+        "O\t0\t0\t0",
+        "H\t0\t0\t0",
+        "Cl\t0\t0\t0"
+      ],
+      "panels": [
+        "Assigned formal batch\n\nReactant atom tokens: 0\n\nRequired product slots: 0\n\nMatched same-element identities: 0\n\nOutlined slots are requirements, not extra atoms or molecular structures.",
+        "Current conserved inventory\n\nRack 0 + moving 0 + arrived 0 = 0\n\nSource surplus: 0\n\nEmpty required slots: 0\n\nReleased arrivals: 0\n\nTransfer depicts correspondence, not reaction kinetics, feasibility or bond-breaking order.",
+        "Coefficient reduction\n\nAll positive: No\n\nEvery element equal: Yes\n\nGCD: 0\n\nReduced coefficients: Not applicable\n\nAll-zero coefficients are an editing state, never an accepted equation. Formula subscripts stay fixed."
+      ],
+      "time": "120",
+      "verdict": "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted."
+    }
+  }
+]

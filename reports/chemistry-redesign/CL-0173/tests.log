@@ -1,0 +1,33 @@
+✔ zero-amount, zero-conversion and zero-enthalpy controls do not falsely claim warming (3.330121ms)
+✔ process and room arrows distinguish opposite boundaries and continue relaxation only (0.656626ms)
+✔ substitutions keep cup heat and room exchange distinct (2.155637ms)
+✔ no amount and early frames never export a final inference (0.5979ms)
+✔ exam report escapes user writing and preserves signed thermal values (1.965826ms)
+✔ invalid saved records are rejected without coercion (1.364496ms)
+✔ isolated exothermic and endothermic preparations partition heat into solution and cup (3.501563ms)
+✔ linear room exchange matches independent midpoint integration, including cooling (16.703398ms)
+✔ no process, partial process and final inference remain distinct (0.494126ms)
+✔ heating/cooling sign, energy conservation and liquid-temperature envelope across controls (25.922481ms)
+✔ strict inputs reject coercion, nonfinite values and out-of-range preparations (0.826349ms)
+✔ independent RK4 temperature and room-energy integration agrees over 144 varied preparations (17.973011ms)
+✔ isolated hand calculation partitions 800 J across solution and cup (0.304271ms)
+✔ endothermic room exchange is inward and corrected inference retains positive enthalpy (0.210237ms)
+✔ final inference distinguishes pending data, zero extent and valid zero enthalpy (0.99231ms)
+✔ increasing heat capacity reduces isolated temperature change without changing process heat (0.230561ms)
+✔ acquired history never introduces future data and closes every signed energy account (1.905452ms)
+✔ guide spans baseline, heat-flow, probe reading and relaxation across 240 seconds (0.269676ms)
+✔ current notebook wins, malformed current falls back, empty current remains empty (2.004619ms)
+✔ readonly legacy migration preserves thirty observations and every archived date (0.876888ms)
+✔ opening saved record archives unfinished writing without mutating the selected original (0.898244ms)
+✔ archive deduplicates exact records, preserves different writing and rejects invalid selection (1.015532ms)
+✔ thirty observations have all twenty named columns and both inference states (1.01008ms)
+✔ export contains identical table cells, 330 worked substitutions and original raw record (11.120563ms)
+✔ invalid saved trial counts and physical preparations remain rejected (0.335205ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 765.94964

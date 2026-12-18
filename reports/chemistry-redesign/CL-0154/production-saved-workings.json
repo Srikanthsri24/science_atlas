@@ -1,0 +1,4352 @@
+[
+  {
+    "trial": 1,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (s)",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (fm)",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (fm)",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (m)",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (m s⁻¹)",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (N)",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (kg m² s⁻¹)",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "1 + 0 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (s)",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (fm)",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (fm)",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (m)",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (m s⁻¹)",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (N)",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (J)",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "Wait for the projectile to enter the displayed physical interval = Pending release (kg m² s⁻¹)",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "1 + 0 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0 × 3.30862155901002e-19 s = 0 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.49870788004259e-12 m / 1e-15 = -2498.70788 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "8.03674698684711e-14 m / 1e-15 = 80.36746987 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.49870788004259e-12)² + (8.03674698684711e-14)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 5.048709793e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.49870788004259e-12 × 2282.44660812473 − 8.03674698684711e-14 × 15386156.8789321) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.25 × 3.30862155901002e-19 s = 8.271553898e-20 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.23071165524049e-12 m / 1e-15 = -1230.711655 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "8.07526259912167e-14 m / 1e-15 = 80.75262599 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.23071165524049e-12)² + (8.07526259912167e-14)²) = 1.233358085e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((15238982.768417)² + (9475.64821573441)²) = 15238985.71 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.23335808464098e-12 m)² = 0.02396298469 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15238985.7144109 m s⁻¹)² / 2 = 7.715333761e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.23335808464098e-12 m = 2.95549409e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J − 8.01088317e-13 J = 7.068193711e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.23071165524049e-12 × 9475.64821573441 − 8.07526259912167e-14 × 15238982.768417) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 3.30862155901002e-19 s = 1.65431078e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.89750039926677e-14 m / 1e-15 = -28.97500399 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "1.01883675743793e-13 m / 1e-15 = 101.8836757 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.89750039926677e-14)² + (1.01883675743793e-13)²) = 1.05923719e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((11280466.3181578)² + (3208085.63512873)²) = 11727776.17 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.05923718965307e-13 m)² = 3.248873782 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (11727776.1658983 m s⁻¹)² / 2 = 4.569555235e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.05923718965307e-13 m = 3.441327935e-13 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "4.56955523529664e-13 J + 3.44132793470336e-13 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "4.56955523529664e-13 J + 3.44132793470336e-13 J − 8.01088317e-13 J = 3.029225876e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.89750039926677e-14 × 3208085.63512873 − 1.01883675743793e-13 × 11280466.3181578) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.75 × 3.30862155901002e-19 s = 2.481466169e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "1.00403571654892e-12 m / 1e-15 = 1004.035717 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "7.16299130840858e-13 m / 1e-15 = 716.2991308 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((1.00403571654892e-12)² + (7.16299130840858e-13)²) = 1.233358085e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((12963382.6320286)² + (8011079.59888301)²) = 15238985.71 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.23335808464098e-12 m)² = 0.02396298469 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15238985.7144109 m s⁻¹)² / 2 = 7.715333761e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.23335808464098e-12 m = 2.95549409e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J − 8.01088317e-13 J = 7.068193711e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (1.00403571654892e-12 × 8011079.59888301 − 7.16299130840858e-13 × 12963382.6320286) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 3.30862155901002e-19 s = 3.308621559e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "2.08247293681207e-12 m / 1e-15 = 2082.472937 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "1.38322321678221e-12 m / 1e-15 = 1383.223217 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((2.08247293681207e-12)² + (1.38322321678221e-12)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((13084746.1907308)² + (8094643.03331692)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 5.048709793e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (2.08247293681207e-12 × 8094643.03331692 − 1.38322321678221e-12 × 13084746.1907308) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(8094643.03331692, 13084746.1907308) × 180 / π = 31.74226214 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "80 × 1e-15 = 8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "8e-14 m / 2.27514398404951e-14 m = 3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = 31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 3.30862155901002e-19 s = 3.308621559e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "2.08247293681207e-12 m / 1e-15 = 2082.472937 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "1.38322321678221e-12 m / 1e-15 = 1383.223217 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((2.08247293681207e-12)² + (1.38322321678221e-12)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((13084746.1907308)² + (8094643.03331692)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 5.048709793e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (2.08247293681207e-12 × 8094643.03331692 − 1.38322321678221e-12 × 13084746.1907308) = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 8e-14 m × 15528120.833558 m s⁻¹ = -8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(8094643.03331692, 13084746.1907308) × 180 / π = 31.74226214 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0 × 3.34827921964919e-19 s = 0 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.5e-12 m / 1e-15 = -2500 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.5e-12)² + (0)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.5e-12 × 0 − 0 × 15386157.0482259) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.25 × 3.34827921964919e-19 s = 8.370698049e-20 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.2169037499655e-12 m / 1e-15 = -1216.90375 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.2169037499655e-12)² + (0)²) = 1.21690375e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((15235038.5811542)² + (0)²) = 15235038.58 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.2169037499655e-12 m)² = 0.02461539569 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15235038.5811542 m s⁻¹)² / 2 = 7.711337497e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.2169037499655e-12 m = 2.995456732e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7113374967836e-13 J + 2.99545673216403e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7113374967836e-13 J + 2.99545673216403e-14 J − 8.01088317e-13 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.2169037499655e-12 × 0 − 0 × 15235038.5811542) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 3.34827921964919e-19 s = 1.67413961e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-4.55028796809903e-14 m / 1e-15 = -45.50287968 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-4.55028796809903e-14)² + (0)²) = 4.550287968e-14 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((0)² + (0)²) = 0 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (4.55028796809903e-14 m)² = 17.60522241 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (0 m s⁻¹)² / 2 = 0 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 4.55028796809903e-14 m = 8.01088317e-13 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "0 J + 8.01088317e-13 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "0 J + 8.01088317e-13 J − 8.01088317e-13 J = 0 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-4.55028796809903e-14 × 0 − 0 × 0) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "4.55028796809903e-14 m / 1e-15 = 45.50287968 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.75 × 3.34827921964919e-19 s = 2.511209415e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.2169037499655e-12 m / 1e-15 = -1216.90375 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.2169037499655e-12)² + (0)²) = 1.21690375e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((-15235038.5811542)² + (0)²) = 15235038.58 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.2169037499655e-12 m)² = 0.02461539569 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15235038.5811542 m s⁻¹)² / 2 = 7.711337497e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.2169037499655e-12 m = 2.995456732e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7113374967836e-13 J + 2.99545673216403e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7113374967836e-13 J + 2.99545673216403e-14 J − 8.01088317e-13 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.2169037499655e-12 × 0 − 0 × -15235038.5811542) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "4.55028796809903e-14 m / 1e-15 = 45.50287968 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 3.34827921964919e-19 s = 3.34827922e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.5e-12 m / 1e-15 = -2500 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.5e-12)² + (0)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((-15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.5e-12 × 0 − 0 × -15386157.0482259) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "4.55028796809903e-14 m / 1e-15 = 45.50287968 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(0, -15386157.0482259) × 180 / π = 180 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 2.27514398404951e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 1) = 4.550287968e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (1 × sinh(5.38340143133485) + 5.38340143133485) = 3.34827922e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 3.34827921964919e-19 s = 3.34827922e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.5e-12 m / 1e-15 = -2500 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.5e-12)² + (0)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((-15386157.0482259)² + (0)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.5e-12 × 0 − 0 × -15386157.0482259) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 15528120.833558 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "4.55028796809903e-14 m / 1e-15 = 45.50287968 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(0, -15386157.0482259) × 180 / π = 180 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-80 × 1e-15 = -8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-8e-14 m / 2.27514398404951e-14 m = -3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = -31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (-2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.25 × 3.30862155901002e-19 s = 8.271553898e-20 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.23071165524049e-12 m / 1e-15 = -1230.711655 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-8.07526259912167e-14 m / 1e-15 = -80.75262599 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.23071165524049e-12)² + (-8.07526259912167e-14)²) = 1.233358085e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((15238982.768417)² + (-9475.64821573441)²) = 15238985.71 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.23335808464098e-12 m)² = 0.02396298469 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15238985.7144109 m s⁻¹)² / 2 = 7.715333761e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.23335808464098e-12 m = 2.95549409e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J − 8.01088317e-13 J = 7.068193711e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.23071165524049e-12 × -9475.64821573441 − -8.07526259912167e-14 × 15238982.768417) = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -8e-14 m × 15528120.833558 m s⁻¹ = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "Wait until the closest-approach event = Pending release (fm)",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-80 × 1e-15 = -8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-8e-14 m / 2.27514398404951e-14 m = -3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = -31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (-2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 3.30862155901002e-19 s = 1.65431078e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.89750039926677e-14 m / 1e-15 = -28.97500399 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-1.01883675743793e-13 m / 1e-15 = -101.8836757 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.89750039926677e-14)² + (-1.01883675743793e-13)²) = 1.05923719e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((11280466.3181578)² + (-3208085.63512873)²) = 11727776.17 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.05923718965307e-13 m)² = 3.248873782 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (11727776.1658983 m s⁻¹)² / 2 = 4.569555235e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.05923718965307e-13 m = 3.441327935e-13 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "4.56955523529664e-13 J + 3.44132793470336e-13 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "4.56955523529664e-13 J + 3.44132793470336e-13 J − 8.01088317e-13 J = 3.029225876e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.89750039926677e-14 × -3208085.63512873 − -1.01883675743793e-13 × 11280466.3181578) = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -8e-14 m × 15528120.833558 m s⁻¹ = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-80 × 1e-15 = -8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-8e-14 m / 2.27514398404951e-14 m = -3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = -31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (-2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.75 × 3.30862155901002e-19 s = 2.481466169e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "1.00403571654892e-12 m / 1e-15 = 1004.035717 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-7.16299130840858e-13 m / 1e-15 = -716.2991308 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((1.00403571654892e-12)² + (-7.16299130840858e-13)²) = 1.233358085e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((12963382.6320286)² + (-8011079.59888301)²) = 15238985.71 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (1.23335808464098e-12 m)² = 0.02396298469 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15238985.7144109 m s⁻¹)² / 2 = 7.715333761e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 1.23335808464098e-12 m = 2.95549409e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.7153337609822e-13 J + 2.95549409017811e-14 J − 8.01088317e-13 J = 7.068193711e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (1.00403571654892e-12 × -8011079.59888301 − -7.16299130840858e-13 × 12963382.6320286) = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -8e-14 m × 15528120.833558 m s⁻¹ = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "workings": [
+      {
+        "calculation": "5 × 1000000 × 1.602176634e-19 = 8.01088317e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-80 × 1e-15 = -8e-14 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 8.01088317e-13 J / 6.6446573449685e-27 kg) = 15528120.83 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 8.01088317e-13 J) = 2.275143984e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-8e-14 m / 2.27514398404951e-14 m = -3.516260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-3.51626097340919)²) = 3.655692989 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "2.27514398404951e-14 m × (1 + 3.65569298945091) = 1.05923719e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(2.27514398404951e-14, 8e-14) × 180 / π = -31.75076163 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((15386156.8789321)² + (-2282.44660812473)²) = 15386157.05 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (2.27514398404951e-14 / 15528120.833558) × (3.65569298945091 × sinh(4.0868549132925) + 4.0868549132925) = 3.308621559e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 3.30862155901002e-19 s = 3.308621559e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "2.08247293681207e-12 m / 1e-15 = 2082.472937 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-1.38322321678221e-12 m / 1e-15 = -1383.223217 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((2.08247293681207e-12)² + (-1.38322321678221e-12)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((13084746.1907308)² + (-8094643.03331692)²) = 15386157.05 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (15386157.0482259 m s⁻¹)² / 2 = 7.865075869e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J = 8.01088317e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "7.86507586879081e-13 J + 1.45807301209192e-14 J − 8.01088317e-13 J = 5.048709793e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (2.08247293681207e-12 × -8094643.03331692 − -1.38322321678221e-12 × 13084746.1907308) = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -8e-14 m × 15528120.833558 m s⁻¹ = 8.254323372e-33 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "1.05923718965307e-13 m / 1e-15 = 105.923719 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(-8094643.03331692, 13084746.1907308) × 180 / π = -31.74226214 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "workings": [
+      {
+        "calculation": "1 × 1000000 × 1.602176634e-19 = 1.602176634e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-500 × 1e-15 = -5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.602176634e-13 J / 6.6446573449685e-27 kg) = 6944386.749 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.602176634e-13 J) = 1.137571992e-13 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-5e-13 m / 1.13757199202476e-13 m = -4.395326217 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-4.39532621676148)²) = 4.507648228 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.13757199202476e-13 m × (1 + 4.50764822848354) = 6.265346367e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(1.13757199202476e-13, 5e-13) × 180 / π = -25.63486404 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((6620776.19258064)² + (-33496.6142489488)²) = 6620860.927 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.13757199202476e-13 / 6944386.74933327) × (4.50764822848354 × sinh(2.21903111088627) + 2.21903111088627) = 7.438892365e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 7.43889236538324e-19 s = 3.719446183e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.38993684712514e-13 m / 1e-15 = -138.9936847 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-6.10922586381194e-13 m / 1e-15 = -610.9225864 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.38993684712514e-13)² + (-6.10922586381194e-13)²) = 6.265346367e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((5403808.0711986)² + (-1229444.14241457)²) = 5541901.711 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (6.26534636664765e-13 m)² = 0.09286009211 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (5541901.7105745 m s⁻¹)² / 2 = 1.020375993e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 6.26534636664765e-13 m = 5.818006407e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.02037599331488e-13 J + 5.81800640685122e-14 J = 1.602176634e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.02037599331488e-13 J + 5.81800640685122e-14 J − 1.602176634e-13 J = 7.57306469e-29 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.38993684712514e-13 × -1229444.14241457 − -6.10922586381194e-13 × 5403808.0711986) = 2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -5e-13 m × 6944386.74933327 m s⁻¹ = 2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "6.26534636664765e-13 m / 1e-15 = 626.5346367 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "workings": [
+      {
+        "calculation": "1 × 1000000 × 1.602176634e-19 = 1.602176634e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-500 × 1e-15 = -5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.602176634e-13 J / 6.6446573449685e-27 kg) = 6944386.749 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.602176634e-13 J) = 1.137571992e-13 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-5e-13 m / 1.13757199202476e-13 m = -4.395326217 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-4.39532621676148)²) = 4.507648228 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.13757199202476e-13 m × (1 + 4.50764822848354) = 6.265346367e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(1.13757199202476e-13, 5e-13) × 180 / π = -25.63486404 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((6620776.19258064)² + (-33496.6142489488)²) = 6620860.927 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.13757199202476e-13 / 6944386.74933327) × (4.50764822848354 × sinh(2.21903111088627) + 2.21903111088627) = 7.438892365e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 7.43889236538324e-19 s = 7.438892365e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "1.98460366598809e-12 m / 1e-15 = 1984.603666 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-1.52031190515192e-12 m / 1e-15 = -1520.311905 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((1.98460366598809e-12)² + (-1.52031190515192e-12)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((5983581.26384013)² + (-2834176.18972959)²) = 6620860.927 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (6620860.92705539 m s⁻¹)² / 2 = 1.456369333e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.45636933279081e-13 J + 1.45807301209192e-14 J = 1.602176634e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.45636933279081e-13 J + 1.45807301209192e-14 J − 1.602176634e-13 J = 1.009741959e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (1.98460366598809e-12 × -2834176.18972959 − -1.52031190515192e-12 × 5983581.26384013) = 2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -5e-13 m × 6944386.74933327 m s⁻¹ = 2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "6.26534636664765e-13 m / 1e-15 = 626.5346367 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(-2834176.18972959, 5983581.26384013) × 180 / π = -25.34498892 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "workings": [
+      {
+        "calculation": "1 × 1000000 × 1.602176634e-19 = 1.602176634e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "500 × 1e-15 = 5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.602176634e-13 J / 6.6446573449685e-27 kg) = 6944386.749 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.602176634e-13 J) = 1.137571992e-13 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "5e-13 m / 1.13757199202476e-13 m = 4.395326217 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (4.39532621676148)²) = 4.507648228 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.13757199202476e-13 m × (1 + 4.50764822848354) = 6.265346367e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(1.13757199202476e-13, 5e-13) × 180 / π = 25.63486404 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((6620776.19258064)² + (33496.6142489488)²) = 6620860.927 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.13757199202476e-13 / 6944386.74933327) × (4.50764822848354 × sinh(2.21903111088627) + 2.21903111088627) = 7.438892365e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 7.43889236538324e-19 s = 3.719446183e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.38993684712514e-13 m / 1e-15 = -138.9936847 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "6.10922586381194e-13 m / 1e-15 = 610.9225864 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.38993684712514e-13)² + (6.10922586381194e-13)²) = 6.265346367e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((5403808.0711986)² + (1229444.14241457)²) = 5541901.711 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (6.26534636664765e-13 m)² = 0.09286009211 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (5541901.7105745 m s⁻¹)² / 2 = 1.020375993e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 6.26534636664765e-13 m = 5.818006407e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.02037599331488e-13 J + 5.81800640685122e-14 J = 1.602176634e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.02037599331488e-13 J + 5.81800640685122e-14 J − 1.602176634e-13 J = 7.57306469e-29 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.38993684712514e-13 × 1229444.14241457 − 6.10922586381194e-13 × 5403808.0711986) = -2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 5e-13 m × 6944386.74933327 m s⁻¹ = -2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "6.26534636664765e-13 m / 1e-15 = 626.5346367 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "workings": [
+      {
+        "calculation": "1 × 1000000 × 1.602176634e-19 = 1.602176634e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "500 × 1e-15 = 5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.602176634e-13 J / 6.6446573449685e-27 kg) = 6944386.749 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.602176634e-13 J) = 1.137571992e-13 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "5e-13 m / 1.13757199202476e-13 m = 4.395326217 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (4.39532621676148)²) = 4.507648228 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.13757199202476e-13 m × (1 + 4.50764822848354) = 6.265346367e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(1.13757199202476e-13, 5e-13) × 180 / π = 25.63486404 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((6620776.19258064)² + (33496.6142489488)²) = 6620860.927 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.13757199202476e-13 / 6944386.74933327) × (4.50764822848354 × sinh(2.21903111088627) + 2.21903111088627) = 7.438892365e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 7.43889236538324e-19 s = 7.438892365e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "1.98460366598809e-12 m / 1e-15 = 1984.603666 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "1.52031190515192e-12 m / 1e-15 = 1520.311905 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((1.98460366598809e-12)² + (1.52031190515192e-12)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((5983581.26384013)² + (2834176.18972959)²) = 6620860.927 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (6620860.92705539 m s⁻¹)² / 2 = 1.456369333e-13 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.45636933279081e-13 J + 1.45807301209192e-14 J = 1.602176634e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.45636933279081e-13 J + 1.45807301209192e-14 J − 1.602176634e-13 J = 1.009741959e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (1.98460366598809e-12 × 2834176.18972959 − 1.52031190515192e-12 × 5983581.26384013) = -2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 5e-13 m × 6944386.74933327 m s⁻¹ = -2.307153521e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "6.26534636664765e-13 m / 1e-15 = 626.5346367 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(2834176.18972959, 5983581.26384013) × 180 / π = 25.34498892 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-500 × 1e-15 = -5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-5e-13 m / 1.42196499003095e-14 m = -35.16260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-35.1626097340919)²) = 35.17682651 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 35.1768265099632) = 5.144218075e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(1.42196499003095e-14, 5e-13) × 180 / π = -3.258025534 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529649.8130233)² + (-11351.9291310234)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (35.1768265099632 × sinh(2.28619658366851) + 2.28619658366851) = 2.512454179e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 2.51245417933289e-19 s = 1.25622709e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.46238833491762e-14 m / 1e-15 = -14.62388335 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-5.14213903003967e-13 m / 1e-15 = -514.213903 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.46238833491762e-14)² + (-5.14213903003967e-13)²) = 5.144218075e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((19083321.6410611)² + (-542716.305341776)²) = 19091037.32 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (5.14421807475911e-13 m)² = 0.1377464891 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (19091037.3171359 m s⁻¹)² / 2 = 1.210881509e-12 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 5.14421807475911e-13 m = 7.085979788e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.21088150932099e-12 J + 7.08597978790099e-14 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.21088150932099e-12 J + 7.08597978790099e-14 J − 1.2817413072e-12 J = -2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.46238833491762e-14 × -542716.305341776 − -5.14213903003967e-13 × 19083321.6410611) = 6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -5e-13 m × 19641691.8465422 m s⁻¹ = 6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "5.14421807475911e-13 m / 1e-15 = 514.4218075 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-500 × 1e-15 = -5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-5e-13 m / 1.42196499003095e-14 m = -35.16260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-35.1626097340919)²) = 35.17682651 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 35.1768265099632) = 5.144218075e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(1.42196499003095e-14, 5e-13) × 180 / π = -3.258025534 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529649.8130233)² + (-11351.9291310234)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (35.1768265099632 × sinh(2.28619658366851) + 2.28619658366851) = 2.512454179e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 2.51245417933289e-19 s = 2.512454179e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "2.41673734697688e-12 m / 1e-15 = 2416.737347 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-6.39828567451575e-13 m / 1e-15 = -639.8285675 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((2.41673734697688e-12)² + (-6.39828567451575e-13)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((19498729.5846221)² + (-1098587.85329092)²) = 19529653.11 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (19529653.1122705 m s⁻¹)² / 2 = 1.267160577e-12 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.26716057707908e-12 J + 1.45807301209192e-14 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.26716057707908e-12 J + 1.45807301209192e-14 J − 1.2817413072e-12 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (2.41673734697688e-12 × -1098587.85329092 − -6.39828567451575e-13 × 19498729.5846221) = 6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -5e-13 m × 19641691.8465422 m s⁻¹ = 6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "5.14421807475911e-13 m / 1e-15 = 514.4218075 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(-1098587.85329092, 19498729.5846221) × 180 / π = -3.224721427 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 25,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "500 × 1e-15 = 5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "5e-13 m / 1.42196499003095e-14 m = 35.16260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (35.1626097340919)²) = 35.17682651 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 35.1768265099632) = 5.144218075e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(1.42196499003095e-14, 5e-13) × 180 / π = 3.258025534 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529649.8130233)² + (11351.9291310234)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (35.1768265099632 × sinh(2.28619658366851) + 2.28619658366851) = 2.512454179e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 2.51245417933289e-19 s = 1.25622709e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-1.46238833491762e-14 m / 1e-15 = -14.62388335 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "5.14213903003967e-13 m / 1e-15 = 514.213903 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-1.46238833491762e-14)² + (5.14213903003967e-13)²) = 5.144218075e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((19083321.6410611)² + (542716.305341776)²) = 19091037.32 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (5.14421807475911e-13 m)² = 0.1377464891 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (19091037.3171359 m s⁻¹)² / 2 = 1.210881509e-12 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 5.14421807475911e-13 m = 7.085979788e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.21088150932099e-12 J + 7.08597978790099e-14 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.21088150932099e-12 J + 7.08597978790099e-14 J − 1.2817413072e-12 J = -2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-1.46238833491762e-14 × 542716.305341776 − 5.14213903003967e-13 × 19083321.6410611) = -6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 5e-13 m × 19641691.8465422 m s⁻¹ = -6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "5.14421807475911e-13 m / 1e-15 = 514.4218075 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 26,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "500 × 1e-15 = 5e-13 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "5e-13 m / 1.42196499003095e-14 m = 35.16260973 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (35.1626097340919)²) = 35.17682651 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 35.1768265099632) = 5.144218075e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(1.42196499003095e-14, 5e-13) × 180 / π = 3.258025534 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529649.8130233)² + (11351.9291310234)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (35.1768265099632 × sinh(2.28619658366851) + 2.28619658366851) = 2.512454179e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "1 × 2.51245417933289e-19 s = 2.512454179e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "2.41673734697688e-12 m / 1e-15 = 2416.737347 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "6.39828567451575e-13 m / 1e-15 = 639.8285675 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((2.41673734697688e-12)² + (6.39828567451575e-13)²) = 2.5e-12 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((19498729.5846221)² + (1098587.85329092)²) = 19529653.11 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.5e-12 m)² = 0.005832292048 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (19529653.1122705 m s⁻¹)² / 2 = 1.267160577e-12 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.5e-12 m = 1.458073012e-14 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.26716057707908e-12 J + 1.45807301209192e-14 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.26716057707908e-12 J + 1.45807301209192e-14 J − 1.2817413072e-12 J = 2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (2.41673734697688e-12 × 1098587.85329092 − 6.39828567451575e-13 × 19498729.5846221) = -6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 5e-13 m × 19641691.8465422 m s⁻¹ = -6.5256156e-32 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "5.14421807475911e-13 m / 1e-15 = 514.4218075 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "atan2(1098587.85329092, 19498729.5846221) × 180 / π = 3.224721427 °",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 0 + 1 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 27,
+    "workings": [
+      {
+        "calculation": "1 × 1000000 × 1.602176634e-19 = 1.602176634e-13 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.602176634e-13 J / 6.6446573449685e-27 kg) = 6944386.749 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.602176634e-13 J) = 1.137571992e-13 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 1.13757199202476e-13 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.13757199202476e-13 m × (1 + 1) = 2.275143984e-13 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((6620860.92705539)² + (0)²) = 6620860.927 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.13757199202476e-13 / 6944386.74933327) × (1 × sinh(3.73598755108894) + 3.73598755108894) = 8.088619824e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 8.08861982426503e-19 s = 4.044309912e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.27514398404951e-13 m / 1e-15 = -227.5143984 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.27514398404951e-13)² + (0)²) = 2.275143984e-13 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((0)² + (0)²) = 0 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.27514398404951e-13 m)² = 0.7042088963 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (0 m s⁻¹)² / 2 = 0 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.27514398404951e-13 m = 1.602176634e-13 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "0 J + 1.602176634e-13 J = 1.602176634e-13 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "0 J + 1.602176634e-13 J − 1.602176634e-13 J = -2.524354897e-29 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.27514398404951e-13 × 0 − 0 × 0) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 6944386.74933327 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "2.27514398404951e-13 m / 1e-15 = 227.5143984 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 28,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "0 × 1e-15 = 0 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "0 m / 1.42196499003095e-14 m = 0 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0)²) = 1 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 1) = 2.84392998e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "Head-on: 180° = 180 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529653.1122705)² + (0)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (1 × sinh(5.85685610930457) + 5.85685610930457) = 2.615886801e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 2.61588680059686e-19 s = 1.3079434e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.84392998006189e-14 m / 1e-15 = -28.4392998 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "0 m / 1e-15 = 0 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.84392998006189e-14)² + (0)²) = 2.84392998e-14 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((0)² + (0)²) = 0 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.84392998006189e-14 m)² = 45.06936937 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (0 m s⁻¹)² / 2 = 0 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.84392998006189e-14 m = 1.281741307e-12 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "0 J + 1.2817413072e-12 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "0 J + 1.2817413072e-12 J − 1.2817413072e-12 J = -2.019483917e-28 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.84392998006189e-14 × 0 − 0 × 0) = 0 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 0 m × 19641691.8465422 m s⁻¹ = 0 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "2.84392998006189e-14 m / 1e-15 = 28.4392998 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 29,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "1 × 1e-15 = 1e-15 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "1e-15 m / 1.42196499003095e-14 m = 0.07032521947 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (0.0703252194681837)²) = 1.002469768 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 1.00246976836873) = 2.847441904e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "1 × 2 × atan2(1.42196499003095e-14, 1e-15) × 180 / π = 171.9545693 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529653.1122576)² + (22.4718388889847)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (1.00246976836873 × sinh(5.85438934534143) + 5.85438934534143) = 2.615850879e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 2.61585087938641e-19 s = 1.30792544e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.84042670817816e-14 m / 1e-15 = -28.40426708 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "1.9975363163592e-15 m / 1e-15 = 1.997536316 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.84042670817816e-14)² + (1.9975363163592e-15)²) = 2.847441904e-14 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((48390.9148799594)² + (688101.867948699)²) = 689801.3202 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.84744190421571e-14 m)² = 44.95826431 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (689801.32017662 m s⁻¹)² / 2 = 1.580849902e-15 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.84744190421571e-14 m = 1.280160457e-12 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.58084990216434e-15 J + 1.28016045729784e-12 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.58084990216434e-15 J + 1.28016045729784e-12 J − 1.2817413072e-12 J = 0 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.84042670817816e-14 × 688101.867948699 − 1.9975363163592e-15 × 48390.9148799594) = -1.30512312e-34 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × 1e-15 m × 19641691.8465422 m s⁻¹ = -1.30512312e-34 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "2.84744190421571e-14 m / 1e-15 = 28.47441904 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  },
+  {
+    "trial": 30,
+    "workings": [
+      {
+        "calculation": "8 × 1000000 × 1.602176634e-19 = 1.281741307e-12 J",
+        "formula": "E = E(MeV) × 1000000 × e",
+        "key": "Predictions and constants: Incident energy"
+      },
+      {
+        "calculation": "-1 × 1e-15 = -1e-15 m",
+        "formula": "b(m) = b(fm) × 1e−15",
+        "key": "Predictions and constants: Signed impact parameter"
+      },
+      {
+        "calculation": "4.001506179129 × 1.66053906892e-27 kg = 6.644657345e-27 kg",
+        "formula": "m = Aα mu",
+        "key": "Predictions and constants: Alpha mass"
+      },
+      {
+        "calculation": "1 / (4 × π × 8.8541878188e-12 F m⁻¹) = 8987551786 N m² C⁻²",
+        "formula": "k = 1/(4πε0)",
+        "key": "Predictions and constants: Coulomb constant"
+      },
+      {
+        "calculation": "8987551786.1708 × 2 × 79 × (1.602176634e-19)² = 3.64518253e-26 J m",
+        "formula": "κ = k z Z e²",
+        "key": "Predictions and constants: Coulomb coupling"
+      },
+      {
+        "calculation": "√(2 × 1.2817413072e-12 J / 6.6446573449685e-27 kg) = 19641691.85 m s⁻¹",
+        "formula": "v∞ = √(2E/m)",
+        "key": "Predictions and constants: Asymptotic speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2 × 1.2817413072e-12 J) = 1.42196499e-14 m",
+        "formula": "a = κ/(2E)",
+        "key": "Predictions and constants: Orbit length scale"
+      },
+      {
+        "calculation": "-1e-15 m / 1.42196499003095e-14 m = -0.07032521947 1",
+        "formula": "β = b/a",
+        "key": "Predictions and constants: Signed scaled impact"
+      },
+      {
+        "calculation": "√(1 + (-0.0703252194681837)²) = 1.002469768 1",
+        "formula": "eh = √(1 + β²)",
+        "key": "Predictions and constants: Hyperbolic eccentricity"
+      },
+      {
+        "calculation": "1.42196499003095e-14 m × (1 + 1.00246976836873) = 2.847441904e-14 m",
+        "formula": "rmin = a(1 + eh)",
+        "key": "Predictions and constants: Predicted closest approach"
+      },
+      {
+        "calculation": "-1 × 2 × atan2(1.42196499003095e-14, 1e-15) × 180 / π = -171.9545693 °",
+        "formula": "θ∞ = sign(b) × 2 atan2(a, |b|), or 180° for b = 0",
+        "key": "Predictions and constants: Asymptotic deflection"
+      },
+      {
+        "calculation": "√((19529653.1122576)² + (-22.4718388889847)²) = 19529653.11 m s⁻¹",
+        "formula": "ventry = √(vx(entry)² + vy(entry)²)",
+        "key": "Predictions and constants: Finite entry speed"
+      },
+      {
+        "calculation": "2 × (1.42196499003095e-14 / 19641691.8465422) × (1.00246976836873 × sinh(5.85438934534143) + 5.85438934534143) = 2.615850879e-19 s",
+        "formula": "Δt = 2(a/v∞)(eh sinh Hmax + Hmax)",
+        "key": "Predictions and constants: Displayed physical interval"
+      },
+      {
+        "calculation": "0.5 × 2.61585087938641e-19 s = 1.30792544e-19 s",
+        "formula": "t = displayed fraction × Δt",
+        "key": "Released ideal path state: Physical model clock"
+      },
+      {
+        "calculation": "-2.84042670817816e-14 m / 1e-15 = -28.40426708 fm",
+        "formula": "x(fm) = x(m)/1e−15",
+        "key": "Released ideal path state: Horizontal position"
+      },
+      {
+        "calculation": "-1.9975363163592e-15 m / 1e-15 = -1.997536316 fm",
+        "formula": "y(fm) = y(m)/1e−15",
+        "key": "Released ideal path state: Vertical position"
+      },
+      {
+        "calculation": "√((-2.84042670817816e-14)² + (-1.9975363163592e-15)²) = 2.847441904e-14 m",
+        "formula": "r = √(x² + y²)",
+        "key": "Released ideal path state: Instantaneous separation"
+      },
+      {
+        "calculation": "√((48390.9148799594)² + (-688101.867948699)²) = 689801.3202 m s⁻¹",
+        "formula": "v = √(vx² + vy²)",
+        "key": "Released ideal path state: Ideal path speed"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / (2.84744190421571e-14 m)² = 44.95826431 N",
+        "formula": "|F| = κ/r²",
+        "key": "Released ideal path state: Radial Coulomb force magnitude"
+      },
+      {
+        "calculation": "6.6446573449685e-27 kg × (689801.32017662 m s⁻¹)² / 2 = 1.580849902e-15 J",
+        "formula": "K = mv²/2",
+        "key": "Released ideal path state: Kinetic energy"
+      },
+      {
+        "calculation": "3.6451825302298e-26 J m / 2.84744190421571e-14 m = 1.280160457e-12 J",
+        "formula": "U = κ/r",
+        "key": "Released ideal path state: Potential energy"
+      },
+      {
+        "calculation": "1.58084990216434e-15 J + 1.28016045729784e-12 J = 1.281741307e-12 J",
+        "formula": "Etot = K + U",
+        "key": "Released ideal path state: Total energy"
+      },
+      {
+        "calculation": "1.58084990216434e-15 J + 1.28016045729784e-12 J − 1.2817413072e-12 J = 0 J",
+        "formula": "ΔE = K + U − E",
+        "key": "Released ideal path state: Energy residual"
+      },
+      {
+        "calculation": "6.6446573449685e-27 × (-2.84042670817816e-14 × -688101.867948699 − -1.9975363163592e-15 × 48390.9148799594) = 1.30512312e-34 kg m² s⁻¹",
+        "formula": "Lz = m(x vy − y vx)",
+        "key": "Released ideal path state: Signed angular momentum"
+      },
+      {
+        "calculation": "−6.6446573449685e-27 kg × -1e-15 m × 19641691.8465422 m s⁻¹ = 1.30512312e-34 kg m² s⁻¹",
+        "formula": "Lz(expected) = −m b v∞",
+        "key": "Predictions and constants: Expected angular momentum"
+      },
+      {
+        "calculation": "2.84744190421571e-14 m / 1e-15 = 28.47441904 fm",
+        "formula": "rmin(released) = minimum separation after passage",
+        "key": "Released events: Observed closest approach"
+      },
+      {
+        "calculation": "Wait for detection at the finite boundary = Pending release (°)",
+        "formula": "θexit = atan2(vy(exit), vx(exit))",
+        "key": "Released events: Finite exit direction"
+      },
+      {
+        "calculation": "0 + 1 + 0 = 1 projectile count",
+        "formula": "N = at source + in flight + detected",
+        "key": "Population account: Projectile count"
+      }
+    ]
+  }
+]

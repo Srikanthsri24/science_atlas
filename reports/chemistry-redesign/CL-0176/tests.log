@@ -1,0 +1,36 @@
+✔ future flasks never appear as completed observations (4.291422ms)
+✔ worked substitutions include aliquot amounts, correct base root and pH comparison (1.992023ms)
+✔ 30-trial report has exact table widths, safe writing and raw-input round trip (22.080747ms)
+✔ strict storage prevents malformed records and copies retained inputs (1.270495ms)
+✔ serial aliquots conserve transferred solute and divide formal concentration by ten (4.430591ms)
+✔ one-unit rule is approximate and dilute acid never crosses neutrality (0.46215ms)
+✔ delivery uses 10 mL plus 90 mL rather than adding 100 mL of water (0.431134ms)
+✔ rejects nonfinite concentrations, unsupported references and fractional steps (0.729334ms)
+✔ fixed flask calibration uses integrated volume rather than linear height (4.571984ms)
+✔ 1200 independent compartment accounts conserve finite liquid and selected solute across stage boundaries (33.454379ms)
+✔ independent pH roots validate all four reference concentrations and both directions (1.761491ms)
+✔ each100mL preparation contains exactly the solute transferred in its10mL aliquot (0.407598ms)
+✔ completed100mL references remain distinct from90mL donor inventories after withdrawal (0.271103ms)
+✔ aliquot loading boundary preserves system totals when the next donor loses10mL (0.357316ms)
+✔ unmixed and future pH calculations are withheld until65/145/225seconds (2.607696ms)
+✔ one-stage and two-stage preparations hold their completed results through240s (2.045179ms)
+✔ guided near-neutral sequence exposes the failure of the one-unit rule (0.350419ms)
+✔ storyboard shows the active aliquot calibration mixing and comparison stages (0.454041ms)
+✔ all nine inventory formulas include substituted values correct units and finite results (0.641844ms)
+✔ legacy undated record arrays migrate without inventing dates or changingprediction fields (1.344903ms)
+✔ valid current wrappers take precedence and malformed values fall back to full legacy records (0.665994ms)
+✔ starting and opening retains unfinished predictions and deduplicates exact saved records (1.955689ms)
+✔ exam report retains original tables adds current inventories and roundtrips rawprediction safely (26.418269ms)
+✔ mixed-flask calculations preserve all original formulas without leaking future results (0.809809ms)
+✔ independent cross-section integration validates 201 liquid volumes in a pear-shaped flask (19.513339ms)
+✔ equal added volumes do not produce equal height increments through bulb and neck (0.550591ms)
+✔ closed liquid mesh profiles meet the exact free level and close on the rotation axis (2.457092ms)
+✔ invalid and overfilled drawing inputs reject nonfinite values and unsupported levels (1.00454ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 986.837538

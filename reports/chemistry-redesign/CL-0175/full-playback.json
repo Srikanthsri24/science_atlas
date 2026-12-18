@@ -1,0 +1,79 @@
+{
+  "duration": 240,
+  "speed": 1,
+  "unseeked": true,
+  "developmentCompletion": {
+    "caption": "Compare the two markers. Water equilibrium gives pH 6.9977; naive Hinitial/F gives pH 8.7590. The naive result neglects re-equilibration. Preserve total liquid and spectator amount, calculate n = H V, and state the limits of the unbuffered reference model.",
+    "focus": "log",
+    "playing": false,
+    "time": "240"
+  },
+  "productionCompletion": {
+    "caption": "Compare the two markers. Water equilibrium gives pH 6.9977; naive Hinitial/F gives pH 8.7590. The naive result neglects re-equilibration. Preserve total liquid and spectator amount, calculate n = H V, and state the limits of the unbuffered reference model.",
+    "focus": "log",
+    "playing": false,
+    "time": "240"
+  },
+  "samples": [
+    {
+      "at": 1797580945948,
+      "dev": {
+        "caption": "Invert the logarithm: H = (1 mol/L) × 10^(−pH). The moving white cursor is a mathematical example at pH 1.00, not your sample. The initial sample remains pH 6.8 with H = 1.5848931925e-7 mol/L.",
+        "focus": "log",
+        "playing": true,
+        "time": "0"
+      }
+    },
+    {
+      "at": 1797581050152,
+      "dev": {
+        "caption": "Follow the water inventory. Stock 574.33875 mL plus receiving 335.66125 mL equals the initial total 910 mL. The arrow shows prescribed transfer with negligible tube holdup, not a molecule. Instant mixing and water equilibration are model assumptions.",
+        "focus": "stock",
+        "time": "103.4"
+      },
+      "prod": {
+        "caption": "Invert the logarithm: H = (1 mol/L) × 10^(−pH). The moving white cursor is a mathematical example at pH 1.06, not your sample. The initial sample remains pH 6.8 with H = 1.5848931925e-7 mol/L.",
+        "focus": "log",
+        "time": "0.3"
+      }
+    },
+    {
+      "at": 1797581105063,
+      "dev": {
+        "caption": "Inspect the receiving solution: dilution factor 74.197375. The Cl⁻ spectator amount remains 9.5393584798e-10 mol. Its signed excess concentration dilutes, then H and OH re-equilibrate. Current pH is 6.9972; hydronium amount need not stay fixed.",
+        "focus": "receiving",
+        "time": "157.6"
+      },
+      "prod": {
+        "caption": "Compare your initial and reference preparations: 10^(7 − 6.8) = 1.5848931925. Concentration is not amount: n = H × V needs volume in litres. The moving example is a teaching annotation.",
+        "focus": "log",
+        "time": "54.4"
+      }
+    },
+    {
+      "at": 1797581236211,
+      "dev": {
+        "caption": "Compare the two markers. Water equilibrium gives pH 6.9977; naive Hinitial/F gives pH 8.7590. The naive result neglects re-equilibration. Preserve total liquid and spectator amount, calculate n = H V, and state the limits of the unbuffered reference model.",
+        "focus": "log",
+        "playing": false,
+        "time": "240"
+      },
+      "prod": {
+        "caption": "Read the ideal probe after delivery: pH 6.9977, H = 1.0053e-7 mol/L. Pure water makes this acidic reference approach pH 7 from below, rather than cross neutrality. This does not predict an arbitrary buffered sample.",
+        "focus": "probe",
+        "playing": true,
+        "time": "184.3"
+      }
+    },
+    {
+      "at": 1797581360074,
+      "prod": {
+        "caption": "Compare the two markers. Water equilibrium gives pH 6.9977; naive Hinitial/F gives pH 8.7590. The naive result neglects re-equilibration. Preserve total liquid and spectator amount, calculate n = H V, and state the limits of the unbuffered reference model.",
+        "focus": "log",
+        "playing": false,
+        "time": "240"
+      }
+    }
+  ],
+  "postPlaybackFix": "Only the non-default closed2Dglass view changed afterward; default cutaway and guided rendering/model unchanged."
+}

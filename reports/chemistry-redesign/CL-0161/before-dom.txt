@@ -1,0 +1,1472 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Chemistry labs":
+    - /url: "#chemistry"
+  - paragraph: CL-0161 · A sealed gas, two volumes, one isotherm
+  - heading "Inside the pressure–volume laboratory" [level=1]
+  - paragraph: Move a sealed piston. Read the pressure. Discover what stays constant.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Piston presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate ideal gas piston · 240 s"
+  - button "Piston close-up"
+  - button "Fade cylinder"
+  - button "Apparatus labels" [pressed]
+  - button "Particle glyphs" [pressed]
+  - img "Sealed isothermal piston with moving representative gas particles, absolute pressure display, physical volume scale and linked pressure-volume graph":
+    - generic: P absolute 62.36 kPa
+    - generic: Gauge -38.97 kPa
+    - generic: "100"
+    - generic: "200"
+    - generic: "300"
+    - generic: "400"
+    - generic: "500"
+    - generic: mL
+    - generic: Sealed servo piston · 40 cm² bore
+    - generic: Thermostat 300 K
+    - generic: V = 400 mL · h = 10 cm
+    - generic: "0"
+    - generic: "62.36"
+    - generic: "124.72"
+    - generic: "187.08"
+    - generic: "249.43"
+    - generic: "100"
+    - generic: "200"
+    - generic: "300"
+    - generic: "400"
+    - generic: "500"
+    - generic: P absolute /kPa
+    - generic: V /mL · same isotherm, both strokes
+  - region "Live ideal gas piston":
+    - strong: Read the sealed preparation and physical volume scale · 0.0 teaching s
+    - paragraph: V 400 mL · P absolute 62.36 kPa · gauge -38.97 kPa · PV 24.94 J. Actuator 155.87 N upward.
+    - paragraph: "W by gas 0 J · heat into gas 0 J · ΔU 0 J. Target pressure: pending 120 s; cycle work: pending 180 s."
+    - paragraph: Gold = initial; mint = target; purple = current. Plot pressure axis adjusts between preparations. Particles and force arrows are schematic; pressure comes from nRT/V.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Read the sealed amount, fixed temperature and enclosed gas volume. The piston height and bore area give the actual model volume.
+  - generic: 240-second explanation with a 60-second forward stroke and 60-second return. Ideal gas, massless frictionless piston and imposed fixed temperature. Molecular glyphs are schematic, not a collision simulation.
+  - button "Watch how it works · 240 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Piston guide timeline": "0"
+  - text: 0.0 / 240 s
+  - complementary:
+    - heading "Prepare your sealed gas" [level=2]
+    - text: "Amount: 0.010 mol"
+    - slider "Piston gas amount": "0.01"
+    - text: "Fixed temperature: 300 K"
+    - slider "Piston temperature": "300"
+    - text: "Initial gas volume: 400 mL"
+    - slider "Piston initial volume": "400"
+    - text: "Target gas volume: 200 mL"
+    - slider "Piston target volume": "200"
+    - paragraph: Amount and temperature are changed between preparations. Each animated stroke keeps both fixed.
+    - button "Restore gas preparation"
+    - button "Half the volume"
+    - button "Double the volume"
+    - button "Constant-volume control"
+    - button "Below ambient pressure"
+    - term: Initial absolute pressure
+    - definition: 62.36 kPa
+    - term: Target absolute pressure
+    - definition: 124.72 kPa
+    - term: Fixed nRT = PV
+    - definition: 24.943 J
+    - term: Target work by gas
+    - definition: "-17.289 J"
+    - paragraph: Gold is the initial state, mint the target, purple the current state. The graph pressure scale adapts when n or T changes. Its shape alone cannot compare different preparations.
+    - text: "Teaching position: 0.0 s"
+    - slider "Piston practical position": "0"
+    - button "Initial reading"
+    - button "Start forward stroke"
+    - button "Half forward stroke"
+    - button "Target state"
+    - button "Half return stroke"
+    - button "Returned state"
+    - button "Run selected gas preparation · 240 s"
+    - button "Record piston observation" [disabled]
+    - status "Piston notebook status": 30/30 observations. Pause to record. Target evidence releases at 120 s; cycle evidence at 180 s.
+  - heading "Observation record and exam-style practical" [level=2]
+  - heading "How to record this investigation" [level=3]
+  - list:
+    - listitem: Record sealed gas amount n in mol, temperature T in kelvin, initial gas volume V0 and target volume Vt in mL. Hold n and T fixed during each stroke. These are virtual equilibrium states, not safe operating instructions for physical pressure equipment.
+    - listitem: "Convert every gas volume to cubic metres: 1 mL = 10⁻⁶ m³. Use R in J mol⁻¹ K⁻¹. Calculate nRT, then P0 = nRT/V0 in pascals and divide by 1000 for kPa."
+    - listitem: Predict target ABSOLUTE pressure using Pt = P0V0/Vt. Volumes may both remain in mL in this ratio. Cross-check against nRT/Vt in SI. Do not substitute gauge pressure into Boyle’s law.
+    - listitem: "Read the separate gauge pressure: Pgauge = Pabsolute − 101.325 kPa. A negative gauge pressure can coexist with positive absolute pressure. It means the gas is below the chosen ambient reference."
+    - listitem: Watch the forward minute from 60–120 teaching seconds. Record current V, Pabsolute, inverse volume, PV and the pressure ratio. Compare a smaller and a larger target volume. Representative particles keep moving; their count is not the number of molecules.
+    - listitem: Read the piston height from V/A using A = 40 cm². Because 1 mL = 1 cm³, V in mL divided by A in cm² gives height in cm. The cylinder drawing uses the same scale for bore radius and piston height.
+    - listitem: Calculate gas force upward, ambient force downward and signed actuator force downward using pressures in Pa and area in m². For the massless frictionless piston Fdown = (Pabsolute − Pambient)A. A negative result denotes an upward pull. The actuator is prescribed, not a simulated motor controller.
+    - listitem: For the optional extension, calculate work BY the gas Wby = nRT ln(V/V0). Expansion gives positive Wby; compression gives negative Wby. Work ON the gas is −Wby. Natural logarithms require a dimensionless volume ratio.
+    - listitem: At fixed temperature an ideal gas has ΔU = 0, so Qinto = Wby under ΔU = Qinto − Wby. Compression therefore removes heat; expansion requires heat input. The thermostat enforces the assumption; no heat-transfer-rate prediction is made.
+    - listitem: Watch the return minute from 120–180 seconds. The point retraces the same isotherm and the cumulative signed work returns to zero. Do not infer positive net cycle work from two strokes or from the area under only one stroke.
+    - listitem: Keep target-stage evidence pending until 120 seconds and returned-cycle evidence pending until 180 seconds. A constant-volume preparation is a valid zero-stroke control. Write a result comparing current observations with target predictions, signs, units, closed balances and model assumptions.
+  - text: Prediction and plan
+  - textbox "Piston practical plan": "QA CL-0161: hold n and T fixed, compare initial, target and returned states, and test compression, expansion, no stroke and below-ambient absolute-pressure states. Use SI conversion and signed work/heat."
+  - region "Preparation and teaching position":
+    - table "Preparation and teaching position":
+      - caption: Preparation and teaching position
+      - rowgroup:
+        - row "Trial n /mol T /K V0 /mL Vt /mL Teaching time /s Target direction Note":
+          - columnheader "Trial"
+          - columnheader "n /mol"
+          - columnheader "T /K"
+          - columnheader "V0 /mL"
+          - columnheader "Vt /mL"
+          - columnheader "Teaching time /s"
+          - columnheader "Target direction"
+          - columnheader "Note"
+      - rowgroup:
+        - row "1 0.01 300 400 200 240 Compression After the full return, current P and V equal their initial values. Target evidence still describes the earlier compressed state; cumulative work and heat are zero.":
+          - cell "1"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "240"
+          - cell "Compression"
+          - cell "After the full return, current P and V equal their initial values. Target evidence still describes the earlier compressed state; cumulative work and heat are zero."
+        - row "2 0.01 300 400 200 0 Compression":
+          - cell "2"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "0"
+          - cell "Compression"
+          - cell
+        - row "3 0.01 300 400 200 60 Compression":
+          - cell "3"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "60"
+          - cell "Compression"
+          - cell
+        - row "4 0.01 300 400 200 90 Compression":
+          - cell "4"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "90"
+          - cell "Compression"
+          - cell
+        - row "5 0.01 300 400 200 120 Compression":
+          - cell "5"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "120"
+          - cell "Compression"
+          - cell
+        - row "6 0.01 300 400 200 150 Compression":
+          - cell "6"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "150"
+          - cell "Compression"
+          - cell
+        - row "7 0.01 300 400 200 180 Compression":
+          - cell "7"
+          - cell "0.01"
+          - cell "300"
+          - cell "400"
+          - cell "200"
+          - cell "180"
+          - cell "Compression"
+          - cell
+        - row "8 0.01 300 200 400 0 Expansion":
+          - cell "8"
+          - cell "0.01"
+          - cell "300"
+          - cell "200"
+          - cell "400"
+          - cell "0"
+          - cell "Expansion"
+          - cell
+        - row "9 0.01 300 200 400 90 Expansion":
+          - cell "9"
+          - cell "0.01"
+          - cell "300"
+          - cell "200"
+          - cell "400"
+          - cell "90"
+          - cell "Expansion"
+          - cell
+        - row "10 0.01 300 200 400 120 Expansion":
+          - cell "10"
+          - cell "0.01"
+          - cell "300"
+          - cell "200"
+          - cell "400"
+          - cell "120"
+          - cell "Expansion"
+          - cell
+        - row "11 0.01 300 200 400 150 Expansion":
+          - cell "11"
+          - cell "0.01"
+          - cell "300"
+          - cell "200"
+          - cell "400"
+          - cell "150"
+          - cell "Expansion"
+          - cell
+        - row "12 0.01 300 200 400 180 Expansion":
+          - cell "12"
+          - cell "0.01"
+          - cell "300"
+          - cell "200"
+          - cell "400"
+          - cell "180"
+          - cell "Expansion"
+          - cell
+        - row "13 0.01 300 300 300 0 No volume change":
+          - cell "13"
+          - cell "0.01"
+          - cell "300"
+          - cell "300"
+          - cell "300"
+          - cell "0"
+          - cell "No volume change"
+          - cell
+        - row "14 0.01 300 300 300 120 No volume change":
+          - cell "14"
+          - cell "0.01"
+          - cell "300"
+          - cell "300"
+          - cell "300"
+          - cell "120"
+          - cell "No volume change"
+          - cell
+        - row "15 0.01 300 300 300 180 No volume change":
+          - cell "15"
+          - cell "0.01"
+          - cell "300"
+          - cell "300"
+          - cell "300"
+          - cell "180"
+          - cell "No volume change"
+          - cell
+        - row "16 0.002 250 500 250 0 Compression":
+          - cell "16"
+          - cell "0.002"
+          - cell "250"
+          - cell "500"
+          - cell "250"
+          - cell "0"
+          - cell "Compression"
+          - cell
+        - row "17 0.002 250 500 250 90 Compression":
+          - cell "17"
+          - cell "0.002"
+          - cell "250"
+          - cell "500"
+          - cell "250"
+          - cell "90"
+          - cell "Compression"
+          - cell
+        - row "18 0.002 250 500 250 120 Compression":
+          - cell "18"
+          - cell "0.002"
+          - cell "250"
+          - cell "500"
+          - cell "250"
+          - cell "120"
+          - cell "Compression"
+          - cell
+        - row "19 0.002 250 500 250 150 Compression":
+          - cell "19"
+          - cell "0.002"
+          - cell "250"
+          - cell "500"
+          - cell "250"
+          - cell "150"
+          - cell "Compression"
+          - cell
+        - row "20 0.002 250 500 250 180 Compression":
+          - cell "20"
+          - cell "0.002"
+          - cell "250"
+          - cell "500"
+          - cell "250"
+          - cell "180"
+          - cell "Compression"
+          - cell
+        - row "21 0.02 400 500 100 0 Compression":
+          - cell "21"
+          - cell "0.02"
+          - cell "400"
+          - cell "500"
+          - cell "100"
+          - cell "0"
+          - cell "Compression"
+          - cell
+        - row "22 0.02 400 500 100 90 Compression":
+          - cell "22"
+          - cell "0.02"
+          - cell "400"
+          - cell "500"
+          - cell "100"
+          - cell "90"
+          - cell "Compression"
+          - cell
+        - row "23 0.02 400 500 100 120 Compression":
+          - cell "23"
+          - cell "0.02"
+          - cell "400"
+          - cell "500"
+          - cell "100"
+          - cell "120"
+          - cell "Compression"
+          - cell
+        - row "24 0.02 400 500 100 150 Compression":
+          - cell "24"
+          - cell "0.02"
+          - cell "400"
+          - cell "500"
+          - cell "100"
+          - cell "150"
+          - cell "Compression"
+          - cell
+        - row "25 0.02 400 500 100 180 Compression":
+          - cell "25"
+          - cell "0.02"
+          - cell "400"
+          - cell "500"
+          - cell "100"
+          - cell "180"
+          - cell "Compression"
+          - cell
+        - row "26 0.002 250 100 500 0 Expansion":
+          - cell "26"
+          - cell "0.002"
+          - cell "250"
+          - cell "100"
+          - cell "500"
+          - cell "0"
+          - cell "Expansion"
+          - cell
+        - row "27 0.002 250 100 500 90 Expansion":
+          - cell "27"
+          - cell "0.002"
+          - cell "250"
+          - cell "100"
+          - cell "500"
+          - cell "90"
+          - cell "Expansion"
+          - cell
+        - row "28 0.002 250 100 500 120 Expansion":
+          - cell "28"
+          - cell "0.002"
+          - cell "250"
+          - cell "100"
+          - cell "500"
+          - cell "120"
+          - cell "Expansion"
+          - cell
+        - row "29 0.002 250 100 500 150 Expansion":
+          - cell "29"
+          - cell "0.002"
+          - cell "250"
+          - cell "100"
+          - cell "500"
+          - cell "150"
+          - cell "Expansion"
+          - cell
+        - row "30 0.002 250 100 500 180 Expansion The low-amount expansion returns along the same isotherm. Zero final cycle work is a valid released result, not missing data.":
+          - cell "30"
+          - cell "0.002"
+          - cell "250"
+          - cell "100"
+          - cell "500"
+          - cell "180"
+          - cell "Expansion"
+          - cell "The low-amount expansion returns along the same isotherm. Zero final cycle work is a valid released result, not missing data."
+  - region "Absolute pressure and Boyle-law observations":
+    - table "Absolute pressure and Boyle-law observations":
+      - caption: Absolute pressure and Boyle-law observations
+      - rowgroup:
+        - row "Trial V /mL V /m³ P absolute /kPa P gauge /kPa 1/V /mL⁻¹ V/V0 /1 P/P0 /1 PV /J PV residual /J":
+          - columnheader "Trial"
+          - columnheader "V /mL"
+          - columnheader "V /m³"
+          - columnheader "P absolute /kPa"
+          - columnheader "P gauge /kPa"
+          - columnheader "1/V /mL⁻¹"
+          - columnheader "V/V0 /1"
+          - columnheader "P/P0 /1"
+          - columnheader "PV /J"
+          - columnheader "PV residual /J"
+      - rowgroup:
+        - row "1 400 0.0004 62.35846964 -38.96653036 0.0025 1 1 24.94338785 0":
+          - cell "1"
+          - cell "400"
+          - cell "0.0004"
+          - cell "62.35846964"
+          - cell "-38.96653036"
+          - cell "0.0025"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "2 400 0.0004 62.35846964 -38.96653036 0.0025 1 1 24.94338785 0":
+          - cell "2"
+          - cell "400"
+          - cell "0.0004"
+          - cell "62.35846964"
+          - cell "-38.96653036"
+          - cell "0.0025"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "3 400 0.0004 62.35846964 -38.96653036 0.0025 1 1 24.94338785 0":
+          - cell "3"
+          - cell "400"
+          - cell "0.0004"
+          - cell "62.35846964"
+          - cell "-38.96653036"
+          - cell "0.0025"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "4 282.8427125 0.0002828427125 88.18819349 -13.13680651 0.003535533906 0.7071067812 1.414213562 24.94338785 0":
+          - cell "4"
+          - cell "282.8427125"
+          - cell "0.0002828427125"
+          - cell "88.18819349"
+          - cell "-13.13680651"
+          - cell "0.003535533906"
+          - cell "0.7071067812"
+          - cell "1.414213562"
+          - cell "24.94338785"
+          - cell "0"
+        - row "5 200 0.0002 124.7169393 23.39193927 0.005 0.5 2 24.94338785 0":
+          - cell "5"
+          - cell "200"
+          - cell "0.0002"
+          - cell "124.7169393"
+          - cell "23.39193927"
+          - cell "0.005"
+          - cell "0.5"
+          - cell "2"
+          - cell "24.94338785"
+          - cell "0"
+        - row "6 282.8427125 0.0002828427125 88.18819349 -13.13680651 0.003535533906 0.7071067812 1.414213562 24.94338785 0":
+          - cell "6"
+          - cell "282.8427125"
+          - cell "0.0002828427125"
+          - cell "88.18819349"
+          - cell "-13.13680651"
+          - cell "0.003535533906"
+          - cell "0.7071067812"
+          - cell "1.414213562"
+          - cell "24.94338785"
+          - cell "0"
+        - row "7 400 0.0004 62.35846964 -38.96653036 0.0025 1 1 24.94338785 0":
+          - cell "7"
+          - cell "400"
+          - cell "0.0004"
+          - cell "62.35846964"
+          - cell "-38.96653036"
+          - cell "0.0025"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "8 200 0.0002 124.7169393 23.39193927 0.005 1 1 24.94338785 0":
+          - cell "8"
+          - cell "200"
+          - cell "0.0002"
+          - cell "124.7169393"
+          - cell "23.39193927"
+          - cell "0.005"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "9 282.8427125 0.0002828427125 88.18819349 -13.13680651 0.003535533906 1.414213562 0.7071067812 24.94338785 0":
+          - cell "9"
+          - cell "282.8427125"
+          - cell "0.0002828427125"
+          - cell "88.18819349"
+          - cell "-13.13680651"
+          - cell "0.003535533906"
+          - cell "1.414213562"
+          - cell "0.7071067812"
+          - cell "24.94338785"
+          - cell "0"
+        - row "10 400 0.0004 62.35846964 -38.96653036 0.0025 2 0.5 24.94338785 0":
+          - cell "10"
+          - cell "400"
+          - cell "0.0004"
+          - cell "62.35846964"
+          - cell "-38.96653036"
+          - cell "0.0025"
+          - cell "2"
+          - cell "0.5"
+          - cell "24.94338785"
+          - cell "0"
+        - row "11 282.8427125 0.0002828427125 88.18819349 -13.13680651 0.003535533906 1.414213562 0.7071067812 24.94338785 0":
+          - cell "11"
+          - cell "282.8427125"
+          - cell "0.0002828427125"
+          - cell "88.18819349"
+          - cell "-13.13680651"
+          - cell "0.003535533906"
+          - cell "1.414213562"
+          - cell "0.7071067812"
+          - cell "24.94338785"
+          - cell "0"
+        - row "12 200 0.0002 124.7169393 23.39193927 0.005 1 1 24.94338785 0":
+          - cell "12"
+          - cell "200"
+          - cell "0.0002"
+          - cell "124.7169393"
+          - cell "23.39193927"
+          - cell "0.005"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "13 300 0.0003 83.14462618 -18.18037382 0.003333333333 1 1 24.94338785 0":
+          - cell "13"
+          - cell "300"
+          - cell "0.0003"
+          - cell "83.14462618"
+          - cell "-18.18037382"
+          - cell "0.003333333333"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "14 300 0.0003 83.14462618 -18.18037382 0.003333333333 1 1 24.94338785 0":
+          - cell "14"
+          - cell "300"
+          - cell "0.0003"
+          - cell "83.14462618"
+          - cell "-18.18037382"
+          - cell "0.003333333333"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "15 300 0.0003 83.14462618 -18.18037382 0.003333333333 1 1 24.94338785 0":
+          - cell "15"
+          - cell "300"
+          - cell "0.0003"
+          - cell "83.14462618"
+          - cell "-18.18037382"
+          - cell "0.003333333333"
+          - cell "1"
+          - cell "1"
+          - cell "24.94338785"
+          - cell "0"
+        - row "16 500 0.0005 8.314462618 -93.01053738 0.002 1 1 4.157231309 0":
+          - cell "16"
+          - cell "500"
+          - cell "0.0005"
+          - cell "8.314462618"
+          - cell "-93.01053738"
+          - cell "0.002"
+          - cell "1"
+          - cell "1"
+          - cell "4.157231309"
+          - cell "0"
+        - row "17 353.5533906 0.0003535533906 11.7584258 -89.5665742 0.002828427125 0.7071067812 1.414213562 4.157231309 0":
+          - cell "17"
+          - cell "353.5533906"
+          - cell "0.0003535533906"
+          - cell "11.7584258"
+          - cell "-89.5665742"
+          - cell "0.002828427125"
+          - cell "0.7071067812"
+          - cell "1.414213562"
+          - cell "4.157231309"
+          - cell "0"
+        - row "18 250 0.00025 16.62892524 -84.69607476 0.004 0.5 2 4.157231309 0":
+          - cell "18"
+          - cell "250"
+          - cell "0.00025"
+          - cell "16.62892524"
+          - cell "-84.69607476"
+          - cell "0.004"
+          - cell "0.5"
+          - cell "2"
+          - cell "4.157231309"
+          - cell "0"
+        - row "19 353.5533906 0.0003535533906 11.7584258 -89.5665742 0.002828427125 0.7071067812 1.414213562 4.157231309 0":
+          - cell "19"
+          - cell "353.5533906"
+          - cell "0.0003535533906"
+          - cell "11.7584258"
+          - cell "-89.5665742"
+          - cell "0.002828427125"
+          - cell "0.7071067812"
+          - cell "1.414213562"
+          - cell "4.157231309"
+          - cell "0"
+        - row "20 500 0.0005 8.314462618 -93.01053738 0.002 1 1 4.157231309 0":
+          - cell "20"
+          - cell "500"
+          - cell "0.0005"
+          - cell "8.314462618"
+          - cell "-93.01053738"
+          - cell "0.002"
+          - cell "1"
+          - cell "1"
+          - cell "4.157231309"
+          - cell "0"
+        - row "21 500 0.0005 133.0314019 31.70640189 0.002 1 1 66.51570095 0":
+          - cell "21"
+          - cell "500"
+          - cell "0.0005"
+          - cell "133.0314019"
+          - cell "31.70640189"
+          - cell "0.002"
+          - cell "1"
+          - cell "1"
+          - cell "66.51570095"
+          - cell "0"
+        - row "22 223.6067977 0.0002236067977 297.4672578 196.1422578 0.004472135955 0.4472135955 2.236067977 66.51570095 0":
+          - cell "22"
+          - cell "223.6067977"
+          - cell "0.0002236067977"
+          - cell "297.4672578"
+          - cell "196.1422578"
+          - cell "0.004472135955"
+          - cell "0.4472135955"
+          - cell "2.236067977"
+          - cell "66.51570095"
+          - cell "0"
+        - row "23 100 0.0001 665.1570095 563.8320095 0.01 0.2 5 66.51570095 0":
+          - cell "23"
+          - cell "100"
+          - cell "0.0001"
+          - cell "665.1570095"
+          - cell "563.8320095"
+          - cell "0.01"
+          - cell "0.2"
+          - cell "5"
+          - cell "66.51570095"
+          - cell "0"
+        - row "24 223.6067977 0.0002236067977 297.4672578 196.1422578 0.004472135955 0.4472135955 2.236067977 66.51570095 0":
+          - cell "24"
+          - cell "223.6067977"
+          - cell "0.0002236067977"
+          - cell "297.4672578"
+          - cell "196.1422578"
+          - cell "0.004472135955"
+          - cell "0.4472135955"
+          - cell "2.236067977"
+          - cell "66.51570095"
+          - cell "0"
+        - row "25 500 0.0005 133.0314019 31.70640189 0.002 1 1 66.51570095 0":
+          - cell "25"
+          - cell "500"
+          - cell "0.0005"
+          - cell "133.0314019"
+          - cell "31.70640189"
+          - cell "0.002"
+          - cell "1"
+          - cell "1"
+          - cell "66.51570095"
+          - cell "0"
+        - row "26 100 0.0001 41.57231309 -59.75268691 0.01 1 1 4.157231309 0":
+          - cell "26"
+          - cell "100"
+          - cell "0.0001"
+          - cell "41.57231309"
+          - cell "-59.75268691"
+          - cell "0.01"
+          - cell "1"
+          - cell "1"
+          - cell "4.157231309"
+          - cell "0"
+        - row "27 223.6067977 0.0002236067977 18.59170361 -82.73329639 0.004472135955 2.236067977 0.4472135955 4.157231309 0":
+          - cell "27"
+          - cell "223.6067977"
+          - cell "0.0002236067977"
+          - cell "18.59170361"
+          - cell "-82.73329639"
+          - cell "0.004472135955"
+          - cell "2.236067977"
+          - cell "0.4472135955"
+          - cell "4.157231309"
+          - cell "0"
+        - row "28 500 0.0005 8.314462618 -93.01053738 0.002 5 0.2 4.157231309 0":
+          - cell "28"
+          - cell "500"
+          - cell "0.0005"
+          - cell "8.314462618"
+          - cell "-93.01053738"
+          - cell "0.002"
+          - cell "5"
+          - cell "0.2"
+          - cell "4.157231309"
+          - cell "0"
+        - row "29 223.6067977 0.0002236067977 18.59170361 -82.73329639 0.004472135955 2.236067977 0.4472135955 4.157231309 0":
+          - cell "29"
+          - cell "223.6067977"
+          - cell "0.0002236067977"
+          - cell "18.59170361"
+          - cell "-82.73329639"
+          - cell "0.004472135955"
+          - cell "2.236067977"
+          - cell "0.4472135955"
+          - cell "4.157231309"
+          - cell "0"
+        - row "30 100 0.0001 41.57231309 -59.75268691 0.01 1 1 4.157231309 0":
+          - cell "30"
+          - cell "100"
+          - cell "0.0001"
+          - cell "41.57231309"
+          - cell "-59.75268691"
+          - cell "0.01"
+          - cell "1"
+          - cell "1"
+          - cell "4.157231309"
+          - cell "0"
+  - region "Piston geometry and pressure-force balance":
+    - table "Piston geometry and pressure-force balance":
+      - caption: Piston geometry and pressure-force balance
+      - rowgroup:
+        - row "Trial Gas height /cm Area /m² Gas force up /N Ambient force down /N Actuator down /N; negative = up Force residual /N":
+          - columnheader "Trial"
+          - columnheader "Gas height /cm"
+          - columnheader "Area /m²"
+          - columnheader "Gas force up /N"
+          - columnheader "Ambient force down /N"
+          - columnheader "Actuator down /N; negative = up"
+          - columnheader "Force residual /N"
+      - rowgroup:
+        - row "1 10 0.004 249.4338785 405.3 -155.8661215 0":
+          - cell "1"
+          - cell "10"
+          - cell "0.004"
+          - cell "249.4338785"
+          - cell "405.3"
+          - cell "-155.8661215"
+          - cell "0"
+        - row "2 10 0.004 249.4338785 405.3 -155.8661215 0":
+          - cell "2"
+          - cell "10"
+          - cell "0.004"
+          - cell "249.4338785"
+          - cell "405.3"
+          - cell "-155.8661215"
+          - cell "0"
+        - row "3 10 0.004 249.4338785 405.3 -155.8661215 0":
+          - cell "3"
+          - cell "10"
+          - cell "0.004"
+          - cell "249.4338785"
+          - cell "405.3"
+          - cell "-155.8661215"
+          - cell "0"
+        - row "4 7.071067812 0.004 352.752774 405.3 -52.54722605 0":
+          - cell "4"
+          - cell "7.071067812"
+          - cell "0.004"
+          - cell "352.752774"
+          - cell "405.3"
+          - cell "-52.54722605"
+          - cell "0"
+        - row "5 5 0.004 498.8677571 405.3 93.56775709 0":
+          - cell "5"
+          - cell "5"
+          - cell "0.004"
+          - cell "498.8677571"
+          - cell "405.3"
+          - cell "93.56775709"
+          - cell "0"
+        - row "6 7.071067812 0.004 352.752774 405.3 -52.54722605 0":
+          - cell "6"
+          - cell "7.071067812"
+          - cell "0.004"
+          - cell "352.752774"
+          - cell "405.3"
+          - cell "-52.54722605"
+          - cell "0"
+        - row "7 10 0.004 249.4338785 405.3 -155.8661215 0":
+          - cell "7"
+          - cell "10"
+          - cell "0.004"
+          - cell "249.4338785"
+          - cell "405.3"
+          - cell "-155.8661215"
+          - cell "0"
+        - row "8 5 0.004 498.8677571 405.3 93.56775709 0":
+          - cell "8"
+          - cell "5"
+          - cell "0.004"
+          - cell "498.8677571"
+          - cell "405.3"
+          - cell "93.56775709"
+          - cell "0"
+        - row "9 7.071067812 0.004 352.752774 405.3 -52.54722605 0":
+          - cell "9"
+          - cell "7.071067812"
+          - cell "0.004"
+          - cell "352.752774"
+          - cell "405.3"
+          - cell "-52.54722605"
+          - cell "0"
+        - row "10 10 0.004 249.4338785 405.3 -155.8661215 0":
+          - cell "10"
+          - cell "10"
+          - cell "0.004"
+          - cell "249.4338785"
+          - cell "405.3"
+          - cell "-155.8661215"
+          - cell "0"
+        - row "11 7.071067812 0.004 352.752774 405.3 -52.54722605 0":
+          - cell "11"
+          - cell "7.071067812"
+          - cell "0.004"
+          - cell "352.752774"
+          - cell "405.3"
+          - cell "-52.54722605"
+          - cell "0"
+        - row "12 5 0.004 498.8677571 405.3 93.56775709 0":
+          - cell "12"
+          - cell "5"
+          - cell "0.004"
+          - cell "498.8677571"
+          - cell "405.3"
+          - cell "93.56775709"
+          - cell "0"
+        - row "13 7.5 0.004 332.5785047 405.3 -72.72149527 0":
+          - cell "13"
+          - cell "7.5"
+          - cell "0.004"
+          - cell "332.5785047"
+          - cell "405.3"
+          - cell "-72.72149527"
+          - cell "0"
+        - row "14 7.5 0.004 332.5785047 405.3 -72.72149527 0":
+          - cell "14"
+          - cell "7.5"
+          - cell "0.004"
+          - cell "332.5785047"
+          - cell "405.3"
+          - cell "-72.72149527"
+          - cell "0"
+        - row "15 7.5 0.004 332.5785047 405.3 -72.72149527 0":
+          - cell "15"
+          - cell "7.5"
+          - cell "0.004"
+          - cell "332.5785047"
+          - cell "405.3"
+          - cell "-72.72149527"
+          - cell "0"
+        - row "16 12.5 0.004 33.25785047 405.3 -372.0421495 0":
+          - cell "16"
+          - cell "12.5"
+          - cell "0.004"
+          - cell "33.25785047"
+          - cell "405.3"
+          - cell "-372.0421495"
+          - cell "0"
+        - row "17 8.838834765 0.004 47.03370319 405.3 -358.2662968 0":
+          - cell "17"
+          - cell "8.838834765"
+          - cell "0.004"
+          - cell "47.03370319"
+          - cell "405.3"
+          - cell "-358.2662968"
+          - cell "0"
+        - row "18 6.25 0.004 66.51570095 405.3 -338.7842991 0":
+          - cell "18"
+          - cell "6.25"
+          - cell "0.004"
+          - cell "66.51570095"
+          - cell "405.3"
+          - cell "-338.7842991"
+          - cell "0"
+        - row "19 8.838834765 0.004 47.03370319 405.3 -358.2662968 0":
+          - cell "19"
+          - cell "8.838834765"
+          - cell "0.004"
+          - cell "47.03370319"
+          - cell "405.3"
+          - cell "-358.2662968"
+          - cell "0"
+        - row "20 12.5 0.004 33.25785047 405.3 -372.0421495 0":
+          - cell "20"
+          - cell "12.5"
+          - cell "0.004"
+          - cell "33.25785047"
+          - cell "405.3"
+          - cell "-372.0421495"
+          - cell "0"
+        - row "21 12.5 0.004 532.1256076 405.3 126.8256076 0":
+          - cell "21"
+          - cell "12.5"
+          - cell "0.004"
+          - cell "532.1256076"
+          - cell "405.3"
+          - cell "126.8256076"
+          - cell "0"
+        - row "22 5.590169944 0.004 1189.869031 405.3 784.5690311 0":
+          - cell "22"
+          - cell "5.590169944"
+          - cell "0.004"
+          - cell "1189.869031"
+          - cell "405.3"
+          - cell "784.5690311"
+          - cell "0"
+        - row "23 2.5 0.004 2660.628038 405.3 2255.328038 0":
+          - cell "23"
+          - cell "2.5"
+          - cell "0.004"
+          - cell "2660.628038"
+          - cell "405.3"
+          - cell "2255.328038"
+          - cell "0"
+        - row "24 5.590169944 0.004 1189.869031 405.3 784.5690311 0":
+          - cell "24"
+          - cell "5.590169944"
+          - cell "0.004"
+          - cell "1189.869031"
+          - cell "405.3"
+          - cell "784.5690311"
+          - cell "0"
+        - row "25 12.5 0.004 532.1256076 405.3 126.8256076 0":
+          - cell "25"
+          - cell "12.5"
+          - cell "0.004"
+          - cell "532.1256076"
+          - cell "405.3"
+          - cell "126.8256076"
+          - cell "0"
+        - row "26 2.5 0.004 166.2892524 405.3 -239.0107476 0":
+          - cell "26"
+          - cell "2.5"
+          - cell "0.004"
+          - cell "166.2892524"
+          - cell "405.3"
+          - cell "-239.0107476"
+          - cell "0"
+        - row "27 5.590169944 0.004 74.36681444 405.3 -330.9331856 0":
+          - cell "27"
+          - cell "5.590169944"
+          - cell "0.004"
+          - cell "74.36681444"
+          - cell "405.3"
+          - cell "-330.9331856"
+          - cell "0"
+        - row "28 12.5 0.004 33.25785047 405.3 -372.0421495 0":
+          - cell "28"
+          - cell "12.5"
+          - cell "0.004"
+          - cell "33.25785047"
+          - cell "405.3"
+          - cell "-372.0421495"
+          - cell "0"
+        - row "29 5.590169944 0.004 74.36681444 405.3 -330.9331856 0":
+          - cell "29"
+          - cell "5.590169944"
+          - cell "0.004"
+          - cell "74.36681444"
+          - cell "405.3"
+          - cell "-330.9331856"
+          - cell "0"
+        - row "30 2.5 0.004 166.2892524 405.3 -239.0107476 0":
+          - cell "30"
+          - cell "2.5"
+          - cell "0.004"
+          - cell "166.2892524"
+          - cell "405.3"
+          - cell "-239.0107476"
+          - cell "0"
+  - region "Signed work, heat and released stage evidence":
+    - table "Signed work, heat and released stage evidence":
+      - caption: Signed work, heat and released stage evidence
+      - rowgroup:
+        - row "Trial Predicted target Wby /J Current Wby /J Current Won /J Q into /J ΔU /J First-law residual /J Released target P /kPa absolute Released target Wby /J Released cycle work /J Current stage":
+          - columnheader "Trial"
+          - columnheader "Predicted target Wby /J"
+          - columnheader "Current Wby /J"
+          - columnheader "Current Won /J"
+          - columnheader "Q into /J"
+          - columnheader "ΔU /J"
+          - columnheader "First-law residual /J"
+          - columnheader "Released target P /kPa absolute"
+          - columnheader "Released target Wby /J"
+          - columnheader "Released cycle work /J"
+          - columnheader "Current stage"
+      - rowgroup:
+        - row "1 -17.28943896 0 0 0 0 0 124.7169393 -17.28943896 0 Complete the work, heat and exam-style balances":
+          - cell "1"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "124.7169393"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "Complete the work, heat and exam-style balances"
+        - row "2 -17.28943896 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "2"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "3 -17.28943896 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "3"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "4 -17.28943896 -8.644719482 8.644719482 -8.644719482 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "4"
+          - cell "-17.28943896"
+          - cell "-8.644719482"
+          - cell "8.644719482"
+          - cell "-8.644719482"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "5 -17.28943896 -17.28943896 17.28943896 -17.28943896 0 0 124.7169393 -17.28943896 Pending 180 s Return along the same isotherm":
+          - cell "5"
+          - cell "-17.28943896"
+          - cell "-17.28943896"
+          - cell "17.28943896"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "124.7169393"
+          - cell "-17.28943896"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "6 -17.28943896 -8.644719482 8.644719482 -8.644719482 0 0 124.7169393 -17.28943896 Pending 180 s Return along the same isotherm":
+          - cell "6"
+          - cell "-17.28943896"
+          - cell "-8.644719482"
+          - cell "8.644719482"
+          - cell "-8.644719482"
+          - cell "0"
+          - cell "0"
+          - cell "124.7169393"
+          - cell "-17.28943896"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "7 -17.28943896 0 0 0 0 0 124.7169393 -17.28943896 0 Compare inverse volume, pressure and the P–V product":
+          - cell "7"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "124.7169393"
+          - cell "-17.28943896"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+        - row "8 17.28943896 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "8"
+          - cell "17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "9 17.28943896 8.644719482 -8.644719482 8.644719482 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "9"
+          - cell "17.28943896"
+          - cell "8.644719482"
+          - cell "-8.644719482"
+          - cell "8.644719482"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "10 17.28943896 17.28943896 -17.28943896 17.28943896 0 0 62.35846964 17.28943896 Pending 180 s Return along the same isotherm":
+          - cell "10"
+          - cell "17.28943896"
+          - cell "17.28943896"
+          - cell "-17.28943896"
+          - cell "17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "62.35846964"
+          - cell "17.28943896"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "11 17.28943896 8.644719482 -8.644719482 8.644719482 0 0 62.35846964 17.28943896 Pending 180 s Return along the same isotherm":
+          - cell "11"
+          - cell "17.28943896"
+          - cell "8.644719482"
+          - cell "-8.644719482"
+          - cell "8.644719482"
+          - cell "0"
+          - cell "0"
+          - cell "62.35846964"
+          - cell "17.28943896"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "12 17.28943896 0 0 0 0 0 62.35846964 17.28943896 0 Compare inverse volume, pressure and the P–V product":
+          - cell "12"
+          - cell "17.28943896"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "62.35846964"
+          - cell "17.28943896"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+        - row "13 0 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "13"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "14 0 0 0 0 0 0 83.14462618 0 Pending 180 s Return along the same isotherm":
+          - cell "14"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "83.14462618"
+          - cell "0"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "15 0 0 0 0 0 0 83.14462618 0 0 Compare inverse volume, pressure and the P–V product":
+          - cell "15"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "83.14462618"
+          - cell "0"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+        - row "16 -2.881573161 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "16"
+          - cell "-2.881573161"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "17 -2.881573161 -1.44078658 1.44078658 -1.44078658 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "17"
+          - cell "-2.881573161"
+          - cell "-1.44078658"
+          - cell "1.44078658"
+          - cell "-1.44078658"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "18 -2.881573161 -2.881573161 2.881573161 -2.881573161 0 0 16.62892524 -2.881573161 Pending 180 s Return along the same isotherm":
+          - cell "18"
+          - cell "-2.881573161"
+          - cell "-2.881573161"
+          - cell "2.881573161"
+          - cell "-2.881573161"
+          - cell "0"
+          - cell "0"
+          - cell "16.62892524"
+          - cell "-2.881573161"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "19 -2.881573161 -1.44078658 1.44078658 -1.44078658 0 0 16.62892524 -2.881573161 Pending 180 s Return along the same isotherm":
+          - cell "19"
+          - cell "-2.881573161"
+          - cell "-1.44078658"
+          - cell "1.44078658"
+          - cell "-1.44078658"
+          - cell "0"
+          - cell "0"
+          - cell "16.62892524"
+          - cell "-2.881573161"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "20 -2.881573161 0 0 0 0 0 16.62892524 -2.881573161 0 Compare inverse volume, pressure and the P–V product":
+          - cell "20"
+          - cell "-2.881573161"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "16.62892524"
+          - cell "-2.881573161"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+        - row "21 -107.0528909 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "21"
+          - cell "-107.0528909"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "22 -107.0528909 -53.52644544 53.52644544 -53.52644544 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "22"
+          - cell "-107.0528909"
+          - cell "-53.52644544"
+          - cell "53.52644544"
+          - cell "-53.52644544"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "23 -107.0528909 -107.0528909 107.0528909 -107.0528909 0 0 665.1570095 -107.0528909 Pending 180 s Return along the same isotherm":
+          - cell "23"
+          - cell "-107.0528909"
+          - cell "-107.0528909"
+          - cell "107.0528909"
+          - cell "-107.0528909"
+          - cell "0"
+          - cell "0"
+          - cell "665.1570095"
+          - cell "-107.0528909"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "24 -107.0528909 -53.52644544 53.52644544 -53.52644544 0 0 665.1570095 -107.0528909 Pending 180 s Return along the same isotherm":
+          - cell "24"
+          - cell "-107.0528909"
+          - cell "-53.52644544"
+          - cell "53.52644544"
+          - cell "-53.52644544"
+          - cell "0"
+          - cell "0"
+          - cell "665.1570095"
+          - cell "-107.0528909"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "25 -107.0528909 0 0 0 0 0 665.1570095 -107.0528909 0 Compare inverse volume, pressure and the P–V product":
+          - cell "25"
+          - cell "-107.0528909"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "665.1570095"
+          - cell "-107.0528909"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+        - row "26 6.69080568 0 0 0 0 0 Pending 120 s Pending 120 s Pending 180 s Read the sealed preparation and physical volume scale":
+          - cell "26"
+          - cell "6.69080568"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Read the sealed preparation and physical volume scale"
+        - row "27 6.69080568 3.34540284 -3.34540284 3.34540284 0 0 Pending 120 s Pending 120 s Pending 180 s Move the piston along the isothermal path":
+          - cell "27"
+          - cell "6.69080568"
+          - cell "3.34540284"
+          - cell "-3.34540284"
+          - cell "3.34540284"
+          - cell "0"
+          - cell "0"
+          - cell "Pending 120 s"
+          - cell "Pending 120 s"
+          - cell "Pending 180 s"
+          - cell "Move the piston along the isothermal path"
+        - row "28 6.69080568 6.69080568 -6.69080568 6.69080568 0 0 8.314462618 6.69080568 Pending 180 s Return along the same isotherm":
+          - cell "28"
+          - cell "6.69080568"
+          - cell "6.69080568"
+          - cell "-6.69080568"
+          - cell "6.69080568"
+          - cell "0"
+          - cell "0"
+          - cell "8.314462618"
+          - cell "6.69080568"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "29 6.69080568 3.34540284 -3.34540284 3.34540284 0 0 8.314462618 6.69080568 Pending 180 s Return along the same isotherm":
+          - cell "29"
+          - cell "6.69080568"
+          - cell "3.34540284"
+          - cell "-3.34540284"
+          - cell "3.34540284"
+          - cell "0"
+          - cell "0"
+          - cell "8.314462618"
+          - cell "6.69080568"
+          - cell "Pending 180 s"
+          - cell "Return along the same isotherm"
+        - row "30 6.69080568 0 0 0 0 0 8.314462618 6.69080568 0 Compare inverse volume, pressure and the P–V product":
+          - cell "30"
+          - cell "6.69080568"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "8.314462618"
+          - cell "6.69080568"
+          - cell "0"
+          - cell "Compare inverse volume, pressure and the P–V product"
+  - paragraph: Table residuals within 10⁻¹⁰ of zero are rounded to zero; worked results retain their numeric residuals. Observations are derived model values.
+  - text: Observation 1 — interpretation
+  - textbox "Piston observation note 1": After the full return, current P and V equal their initial values. Target evidence still describes the earlier compressed state; cumulative work and heat are zero.
+  - text: Observation 2 — interpretation
+  - textbox "Piston observation note 2"
+  - text: Observation 3 — interpretation
+  - textbox "Piston observation note 3"
+  - text: Observation 4 — interpretation
+  - textbox "Piston observation note 4"
+  - text: Observation 5 — interpretation
+  - textbox "Piston observation note 5"
+  - text: Observation 6 — interpretation
+  - textbox "Piston observation note 6"
+  - text: Observation 7 — interpretation
+  - textbox "Piston observation note 7"
+  - text: Observation 8 — interpretation
+  - textbox "Piston observation note 8"
+  - text: Observation 9 — interpretation
+  - textbox "Piston observation note 9"
+  - text: Observation 10 — interpretation
+  - textbox "Piston observation note 10"
+  - text: Observation 11 — interpretation
+  - textbox "Piston observation note 11"
+  - text: Observation 12 — interpretation
+  - textbox "Piston observation note 12"
+  - text: Observation 13 — interpretation
+  - textbox "Piston observation note 13"
+  - text: Observation 14 — interpretation
+  - textbox "Piston observation note 14"
+  - text: Observation 15 — interpretation
+  - textbox "Piston observation note 15"
+  - text: Observation 16 — interpretation
+  - textbox "Piston observation note 16"
+  - text: Observation 17 — interpretation
+  - textbox "Piston observation note 17"
+  - text: Observation 18 — interpretation
+  - textbox "Piston observation note 18"
+  - text: Observation 19 — interpretation
+  - textbox "Piston observation note 19"
+  - text: Observation 20 — interpretation
+  - textbox "Piston observation note 20"
+  - text: Observation 21 — interpretation
+  - textbox "Piston observation note 21"
+  - text: Observation 22 — interpretation
+  - textbox "Piston observation note 22"
+  - text: Observation 23 — interpretation
+  - textbox "Piston observation note 23"
+  - text: Observation 24 — interpretation
+  - textbox "Piston observation note 24"
+  - text: Observation 25 — interpretation
+  - textbox "Piston observation note 25"
+  - text: Observation 26 — interpretation
+  - textbox "Piston observation note 26"
+  - text: Observation 27 — interpretation
+  - textbox "Piston observation note 27"
+  - text: Observation 28 — interpretation
+  - textbox "Piston observation note 28"
+  - text: Observation 29 — interpretation
+  - textbox "Piston observation note 29"
+  - text: Observation 30 — interpretation
+  - textbox "Piston observation note 30": The low-amount expansion returns along the same isotherm. Zero final cycle work is a valid released result, not missing data.
+  - generic "Formulas and worked substitutions for this run"
+  - text: Result and conclusion
+  - textbox "Piston practical conclusion": For 0.01 mol at 300 K, reducing gas volume from 400 mL to 200 mL doubles absolute pressure from 62.35847 kPa to 124.71694 kPa. PV remains 24.94339 J. Gauge pressure is referenced to ambient and is excluded from Boyle’s-law substitution. Compression gives negative work by the gas and negative heat input; the reversible return cancels cumulative work and heat. These results depend on the fixed-temperature, ideal-gas and massless frictionless piston assumptions.
+  - heading "Assumptions and limitations" [level=3]
+  - paragraph: Closed ideal gas; amount and absolute temperature remain fixed within a run. R = 8.31446261815324 J mol⁻¹ K⁻¹, from the defined SI Avogadro and Boltzmann constants. Pressures are absolute unless explicitly labelled gauge; gauge = absolute − 101.325 kPa. Volume is the enclosed gas below a massless piston with 40 cm² bore area and no dead volume. The reversible isothermal path is prescribed; an ideal thermostat supplies/removes heat and an ideal actuator balances pressure forces. Friction, piston weight, leakage, valve dynamics, heat-transfer rate, real-gas effects and material strength are outside this virtual model. Negative downward actuator force means an upward pull is required, not negative absolute pressure. W_by = nRT ln(V/V0); work done on gas is −W_by. For an ideal gas at fixed temperature, ΔU = 0 and Q_into = W_by under ΔU = Q_into − W_by. Return retraces the same path, so net cycle work and net heat are zero; no finite enclosed P–V area is implied. Exponential volume interpolation is a chosen teaching schedule, not a prediction of piston motion. Forward and return strokes each take 60 teaching seconds inside a 240-second explanation. Particles are fixed-count representative glyphs with bounded schematic motion, not a molecular dynamics, collision-rate or speed-distribution calculation; their animation is not used to calculate pressure or heat. Gas amount changes only between preparations, not during the sealed path. Current values and future target predictions remain distinct; released target evidence appears at 120 s and returned-cycle evidence at 180 s. Values are derived model records, not independent physical measurements. Class placement is editorial pending official board mapping.
+  - button "Download ideal gas practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

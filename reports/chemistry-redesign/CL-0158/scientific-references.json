@@ -1,0 +1,36 @@
+{
+  "scope": "Internal editorial/scientific model reference check only; no learner externalSources panel or independent certification",
+  "sources": [
+    {
+      "url": "https://periodic-table.rsc.org/element/2/helium",
+      "checked": {
+        "group": 18,
+        "period": 1,
+        "block": "s",
+        "configuration": "1s2"
+      }
+    },
+    {
+      "url": "https://periodic-table.rsc.org/element/1/hydrogen",
+      "checked": {
+        "group": 1,
+        "period": 1,
+        "block": "s",
+        "configuration": "1s1",
+        "state": "gas"
+      }
+    },
+    {
+      "url": "https://math.nist.gov/DFTdata/atomdata/configuration.html",
+      "checked": "H\u2013Ca neutral configuration subset, previously checkedCL0156"
+    }
+  ],
+  "limitations": [
+    "Hydrogen not an alkali metal",
+    "Heliumgroup18 despite outer2 and sblock",
+    "Compressed groups1,2,13\u201318 not fulltable",
+    "OnlyK/Ca inperiod4 notperiodlength",
+    "Card paths/height notatomicdynamics orenergy",
+    "Assemblypercent notmastery"
+  ]
+}

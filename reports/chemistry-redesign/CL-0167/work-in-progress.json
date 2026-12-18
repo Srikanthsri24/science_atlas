@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "verifiedTotal": 167,
+  "remaining": 103,
+  "batch007Verified": 16,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/magnesiumOxidation.ts",
+    "src/lib/chemistry/magnesiumOxidationGeometry.ts",
+    "src/lib/chemistry/magnesiumOxidationRecord.ts",
+    "src/components/chemistry/MagnesiumOxidationLab.tsx",
+    "src/components/chemistry/MagnesiumOxidationViewer.tsx",
+    "src/components/chemistry/magnesiumOxidation.css",
+    "src/components/chemistry/MagnesiumRibbon.tsx",
+    "src/components/chemistry/MolarBasisTag.tsx"
+  ],
+  "findings": [
+    "Ideal pure-oxygen2Mg+O2->2MgO extent accounting, prescribed90sprogress rather than kinetics.",
+    "Separate crucible-only mass from catch+residualoxygen+retainedoxide+metal system conservation; catch is not destroyed matter.",
+    "Infer O:Mg only for complete conversion and full oxide retention; retain signed naive ratio as diagnostic.",
+    "Cooled/final evidence releases180/210seconds; predictions must remain distinct.",
+    "Data class path is10 while original lab header says9; new studio should follow editorial catalogue class10 without claiming official mapping.",
+    "Illustrative ceramic cup and solid MgO formula units, no pressure vessel, no high-frequencyflash; zerooxygen/completion creates nooxide/glow/transfer."
+  ],
+  "pending": [],
+  "originalBrowserAudit": "2D/3D screenshots, full DOM and actual30trial legacy practical captured",
+  "next": "Continue CL-0168; next push176."
+}

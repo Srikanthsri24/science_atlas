@@ -1,0 +1,4 @@
+import{blankRigidGasRecord,validateRigidGasRecord,type RigidGasRecord}from'../rigidGasRecord';import{rigidGasState,type RigidGasInputs}from'../rigidGasChamber';
+export const pressureChamberMilestones=[0,30,60,75,90,105,119.9,120,135,150,165,179.9,180,210,240];
+export function pressureChamberInitialRecord(current:string|null,legacy:string|null):RigidGasRecord{for(const raw of[current,legacy])if(raw!==null)try{return validateRigidGasRecord(JSON.parse(raw))}catch{}return blankRigidGasRecord()}
+export function pressureChamberAccounts(q:RigidGasInputs){const state=rigidGasState(q),times=[0,...Array.from({length:48},(_,i)=>(i+1)*5)].filter(t=>t<=q.seconds);if(times.at(-1)!==q.seconds)times.push(q.seconds);return{state,history:times.map(seconds=>{const s=rigidGasState({...q,seconds});return{seconds,pressure:s.pressureKPa,temperature:s.temperatureK,work:s.workByJ,heat:s.heatIntoGasJ,internal:s.deltaInternalEnergyJ}})}}

@@ -1,0 +1,4 @@
+import{blankPistonRecord,validatePistonRecord,type PistonRecord}from'../idealGasPistonRecord';import{idealGasPistonState,type IdealGasPistonInputs}from'../idealGasPiston';
+export const isothermMilestones=[0,30,60,75,90,105,119.9,120,135,150,165,179.9,180,210,240];
+export function isothermInitialRecord(current:string|null,legacy:string|null):PistonRecord{for(const raw of[current,legacy])if(raw!==null)try{return validatePistonRecord(JSON.parse(raw))}catch{}return blankPistonRecord()}
+export function isothermBenchAccounts(q:IdealGasPistonInputs){const state=idealGasPistonState(q),times=[0,...Array.from({length:48},(_,i)=>(i+1)*5)].filter(t=>t<=q.seconds);if(times.at(-1)!==q.seconds)times.push(q.seconds);return{state,forceResidual:state.gasForceN-state.ambientForceN-state.actuatorDownN,history:times.map(seconds=>{const s=idealGasPistonState({...q,seconds});return{seconds,volume:s.volumeMl,pressure:s.pressureKPa,work:s.workByJ,heat:s.heatIntoGasJ,product:s.pvJ}})}}

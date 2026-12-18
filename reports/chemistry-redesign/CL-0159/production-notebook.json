@@ -1,0 +1,5685 @@
+{
+  "conclusion": "Only positive equations with equal counts for every element are accepted. The primitive coefficients are water2:1:2, methane1:2:1:2, ammonia1:3:2, MgO2:1:2, Al2O3 4:3:2, and neutralisation1:2:1:2. Doubled batches remain atom-balanced and reduce by their common divisor. Equal grand totals alone are insufficient; zero coefficients do not form a valid equation. Token matching preserves supplied identities and does not establish reaction feasibility or mechanism.",
+  "notes": [
+    "Water1:1:1 is unbalanced. Source oxygen surplus remains; product slots are requirements, not extra atoms. <Identity> & coefficient counts retained.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "plan": "Compare six fixed equations using unbalanced, primitive, common-multiple and zero-coefficient editing trials. Preserve <source identities> & fixed subscripts; verify every element separately.",
+  "tables": [
+    {
+      "rows": [
+        [
+          "1",
+          "Water formation",
+          "1 H₂ + 1 O₂ → 1 H₂O",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          "Water1:1:1 is unbalanced. Source oxygen surplus remains; product slots are requirements, not extra atoms. <Identity> & coefficient counts retained."
+        ],
+        [
+          "2",
+          "Water formation",
+          "1 H₂ + 1 O₂ → 1 H₂O",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "3",
+          "Water formation",
+          "2 H₂ + 1 O₂ → 2 H₂O",
+          "2, 1, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "2, 1, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "4",
+          "Water formation",
+          "4 H₂ + 2 O₂ → 4 H₂O",
+          "4, 2, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "2, 1, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "5",
+          "Water formation",
+          "0 H₂ + 0 O₂ → 0 H₂O",
+          "0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ],
+        [
+          "6",
+          "Complete methane combustion",
+          "1 CH₄ + 1 O₂ → 1 CO₂ + 1 H₂O",
+          "1, 1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "7",
+          "Complete methane combustion",
+          "1 CH₄ + 1 O₂ → 1 CO₂ + 1 H₂O",
+          "1, 1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "8",
+          "Complete methane combustion",
+          "1 CH₄ + 2 O₂ → 1 CO₂ + 2 H₂O",
+          "1, 2, 1, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "1, 2, 1, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "9",
+          "Complete methane combustion",
+          "2 CH₄ + 4 O₂ → 2 CO₂ + 4 H₂O",
+          "2, 4, 2, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "1, 2, 1, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "10",
+          "Complete methane combustion",
+          "0 CH₄ + 0 O₂ → 0 CO₂ + 0 H₂O",
+          "0, 0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ],
+        [
+          "11",
+          "Ammonia synthesis",
+          "1 N₂ + 1 H₂ → 1 NH₃",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "12",
+          "Ammonia synthesis",
+          "1 N₂ + 1 H₂ → 1 NH₃",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "13",
+          "Ammonia synthesis",
+          "1 N₂ + 3 H₂ → 2 NH₃",
+          "1, 3, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "1, 3, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "14",
+          "Ammonia synthesis",
+          "2 N₂ + 6 H₂ → 4 NH₃",
+          "2, 6, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "1, 3, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "15",
+          "Ammonia synthesis",
+          "0 N₂ + 0 H₂ → 0 NH₃",
+          "0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ],
+        [
+          "16",
+          "Magnesium oxide composition",
+          "1 Mg + 1 O₂ → 1 MgO",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "17",
+          "Magnesium oxide composition",
+          "1 Mg + 1 O₂ → 1 MgO",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "18",
+          "Magnesium oxide composition",
+          "2 Mg + 1 O₂ → 2 MgO",
+          "2, 1, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "2, 1, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "19",
+          "Magnesium oxide composition",
+          "4 Mg + 2 O₂ → 4 MgO",
+          "4, 2, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "2, 1, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "20",
+          "Magnesium oxide composition",
+          "0 Mg + 0 O₂ → 0 MgO",
+          "0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ],
+        [
+          "21",
+          "Aluminium oxide composition",
+          "1 Al + 1 O₂ → 1 Al₂O₃",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "22",
+          "Aluminium oxide composition",
+          "1 Al + 1 O₂ → 1 Al₂O₃",
+          "1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "23",
+          "Aluminium oxide composition",
+          "4 Al + 3 O₂ → 2 Al₂O₃",
+          "4, 3, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "4, 3, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "24",
+          "Aluminium oxide composition",
+          "8 Al + 6 O₂ → 4 Al₂O₃",
+          "8, 6, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "4, 3, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "25",
+          "Aluminium oxide composition",
+          "0 Al + 0 O₂ → 0 Al₂O₃",
+          "0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ],
+        [
+          "26",
+          "Calcium hydroxide and hydrochloric acid",
+          "1 Ca(OH)₂ + 1 HCl → 1 CaCl₂ + 1 H₂O",
+          "1, 1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "90",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "27",
+          "Calcium hydroxide and hydrochloric acid",
+          "1 Ca(OH)₂ + 1 HCl → 1 CaCl₂ + 1 H₂O",
+          "1, 1, 1, 1",
+          "Yes",
+          "No",
+          "No",
+          "1",
+          "No",
+          "Not applicable",
+          "120",
+          "Atom counts differ: adjust coefficients while preserving every chemical formula.",
+          ""
+        ],
+        [
+          "28",
+          "Calcium hydroxide and hydrochloric acid",
+          "1 Ca(OH)₂ + 2 HCl → 1 CaCl₂ + 2 H₂O",
+          "1, 2, 1, 2",
+          "Yes",
+          "Yes",
+          "Yes",
+          "1",
+          "Yes",
+          "1, 2, 1, 2",
+          "120",
+          "Balanced in the smallest positive whole-number ratio.",
+          ""
+        ],
+        [
+          "29",
+          "Calcium hydroxide and hydrochloric acid",
+          "2 Ca(OH)₂ + 4 HCl → 2 CaCl₂ + 4 H₂O",
+          "2, 4, 2, 4",
+          "Yes",
+          "Yes",
+          "Yes",
+          "2",
+          "No",
+          "1, 2, 1, 2",
+          "120",
+          "Atom-balanced, but a common factor remains. Divide all coefficients by their common divisor.",
+          ""
+        ],
+        [
+          "30",
+          "Calcium hydroxide and hydrochloric acid",
+          "0 Ca(OH)₂ + 0 HCl → 0 CaCl₂ + 0 H₂O",
+          "0, 0, 0, 0",
+          "No",
+          "Yes",
+          "No",
+          "0",
+          "No",
+          "Not applicable",
+          "120",
+          "Every listed species needs a positive coefficient; an empty or omitted-species equation is not accepted.",
+          ""
+        ]
+      ],
+      "title": "Equation trials and classification"
+    },
+    {
+      "rows": [
+        [
+          "1",
+          "H",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "2",
+          "H",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "3",
+          "H",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "O",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "H",
+          "8",
+          "8",
+          "0",
+          "8",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "O",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "H",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "O",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "C",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "H",
+          "4",
+          "2",
+          "-2",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "6",
+          "O",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "7",
+          "C",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "7",
+          "H",
+          "4",
+          "2",
+          "-2",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "O",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "8",
+          "C",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "H",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "O",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "C",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "H",
+          "8",
+          "8",
+          "0",
+          "8",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "O",
+          "8",
+          "8",
+          "0",
+          "8",
+          "0",
+          "0"
+        ],
+        [
+          "10",
+          "C",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "10",
+          "H",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "10",
+          "O",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "11",
+          "N",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "11",
+          "H",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "12",
+          "N",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "12",
+          "H",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "13",
+          "N",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "13",
+          "H",
+          "6",
+          "6",
+          "0",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "14",
+          "N",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "14",
+          "H",
+          "12",
+          "12",
+          "0",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "15",
+          "N",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "15",
+          "H",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "16",
+          "Mg",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "16",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "17",
+          "Mg",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "17",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "18",
+          "Mg",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "18",
+          "O",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "19",
+          "Mg",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "19",
+          "O",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "20",
+          "Mg",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "20",
+          "O",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "21",
+          "Al",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "21",
+          "O",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "22",
+          "Al",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "22",
+          "O",
+          "2",
+          "3",
+          "1",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "23",
+          "Al",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "23",
+          "O",
+          "6",
+          "6",
+          "0",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "24",
+          "Al",
+          "8",
+          "8",
+          "0",
+          "8",
+          "0",
+          "0"
+        ],
+        [
+          "24",
+          "O",
+          "12",
+          "12",
+          "0",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "25",
+          "Al",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "25",
+          "O",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "26",
+          "Ca",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "26",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "26",
+          "H",
+          "3",
+          "2",
+          "-1",
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "26",
+          "Cl",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "27",
+          "Ca",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "27",
+          "O",
+          "2",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "27",
+          "H",
+          "3",
+          "2",
+          "-1",
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "27",
+          "Cl",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "28",
+          "Ca",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "28",
+          "O",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "28",
+          "H",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "28",
+          "Cl",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "29",
+          "Ca",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "29",
+          "O",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "29",
+          "H",
+          "8",
+          "8",
+          "0",
+          "8",
+          "0",
+          "0"
+        ],
+        [
+          "29",
+          "Cl",
+          "4",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "30",
+          "Ca",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "30",
+          "O",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "30",
+          "H",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "30",
+          "Cl",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "title": "Per-element composition observations"
+    },
+    {
+      "rows": [
+        [
+          "1",
+          "4",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "75",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "2",
+          "4",
+          "3",
+          "3",
+          "1",
+          "0",
+          "3",
+          "1",
+          "0",
+          "75",
+          "Yes",
+          "3"
+        ],
+        [
+          "3",
+          "6",
+          "6",
+          "6",
+          "0",
+          "0",
+          "6",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "6"
+        ],
+        [
+          "4",
+          "12",
+          "12",
+          "12",
+          "0",
+          "0",
+          "12",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "12"
+        ],
+        [
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ],
+        [
+          "6",
+          "7",
+          "6",
+          "5",
+          "4",
+          "1",
+          "2",
+          "2",
+          "1",
+          "71.42857143",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "7",
+          "7",
+          "6",
+          "5",
+          "2",
+          "0",
+          "5",
+          "2",
+          "1",
+          "71.42857143",
+          "Yes",
+          "5"
+        ],
+        [
+          "8",
+          "9",
+          "9",
+          "9",
+          "0",
+          "0",
+          "9",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "9"
+        ],
+        [
+          "9",
+          "18",
+          "18",
+          "18",
+          "0",
+          "0",
+          "18",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "18"
+        ],
+        [
+          "10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ],
+        [
+          "11",
+          "4",
+          "4",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "75",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "12",
+          "4",
+          "4",
+          "3",
+          "1",
+          "0",
+          "3",
+          "1",
+          "1",
+          "75",
+          "Yes",
+          "3"
+        ],
+        [
+          "13",
+          "8",
+          "8",
+          "8",
+          "0",
+          "0",
+          "8",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "8"
+        ],
+        [
+          "14",
+          "16",
+          "16",
+          "16",
+          "0",
+          "0",
+          "16",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "16"
+        ],
+        [
+          "15",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ],
+        [
+          "16",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "66.66666667",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "17",
+          "3",
+          "2",
+          "2",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "66.66666667",
+          "Yes",
+          "2"
+        ],
+        [
+          "18",
+          "4",
+          "4",
+          "4",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "4"
+        ],
+        [
+          "19",
+          "8",
+          "8",
+          "8",
+          "0",
+          "0",
+          "8",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "8"
+        ],
+        [
+          "20",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ],
+        [
+          "21",
+          "3",
+          "5",
+          "3",
+          "1",
+          "1",
+          "1",
+          "0",
+          "2",
+          "100",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "22",
+          "3",
+          "5",
+          "3",
+          "0",
+          "0",
+          "3",
+          "0",
+          "2",
+          "100",
+          "Yes",
+          "3"
+        ],
+        [
+          "23",
+          "10",
+          "10",
+          "10",
+          "0",
+          "0",
+          "10",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "10"
+        ],
+        [
+          "24",
+          "20",
+          "20",
+          "20",
+          "0",
+          "0",
+          "20",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "20"
+        ],
+        [
+          "25",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ],
+        [
+          "26",
+          "7",
+          "6",
+          "5",
+          "4",
+          "1",
+          "2",
+          "2",
+          "1",
+          "71.42857143",
+          "No",
+          "Pending completed sweep"
+        ],
+        [
+          "27",
+          "7",
+          "6",
+          "5",
+          "2",
+          "0",
+          "5",
+          "2",
+          "1",
+          "71.42857143",
+          "Yes",
+          "5"
+        ],
+        [
+          "28",
+          "9",
+          "9",
+          "9",
+          "0",
+          "0",
+          "9",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "9"
+        ],
+        [
+          "29",
+          "18",
+          "18",
+          "18",
+          "0",
+          "0",
+          "18",
+          "0",
+          "0",
+          "100",
+          "Yes",
+          "18"
+        ],
+        [
+          "30",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Not applicable",
+          "Yes",
+          "0"
+        ]
+      ],
+      "title": "Token-conservation observations"
+    }
+  ],
+  "workings": [
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 1 = 3 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 1 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "2 + 1 + 1 = 4 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "1 = 1 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 4 = 75 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 1 = 3 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 1 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "1 + 0 + 3 = 4 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "3 = 3 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 4 = 75 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "3 = 3 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "2 × 2 + 1 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "2 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "4 + 2 = 6 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "4 + 2 = 6 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "4 + 2 = 6 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 6 = 6 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "6 = 6 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 6 / 6 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(2, 1, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: H₂",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: H₂O",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "6 = 6 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "4 × 2 + 2 × 0 = 8 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "4 × 2 = 8 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "8 − 8 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(8, 8) = 8 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(8 − 8, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(8 − 8, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "4 × 0 + 2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "8 + 4 = 12 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "8 + 4 = 12 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "8 + 4 = 12 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 12 = 12 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "12 = 12 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 12 / 12 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(4, 2, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: H₂",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: H₂O",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "12 = 12 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "0 × 2 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "C: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "C: product atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "C: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "C: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "C: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "C: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 4 + 1 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 4 = -2 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(4, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(4 − 2, 0) = 2 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 2 + 1 × 1 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 4 + 2 = 7 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 2 + 3 = 6 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 + 2 = 5 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "4 + 1 + 2 = 7 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "2 = 2 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 5 / 7 = 71.42857143 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: CH₄",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CO₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "C: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "C: product atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "C: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "C: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "C: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "C: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 4 + 1 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 4 = -2 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(4, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(4 − 2, 0) = 2 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 2 + 1 × 1 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 4 + 2 = 7 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 2 + 3 = 6 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 + 2 = 5 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "2 + 0 + 5 = 7 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "5 = 5 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 5 / 7 = 71.42857143 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: CH₄",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CO₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "5 = 5 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "C: reactant atoms",
+        "working": "1 × 1 + 2 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "C: product atoms",
+        "working": "1 × 1 + 2 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "C: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "C: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "C: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "C: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 4 + 2 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 2 + 2 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 4 + 4 = 9 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 4 + 4 = 9 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 4 + 4 = 9 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 9 = 9 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "9 = 9 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 9 / 9 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 2, 1, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: CH₄",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CO₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "9 = 9 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "C: reactant atoms",
+        "working": "2 × 1 + 4 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "C: product atoms",
+        "working": "2 × 1 + 4 × 0 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "C: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "C: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "C: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "C: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "2 × 4 + 4 × 0 = 8 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "2 × 0 + 4 × 2 = 8 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "8 − 8 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(8, 8) = 8 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(8 − 8, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(8 − 8, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "2 × 0 + 4 × 2 = 8 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "2 × 2 + 4 × 1 = 8 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "8 − 8 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(8, 8) = 8 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(8 − 8, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(8 − 8, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 8 + 8 = 18 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 8 + 8 = 18 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 8 + 8 = 18 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 18 = 18 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "18 = 18 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 18 / 18 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(2, 4, 2, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: CH₄",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CO₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "18 = 18 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "C: reactant atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "C: product atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "C: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "C: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "C: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "C: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "0 × 4 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "0 × 2 + 0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: CH₄",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CO₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "N: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "N: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "N: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "N: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "N: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "N: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 3 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 3 = 4 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "2 + 1 + 1 = 4 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "1 = 1 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 4 = 75 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: N₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: NH₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "N: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "N: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "N: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "N: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "N: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "N: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 3 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 3 = 4 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "1 + 0 + 3 = 4 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "3 = 3 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 4 = 75 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: N₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: NH₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "3 = 3 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "N: reactant atoms",
+        "working": "1 × 2 + 3 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "N: product atoms",
+        "working": "2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "N: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "N: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "N: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "N: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 0 + 3 × 2 = 6 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "2 × 3 = 6 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "6 − 6 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(6, 6) = 6 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(6 − 6, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(6 − 6, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 6 = 8 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 6 = 8 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 6 = 8 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 8 = 8 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "8 = 8 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 8 / 8 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 3, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: N₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: H₂",
+        "working": "3 / 1 = 3 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: NH₃",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "8 = 8 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "N: reactant atoms",
+        "working": "2 × 2 + 6 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "N: product atoms",
+        "working": "4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "N: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "N: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "N: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "N: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "2 × 0 + 6 × 2 = 12 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "4 × 3 = 12 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "12 − 12 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(12, 12) = 12 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(12 − 12, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(12 − 12, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "4 + 12 = 16 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "4 + 12 = 16 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "4 + 12 = 16 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 16 = 16 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "16 = 16 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 16 / 16 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(2, 6, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: N₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: H₂",
+        "working": "6 / 2 = 3 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: NH₃",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "16 = 16 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "N: reactant atoms",
+        "working": "0 × 2 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "N: product atoms",
+        "working": "0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "N: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "N: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "N: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "N: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "0 × 3 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: N₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: H₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: NH₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Mg: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Mg: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Mg: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Mg: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Mg: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Mg: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 1 = 2 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 1 = 2 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "1 + 1 + 1 = 3 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "1 = 1 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 2 / 3 = 66.66666667 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Mg",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: MgO",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Mg: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Mg: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Mg: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Mg: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Mg: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Mg: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 1 = 2 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 1 = 2 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "1 + 0 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "2 = 2 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 2 / 3 = 66.66666667 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Mg",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: MgO",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "2 = 2 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Mg: reactant atoms",
+        "working": "2 × 1 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Mg: product atoms",
+        "working": "2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Mg: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Mg: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Mg: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Mg: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "2 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 2 = 4 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 2 = 4 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 4 = 4 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "4 = 4 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 4 / 4 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(2, 1, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Mg",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: MgO",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "4 = 4 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Mg: reactant atoms",
+        "working": "4 × 1 + 2 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Mg: product atoms",
+        "working": "4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Mg: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Mg: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Mg: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Mg: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "4 × 0 + 2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "4 + 4 = 8 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "4 + 4 = 8 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "4 + 4 = 8 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 8 = 8 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "8 = 8 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 8 / 8 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(4, 2, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Mg",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: MgO",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "8 = 8 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Mg: reactant atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Mg: product atoms",
+        "working": "0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Mg: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Mg: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Mg: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Mg: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Mg",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: MgO",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Al: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Al: product atoms",
+        "working": "1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Al: signed count difference",
+        "working": "2 − 1 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Al: matched identities",
+        "working": "min(1, 2) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Al: source surplus",
+        "working": "max(1 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Al: empty product slots",
+        "working": "max(2 − 1, 0) = 1 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 3 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 3 = 5 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "1 + 1 + 1 = 3 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "1 = 1 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 3 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Al",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: Al₂O₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Al: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Al: product atoms",
+        "working": "1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Al: signed count difference",
+        "working": "2 − 1 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Al: matched identities",
+        "working": "min(1, 2) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Al: source surplus",
+        "working": "max(1 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Al: empty product slots",
+        "working": "max(2 − 1, 0) = 1 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 3 = 3 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "3 − 2 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 3) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 3, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(3 − 2, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 3 = 5 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 = 3 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 3 = 3 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "3 = 3 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 3 / 3 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Al",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: Al₂O₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "3 = 3 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Al: reactant atoms",
+        "working": "4 × 1 + 3 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Al: product atoms",
+        "working": "2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Al: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Al: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Al: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Al: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "4 × 0 + 3 × 2 = 6 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "2 × 3 = 6 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "6 − 6 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(6, 6) = 6 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(6 − 6, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(6 − 6, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "4 + 6 = 10 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "4 + 6 = 10 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "4 + 6 = 10 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 10 = 10 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "10 = 10 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 10 / 10 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(4, 3, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Al",
+        "working": "4 / 1 = 4 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "3 / 1 = 3 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: Al₂O₃",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "10 = 10 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Al: reactant atoms",
+        "working": "8 × 1 + 6 × 0 = 8 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Al: product atoms",
+        "working": "4 × 2 = 8 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Al: signed count difference",
+        "working": "8 − 8 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Al: matched identities",
+        "working": "min(8, 8) = 8 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Al: source surplus",
+        "working": "max(8 − 8, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Al: empty product slots",
+        "working": "max(8 − 8, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "8 × 0 + 6 × 2 = 12 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "4 × 3 = 12 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "12 − 12 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(12, 12) = 12 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(12 − 12, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(12 − 12, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "8 + 12 = 20 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "8 + 12 = 20 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "8 + 12 = 20 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 20 = 20 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "20 = 20 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 20 / 20 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(8, 6, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Al",
+        "working": "8 / 2 = 4 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "6 / 2 = 3 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: Al₂O₃",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "20 = 20 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Al: reactant atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Al: product atoms",
+        "working": "0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Al: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Al: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Al: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Al: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "0 × 3 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Al",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: O₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: Al₂O₃",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Ca: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Ca: product atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Ca: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Ca: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Ca: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Ca: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 0 + 1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 2 + 1 × 1 = 3 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 3 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(3, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(3 − 2, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 3, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Cl: reactant atoms",
+        "working": "1 × 0 + 1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Cl: product atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Cl: signed count difference",
+        "working": "2 − 1 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Cl: matched identities",
+        "working": "min(1, 2) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Cl: source surplus",
+        "working": "max(1 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Cl: empty product slots",
+        "working": "max(2 − 1, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 + 3 + 1 = 7 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 1 + 2 + 2 = 6 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 1 + 2 + 1 = 5 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "4 + 1 + 2 = 7 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "2 = 2 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 5 / 7 = 71.42857143 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Ca(OH)₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: HCl",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CaCl₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "Wait for completion at 120 teaching seconds = Pending completed sweep"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Ca: reactant atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Ca: product atoms",
+        "working": "1 × 1 + 1 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Ca: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Ca: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Ca: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Ca: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 0 + 1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "1 − 2 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 1, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(1 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 2 + 1 × 1 = 3 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 1 × 2 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "2 − 3 = -1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(3, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(3 − 2, 0) = 1 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(2 − 3, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Cl: reactant atoms",
+        "working": "1 × 0 + 1 × 1 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Cl: product atoms",
+        "working": "1 × 2 + 1 × 0 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Cl: signed count difference",
+        "working": "2 − 1 = 1 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Cl: matched identities",
+        "working": "min(1, 2) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Cl: source surplus",
+        "working": "max(1 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Cl: empty product slots",
+        "working": "max(2 − 1, 0) = 1 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 + 3 + 1 = 7 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 1 + 2 + 2 = 6 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 1 + 2 + 1 = 5 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "2 + 0 + 5 = 7 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "5 = 5 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 5 / 7 = 71.42857143 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 1, 1, 1) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Ca(OH)₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: HCl",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CaCl₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "5 = 5 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Ca: reactant atoms",
+        "working": "1 × 1 + 2 × 0 = 1 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Ca: product atoms",
+        "working": "1 × 1 + 2 × 0 = 1 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Ca: signed count difference",
+        "working": "1 − 1 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Ca: matched identities",
+        "working": "min(1, 1) = 1 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Ca: source surplus",
+        "working": "max(1 − 1, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Ca: empty product slots",
+        "working": "max(1 − 1, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "1 × 2 + 2 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "1 × 0 + 2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "1 × 2 + 2 × 1 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "1 × 0 + 2 × 2 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Cl: reactant atoms",
+        "working": "1 × 0 + 2 × 1 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Cl: product atoms",
+        "working": "1 × 2 + 2 × 0 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Cl: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Cl: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Cl: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Cl: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "1 + 2 + 4 + 2 = 9 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "1 + 2 + 4 + 2 = 9 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "1 + 2 + 4 + 2 = 9 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 9 = 9 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "9 = 9 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 9 / 9 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(1, 2, 1, 2) = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Ca(OH)₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: HCl",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CaCl₂",
+        "working": "1 / 1 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "2 / 1 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "9 = 9 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Ca: reactant atoms",
+        "working": "2 × 1 + 4 × 0 = 2 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Ca: product atoms",
+        "working": "2 × 1 + 4 × 0 = 2 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Ca: signed count difference",
+        "working": "2 − 2 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Ca: matched identities",
+        "working": "min(2, 2) = 2 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Ca: source surplus",
+        "working": "max(2 − 2, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Ca: empty product slots",
+        "working": "max(2 − 2, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "2 × 2 + 4 × 0 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "2 × 0 + 4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "2 × 2 + 4 × 1 = 8 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "2 × 0 + 4 × 2 = 8 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "8 − 8 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(8, 8) = 8 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(8 − 8, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(8 − 8, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Cl: reactant atoms",
+        "working": "2 × 0 + 4 × 1 = 4 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Cl: product atoms",
+        "working": "2 × 2 + 4 × 0 = 4 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Cl: signed count difference",
+        "working": "4 − 4 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Cl: matched identities",
+        "working": "min(4, 4) = 4 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Cl: source surplus",
+        "working": "max(4 − 4, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Cl: empty product slots",
+        "working": "max(4 − 4, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "2 + 4 + 8 + 4 = 18 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "2 + 4 + 8 + 4 = 18 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "2 + 4 + 8 + 4 = 18 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 18 = 18 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "18 = 18 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "100 × 18 / 18 = 100 %"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(2, 4, 2, 4) = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Ca(OH)₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: HCl",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CaCl₂",
+        "working": "2 / 2 = 1 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "4 / 2 = 2 (dimensionless)"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "18 = 18 tokens"
+      }
+    ],
+    [
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Ca: reactant atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Ca: product atoms",
+        "working": "0 × 1 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Ca: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Ca: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Ca: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Ca: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "O: reactant atoms",
+        "working": "0 × 2 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "O: product atoms",
+        "working": "0 × 0 + 0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "O: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "O: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "O: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "O: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "H: reactant atoms",
+        "working": "0 × 2 + 0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "H: product atoms",
+        "working": "0 × 0 + 0 × 2 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "H: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "H: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "H: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "H: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "NR = Σ ci ai",
+        "title": "Cl: reactant atoms",
+        "working": "0 × 0 + 0 × 1 = 0 atoms"
+      },
+      {
+        "formula": "NP = Σ cj aj",
+        "title": "Cl: product atoms",
+        "working": "0 × 2 + 0 × 0 = 0 atoms"
+      },
+      {
+        "formula": "ΔN = NP − NR",
+        "title": "Cl: signed count difference",
+        "working": "0 − 0 = 0 atoms"
+      },
+      {
+        "formula": "M = min(NR, NP)",
+        "title": "Cl: matched identities",
+        "working": "min(0, 0) = 0 tokens"
+      },
+      {
+        "formula": "S = max(NR − NP, 0)",
+        "title": "Cl: source surplus",
+        "working": "max(0 − 0, 0) = 0 tokens"
+      },
+      {
+        "formula": "D = max(NP − NR, 0)",
+        "title": "Cl: empty product slots",
+        "working": "max(0 − 0, 0) = 0 slots"
+      },
+      {
+        "formula": "Nsource = sum of reactant element counts",
+        "title": "Total source atoms",
+        "working": "0 + 0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Ntarget = sum of product element counts",
+        "title": "Total product count slots",
+        "working": "0 + 0 + 0 + 0 = 0 slots"
+      },
+      {
+        "formula": "Mtotal = sum of element matching counts",
+        "title": "Total matched identities",
+        "working": "0 + 0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Nsource = Nrack + Nflight + Narrived",
+        "title": "Current source-token budget",
+        "working": "0 + 0 + 0 = 0 tokens"
+      },
+      {
+        "formula": "Narrived = count of source tokens at matched slots",
+        "title": "Current arrived identities",
+        "working": "0 = 0 tokens"
+      },
+      {
+        "formula": "%matched = 100Mtotal/Nsource",
+        "title": "Matched source percentage",
+        "working": "No source atoms: denominator is zero = Not applicable"
+      },
+      {
+        "formula": "g = gcd(c1, c2, …)",
+        "title": "Coefficient common divisor",
+        "working": "gcd(0, 0, 0, 0) = 0 (dimensionless)"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 1: Ca(OH)₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 2: HCl",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 3: CaCl₂",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "ci,reduced = ci/g for a positive atom-balanced equation",
+        "title": "Reduced coefficient 4: H₂O",
+        "working": "First balance each element and use positive coefficients = Not applicable"
+      },
+      {
+        "formula": "Narrived,complete = Mtotal after the sweep",
+        "title": "Completed-sweep arrivals",
+        "working": "0 = 0 tokens"
+      }
+    ]
+  ]
+}

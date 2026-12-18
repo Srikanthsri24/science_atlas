@@ -1,0 +1,4 @@
+import{blankIsobaricRecord,validateIsobaricRecord,type IsobaricRecord}from'../isobaricPistonRecord';import{isobaricState,type IsobaricInputs}from'../isobaricPiston';
+export const thermalPathMilestones=[0,30,60,75,90,105,119.9,120,135,150,165,179.9,180,210,240];
+export function thermalPathInitialRecord(current:string|null,legacy:string|null):IsobaricRecord{for(const raw of[current,legacy])if(raw!==null)try{return validateIsobaricRecord(JSON.parse(raw))}catch{}return blankIsobaricRecord()}
+export function thermalPathAccounts(q:IsobaricInputs){const state=isobaricState(q),times=[0,...Array.from({length:48},(_,i)=>(i+1)*5)].filter(t=>t<=q.seconds);if(times.at(-1)!==q.seconds)times.push(q.seconds);return{state,history:times.map(seconds=>{const s=isobaricState({...q,seconds});return{seconds,volume:s.volumeMl,temperature:s.temperatureK,work:s.workByJ,heat:s.heatIntoGasJ,internal:s.deltaInternalEnergyJ}})}}

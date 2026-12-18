@@ -1,0 +1,962 @@
+[
+  {
+    "mode": "2D",
+    "preset": "Restore calibration",
+    "seconds": 0,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "0/6 standards released",
+        "No standard readings released yet",
+        "Tblank = 0.93325"
+      ],
+      [
+        "Slope pending135s",
+        "Intercept pending135s",
+        "R\u00b2 pending135s"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "Residuals pending135s"
+      ]
+    ],
+    "residuals": [],
+    "standards": 0
+  },
+  {
+    "mode": "2D",
+    "preset": "Curved-response control",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16800 \u00b7 S2: A 0.35200 \u00b7 S3: A 0.55200 \u00b7 S4: A 0.76800 \u00b7 S5: A 1.0000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 70.000 / 7000.0 = 0.010000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -0.026667",
+        "R\u00b2 = 0.99660"
+      ],
+      [
+        "Tsample = 0.23773",
+        "A = log\u2081\u2080(0.93325/0.23773) = 0.59392"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 62.059 \u00b5mol/L",
+        "1 \u00d7 62.059 = 62.059 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = -1.9413 \u00b5mol/L",
+        "SSE = 0.0023893; residual scale = 0.024440"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V96.66666666666666"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V160.6666666666667"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V192.66666666666663"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V192.66666666666663"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V160.66666666666706"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V96.66666666666677"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "Out-of-range unknown",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.033884",
+        "A = log\u2081\u2080(0.93325/0.033884) = 1.4400"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 180.00 \u00b5mol/L",
+        "Outside 0\u2013100 \u00b5mol/L standards: dilute and rerun"
+      ],
+      [
+        "Chosen model truth: 180 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V149.9999999999999"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V150"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V149.9999999999999"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150.00000000000023"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "Dilute unknown twofold",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.17783",
+        "A = log\u2081\u2080(0.93325/0.17783) = 0.72000"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 90.000 \u00b5mol/L",
+        "2 \u00d7 90.000 = 180.00 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 180 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V149.9999999999999"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V150"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V149.9999999999999"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150.00000000000023"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "Zero-analyte control",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.93325",
+        "A = log\u2081\u2080(0.93325/0.93325) = 0.0000"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 6.9389e-15 \u00b5mol/L",
+        "1 \u00d7 6.9389e-15 = 6.9389e-15 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 0 \u00b5mol/L",
+        "Inferred minus chosen truth = 6.9389e-15 \u00b5mol/L",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V149.9999999999999"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V150"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V149.9999999999999"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150.00000000000023"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "offset maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.15000 \u00b7 S2: A 0.32500 \u00b7 S3: A 0.49000 \u00b7 S4: A 0.63500 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.200 / 7000.0 = 0.0080286 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -0.0014286",
+        "R\u00b2 = 0.99946"
+      ],
+      [
+        "Tsample = 0.28543",
+        "A = log\u2081\u2080(0.93325/0.28543) = 0.51450"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.262 \u00b5mol/L",
+        "1 \u00d7 64.262 = 64.262 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.26157 \u00b5mol/L",
+        "SSE = 0.00024429; residual scale = 0.0078148"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V147.142857142857"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V168.28571428571433"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V139.42857142857122"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V130.57142857142844"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V161.71428571428578"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V152.8571428571429"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "background maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.70795"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.21777",
+        "A = log\u2081\u2080(0.70795/0.21777) = 0.51200"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.000 \u00b5mol/L",
+        "1 \u00d7 64.000 = 64.000 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 3.1585e-32; residual scale = 8.8861e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V149.9999999999999"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V149.9999999999999"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V149.99999999999977"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150.00000000000023"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "path maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.24000 \u00b7 S2: A 0.48000 \u00b7 S3: A 0.72000 \u00b7 S4: A 0.96000 \u00b7 S5: A 1.2000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 84.000 / 7000.0 = 0.012000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = 0.0000",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.15922",
+        "A = log\u2081\u2080(0.93325/0.15922) = 0.76800"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.000 \u00b5mol/L",
+        "1 \u00d7 64.000 = 64.000 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 7.7037e-34; residual scale = 1.3878e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V150"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V150"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V150"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "before fit",
+    "seconds": 134.9,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "Slope pending135s",
+        "Intercept pending135s",
+        "R\u00b2 pending135s"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "Residuals pending135s"
+      ]
+    ],
+    "residuals": [],
+    "standards": 6
+  },
+  {
+    "mode": "2D",
+    "preset": "before unknown",
+    "seconds": 164.9,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "residuals": [
+      {
+        "id": "0",
+        "path": "M70 150V149.9999999999999"
+      },
+      {
+        "id": "1",
+        "path": "M222 150V149.99999999999994"
+      },
+      {
+        "id": "2",
+        "path": "M374 150V150"
+      },
+      {
+        "id": "3",
+        "path": "M526 150V149.9999999999999"
+      },
+      {
+        "id": "4",
+        "path": "M678 150V150"
+      },
+      {
+        "id": "5",
+        "path": "M830 150V150.00000000000023"
+      }
+    ],
+    "standards": 6
+  },
+  {
+    "mode": "3D",
+    "preset": "Restore calibration",
+    "seconds": 0,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "0/6 standards released",
+        "No standard readings released yet",
+        "Tblank = 0.93325"
+      ],
+      [
+        "Slope pending135s",
+        "Intercept pending135s",
+        "R\u00b2 pending135s"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "Residuals pending135s"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "Curved-response control",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16800 \u00b7 S2: A 0.35200 \u00b7 S3: A 0.55200 \u00b7 S4: A 0.76800 \u00b7 S5: A 1.0000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 70.000 / 7000.0 = 0.010000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -0.026667",
+        "R\u00b2 = 0.99660"
+      ],
+      [
+        "Tsample = 0.23773",
+        "A = log\u2081\u2080(0.93325/0.23773) = 0.59392"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 62.059 \u00b5mol/L",
+        "1 \u00d7 62.059 = 62.059 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = -1.9413 \u00b5mol/L",
+        "SSE = 0.0023893; residual scale = 0.024440"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "Out-of-range unknown",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.033884",
+        "A = log\u2081\u2080(0.93325/0.033884) = 1.4400"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 180.00 \u00b5mol/L",
+        "Outside 0\u2013100 \u00b5mol/L standards: dilute and rerun"
+      ],
+      [
+        "Chosen model truth: 180 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "Dilute unknown twofold",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.17783",
+        "A = log\u2081\u2080(0.93325/0.17783) = 0.72000"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 90.000 \u00b5mol/L",
+        "2 \u00d7 90.000 = 180.00 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 180 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "Zero-analyte control",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.93325",
+        "A = log\u2081\u2080(0.93325/0.93325) = 0.0000"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 6.9389e-15 \u00b5mol/L",
+        "1 \u00d7 6.9389e-15 = 6.9389e-15 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 0 \u00b5mol/L",
+        "Inferred minus chosen truth = 6.9389e-15 \u00b5mol/L",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "offset maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.15000 \u00b7 S2: A 0.32500 \u00b7 S3: A 0.49000 \u00b7 S4: A 0.63500 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.200 / 7000.0 = 0.0080286 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -0.0014286",
+        "R\u00b2 = 0.99946"
+      ],
+      [
+        "Tsample = 0.28543",
+        "A = log\u2081\u2080(0.93325/0.28543) = 0.51450"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.262 \u00b5mol/L",
+        "1 \u00d7 64.262 = 64.262 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.26157 \u00b5mol/L",
+        "SSE = 0.00024429; residual scale = 0.0078148"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "background maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.70795"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.21777",
+        "A = log\u2081\u2080(0.70795/0.21777) = 0.51200"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.000 \u00b5mol/L",
+        "1 \u00d7 64.000 = 64.000 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 3.1585e-32; residual scale = 8.8861e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "path maximum",
+    "seconds": 165,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.24000 \u00b7 S2: A 0.48000 \u00b7 S3: A 0.72000 \u00b7 S4: A 0.96000 \u00b7 S5: A 1.2000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 84.000 / 7000.0 = 0.012000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = 0.0000",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Tsample = 0.15922",
+        "A = log\u2081\u2080(0.93325/0.15922) = 0.76800"
+      ],
+      [
+        "\u0109sample = (Au \u2212 b)/m = 64.000 \u00b5mol/L",
+        "1 \u00d7 64.000 = 64.000 \u00b5mol/L"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Inferred minus chosen truth = 0.0000 \u00b5mol/L",
+        "SSE = 7.7037e-34; residual scale = 1.3878e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "before fit",
+    "seconds": 134.9,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "Slope pending135s",
+        "Intercept pending135s",
+        "R\u00b2 pending135s"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "Residuals pending135s"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "mode": "3D",
+    "preset": "before unknown",
+    "seconds": 164.9,
+    "accounts": [
+      [
+        "c = Cstock Vstock / Vfinal",
+        "100 \u00d7 6 / 10 = 60 \u00b5mol/L",
+        "Six standards: 0, 20, 40, 60, 80, 100 \u00b5mol/L"
+      ],
+      [
+        "6/6 standards released",
+        "S0: A 0.0000 \u00b7 S1: A 0.16000 \u00b7 S2: A 0.32000 \u00b7 S3: A 0.48000 \u00b7 S4: A 0.64000 \u00b7 S5: A 0.80000",
+        "Tblank = 0.93325"
+      ],
+      [
+        "m = Sxy/Sxx = 56.000 / 7000.0 = 0.0080000 L/\u00b5mol",
+        "b = meanA \u2212 m meanC = -5.5511e-17",
+        "R\u00b2 = 1.0000"
+      ],
+      [
+        "Unknown transmission pending165s",
+        "Corrected unknown A pending165s"
+      ],
+      [
+        "Inference pending165s",
+        "Original result pending165s"
+      ],
+      [
+        "Chosen model truth: 64 \u00b5mol/L",
+        "Bias comparison awaits a supported result",
+        "SSE = 1.9259e-32; residual scale = 6.9389e-17"
+      ]
+    ],
+    "camera": {
+      "pose": "6.00000000000,5.00000000000,25.0000000000,31.2677489205,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  }
+]

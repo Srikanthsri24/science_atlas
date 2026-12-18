@@ -1,0 +1,220 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Class 10 chemistry":
+    - /url: "#chemistry/10"
+  - paragraph: CL-0174 · Neutralization curves · Editorial class path
+  - heading "Every addition tells a story." [level=1]
+  - paragraph: Read the burette. Follow arriving aliquots. Build a curve from your observations.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Curve presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate titration curve · 240 s"
+  - button "Apparatus labels" [pressed]
+  - button "Beaker cutaway" [pressed]
+  - button "Predicted curve"
+  - strong: pH 1.000 · reading 0.00 mL
+  - img "Graduated burette and receiving beaker with arriving aliquots and pH probe":
+    - generic: "0"
+    - generic: "5"
+    - generic: "10"
+    - generic: "15"
+    - generic: "20"
+    - generic: "25"
+    - generic: "30"
+    - generic: "35"
+    - generic: "40"
+    - generic: "45"
+    - generic: "50"
+    - generic: pH 1.000
+    - generic: NaOH titrant
+    - generic: 0.1 mol/L
+    - generic: Released 0 mL
+    - generic: In flight 0 mL
+    - generic: Arrived 0 mL
+    - generic: Instantly mixed receiving solution
+  - 'img "pH against arrived titrant volume: live model trace and saved observations"':
+    - generic: pH versus arrived titrant volume
+    - generic: "0"
+    - generic: "2"
+    - generic: "4"
+    - generic: "6"
+    - generic: "7"
+    - generic: "8"
+    - generic: "10"
+    - generic: "12"
+    - generic: "14"
+    - generic: 0 mL
+    - generic: 10 mL
+    - generic: 20 mL
+    - generic: 30 mL
+    - generic: 40 mL
+  - paragraph: "Mint: live model trace. Purple: saved observations from this preparation. Dashed: optional prediction."
+  - paragraph: Released 0 mL · in flight 0 mL · arrived 0 mL
+  - paragraph: Clear solutions are tinted for visibility. Apparatus dimensions and drop flight are schematic; aliquot volumes and burette readings follow the model. No indicator colour or electrode noise is simulated.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Record the initial burette reading and sample preparation. The graph uses arrived volume; aliquots still in air are not part of the receiving solution.
+  - generic: 240-second teaching programme. Prescribed coarse/fine additions, enlarged0.05mL aliquots and0.45teaching-second flight; instantaneous mixing at25°C. Ideal model, not measured electrode data or chemical kinetics.
+  - button "Watch how it works · 240 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Curve guide timeline": "0"
+  - text: 0.0 / 240 s
+  - complementary:
+    - heading "Design the measurement" [level=2]
+    - text: Titration direction
+    - combobox "Curve titration direction":
+      - option "NaOH into HCl sample" [selected]
+      - option "HCl into NaOH sample"
+    - text: "Sample volume /mL:"
+    - strong: "25"
+    - slider "Sample volume /mL": "25"
+    - text: "Sample concentration /mol L⁻¹:"
+    - strong: "0.1"
+    - slider "Sample concentration /mol L⁻¹": "0.1"
+    - text: "Titrant concentration /mol L⁻¹:"
+    - strong: "0.1"
+    - slider "Titrant concentration /mol L⁻¹": "0.1"
+    - text: "Initial burette reading /mL:"
+    - strong: "0"
+    - slider "Initial burette reading /mL": "0"
+    - text: "Planned addition /mL:"
+    - strong: "40"
+    - slider "Planned addition /mL": "40"
+    - text: "Fine-region centre /mL:"
+    - strong: "25"
+    - slider "Fine-region centre /mL": "25"
+    - text: "Fine-region half-width /mL:"
+    - strong: "2"
+    - slider "Fine-region half-width /mL": "2"
+    - paragraph: "Effective fine interval: 23–27 mL, clipped to planned volume. It does not follow the predicted equivalence automatically."
+    - button "Standard forward curve"
+    - button "Reverse curve"
+    - button "Half concentration sample"
+    - button "Equivalence outside plan"
+    - button "Water titrant control"
+    - button "Water sample control"
+    - text: "Observation position: 0.00 s"
+    - slider "Curve practical position": "0"
+    - button "Inspect 0 s"
+    - button "Inspect 30 s"
+    - button "Inspect 90 s"
+    - button "Inspect 120 s"
+    - button "Inspect 135 s"
+    - button "Inspect 135.45 s"
+    - button "Inspect 150 s"
+    - button "Inspect 180 s"
+    - button "Inspect 210.45 s"
+    - button "Inspect 240 s"
+    - button "Run selected curve · 240 s"
+    - button "Record curve observation"
+    - status: 0/30 observations. Pause before recording a model observation.
+    - button "Start a new practical"
+    - generic "Saved curve reports (1)"
+  - heading "Live calculations and known prediction" [level=2]
+  - paragraph: HCl + NaOH → NaCl + H₂O · H₃O⁺ + OH⁻ →2H₂O
+  - paragraph: "Known-preparation equivalence prediction: 25 mL within planned delivery. This is not an observed estimate."
+  - generic "Open formulas and substituted values"
+  - heading "Observation notebook and exam-style practical" [level=2]
+  - heading "How to note this investigation" [level=3]
+  - list:
+    - listitem: Record sample identity, volume and concentration, titrant concentration, initial burette reading, planned volume and chosen fine-addition interval. Both directions use ideal HCl/NaOH at25°C.
+    - listitem: Record a baseline. Run the selected programme and pause to note cumulative readings before, through and after the steep pH change. A virtual aliquot in flight is absent from the receiving volume.
+    - listitem: Subtract initial from final burette reading for released volume. Subtract in-flight volume for arrived volume. Use the combined receiving volume for concentration calculations.
+    - listitem: Keep initial amounts and excess equivalents separate. Compute the positive hydrogen concentration from charge balance and water autoionization, then apply the logarithm to its ratio to1mol/L.
+    - listitem: Save several observations near neutrality. Purple graph points represent saved snapshots; the mint model trace and optional dashed prediction are not independent measurements.
+    - listitem: Use observations from one preparation to bracket the neutral point. Report the bracketing volumes and their midpoint, or an observed neutral model point. Do not substitute the known predicted equivalence for missing observations.
+    - listitem: Infer sample concentration using the observed equivalence estimate and the1:1stoichiometric ratio. State finite-volume resolution and all ideal-model limits. Repeat with a narrower selected addition region or reverse the titration direction.
+  - text: Prediction and controlled variables
+  - textbox "Curve practical plan"
+  - region "Preparation and addition programme":
+    - table "Preparation and addition programme":
+      - caption: Preparation and addition programme
+      - rowgroup:
+        - row "Trial Direction Sample /mL Sample /mol L⁻¹ Titrant /mol L⁻¹ Initial reading /mL Planned /mL Fine centre /mL Fine half-width /mL Time /s":
+          - columnheader "Trial"
+          - columnheader "Direction"
+          - columnheader "Sample /mL"
+          - columnheader "Sample /mol L⁻¹"
+          - columnheader "Titrant /mol L⁻¹"
+          - columnheader "Initial reading /mL"
+          - columnheader "Planned /mL"
+          - columnheader "Fine centre /mL"
+          - columnheader "Fine half-width /mL"
+          - columnheader "Time /s"
+      - rowgroup
+  - region "Burette readings and pH observations":
+    - table "Burette readings and pH observations":
+      - caption: Burette readings and pH observations
+      - rowgroup:
+        - row "Trial Current reading /mL Released /mL In flight /mL Arrived /mL pH pOH Interpretation":
+          - columnheader "Trial"
+          - columnheader "Current reading /mL"
+          - columnheader "Released /mL"
+          - columnheader "In flight /mL"
+          - columnheader "Arrived /mL"
+          - columnheader "pH"
+          - columnheader "pOH"
+          - columnheader "Interpretation"
+      - rowgroup
+  - region "Chemical amount and charge accounts":
+    - table "Chemical amount and charge accounts":
+      - caption: Chemical amount and charge accounts
+      - rowgroup:
+        - row "Trial Receiving volume /L Sample /mol Arrived titrant /mol Neutralized /mol H₃O⁺ /mol L⁻¹ OH⁻ /mol L⁻¹ Charge residual /mol L⁻¹":
+          - columnheader "Trial"
+          - columnheader "Receiving volume /L"
+          - columnheader "Sample /mol"
+          - columnheader "Arrived titrant /mol"
+          - columnheader "Neutralized /mol"
+          - columnheader "H₃O⁺ /mol L⁻¹"
+          - columnheader "OH⁻ /mol L⁻¹"
+          - columnheader "Charge residual /mol L⁻¹"
+      - rowgroup
+  - heading "Observation-based equivalence" [level=3]
+  - paragraph: Record at least one preparation. A predicted equivalence is not an observation.
+  - text: Result and conclusion
+  - textbox "Curve practical conclusion"
+  - button "Download practical template"
+  - heading "Model boundaries" [level=2]
+  - paragraph: Ideal strong monoprotic acid and monobasic base, complete dissociation, additive volumes and25°C. Water autoionization is retained. Concentrations approximate activities. No real electrode calibration/noise, heat balance, mixing kinetics, CO₂ uptake or indicator response. Dimensions and aliquot flight are schematic. A finite neutral-point bracket is observation resolution, not calibrated measurement uncertainty.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

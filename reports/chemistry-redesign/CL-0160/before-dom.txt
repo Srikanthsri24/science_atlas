@@ -1,0 +1,923 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Chemistry labs":
+    - /url: "#chemistry"
+  - paragraph: CL-0160 · Saturation, phase fractions and separation
+  - heading "From saturated solution to crystal crop" [level=1]
+  - paragraph: Cool a prepared solution, separate its mother liquor, and account for every gram of solute and water.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Separation presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate crystal separation · 240 s"
+  - button "Crystal close-up"
+  - button "Fade glass"
+  - button "Apparatus labels" [pressed]
+  - img "Covered fritted crystallizer cools as faceted crystals grow, then mother liquor drains to a separate receiver":
+    - generic: 0.0 g
+    - generic: 60.0 °C
+    - generic: Covered KNO₃ crystallizer
+    - generic: Mother-liquor receiver
+    - generic: Solid 0.0 g
+  - region "Live saturated separation":
+    - strong: Read the prepared saturated solution and mass basis · 0.0 teaching s
+    - paragraph: 60.0 °C · dissolved 55.0 g before drainage · crystals 0.0 g. Upper contents 105.0 g; receiver 0.0 g.
+    - paragraph: "Cold crop: pending 120 s. Wet cake: pending 180 s. Wet mass includes mother liquor."
+    - paragraph: Crystal shapes and fills are representative. Stream glyphs are qualitative; calculated solute and water balances remain closed.
+  - generic: YOUR INVESTIGATION
+  - paragraph: Start with a prepared hot saturated KNO₃ solution. Read the curve as grams solute per 100 grams of water, not as solution mass percentage.
+  - generic: "240-second explanation: 60 seconds of prescribed equilibrium cooling, then 60 seconds of ideal drainage. Crystal shapes, liquid fills and stream glyphs are illustrative. No nucleation, heat-transfer, drying or filtration-rate model is implied."
+  - button "Watch how it works · 240 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Separation guide timeline": "0"
+  - text: 0.0 / 240 s
+  - complementary:
+    - heading "Design the saturated preparation" [level=2]
+    - text: "Water: 50.0 g"
+    - slider "Separation water mass": "50"
+    - text: "Hot preparation: 60.0 °C"
+    - slider "Separation hot temperature": "60"
+    - text: "Cold target: 20.0 °C"
+    - slider "Separation cold temperature": "20"
+    - text: "Retained mother liquor: 10%"
+    - slider "Separation mother-liquor retention": "0.1"
+    - paragraph: Retention is a fraction of cold mother liquor, not crystal mass.
+    - button "Restore preparation"
+    - button "No cooling crop"
+    - button "Ideal drainage"
+    - button "Retain 25% liquor"
+    - heading "Company-curated solubility curve" [level=3]
+    - img "KNO3 mass-basis solubility curve with current, hot and cold reference points":
+      - generic: "20"
+      - generic: "40"
+      - generic: "60"
+      - generic: "80"
+      - generic: "0"
+      - generic: "60"
+      - generic: "120"
+      - generic: "180"
+      - generic: Temperature /°C
+      - generic: g KNO₃ per 100 g water
+    - paragraph: Hot reference · cold target · moving current point. Linear interpolation between the supplied mass-basis knots.
+    - term: Cooling crop prediction
+    - definition: 39.20 g
+    - term: Wet cake prediction
+    - definition: 45.78 g
+    - term: Phase / initial solution
+    - definition: 37.33%
+    - term: Recovery / initial solute
+    - definition: 71.27%
+    - text: "Teaching position: 0.0 s"
+    - slider "Separation practical position": "0"
+    - button "Start cooling"
+    - button "Cold equilibrium"
+    - button "Half-drained"
+    - button "Separated"
+    - button "Run selected preparation · 240 s"
+    - button "Record crystal-separation observation"
+    - status "Separation notebook status": 12/30 observations. Pause before recording. Cooling and separation results release at different stages.
+  - heading "Observation record and exam-style practical" [level=2]
+  - heading "How to record this investigation" [level=3]
+  - list:
+    - listitem: Record water mass W, hot preparation temperature Th, cold temperature Tc and chosen retained-mother fraction r. The initial liquid is prepared saturated at Th, with no initial solid. Its solute mass is calculated from the supplied KNO₃ reference curve, not entered as an independent arbitrary charge.
+    - listitem: Read S in grams KNO₃ per 100 grams of WATER. Between reference knots, show the stated linear interpolation. Do not read S as a percentage of solution mass. Calculate initial dissolved solute m0 = WS(Th)/100 and initial solution M0 = W + m0.
+    - listitem: Predict the cold dissolved amount Dc = WS(Tc)/100 and cooling crop C = m0 − Dc. Water does not disappear on cooling. The mother liquor contains both water and dissolved KNO₃; it is not pure water.
+    - listitem: Run the cooling minute from 60–120 teaching seconds. Record T, S(T), dissolved mass and growing solid inventory. The faceted clusters are representative. This equilibrium illustration does not calculate nucleation, crystal size distribution or real growth rate.
+    - listitem: Calculate initial solute fraction x0 = m0/M0 and liquid fraction xL = D/(W + D). For pure solute solid, apply the lever rule fsolid = (x0 − xL)/(1 − xL). Confirm it agrees with C/M0. Use fractions, not percentages, inside that formula.
+    - listitem: Distinguish phase fraction C/M0 from solute recovery C/m0. The denominators differ. In the default run they are approximately 37.33% of initial solution mass and 71.27% of initial solute mass.
+    - listitem: Run the drainage minute from 120–180 teaching seconds. The porous base retains every model crystal while mother liquor passes to the receiver. Record upper water, upper dissolved solute, crystal mass, receiver water and receiver dissolved solute. Stream glyphs are qualitative; pipe hold-up is neglected in the mass account.
+    - listitem: At completion, retained liquor is r times the whole cold mother-liquor mass, with water and dissolved solute retained in that same fraction. It is not r times crystal mass. A no-crop preparation has no model cake-associated retention; empty-filter wetting is not modelled.
+    - listitem: Calculate wet cake = C + retained water + retained dissolved solute. Removing retained water would also leave the retained dissolved solute behind. Do not label that entire dry residue as newly grown cooling crystals. This model does not simulate drying or predict purity.
+    - listitem: Check solute, water and total mass balances separately. Keep released cold-crop evidence pending until 120 seconds and released wet-cake/receiver evidence pending until 180 seconds. Numerical residuals near zero are rounding, not measured material losses.
+    - listitem: Write an exam-style result with preparation conditions, interpolations, substituted gram calculations, both percentage denominators, phase observations and closed balances. State equilibrium, no-evaporation, ideal-solid-retention and chosen-liquor-hold-up assumptions.
+  - text: Prediction and plan
+  - textbox "Separation practical plan": "QA CL-0160: vary cooling and mother-liquor retention separately; predict cooling crop in grams and check three balances."
+  - region "Preparation conditions":
+    - table "Preparation conditions":
+      - caption: Preparation conditions
+      - rowgroup:
+        - row "Trial Water /g Th /°C Tc /°C Chosen retention /1 Effective retention /1 Reference set Note":
+          - columnheader "Trial"
+          - columnheader "Water /g"
+          - columnheader "Th /°C"
+          - columnheader "Tc /°C"
+          - columnheader "Chosen retention /1"
+          - columnheader "Effective retention /1"
+          - columnheader "Reference set"
+          - columnheader "Note"
+      - rowgroup:
+        - row "1 50 60 20 0.1 0.1 SA-KNO3-MASS-2007A":
+          - cell "1"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.1"
+          - cell "0.1"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "2 50 60 20 0.1 0.1 SA-KNO3-MASS-2007A":
+          - cell "2"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.1"
+          - cell "0.1"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "3 50 60 20 0.1 0.1 SA-KNO3-MASS-2007A":
+          - cell "3"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.1"
+          - cell "0.1"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "4 50 60 20 0.1 0.1 SA-KNO3-MASS-2007A":
+          - cell "4"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.1"
+          - cell "0.1"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "5 50 60 20 0.1 0.1 SA-KNO3-MASS-2007A":
+          - cell "5"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.1"
+          - cell "0.1"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "6 50 60 20 0 0 SA-KNO3-MASS-2007A":
+          - cell "6"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0"
+          - cell "0"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "7 50 60 20 0.25 0.25 SA-KNO3-MASS-2007A":
+          - cell "7"
+          - cell "50"
+          - cell "60"
+          - cell "20"
+          - cell "0.25"
+          - cell "0.25"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "8 50 40 40 0.25 0 SA-KNO3-MASS-2007A":
+          - cell "8"
+          - cell "50"
+          - cell "40"
+          - cell "40"
+          - cell "0.25"
+          - cell "0"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "9 100 80 20 0.25 0.25 SA-KNO3-MASS-2007A":
+          - cell "9"
+          - cell "100"
+          - cell "80"
+          - cell "20"
+          - cell "0.25"
+          - cell "0.25"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "10 100 80 20 0.25 0.25 SA-KNO3-MASS-2007A":
+          - cell "10"
+          - cell "100"
+          - cell "80"
+          - cell "20"
+          - cell "0.25"
+          - cell "0.25"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "11 100 80 20 0.25 0.25 SA-KNO3-MASS-2007A":
+          - cell "11"
+          - cell "100"
+          - cell "80"
+          - cell "20"
+          - cell "0.25"
+          - cell "0.25"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell
+        - row "12 100 80 20 0.25 0.25 SA-KNO3-MASS-2007A At the maximum reference preparation, all cooling solids remain above the frit; retained mother liquor contributes water and dissolved solute to wet-cake mass.":
+          - cell "12"
+          - cell "100"
+          - cell "80"
+          - cell "20"
+          - cell "0.25"
+          - cell "0.25"
+          - cell "SA-KNO3-MASS-2007A"
+          - cell "At the maximum reference preparation, all cooling solids remain above the frit; retained mother liquor contributes water and dissolved solute to wet-cake mass."
+  - region "Equilibrium predictions and distinct denominators":
+    - table "Equilibrium predictions and distinct denominators":
+      - caption: Equilibrium predictions and distinct denominators
+      - rowgroup:
+        - row "Trial S(Th) /g per 100g water S(Tc) /g per 100g water Initial solute /g Initial solution /g Cold dissolved /g Cooling crop /g Cold mother liquor /g Solid phase /% of initial solution Recovery /% of initial solute":
+          - columnheader "Trial"
+          - columnheader "S(Th) /g per 100g water"
+          - columnheader "S(Tc) /g per 100g water"
+          - columnheader "Initial solute /g"
+          - columnheader "Initial solution /g"
+          - columnheader "Cold dissolved /g"
+          - columnheader "Cooling crop /g"
+          - columnheader "Cold mother liquor /g"
+          - columnheader "Solid phase /% of initial solution"
+          - columnheader "Recovery /% of initial solute"
+      - rowgroup:
+        - row "1 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "1"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "2 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "2"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "3 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "3"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "4 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "4"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "5 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "5"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "6 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "6"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "7 110 31.6 55 105 15.8 39.2 65.8 37.3333333 71.2727273":
+          - cell "7"
+          - cell "110"
+          - cell "31.6"
+          - cell "55"
+          - cell "105"
+          - cell "15.8"
+          - cell "39.2"
+          - cell "65.8"
+          - cell "37.3333333"
+          - cell "71.2727273"
+        - row "8 63.9 63.9 31.95 81.95 31.95 0 81.95 0 0":
+          - cell "8"
+          - cell "63.9"
+          - cell "63.9"
+          - cell "31.95"
+          - cell "81.95"
+          - cell "31.95"
+          - cell "0"
+          - cell "81.95"
+          - cell "0"
+          - cell "0"
+        - row "9 169 31.6 169 269 31.6 137.4 131.6 51.0780669 81.3017751":
+          - cell "9"
+          - cell "169"
+          - cell "31.6"
+          - cell "169"
+          - cell "269"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "131.6"
+          - cell "51.0780669"
+          - cell "81.3017751"
+        - row "10 169 31.6 169 269 31.6 137.4 131.6 51.0780669 81.3017751":
+          - cell "10"
+          - cell "169"
+          - cell "31.6"
+          - cell "169"
+          - cell "269"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "131.6"
+          - cell "51.0780669"
+          - cell "81.3017751"
+        - row "11 169 31.6 169 269 31.6 137.4 131.6 51.0780669 81.3017751":
+          - cell "11"
+          - cell "169"
+          - cell "31.6"
+          - cell "169"
+          - cell "269"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "131.6"
+          - cell "51.0780669"
+          - cell "81.3017751"
+        - row "12 169 31.6 169 269 31.6 137.4 131.6 51.0780669 81.3017751":
+          - cell "12"
+          - cell "169"
+          - cell "31.6"
+          - cell "169"
+          - cell "269"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "131.6"
+          - cell "51.0780669"
+          - cell "81.3017751"
+  - region "Current upper-vessel observations":
+    - table "Current upper-vessel observations":
+      - caption: Current upper-vessel observations
+      - rowgroup:
+        - row "Trial Teaching time /s Temperature /°C S(T) /g per 100g water Crystal /g Upper dissolved /g Upper water /g Upper contents /g Lever-rule solid fraction /1":
+          - columnheader "Trial"
+          - columnheader "Teaching time /s"
+          - columnheader "Temperature /°C"
+          - columnheader "S(T) /g per 100g water"
+          - columnheader "Crystal /g"
+          - columnheader "Upper dissolved /g"
+          - columnheader "Upper water /g"
+          - columnheader "Upper contents /g"
+          - columnheader "Lever-rule solid fraction /1"
+      - rowgroup:
+        - row "1 240 20 31.6 39.2 1.58 5 45.78 0.373333333":
+          - cell "1"
+          - cell "240"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "1.58"
+          - cell "5"
+          - cell "45.78"
+          - cell "0.373333333"
+        - row "2 60 60 110 0 55 50 105 0":
+          - cell "2"
+          - cell "60"
+          - cell "60"
+          - cell "110"
+          - cell "0"
+          - cell "55"
+          - cell "50"
+          - cell "105"
+          - cell "0"
+        - row "3 120 20 31.6 39.2 15.8 50 105 0.373333333":
+          - cell "3"
+          - cell "120"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "15.8"
+          - cell "50"
+          - cell "105"
+          - cell "0.373333333"
+        - row "4 150 20 31.6 39.2 8.69 27.5 75.39 0.373333333":
+          - cell "4"
+          - cell "150"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "8.69"
+          - cell "27.5"
+          - cell "75.39"
+          - cell "0.373333333"
+        - row "5 180 20 31.6 39.2 1.58 5 45.78 0.373333333":
+          - cell "5"
+          - cell "180"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "1.58"
+          - cell "5"
+          - cell "45.78"
+          - cell "0.373333333"
+        - row "6 180 20 31.6 39.2 0 0 39.2 0.373333333":
+          - cell "6"
+          - cell "180"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "0"
+          - cell "0"
+          - cell "39.2"
+          - cell "0.373333333"
+        - row "7 180 20 31.6 39.2 3.95 12.5 55.65 0.373333333":
+          - cell "7"
+          - cell "180"
+          - cell "20"
+          - cell "31.6"
+          - cell "39.2"
+          - cell "3.95"
+          - cell "12.5"
+          - cell "55.65"
+          - cell "0.373333333"
+        - row "8 180 40 63.9 0 0 0 0 0":
+          - cell "8"
+          - cell "180"
+          - cell "40"
+          - cell "63.9"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "9 60 80 169 0 169 100 269 0":
+          - cell "9"
+          - cell "60"
+          - cell "80"
+          - cell "169"
+          - cell "0"
+          - cell "169"
+          - cell "100"
+          - cell "269"
+          - cell "0"
+        - row "10 120 20 31.6 137.4 31.6 100 269 0.510780669":
+          - cell "10"
+          - cell "120"
+          - cell "20"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "31.6"
+          - cell "100"
+          - cell "269"
+          - cell "0.510780669"
+        - row "11 150 20 31.6 137.4 19.75 62.5 219.65 0.510780669":
+          - cell "11"
+          - cell "150"
+          - cell "20"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "19.75"
+          - cell "62.5"
+          - cell "219.65"
+          - cell "0.510780669"
+        - row "12 180 20 31.6 137.4 7.9 25 170.3 0.510780669":
+          - cell "12"
+          - cell "180"
+          - cell "20"
+          - cell "31.6"
+          - cell "137.4"
+          - cell "7.9"
+          - cell "25"
+          - cell "170.3"
+          - cell "0.510780669"
+  - region "Receiver and released stage evidence":
+    - table "Receiver and released stage evidence":
+      - caption: Receiver and released stage evidence
+      - rowgroup:
+        - row "Trial Receiver dissolved /g Receiver water /g Receiver solution /g Released crop /g Released wet cake /g Released receiver /g":
+          - columnheader "Trial"
+          - columnheader "Receiver dissolved /g"
+          - columnheader "Receiver water /g"
+          - columnheader "Receiver solution /g"
+          - columnheader "Released crop /g"
+          - columnheader "Released wet cake /g"
+          - columnheader "Released receiver /g"
+      - rowgroup:
+        - row "1 14.22 45 59.22 39.2 45.78 59.22":
+          - cell "1"
+          - cell "14.22"
+          - cell "45"
+          - cell "59.22"
+          - cell "39.2"
+          - cell "45.78"
+          - cell "59.22"
+        - row "2 0 0 0 Pending cooling Pending drainage Pending drainage":
+          - cell "2"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending cooling"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "3 0 0 0 39.2 Pending drainage Pending drainage":
+          - cell "3"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "39.2"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "4 7.11 22.5 29.61 39.2 Pending drainage Pending drainage":
+          - cell "4"
+          - cell "7.11"
+          - cell "22.5"
+          - cell "29.61"
+          - cell "39.2"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "5 14.22 45 59.22 39.2 45.78 59.22":
+          - cell "5"
+          - cell "14.22"
+          - cell "45"
+          - cell "59.22"
+          - cell "39.2"
+          - cell "45.78"
+          - cell "59.22"
+        - row "6 15.8 50 65.8 39.2 39.2 65.8":
+          - cell "6"
+          - cell "15.8"
+          - cell "50"
+          - cell "65.8"
+          - cell "39.2"
+          - cell "39.2"
+          - cell "65.8"
+        - row "7 11.85 37.5 49.35 39.2 55.65 49.35":
+          - cell "7"
+          - cell "11.85"
+          - cell "37.5"
+          - cell "49.35"
+          - cell "39.2"
+          - cell "55.65"
+          - cell "49.35"
+        - row "8 31.95 50 81.95 0 0 81.95":
+          - cell "8"
+          - cell "31.95"
+          - cell "50"
+          - cell "81.95"
+          - cell "0"
+          - cell "0"
+          - cell "81.95"
+        - row "9 0 0 0 Pending cooling Pending drainage Pending drainage":
+          - cell "9"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Pending cooling"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "10 0 0 0 137.4 Pending drainage Pending drainage":
+          - cell "10"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "137.4"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "11 11.85 37.5 49.35 137.4 Pending drainage Pending drainage":
+          - cell "11"
+          - cell "11.85"
+          - cell "37.5"
+          - cell "49.35"
+          - cell "137.4"
+          - cell "Pending drainage"
+          - cell "Pending drainage"
+        - row "12 23.7 75 98.7 137.4 170.3 98.7":
+          - cell "12"
+          - cell "23.7"
+          - cell "75"
+          - cell "98.7"
+          - cell "137.4"
+          - cell "170.3"
+          - cell "98.7"
+  - region "Wet-cake interpretation":
+    - table "Wet-cake interpretation":
+      - caption: Wet-cake interpretation
+      - rowgroup:
+        - row "Trial Retained water /g Retained dissolved solute /g Predicted wet cake /g Cake solute after water removal /g Solid share of wet cake /%":
+          - columnheader "Trial"
+          - columnheader "Retained water /g"
+          - columnheader "Retained dissolved solute /g"
+          - columnheader "Predicted wet cake /g"
+          - columnheader "Cake solute after water removal /g"
+          - columnheader "Solid share of wet cake /%"
+      - rowgroup:
+        - row "1 5 1.58 45.78 40.78 85.6269113":
+          - cell "1"
+          - cell "5"
+          - cell "1.58"
+          - cell "45.78"
+          - cell "40.78"
+          - cell "85.6269113"
+        - row "2 5 1.58 45.78 40.78 85.6269113":
+          - cell "2"
+          - cell "5"
+          - cell "1.58"
+          - cell "45.78"
+          - cell "40.78"
+          - cell "85.6269113"
+        - row "3 5 1.58 45.78 40.78 85.6269113":
+          - cell "3"
+          - cell "5"
+          - cell "1.58"
+          - cell "45.78"
+          - cell "40.78"
+          - cell "85.6269113"
+        - row "4 5 1.58 45.78 40.78 85.6269113":
+          - cell "4"
+          - cell "5"
+          - cell "1.58"
+          - cell "45.78"
+          - cell "40.78"
+          - cell "85.6269113"
+        - row "5 5 1.58 45.78 40.78 85.6269113":
+          - cell "5"
+          - cell "5"
+          - cell "1.58"
+          - cell "45.78"
+          - cell "40.78"
+          - cell "85.6269113"
+        - row "6 0 0 39.2 39.2 100":
+          - cell "6"
+          - cell "0"
+          - cell "0"
+          - cell "39.2"
+          - cell "39.2"
+          - cell "100"
+        - row "7 12.5 3.95 55.65 43.15 70.4402516":
+          - cell "7"
+          - cell "12.5"
+          - cell "3.95"
+          - cell "55.65"
+          - cell "43.15"
+          - cell "70.4402516"
+        - row "8 0 0 0 0 Not applicable":
+          - cell "8"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "Not applicable"
+        - row "9 25 7.9 170.3 145.3 80.6811509":
+          - cell "9"
+          - cell "25"
+          - cell "7.9"
+          - cell "170.3"
+          - cell "145.3"
+          - cell "80.6811509"
+        - row "10 25 7.9 170.3 145.3 80.6811509":
+          - cell "10"
+          - cell "25"
+          - cell "7.9"
+          - cell "170.3"
+          - cell "145.3"
+          - cell "80.6811509"
+        - row "11 25 7.9 170.3 145.3 80.6811509":
+          - cell "11"
+          - cell "25"
+          - cell "7.9"
+          - cell "170.3"
+          - cell "145.3"
+          - cell "80.6811509"
+        - row "12 25 7.9 170.3 145.3 80.6811509":
+          - cell "12"
+          - cell "25"
+          - cell "7.9"
+          - cell "170.3"
+          - cell "145.3"
+          - cell "80.6811509"
+  - region "Closed mass balances — residuals rounded within 1e-10 g":
+    - table "Closed mass balances — residuals rounded within 1e-10 g":
+      - caption: Closed mass balances — residuals rounded within 1e-10 g
+      - rowgroup:
+        - row "Trial Initial solute /g Solute accounted /g Initial water /g Water accounted /g Initial total /g Total accounted /g Solute residual /g Water residual /g Total residual /g":
+          - columnheader "Trial"
+          - columnheader "Initial solute /g"
+          - columnheader "Solute accounted /g"
+          - columnheader "Initial water /g"
+          - columnheader "Water accounted /g"
+          - columnheader "Initial total /g"
+          - columnheader "Total accounted /g"
+          - columnheader "Solute residual /g"
+          - columnheader "Water residual /g"
+          - columnheader "Total residual /g"
+      - rowgroup:
+        - row "1 55 55 50 50 105 105 0 0 0":
+          - cell "1"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "2 55 55 50 50 105 105 0 0 0":
+          - cell "2"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "3 55 55 50 50 105 105 0 0 0":
+          - cell "3"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "4 55 55 50 50 105 105 0 0 0":
+          - cell "4"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "5 55 55 50 50 105 105 0 0 0":
+          - cell "5"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "6 55 55 50 50 105 105 0 0 0":
+          - cell "6"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "7 55 55 50 50 105 105 0 0 0":
+          - cell "7"
+          - cell "55"
+          - cell "55"
+          - cell "50"
+          - cell "50"
+          - cell "105"
+          - cell "105"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "8 31.95 31.95 50 50 81.95 81.95 0 0 0":
+          - cell "8"
+          - cell "31.95"
+          - cell "31.95"
+          - cell "50"
+          - cell "50"
+          - cell "81.95"
+          - cell "81.95"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "9 169 169 100 100 269 269 0 0 0":
+          - cell "9"
+          - cell "169"
+          - cell "169"
+          - cell "100"
+          - cell "100"
+          - cell "269"
+          - cell "269"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "10 169 169 100 100 269 269 0 0 0":
+          - cell "10"
+          - cell "169"
+          - cell "169"
+          - cell "100"
+          - cell "100"
+          - cell "269"
+          - cell "269"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "11 169 169 100 100 269 269 0 0 0":
+          - cell "11"
+          - cell "169"
+          - cell "169"
+          - cell "100"
+          - cell "100"
+          - cell "269"
+          - cell "269"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "12 169 169 100 100 269 269 0 0 0":
+          - cell "12"
+          - cell "169"
+          - cell "169"
+          - cell "100"
+          - cell "100"
+          - cell "269"
+          - cell "269"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+  - text: Observation 1 explanation
+  - textbox "Separation observation note 1"
+  - text: Observation 2 explanation
+  - textbox "Separation observation note 2"
+  - text: Observation 3 explanation
+  - textbox "Separation observation note 3"
+  - text: Observation 4 explanation
+  - textbox "Separation observation note 4"
+  - text: Observation 5 explanation
+  - textbox "Separation observation note 5"
+  - text: Observation 6 explanation
+  - textbox "Separation observation note 6"
+  - text: Observation 7 explanation
+  - textbox "Separation observation note 7"
+  - text: Observation 8 explanation
+  - textbox "Separation observation note 8"
+  - text: Observation 9 explanation
+  - textbox "Separation observation note 9"
+  - text: Observation 10 explanation
+  - textbox "Separation observation note 10"
+  - text: Observation 11 explanation
+  - textbox "Separation observation note 11"
+  - text: Observation 12 explanation
+  - textbox "Separation observation note 12": At the maximum reference preparation, all cooling solids remain above the frit; retained mother liquor contributes water and dissolved solute to wet-cake mass.
+  - generic "Formulas and worked substitutions for this run"
+  - text: Result and conclusion
+  - textbox "Separation practical conclusion": For 50 g water saturated at 60 °C and cooled to 20 °C, the model predicts 39.2 g cooling crystals. At 10% mother-liquor retention the wet cake is 45.78 g, including 5 g water and 1.58 g dissolved solute. Solid phase fraction is 37.33% of initial solution, while solute recovery is 71.27% of initial solute. Solute, water and total balances close under the stated equilibrium and ideal-separation assumptions.
+  - heading "Assumptions and limitations" [level=3]
+  - paragraph: Prepared pure KNO₃–water reference system. Solubility values 31.6, 63.9, 110.0 and 169.0 g KNO₃ per 100 g WATER at 20, 40, 60 and 80°C; piecewise linear interpolation is a teaching approximation within that interval, not a fit to a measured continuous curve. Rounded table mass percentages are not mixed into the mass-basis calculation. No source uncertainty is supplied or propagated. The initial liquid is saturated at the hot preparation temperature, with no initial solid or undissolved charge. Equilibrium partition is imposed at each prescribed temperature; supersaturation, nucleation, growth kinetics, cooling-rate effects and heat transfer are not solved. Anhydrous pure solute crystals and one homogeneous mother liquor are assumed, with no impurities, reaction, evaporation or hydrate formation. A virtual fritted crystallizer retains all solids while mother liquor drains to a receiver. The chosen retention is a fraction of the entire cold mother-liquor mass carried with a positive crystal crop, not a measured filter property or a fraction of crystal mass. With no crystal crop, cake-associated retention is set to zero; empty-filter liquid hold-up is outside this model. All remaining upper liquid during drainage is still liquor, not newly formed crystals. Wet-cake mass includes retained water and dissolved solute; calculated solute remaining after hypothetical water removal is not all newly grown cooling crystals. Drying and purity are not simulated. Pipe hold-up is neglected and inventories transfer instantaneously in the ideal balance; animated streams/droplets are qualitative flow cues, not calibrated packets, fluid velocities or a residence-time calculation. Crystal glyph count, faceting, vessel fills and liquid films are representative, not physical crystal size distributions, volumes, densities or habit predictions. Cooling and draining each occupy 60 teaching seconds within a 240-second explanation; this is a prescribed demonstration schedule, not measured process time. Phase fractions use total initial solution mass, while solute recovery uses initial solute mass; they must not be confused. Released end-stage values are derived model records, not independent measurements. Academic placement is editorial pending official board mapping.
+  - button "Download crystal-separation practical"
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

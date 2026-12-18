@@ -1,0 +1,1542 @@
+[
+  {
+    "preset": "Isolated exothermic",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.87971733573897 L272.66666666666663 179.75943467147798 L279 179.63915200721698 L285.3333333333333 179.51886934295595 L291.6666666666667 179.39858667869493 L298 179.2783040144339 L304.33333333333337 179.1580213501729 L310.66666666666663 179.0377386859119 L317 178.91745602165088 L323.3333333333333 178.79717335738985 L329.6666666666667 178.67689069312885 L336 178.55660802886786 L342.3333333333333 178.43632536460683 L348.66666666666663 178.3160427003458 L355 178.1957600360848 L361.33333333333337 178.07547737182378 L367.6666666666667 177.95519470756278 L374 177.83491204330176 L380.3333333333333 177.71462937904073 L386.6666666666667 177.59434671477973 L393 177.47406405051873 L399.33333333333337 177.3537813862577 L405.66666666666663 177.23349872199668 L412 177.11321605773568 L418.3333333333333 176.99293339347466 L424.6666666666667 176.87265072921366 L431 176.75236806495263 L437.3333333333333 176.6320854006916 L443.66666666666663 176.5118027364306 L450 176.3915200721696",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.010000 mol processSigned process heat -400.00 JCurrent process power -6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.902 °CΔT 0.90212 KSolution 377.45 + cup 22.553 = 400.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -400.00 + solution 377.45 + cup 22.553 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25.9021199819576"
+    }
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.87971733573897 L272.66666666666663 179.75943467147798 L279 179.63915200721698 L285.3333333333333 179.51886934295595 L291.6666666666667 179.39858667869493 L298 179.2783040144339 L304.33333333333337 179.1580213501729 L310.66666666666663 179.0377386859119 L317 178.91745602165088 L323.3333333333333 178.79717335738985 L329.6666666666667 178.67689069312885 L336 178.55660802886786 L342.3333333333333 178.43632536460683 L348.66666666666663 178.3160427003458 L355 178.1957600360848 L361.33333333333337 178.07547737182378 L367.6666666666667 177.95519470756278 L374 177.83491204330176 L380.3333333333333 177.71462937904073 L386.6666666666667 177.59434671477973 L393 177.47406405051873 L399.33333333333337 177.3537813862577 L405.66666666666663 177.23349872199668 L412 177.11321605773568 L418.3333333333333 176.99293339347466 L424.6666666666667 176.87265072921366 L431 176.75236806495263 L437.3333333333333 176.6320854006916 L443.66666666666663 176.5118027364306 L450 176.3915200721696 L456.3333333333333 176.2712374079086 L462.6666666666667 176.15095474364756 L469 176.03067207938656 L475.3333333333333 175.91038941512556 L481.66666666666663 175.79010675086454 L488.00000000000006 175.6698240866035 L494.33333333333337 175.5495414223425 L500.66666666666663 175.4292587580815 L506.99999999999994 175.3089760938205 L513.3333333333334 175.18869342955946 L519.6666666666667 175.06841076529844 L526 174.94812810103744 L532.3333333333333 174.82784543677644 L538.6666666666667 174.70756277251542 L545 174.5872801082544 L551.3333333333333 174.46699744399336 L557.6666666666667 174.34671477973237 L564 174.22643211547137 L570.3333333333333 174.10614945121034 L576.6666666666666 173.98586678694932 L583 173.86558412268832 L589.3333333333334 173.74530145842732 L595.6666666666666 173.6250187941663 L602 173.50473612990527 L608.3333333333334 173.38445346564427 L614.6666666666666 173.26417080138324 L621 173.14388813712225 L627.3333333333333 173.02360547286122 L633.6666666666667 172.9033228086002 L640 172.7830401443392",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 26.804 °CΔT 1.8042 KSolution 754.89 + cup 45.106 = 800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -800.00 + solution 754.89 + cup 45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: -40.000 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "26.8042399639152"
+    }
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.87971733573897 L272.66666666666663 179.75943467147798 L279 179.63915200721698 L285.3333333333333 179.51886934295595 L291.6666666666667 179.39858667869493 L298 179.2783040144339 L304.33333333333337 179.1580213501729 L310.66666666666663 179.0377386859119 L317 178.91745602165088 L323.3333333333333 178.79717335738985 L329.6666666666667 178.67689069312885 L336 178.55660802886786 L342.3333333333333 178.43632536460683 L348.66666666666663 178.3160427003458 L355 178.1957600360848 L361.33333333333337 178.07547737182378 L367.6666666666667 177.95519470756278 L374 177.83491204330176 L380.3333333333333 177.71462937904073 L386.6666666666667 177.59434671477973 L393 177.47406405051873 L399.33333333333337 177.3537813862577 L405.66666666666663 177.23349872199668 L412 177.11321605773568 L418.3333333333333 176.99293339347466 L424.6666666666667 176.87265072921366 L431 176.75236806495263 L437.3333333333333 176.6320854006916 L443.66666666666663 176.5118027364306 L450 176.3915200721696 L456.3333333333333 176.2712374079086 L462.6666666666667 176.15095474364756 L469 176.03067207938656 L475.3333333333333 175.91038941512556 L481.66666666666663 175.79010675086454 L488.00000000000006 175.6698240866035 L494.33333333333337 175.5495414223425 L500.66666666666663 175.4292587580815 L506.99999999999994 175.3089760938205 L513.3333333333334 175.18869342955946 L519.6666666666667 175.06841076529844 L526 174.94812810103744 L532.3333333333333 174.82784543677644 L538.6666666666667 174.70756277251542 L545 174.5872801082544 L551.3333333333333 174.46699744399336 L557.6666666666667 174.34671477973237 L564 174.22643211547137 L570.3333333333333 174.10614945121034 L576.6666666666666 173.98586678694932 L583 173.86558412268832 L589.3333333333334 173.74530145842732 L595.6666666666666 173.6250187941663 L602 173.50473612990527 L608.3333333333334 173.38445346564427 L614.6666666666666 173.26417080138324 L621 173.14388813712225 L627.3333333333333 173.02360547286122 L633.6666666666667 172.9033228086002 L640 172.7830401443392 L646.3333333333333 172.7830401443392 L652.6666666666667 172.7830401443392 L659 172.7830401443392 L665.3333333333334 172.7830401443392 L671.6666666666666 172.7830401443392 L678 172.7830401443392 L684.3333333333334 172.7830401443392 L690.6666666666666 172.7830401443392 L697 172.7830401443392 L703.3333333333334 172.7830401443392 L709.6666666666666 172.7830401443392 L716 172.7830401443392 L722.3333333333333 172.7830401443392 L728.6666666666667 172.7830401443392 L735 172.7830401443392 L741.3333333333333 172.7830401443392 L747.6666666666667 172.7830401443392 L754 172.7830401443392 L760.3333333333334 172.7830401443392 L766.6666666666666 172.7830401443392 L773 172.7830401443392 L779.3333333333334 172.7830401443392 L785.6666666666666 172.7830401443392 L792 172.7830401443392 L798.3333333333334 172.7830401443392 L804.6666666666666 172.7830401443392 L811 172.7830401443392 L817.3333333333333 172.7830401443392 L823.6666666666667 172.7830401443392 L830 172.7830401443392",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 26.804 °CΔT 1.8042 KSolution 754.89 + cup 45.106 = 800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -800.00 + solution 754.89 + cup 45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: -40.000 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "26.8042399639152"
+    }
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.12028266426103 L272.66666666666663 180.24056532852202 L279 180.36084799278302 L285.3333333333333 180.48113065704405 L291.6666666666667 180.60141332130507 L298 180.7216959855661 L304.33333333333337 180.8419786498271 L310.66666666666663 180.9622613140881 L317 181.08254397834912 L323.3333333333333 181.20282664261015 L329.6666666666667 181.32310930687115 L336 181.44339197113214 L342.3333333333333 181.56367463539317 L348.66666666666663 181.6839572996542 L355 181.8042399639152 L361.33333333333337 181.92452262817622 L367.6666666666667 182.04480529243722 L374 182.16508795669824 L380.3333333333333 182.28537062095927 L386.6666666666667 182.40565328522027 L393 182.52593594948127 L399.33333333333337 182.6462186137423 L405.66666666666663 182.76650127800332 L412 182.88678394226432 L418.3333333333333 183.00706660652534 L424.6666666666667 183.12734927078634 L431 183.24763193504737 L437.3333333333333 183.3679145993084 L443.66666666666663 183.4881972635694 L450 183.6084799278304",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.010000 mol processSigned process heat 400.00 JCurrent process power 6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 24.098 °CΔT -0.90212 KSolution -377.45 + cup -22.553 = -400.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 400.00 + solution -377.45 + cup -22.553 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "24.0978800180424"
+    }
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.12028266426103 L272.66666666666663 180.24056532852202 L279 180.36084799278302 L285.3333333333333 180.48113065704405 L291.6666666666667 180.60141332130507 L298 180.7216959855661 L304.33333333333337 180.8419786498271 L310.66666666666663 180.9622613140881 L317 181.08254397834912 L323.3333333333333 181.20282664261015 L329.6666666666667 181.32310930687115 L336 181.44339197113214 L342.3333333333333 181.56367463539317 L348.66666666666663 181.6839572996542 L355 181.8042399639152 L361.33333333333337 181.92452262817622 L367.6666666666667 182.04480529243722 L374 182.16508795669824 L380.3333333333333 182.28537062095927 L386.6666666666667 182.40565328522027 L393 182.52593594948127 L399.33333333333337 182.6462186137423 L405.66666666666663 182.76650127800332 L412 182.88678394226432 L418.3333333333333 183.00706660652534 L424.6666666666667 183.12734927078634 L431 183.24763193504737 L437.3333333333333 183.3679145993084 L443.66666666666663 183.4881972635694 L450 183.6084799278304 L456.3333333333333 183.7287625920914 L462.6666666666667 183.84904525635244 L469 183.96932792061344 L475.3333333333333 184.08961058487444 L481.66666666666663 184.20989324913546 L488.00000000000006 184.3301759133965 L494.33333333333337 184.4504585776575 L500.66666666666663 184.5707412419185 L506.99999999999994 184.6910239061795 L513.3333333333334 184.81130657044054 L519.6666666666667 184.93158923470156 L526 185.05187189896256 L532.3333333333333 185.17215456322356 L538.6666666666667 185.29243722748458 L545 185.4127198917456 L551.3333333333333 185.53300255600664 L557.6666666666667 185.65328522026763 L564 185.77356788452863 L570.3333333333333 185.89385054878966 L576.6666666666666 186.01413321305068 L583 186.13441587731168 L589.3333333333334 186.25469854157268 L595.6666666666666 186.3749812058337 L602 186.49526387009473 L608.3333333333334 186.61554653435573 L614.6666666666666 186.73582919861676 L621 186.85611186287775 L627.3333333333333 186.97639452713878 L633.6666666666667 187.0966771913998 L640 187.2169598556608",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 23.196 °CΔT -1.8042 KSolution -754.89 + cup -45.106 = -800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 800.00 + solution -754.89 + cup -45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 40.000 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "23.1957600360848"
+    }
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.12028266426103 L272.66666666666663 180.24056532852202 L279 180.36084799278302 L285.3333333333333 180.48113065704405 L291.6666666666667 180.60141332130507 L298 180.7216959855661 L304.33333333333337 180.8419786498271 L310.66666666666663 180.9622613140881 L317 181.08254397834912 L323.3333333333333 181.20282664261015 L329.6666666666667 181.32310930687115 L336 181.44339197113214 L342.3333333333333 181.56367463539317 L348.66666666666663 181.6839572996542 L355 181.8042399639152 L361.33333333333337 181.92452262817622 L367.6666666666667 182.04480529243722 L374 182.16508795669824 L380.3333333333333 182.28537062095927 L386.6666666666667 182.40565328522027 L393 182.52593594948127 L399.33333333333337 182.6462186137423 L405.66666666666663 182.76650127800332 L412 182.88678394226432 L418.3333333333333 183.00706660652534 L424.6666666666667 183.12734927078634 L431 183.24763193504737 L437.3333333333333 183.3679145993084 L443.66666666666663 183.4881972635694 L450 183.6084799278304 L456.3333333333333 183.7287625920914 L462.6666666666667 183.84904525635244 L469 183.96932792061344 L475.3333333333333 184.08961058487444 L481.66666666666663 184.20989324913546 L488.00000000000006 184.3301759133965 L494.33333333333337 184.4504585776575 L500.66666666666663 184.5707412419185 L506.99999999999994 184.6910239061795 L513.3333333333334 184.81130657044054 L519.6666666666667 184.93158923470156 L526 185.05187189896256 L532.3333333333333 185.17215456322356 L538.6666666666667 185.29243722748458 L545 185.4127198917456 L551.3333333333333 185.53300255600664 L557.6666666666667 185.65328522026763 L564 185.77356788452863 L570.3333333333333 185.89385054878966 L576.6666666666666 186.01413321305068 L583 186.13441587731168 L589.3333333333334 186.25469854157268 L595.6666666666666 186.3749812058337 L602 186.49526387009473 L608.3333333333334 186.61554653435573 L614.6666666666666 186.73582919861676 L621 186.85611186287775 L627.3333333333333 186.97639452713878 L633.6666666666667 187.0966771913998 L640 187.2169598556608 L646.3333333333333 187.2169598556608 L652.6666666666667 187.2169598556608 L659 187.2169598556608 L665.3333333333334 187.2169598556608 L671.6666666666666 187.2169598556608 L678 187.2169598556608 L684.3333333333334 187.2169598556608 L690.6666666666666 187.2169598556608 L697 187.2169598556608 L703.3333333333334 187.2169598556608 L709.6666666666666 187.2169598556608 L716 187.2169598556608 L722.3333333333333 187.2169598556608 L728.6666666666667 187.2169598556608 L735 187.2169598556608 L741.3333333333333 187.2169598556608 L747.6666666666667 187.2169598556608 L754 187.2169598556608 L760.3333333333334 187.2169598556608 L766.6666666666666 187.2169598556608 L773 187.2169598556608 L779.3333333333334 187.2169598556608 L785.6666666666666 187.2169598556608 L792 187.2169598556608 L798.3333333333334 187.2169598556608 L804.6666666666666 187.2169598556608 L811 187.2169598556608 L817.3333333333333 187.2169598556608 L823.6666666666667 187.2169598556608 L830 187.2169598556608",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 23.196 °CΔT -1.8042 KSolution -754.89 + cup -45.106 = -800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 800.00 + solution -754.89 + cup -45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 40.000 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "23.1957600360848"
+    }
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.8802582549115 L272.66666666666663 179.76159186623676 L279 179.64399117659678 L285.3333333333333 179.52744661534186 L291.6666666666667 179.41194869777286 L298 179.2974880243691 L304.33333333333337 179.18405528002367 L310.66666666666663 179.0716412332851 L317 178.9602367356062 L323.3333333333333 178.84983272059952 L329.6666666666667 178.74042020329944 L336 178.63199027943108 L342.3333333333333 178.5245341246855 L348.66666666666663 178.41804299400164 L355 178.31250822085462 L361.33333333333337 178.20792121655043 L367.6666666666667 178.1042734695269 L374 178.00155654466113 L380.3333333333333 177.8997620825828 L386.6666666666667 177.79888179899427 L393 177.69890748399587 L399.33333333333337 177.59983100141807 L405.66666666666663 177.5016442881594 L412 177.40433935352996 L418.3333333333333 177.30790827860142 L424.6666666666667 177.2123432155623 L431 177.11763638707953 L437.3333333333333 177.02378008566532 L443.66666666666663 176.93076667305004 L450 176.8385885795605",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.010000 mol processSigned process heat -400.00 JCurrent process power -6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.790 °CΔT 0.79035 KSolution 330.68 + cup 19.759 = 350.44 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat 49.558 JRoom power 1.5807 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -400.00 + solution 330.68 + cup 19.759 + room 49.558 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25.790352855109877"
+    }
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.8802582549115 L272.66666666666663 179.76159186623676 L279 179.64399117659678 L285.3333333333333 179.52744661534186 L291.6666666666667 179.41194869777286 L298 179.2974880243691 L304.33333333333337 179.18405528002367 L310.66666666666663 179.0716412332851 L317 178.9602367356062 L323.3333333333333 178.84983272059952 L329.6666666666667 178.74042020329944 L336 178.63199027943108 L342.3333333333333 178.5245341246855 L348.66666666666663 178.41804299400164 L355 178.31250822085462 L361.33333333333337 178.20792121655043 L367.6666666666667 178.1042734695269 L374 178.00155654466113 L380.3333333333333 177.8997620825828 L386.6666666666667 177.79888179899427 L393 177.69890748399587 L399.33333333333337 177.59983100141807 L405.66666666666663 177.5016442881594 L412 177.40433935352996 L418.3333333333333 177.30790827860142 L424.6666666666667 177.2123432155623 L431 177.11763638707953 L437.3333333333333 177.02378008566532 L443.66666666666663 176.93076667305004 L450 176.8385885795605 L456.3333333333333 176.74723830350396 L462.6666666666667 176.6567084105576 L469 176.56699153316356 L475.3333333333333 176.47808036992927 L481.66666666666663 176.38996768503324 L488.00000000000006 176.30264630763622 L494.33333333333337 176.21610913129769 L500.66666666666663 176.13034911339741 L506.99999999999994 176.04535927456232 L513.3333333333334 175.96113269809842 L519.6666666666667 175.87766252942822 L526 175.79494197553248 L532.3333333333333 175.7129643043976 L538.6666666666667 175.6317228444677 L545 175.55121098410171 L551.3333333333333 175.47142217103527 L557.6666666666667 175.39234991184748 L564 175.31398777143244 L570.3333333333333 175.23632937247552 L576.6666666666666 175.15936839493452 L583 175.0830985755251 L589.3333333333334 175.00751370721122 L595.6666666666666 174.9326076386999 L602 174.85837427394063 L608.3333333333334 174.78480757162941 L614.6666666666666 174.71190154471682 L621 174.63965025992098 L627.3333333333333 174.5680478372446 L633.6666666666667 174.49708844949652 L640 174.4267663218174",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 26.393 °CΔT 1.3933 KSolution 582.96 + cup 34.833 = 617.79 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat 182.21 JRoom power 2.7866 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -800.00 + solution 582.96 + cup 34.833 + room 182.21 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: -30.890 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "26.39330841954565"
+    }
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 179.8802582549115 L272.66666666666663 179.76159186623676 L279 179.64399117659678 L285.3333333333333 179.52744661534186 L291.6666666666667 179.41194869777286 L298 179.2974880243691 L304.33333333333337 179.18405528002367 L310.66666666666663 179.0716412332851 L317 178.9602367356062 L323.3333333333333 178.84983272059952 L329.6666666666667 178.74042020329944 L336 178.63199027943108 L342.3333333333333 178.5245341246855 L348.66666666666663 178.41804299400164 L355 178.31250822085462 L361.33333333333337 178.20792121655043 L367.6666666666667 178.1042734695269 L374 178.00155654466113 L380.3333333333333 177.8997620825828 L386.6666666666667 177.79888179899427 L393 177.69890748399587 L399.33333333333337 177.59983100141807 L405.66666666666663 177.5016442881594 L412 177.40433935352996 L418.3333333333333 177.30790827860142 L424.6666666666667 177.2123432155623 L431 177.11763638707953 L437.3333333333333 177.02378008566532 L443.66666666666663 176.93076667305004 L450 176.8385885795605 L456.3333333333333 176.74723830350396 L462.6666666666667 176.6567084105576 L469 176.56699153316356 L475.3333333333333 176.47808036992927 L481.66666666666663 176.38996768503324 L488.00000000000006 176.30264630763622 L494.33333333333337 176.21610913129769 L500.66666666666663 176.13034911339741 L506.99999999999994 176.04535927456232 L513.3333333333334 175.96113269809842 L519.6666666666667 175.87766252942822 L526 175.79494197553248 L532.3333333333333 175.7129643043976 L538.6666666666667 175.6317228444677 L545 175.55121098410171 L551.3333333333333 175.47142217103527 L557.6666666666667 175.39234991184748 L564 175.31398777143244 L570.3333333333333 175.23632937247552 L576.6666666666666 175.15936839493452 L583 175.0830985755251 L589.3333333333334 175.00751370721122 L595.6666666666666 174.9326076386999 L602 174.85837427394063 L608.3333333333334 174.78480757162941 L614.6666666666666 174.71190154471682 L621 174.63965025992098 L627.3333333333333 174.5680478372446 L633.6666666666667 174.49708844949652 L640 174.4267663218174 L646.3333333333333 174.47681747629827 L652.6666666666667 174.52641913983553 L659 174.57557534914147 L665.3333333333334 174.6242901046761 L671.6666666666666 174.67256737097276 L678 174.72041107696083 L684.3333333333334 174.76782511628545 L690.6666666666666 174.81481334762427 L697 174.86137959500164 L703.3333333333334 174.9075276480998 L709.6666666666666 174.95326126256714 L716 174.99858416032407 L722.3333333333333 175.0435000298658 L728.6666666666667 175.0880125265624 L735 175.13212527295659 L741.3333333333333 175.1758418590582 L747.6666666666667 175.21916584263667 L754 175.26210074951027 L760.3333333333334 175.3046500738333 L766.6666666666666 175.34681727838034 L773 175.388605794828 L779.3333333333334 175.43001902403438 L785.6666666666666 175.47106033631565 L792 175.5117330717204 L798.3333333333334 175.55204054030153 L804.6666666666666 175.59198602238558 L811 175.63157276883965 L817.3333333333333 175.67080400133597 L823.6666666666667 175.70968291261426 L830 175.74821266674124",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 26.063 °CΔT 1.0629 KSolution 444.74 + cup 26.574 = 471.31 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat 328.69 JRoom power 2.1259 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess -800.00 + solution 444.74 + cup 26.574 + room 328.69 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: -23.566 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "26.06294683331469"
+    }
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.1197417450885 L272.66666666666663 180.23840813376324 L279 180.35600882340322 L285.3333333333333 180.47255338465814 L291.6666666666667 180.58805130222714 L298 180.7025119756309 L304.33333333333337 180.81594471997633 L310.66666666666663 180.9283587667149 L317 181.0397632643938 L323.3333333333333 181.15016727940048 L329.6666666666667 181.25957979670056 L336 181.36800972056892 L342.3333333333333 181.4754658753145 L348.66666666666663 181.58195700599836 L355 181.68749177914538 L361.33333333333337 181.79207878344957 L367.6666666666667 181.8957265304731 L374 181.99844345533887 L380.3333333333333 182.1002379174172 L386.6666666666667 182.20111820100573 L393 182.30109251600413 L399.33333333333337 182.40016899858193 L405.66666666666663 182.4983557118406 L412 182.59566064647004 L418.3333333333333 182.69209172139858 L424.6666666666667 182.7876567844377 L431 182.88236361292047 L437.3333333333333 182.97621991433468 L443.66666666666663 183.06923332694996 L450 183.1614114204395",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.010000 mol processSigned process heat 400.00 JCurrent process power 6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 24.210 °CΔT -0.79035 KSolution -330.68 + cup -19.759 = -350.44 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat -49.558 JRoom power -1.5807 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 400.00 + solution -330.68 + cup -19.759 + room -49.558 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "24.209647144890123"
+    }
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.1197417450885 L272.66666666666663 180.23840813376324 L279 180.35600882340322 L285.3333333333333 180.47255338465814 L291.6666666666667 180.58805130222714 L298 180.7025119756309 L304.33333333333337 180.81594471997633 L310.66666666666663 180.9283587667149 L317 181.0397632643938 L323.3333333333333 181.15016727940048 L329.6666666666667 181.25957979670056 L336 181.36800972056892 L342.3333333333333 181.4754658753145 L348.66666666666663 181.58195700599836 L355 181.68749177914538 L361.33333333333337 181.79207878344957 L367.6666666666667 181.8957265304731 L374 181.99844345533887 L380.3333333333333 182.1002379174172 L386.6666666666667 182.20111820100573 L393 182.30109251600413 L399.33333333333337 182.40016899858193 L405.66666666666663 182.4983557118406 L412 182.59566064647004 L418.3333333333333 182.69209172139858 L424.6666666666667 182.7876567844377 L431 182.88236361292047 L437.3333333333333 182.97621991433468 L443.66666666666663 183.06923332694996 L450 183.1614114204395 L456.3333333333333 183.25276169649604 L462.6666666666667 183.3432915894424 L469 183.43300846683644 L475.3333333333333 183.52191963007073 L481.66666666666663 183.61003231496676 L488.00000000000006 183.69735369236378 L494.33333333333337 183.78389086870231 L500.66666666666663 183.86965088660259 L506.99999999999994 183.95464072543768 L513.3333333333334 184.03886730190158 L519.6666666666667 184.12233747057178 L526 184.20505802446752 L532.3333333333333 184.2870356956024 L538.6666666666667 184.3682771555323 L545 184.44878901589829 L551.3333333333333 184.52857782896473 L557.6666666666667 184.60765008815252 L564 184.68601222856756 L570.3333333333333 184.76367062752448 L576.6666666666666 184.84063160506548 L583 184.9169014244749 L589.3333333333334 184.99248629278878 L595.6666666666666 185.0673923613001 L602 185.14162572605937 L608.3333333333334 185.21519242837059 L614.6666666666666 185.28809845528318 L621 185.36034974007902 L627.3333333333333 185.4319521627554 L633.6666666666667 185.50291155050348 L640 185.5732336781826",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 23.607 °CΔT -1.3933 KSolution -582.96 + cup -34.833 = -617.79 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat -182.21 JRoom power -2.7866 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 800.00 + solution -582.96 + cup -34.833 + room -182.21 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 30.890 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "23.60669158045435"
+    }
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180.1197417450885 L272.66666666666663 180.23840813376324 L279 180.35600882340322 L285.3333333333333 180.47255338465814 L291.6666666666667 180.58805130222714 L298 180.7025119756309 L304.33333333333337 180.81594471997633 L310.66666666666663 180.9283587667149 L317 181.0397632643938 L323.3333333333333 181.15016727940048 L329.6666666666667 181.25957979670056 L336 181.36800972056892 L342.3333333333333 181.4754658753145 L348.66666666666663 181.58195700599836 L355 181.68749177914538 L361.33333333333337 181.79207878344957 L367.6666666666667 181.8957265304731 L374 181.99844345533887 L380.3333333333333 182.1002379174172 L386.6666666666667 182.20111820100573 L393 182.30109251600413 L399.33333333333337 182.40016899858193 L405.66666666666663 182.4983557118406 L412 182.59566064647004 L418.3333333333333 182.69209172139858 L424.6666666666667 182.7876567844377 L431 182.88236361292047 L437.3333333333333 182.97621991433468 L443.66666666666663 183.06923332694996 L450 183.1614114204395 L456.3333333333333 183.25276169649604 L462.6666666666667 183.3432915894424 L469 183.43300846683644 L475.3333333333333 183.52191963007073 L481.66666666666663 183.61003231496676 L488.00000000000006 183.69735369236378 L494.33333333333337 183.78389086870231 L500.66666666666663 183.86965088660259 L506.99999999999994 183.95464072543768 L513.3333333333334 184.03886730190158 L519.6666666666667 184.12233747057178 L526 184.20505802446752 L532.3333333333333 184.2870356956024 L538.6666666666667 184.3682771555323 L545 184.44878901589829 L551.3333333333333 184.52857782896473 L557.6666666666667 184.60765008815252 L564 184.68601222856756 L570.3333333333333 184.76367062752448 L576.6666666666666 184.84063160506548 L583 184.9169014244749 L589.3333333333334 184.99248629278878 L595.6666666666666 185.0673923613001 L602 185.14162572605937 L608.3333333333334 185.21519242837059 L614.6666666666666 185.28809845528318 L621 185.36034974007902 L627.3333333333333 185.4319521627554 L633.6666666666667 185.50291155050348 L640 185.5732336781826 L646.3333333333333 185.52318252370173 L652.6666666666667 185.47358086016447 L659 185.42442465085853 L665.3333333333334 185.3757098953239 L671.6666666666666 185.32743262902724 L678 185.27958892303917 L684.3333333333334 185.23217488371455 L690.6666666666666 185.18518665237573 L697 185.13862040499836 L703.3333333333334 185.0924723519002 L709.6666666666666 185.04673873743286 L716 185.00141583967593 L722.3333333333333 184.9564999701342 L728.6666666666667 184.9119874734376 L735 184.86787472704341 L741.3333333333333 184.8241581409418 L747.6666666666667 184.78083415736333 L754 184.73789925048973 L760.3333333333334 184.6953499261667 L766.6666666666666 184.65318272161966 L773 184.611394205172 L779.3333333333334 184.56998097596562 L785.6666666666666 184.52893966368435 L792 184.4882669282796 L798.3333333333334 184.44795945969847 L804.6666666666666 184.40801397761442 L811 184.36842723116035 L817.3333333333333 184.32919599866403 L823.6666666666667 184.29031708738574 L830 184.25178733325876",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "2"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 23.937 °CΔT -1.0629 KSolution -444.74 + cup -26.574 = -471.31 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 2 W/KSigned room heat -328.69 JRoom power -2.1259 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 800.00 + solution -444.74 + cup -26.574 + room -328.69 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 23.566 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "23.93705316668531"
+    }
+  },
+  {
+    "preset": "No process control",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "No process control",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "No process control",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "No process control",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180 L646.3333333333333 180 L652.6666666666667 180 L659 180 L665.3333333333334 180 L671.6666666666666 180 L678 180 L684.3333333333334 180 L690.6666666666666 180 L697 180 L703.3333333333334 180 L709.6666666666666 180 L716 180 L722.3333333333333 180 L728.6666666666667 180 L735 180 L741.3333333333333 180 L747.6666666666667 180 L754 180 L760.3333333333334 180 L766.6666666666666 180 L773 180 L779.3333333333334 180 L785.6666666666666 180 L792 180 L798.3333333333334 180 L804.6666666666666 180 L811 180 L817.3333333333333 180 L823.6666666666667 180 L830 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "0"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "0"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "0"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180 L646.3333333333333 180 L652.6666666666667 180 L659 180 L665.3333333333334 180 L671.6666666666666 180 L678 180 L684.3333333333334 180 L690.6666666666666 180 L697 180 L703.3333333333334 180 L709.6666666666666 180 L716 180 L722.3333333333333 180 L728.6666666666667 180 L735 180 L741.3333333333333 180 L747.6666666666667 180 L754 180 L760.3333333333334 180 L766.6666666666666 180 L773 180 L779.3333333333334 180 L785.6666666666666 180 L792 180 L798.3333333333334 180 L804.6666666666666 180 L811 180 L817.3333333333333 180 L823.6666666666667 180 L830 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "-40"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "0"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 0,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "0"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 120,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "120"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.010000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 180,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "180"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.020000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 0 kJ/mol processWith model-known room heat: 0 kJ/mol processAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 240,
+    "dom": {
+      "graph": [
+        {
+          "d": "M70 180 L76.33333333333333 180 L82.66666666666667 180 L89 180 L95.33333333333333 180 L101.66666666666666 180 L108 180 L114.33333333333334 180 L120.66666666666666 180 L127 180 L133.33333333333331 180 L139.66666666666666 180 L146 180 L152.33333333333334 180 L158.66666666666669 180 L165 180 L171.33333333333331 180 L177.66666666666666 180 L184 180 L190.33333333333331 180 L196.66666666666666 180 L203 180 L209.33333333333331 180 L215.66666666666669 180 L222 180 L228.33333333333334 180 L234.66666666666669 180 L241 180 L247.33333333333334 180 L253.66666666666666 180 L260 180 L266.33333333333337 180 L272.66666666666663 180 L279 180 L285.3333333333333 180 L291.6666666666667 180 L298 180 L304.33333333333337 180 L310.66666666666663 180 L317 180 L323.3333333333333 180 L329.6666666666667 180 L336 180 L342.3333333333333 180 L348.66666666666663 180 L355 180 L361.33333333333337 180 L367.6666666666667 180 L374 180 L380.3333333333333 180 L386.6666666666667 180 L393 180 L399.33333333333337 180 L405.66666666666663 180 L412 180 L418.3333333333333 180 L424.6666666666667 180 L431 180 L437.3333333333333 180 L443.66666666666663 180 L450 180 L456.3333333333333 180 L462.6666666666667 180 L469 180 L475.3333333333333 180 L481.66666666666663 180 L488.00000000000006 180 L494.33333333333337 180 L500.66666666666663 180 L506.99999999999994 180 L513.3333333333334 180 L519.6666666666667 180 L526 180 L532.3333333333333 180 L538.6666666666667 180 L545 180 L551.3333333333333 180 L557.6666666666667 180 L564 180 L570.3333333333333 180 L576.6666666666666 180 L583 180 L589.3333333333334 180 L595.6666666666666 180 L602 180 L608.3333333333334 180 L614.6666666666666 180 L621 180 L627.3333333333333 180 L633.6666666666667 180 L640 180 L646.3333333333333 180 L652.6666666666667 180 L659 180 L665.3333333333334 180 L671.6666666666666 180 L678 180 L684.3333333333334 180 L690.6666666666666 180 L697 180 L703.3333333333334 180 L709.6666666666666 180 L716 180 L722.3333333333333 180 L728.6666666666667 180 L735 180 L741.3333333333333 180 L747.6666666666667 180 L754 180 L760.3333333333334 180 L766.6666666666666 180 L773 180 L779.3333333333334 180 L785.6666666666666 180 L792 180 L798.3333333333334 180 L804.6666666666666 180 L811 180 L817.3333333333333 180 L823.6666666666667 180 L830 180",
+          "kind": "temperature"
+        }
+      ],
+      "inputs": [
+        {
+          "label": "Total solution mass /g",
+          "value": "100"
+        },
+        {
+          "label": "Cup heat capacity /J K⁻¹",
+          "value": "25"
+        },
+        {
+          "label": "Initial and room temperature /°C",
+          "value": "25"
+        },
+        {
+          "label": "Initial process amount /mol",
+          "value": "0.02"
+        },
+        {
+          "label": "Assigned enthalpy /kJ mol⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Chosen conversion fraction",
+          "value": "1"
+        },
+        {
+          "label": "Room conductance /W K⁻¹",
+          "value": "0"
+        },
+        {
+          "label": "Calorimetry practical position",
+          "value": "240"
+        }
+      ],
+      "panels": [
+        "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+        "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.020000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+        "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+        "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+        "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+        "Compare enthalpy inferencesIgnoring room exchange: 0 kJ/mol processWith model-known room heat: 0 kJ/mol processAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+      ],
+      "probe": "25"
+    }
+  }
+]

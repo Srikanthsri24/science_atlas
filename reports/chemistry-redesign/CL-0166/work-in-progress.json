@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "verifiedTotal": 166,
+  "remaining": 104,
+  "batch007Verified": 15,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/pairedPrecision.ts",
+    "src/lib/chemistry/pairedPrecisionGeometry.ts"
+  ],
+  "findings": [
+    "Two equal reference masses, separate residual loaded biases, deterministic normalized spread patterns and half-away-from-zero displayed quantization.",
+    "Statistics use only released displayed readings; no random uncertainty, confidence interval or total accuracy score is justified.",
+    "Four/eight/twelve-cycle handling over144teaching seconds releases observations only after settling; full guide240seconds.",
+    "Geometry uses8g/cm3illustrative density and a common dimensional scale; portrait stacks the two balances."
+  ],
+  "pending": [],
+  "next": "Continue CL-0167; next push176."
+}

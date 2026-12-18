@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "verifiedTotal": 171,
+  "remaining": 99,
+  "batch007Verified": 20,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/doubleDisplacement.ts",
+    "src/lib/chemistry/doubleDisplacementInventory.ts",
+    "src/lib/chemistry/doubleDisplacementGeometry.ts",
+    "src/lib/chemistry/doubleDisplacementNarration.ts",
+    "src/lib/chemistry/doubleDisplacementRecord.ts",
+    "src/components/chemistry/DoubleDisplacementLab.tsx",
+    "src/components/chemistry/DoubleDisplacementViewer.tsx",
+    "src/components/chemistry/doubleDisplacement.css",
+    "src/components/chemistry/MolarBasisTag.tsx"
+  ],
+  "findings": [
+    "Finite stocks transfer on prescribed schedule; each receiver frame solves ideal uncomplexed-ion equilibrium25C.",
+    "BaSO4white1:1, PbI2yellow1:2, solublecontrolnoKsp/noionicreaction.",
+    "Qinitial<=Ksp produces no solid; traceextent must not make a full-sizedcloud.",
+    "Spectatorsremainfree; cancellationisnotdeletionfrominventory.",
+    "Settlingredistributesexistingsolid180\u2013210 withoutchangingyield; notStokeskinetics.",
+    "Solute-onlymass includesundeliveredstocks,freeions,suspended+settledsolid; notgrosswaterbalance."
+  ],
+  "pending": [],
+  "next": "Continue CL-0172; next push176."
+}

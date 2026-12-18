@@ -1,0 +1,1290 @@
+[
+  {
+    "preset": "Isolated exothermic",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.010000 mol processSigned process heat -400.00 JCurrent process power -6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.902 °CΔT 0.90212 KSolution 377.45 + cup 22.553 = 400.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -400.00 + solution 377.45 + cup 22.553 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 26.804 °CΔT 1.8042 KSolution 754.89 + cup 45.106 = 800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -800.00 + solution 754.89 + cup 45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: -40.000 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated exothermic",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 26.804 °CΔT 1.8042 KSolution 754.89 + cup 45.106 = 800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -800.00 + solution 754.89 + cup 45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: -40.000 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.010000 mol processSigned process heat 400.00 JCurrent process power 6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 24.098 °CΔT -0.90212 KSolution -377.45 + cup -22.553 = -400.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 400.00 + solution -377.45 + cup -22.553 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 23.196 °CΔT -1.8042 KSolution -754.89 + cup -45.106 = -800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 800.00 + solution -754.89 + cup -45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 40.000 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Isolated endothermic",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 23.196 °CΔT -1.8042 KSolution -754.89 + cup -45.106 = -800.00 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 800.00 + solution -754.89 + cup -45.106 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 40.000 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.010000 mol processSigned process heat -400.00 JCurrent process power -6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.790 °CΔT 0.79035 KSolution 330.68 + cup 19.759 = 350.44 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat 49.558 JRoom power 1.5807 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -400.00 + solution 330.68 + cup 19.759 + room 49.558 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 26.393 °CΔT 1.3933 KSolution 582.96 + cup 34.833 = 617.79 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat 182.21 JRoom power 2.7866 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -800.00 + solution 582.96 + cup 34.833 + room 182.21 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: -30.890 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Exchange with room",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0.020000 mol processSigned process heat -800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 26.063 °CΔT 1.0629 KSolution 444.74 + cup 26.574 = 471.31 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat 328.69 JRoom power 2.1259 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess -800.00 + solution 444.74 + cup 26.574 + room 328.69 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: -23.566 kJ/mol processWith model-known room heat: -40.000 kJ/mol processAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.010000 mol processSigned process heat 400.00 JCurrent process power 6.6667 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 24.210 °CΔT -0.79035 KSolution -330.68 + cup -19.759 = -350.44 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat -49.558 JRoom power -1.5807 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 400.00 + solution -330.68 + cup -19.759 + room -49.558 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 23.607 °CΔT -1.3933 KSolution -582.96 + cup -34.833 = -617.79 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat -182.21 JRoom power -2.7866 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 800.00 + solution -582.96 + cup -34.833 + room -182.21 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 30.890 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Endothermic room exchange",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "2"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 40 kJ/mol · endothermicConverted 0.020000 mol processSigned process heat 800.00 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 23.937 °CΔT -1.0629 KSolution -444.74 + cup -26.574 = -471.31 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 2 W/KSigned room heat -328.69 JRoom power -2.1259 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 800.00 + solution -444.74 + cup -26.574 + room -328.69 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 23.566 kJ/mol processWith model-known room heat: 40.000 kJ/mol processAssigned reference: 40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "No process control",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "No process control",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "No process control",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "No process control",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "0"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "0"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "0"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero conversion",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "-40"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "0"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH -40 kJ/mol · exothermicConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Unresolved: zero converted amountWith model-known room heat: Unresolved: zero converted amountAssigned reference: -40 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "0"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: baselineThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 120,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "120"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.010000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: prescribed processThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: Pending 180 sWith model-known room heat: Pending 180 sAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "180"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.020000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 0 kJ/mol processWith model-known room heat: 0 kJ/mol processAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  },
+  {
+    "preset": "Zero assigned enthalpy",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Total solution mass /g",
+        "value": "100"
+      },
+      {
+        "label": "Cup heat capacity /J K⁻¹",
+        "value": "25"
+      },
+      {
+        "label": "Initial and room temperature /°C",
+        "value": "25"
+      },
+      {
+        "label": "Initial process amount /mol",
+        "value": "0.02"
+      },
+      {
+        "label": "Assigned enthalpy /kJ mol⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Chosen conversion fraction",
+        "value": "1"
+      },
+      {
+        "label": "Room conductance /W K⁻¹",
+        "value": "0"
+      },
+      {
+        "label": "Calorimetry practical position",
+        "value": "240"
+      }
+    ],
+    "panels": [
+      "Count all heat capacitySolution 100 ×4.184 = 418.40 J/KCup 25 J/KCombined 443.40 J/KSpecific heat is an assigned model value. Cup and solution share one temperature.",
+      "Assign a process, track conversionAssigned ΔH 0 kJ/mol · zero assigned enthalpyConverted 0.020000 mol processSigned process heat 0 JCurrent process power 0 WClassification describes the assigned sign. Zero amount or conversion means no actual process heat.",
+      "Read the shared temperatureInitial 25 °C · probe 25.000 °CΔT 0 KSolution 0 + cup 0 = 0 JTemperature colour is a teaching cue, not a chemical indicator or a spatial temperature map.",
+      "Follow room exchangeConductance 0 W/KSigned room heat 0 JRoom power 0 W outwardNegative room power means inward energy supply. The room remains at the initial temperature. Arrows show energy direction, not energy particles.",
+      "Close the signed energy ledgerProcess 0 + solution 0 + cup 0 + room 0 JResidual 0 JPhase: post-process observationThe process and its thermal surroundings have opposite total heat signs. After 180 s the prescribed process stops while room exchange can continue.",
+      "Compare enthalpy inferencesIgnoring room exchange: 0 kJ/mol processWith model-known room heat: 0 kJ/mol processAssigned reference: 0 kJ/mol processThe correction uses a known model account, not an independent measurement. Zero converted amount cannot resolve molar enthalpy."
+    ]
+  }
+]

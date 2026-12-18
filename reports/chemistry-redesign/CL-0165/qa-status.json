@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "reviewScope": "Internal engineering and scientific-model verification; not independent expert certification",
+  "tests": 15,
+  "additionalLegacyRegressionTests": 15,
+  "strictTypes": "passed",
+  "build": "26.35s production build; existing chunk advisory",
+  "viewerProfiles": 56,
+  "inspectionScopes": 20,
+  "notebookProfiles": 3,
+  "graphProfiles": 7,
+  "practical": {
+    "trials": 30,
+    "cells": 2280,
+    "workings": 750,
+    "writing": 32,
+    "visibleModelVersusActualUI": "exact",
+    "rawBrowserNodeMaximumDifference": 2.7755575615628914e-17,
+    "rawTolerance": "1e-12 \u00d7 max(1,absolute expected value); platform floating-point functions"
+  },
+  "legacy": {
+    "trials": 30,
+    "cells": 2280,
+    "workings": 750,
+    "writing": 32,
+    "visibleModelVersusActualUI": "exact",
+    "rawBrowserNodeMaximumDifference": 5.684341886080802e-14,
+    "rawTolerance": "1e-12 \u00d7 max(1,absolute expected value); platform floating-point functions"
+  },
+  "liveAccounts": {
+    "samples": 35,
+    "panelsPerSample": 6,
+    "visibleAccounts": "exact",
+    "maxGraphDifference": 2.2737367544323206e-13
+  },
+  "playback": "240s unseeked1x development3D and production2D naturally complete paused with clean logs.",
+  "visualQA": "Original colorimeter rebuilt into the chemistry studio with optical source/detector, instrument chassis/feet, moving seven-cuvette rack, matched path-depth geometry, gated optical-path glyphs, evolving standard calibration plot and acquired residual graph. Native orbit/wheel/exactreset and instrument/rack/graph picking; keyboard rack/graph; display invariance; equipment/graph closeups; both themes; theatre fallback; recording gates/cap; keyboard graph/table scrolling and exact reload/class-return notebook retention. Semantic accessibility snapshots occasionally stale after native input; rendered DOM attributes and native inputs verified actual state.",
+  "scientificScope": "Original ideal single-wavelength model preserved.500independent mixed-parameter OLS/inverse checks, Beer-Lambert transmission/path relation, blank cancellation, free intercept/residual normal equations, highR2withcurvaturebias, deterministic offsets, out-of-range180rejected/twofolddilution180recovered, validzero, acquisition/release boundaries and stationary-rack reading instants. New pending numerical substitutions do not expose unreleased fit/unknown readings; computed optical predictions explicitly distinguished from acquired evidence. New export aligns exact actualUI, while original legacy export retained as baseline.30production+30legacy each2280cells750workings32writingexact visibly;rawNode/browser differences max5.684341886080802e-14are platform rounding, separately recorded.35livecases6panels exact;graphdifference2.2737367544323206e-13pixels.",
+  "preservation": {
+    "legacyHashSlots": 971,
+    "preExistingStagedBlobs": 146,
+    "frozenRedesigns": "109\u2013164 unchanged",
+    "original165": "all seven unchanged"
+  }
+}

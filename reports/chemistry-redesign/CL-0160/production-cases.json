@@ -1,0 +1,1172 @@
+[
+  {
+    "name": "default",
+    "t": 0,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 55.00 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 55.00 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 1.58 g\n\nWet cake = 39.20 + 5.00 + 1.58 = 45.78 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.5238) / (1 − 0.5238) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "45.78 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 0,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "default",
+    "t": 90,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 23.05 g\n\nUpper dissolved 31.95 g\n\nReceiver dissolved 0.00 g\n\n23.05 + 31.95 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 1.58 g\n\nWet cake = 39.20 + 5.00 + 1.58 = 45.78 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.3899) / (1 − 0.3899) = 0.2195\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "45.78 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 90,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "default",
+    "t": 120,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 15.80 g\n\nReceiver dissolved 0.00 g\n\n39.20 + 15.80 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 1.58 g\n\nWet cake = 39.20 + 5.00 + 1.58 = 45.78 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "45.78 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 120,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "default",
+    "t": 150,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545453 L545 248.97454545454545",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 8.69 g\n\nReceiver dissolved 7.11 g\n\n39.20 + 8.69 + 7.11 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 27.50 g\n\nReceiver water 22.50 g\n\n27.50 + 22.50 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 1.58 g\n\nWet cake = 39.20 + 5.00 + 1.58 = 45.78 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "45.78 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 150,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "default",
+    "t": 180,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454 L560.8333333333334 108.94545454545454 L576.6666666666666 108.94545454545454 L592.5 108.94545454545454 L608.3333333333334 108.94545454545454 L624.1666666666666 108.94545454545454 L640 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998 L560.8333333333334 247.2509090909091 L576.6666666666666 252.42181818181817 L592.5 257.5927272727273 L608.3333333333334 262.76363636363635 L624.1666666666666 267.93454545454546 L640 273.10545454545456",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545453 L545 248.97454545454545 L560.8333333333334 243.80363636363637 L576.6666666666666 238.63272727272727 L592.5 233.4618181818182 L608.3333333333334 228.29090909090908 L624.1666666666666 223.12 L640 217.9490909090909",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 1.58 g\n\nReceiver dissolved 14.22 g\n\n39.20 + 1.58 + 14.22 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 5.00 g\n\nReceiver water 45.00 g\n\n5.00 + 45.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 1.58 g\n\nWet cake = 39.20 + 5.00 + 1.58 = 45.78 g\n\nReleased cake: 45.78 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "45.78 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 180,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 0,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 110.00 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 110.00 + 0.00 = 110.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 100.00 g\n\nReceiver water 0.00 g\n\n100.00 + 0.00 = 100.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 78.40 g\n\nRetained water 10.00 g\n\nRetained dissolved solute 3.16 g\n\nWet cake = 78.40 + 10.00 + 3.16 = 91.56 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 78.40 / 210.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 78.40 / 110.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.5238) / (1 − 0.5238) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "78.40 g",
+        "91.56 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 0,
+      "waterG": 100
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 90,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 46.10 g\n\nUpper dissolved 63.90 g\n\nReceiver dissolved 0.00 g\n\n46.10 + 63.90 + 0.00 = 110.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 100.00 g\n\nReceiver water 0.00 g\n\n100.00 + 0.00 = 100.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 78.40 g\n\nRetained water 10.00 g\n\nRetained dissolved solute 3.16 g\n\nWet cake = 78.40 + 10.00 + 3.16 = 91.56 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 78.40 / 210.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 78.40 / 110.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.3899) / (1 − 0.3899) = 0.2195\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "78.40 g",
+        "91.56 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 90,
+      "waterG": 100
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 120,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 78.40 g\n\nUpper dissolved 31.60 g\n\nReceiver dissolved 0.00 g\n\n78.40 + 31.60 + 0.00 = 110.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 100.00 g\n\nReceiver water 0.00 g\n\n100.00 + 0.00 = 100.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 78.40 g\n\nRetained water 10.00 g\n\nRetained dissolved solute 3.16 g\n\nWet cake = 78.40 + 10.00 + 3.16 = 91.56 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 78.40 / 210.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 78.40 / 110.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "78.40 g",
+        "91.56 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 120,
+      "waterG": 100
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 150,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545453 L545 248.97454545454545",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 78.40 g\n\nUpper dissolved 17.38 g\n\nReceiver dissolved 14.22 g\n\n78.40 + 17.38 + 14.22 = 110.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 55.00 g\n\nReceiver water 45.00 g\n\n55.00 + 45.00 = 100.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 78.40 g\n\nRetained water 10.00 g\n\nRetained dissolved solute 3.16 g\n\nWet cake = 78.40 + 10.00 + 3.16 = 91.56 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 78.40 / 210.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 78.40 / 110.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "78.40 g",
+        "91.56 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 150,
+      "waterG": 100
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 180,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454 L560.8333333333334 108.94545454545454 L576.6666666666666 108.94545454545454 L592.5 108.94545454545454 L608.3333333333334 108.94545454545454 L624.1666666666666 108.94545454545454 L640 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998 L560.8333333333334 247.2509090909091 L576.6666666666666 252.42181818181817 L592.5 257.5927272727273 L608.3333333333334 262.76363636363635 L624.1666666666666 267.93454545454546 L640 273.10545454545456",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545453 L545 248.97454545454545 L560.8333333333334 243.80363636363637 L576.6666666666666 238.63272727272727 L592.5 233.4618181818182 L608.3333333333334 228.29090909090908 L624.1666666666666 223.12 L640 217.9490909090909",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 78.40 g\n\nUpper dissolved 3.16 g\n\nReceiver dissolved 28.44 g\n\n78.40 + 3.16 + 28.44 = 110.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 10.00 g\n\nReceiver water 90.00 g\n\n10.00 + 90.00 = 100.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 78.40 g\n\nRetained water 10.00 g\n\nRetained dissolved solute 3.16 g\n\nWet cake = 78.40 + 10.00 + 3.16 = 91.56 g\n\nReleased cake: 91.56 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 78.40 / 210.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 78.40 / 110.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "78.40 g",
+        "91.56 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 180,
+      "waterG": 100
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 0,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 22.00 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 22.00 + 0.00 = 22.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 20.00 g\n\nReceiver water 0.00 g\n\n20.00 + 0.00 = 20.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 15.68 g\n\nRetained water 2.00 g\n\nRetained dissolved solute 0.63 g\n\nWet cake = 15.68 + 2.00 + 0.63 = 18.31 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 15.68 / 42.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 15.68 / 22.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.5238) / (1 − 0.5238) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "15.68 g",
+        "18.31 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 0,
+      "waterG": 20
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 90,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.2363636363636 L291.6666666666667 246.47272727272727 L307.5 229.70909090909092 L323.3333333333333 212.94545454545457 L339.1666666666667 196.18181818181813 L355 179.4181818181818",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.52727272727273 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 9.22 g\n\nUpper dissolved 12.78 g\n\nReceiver dissolved 0.00 g\n\n9.22 + 12.78 + 0.00 = 22.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 20.00 g\n\nReceiver water 0.00 g\n\n20.00 + 0.00 = 20.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 15.68 g\n\nRetained water 2.00 g\n\nRetained dissolved solute 0.63 g\n\nWet cake = 15.68 + 2.00 + 0.63 = 18.31 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 15.68 / 42.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 15.68 / 22.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.3899) / (1 − 0.3899) = 0.2195\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "15.68 g",
+        "18.31 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 90,
+      "waterG": 20
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 120,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.2363636363636 L291.6666666666667 246.47272727272727 L307.5 229.70909090909092 L323.3333333333333 212.94545454545457 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090912 L450 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.52727272727273 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 15.68 g\n\nUpper dissolved 6.32 g\n\nReceiver dissolved 0.00 g\n\n15.68 + 6.32 + 0.00 = 22.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 20.00 g\n\nReceiver water 0.00 g\n\n20.00 + 0.00 = 20.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 15.68 g\n\nRetained water 2.00 g\n\nRetained dissolved solute 0.63 g\n\nWet cake = 15.68 + 2.00 + 0.63 = 18.31 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 15.68 / 42.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 15.68 / 22.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "15.68 g",
+        "18.31 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 120,
+      "waterG": 20
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 150,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.2363636363636 L291.6666666666667 246.47272727272727 L307.5 229.70909090909092 L323.3333333333333 212.94545454545457 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090912 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.52727272727273 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545456 L545 248.97454545454545",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 15.68 g\n\nUpper dissolved 3.48 g\n\nReceiver dissolved 2.84 g\n\n15.68 + 3.48 + 2.84 = 22.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 11.00 g\n\nReceiver water 9.00 g\n\n11.00 + 9.00 = 20.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 15.68 g\n\nRetained water 2.00 g\n\nRetained dissolved solute 0.63 g\n\nWet cake = 15.68 + 2.00 + 0.63 = 18.31 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 15.68 / 42.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 15.68 / 22.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "15.68 g",
+        "18.31 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 150,
+      "waterG": 20
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 180,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.2363636363636 L291.6666666666667 246.47272727272727 L307.5 229.70909090909092 L323.3333333333333 212.94545454545457 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090912 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454 L560.8333333333334 108.94545454545454 L576.6666666666666 108.94545454545454 L592.5 108.94545454545454 L608.3333333333334 108.94545454545454 L624.1666666666666 108.94545454545454 L640 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.52727272727273 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 216.22545454545454 L481.66666666666663 221.39636363636365 L497.5 226.56727272727272 L513.3333333333334 231.73818181818183 L529.1666666666666 236.9090909090909 L545 242.07999999999998 L560.8333333333334 247.2509090909091 L576.6666666666666 252.42181818181817 L592.5 257.5927272727273 L608.3333333333334 262.76363636363635 L624.1666666666666 267.93454545454546 L640 273.10545454545456",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 274.8290909090909 L481.66666666666663 269.65818181818184 L497.5 264.48727272727274 L513.3333333333334 259.31636363636363 L529.1666666666666 254.14545454545456 L545 248.97454545454545 L560.8333333333334 243.80363636363637 L576.6666666666666 238.63272727272727 L592.5 233.46181818181816 L608.3333333333334 228.29090909090908 L624.1666666666666 223.12 L640 217.9490909090909",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 15.68 g\n\nUpper dissolved 0.63 g\n\nReceiver dissolved 5.69 g\n\n15.68 + 0.63 + 5.69 = 22.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 2.00 g\n\nReceiver water 18.00 g\n\n2.00 + 18.00 = 20.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 15.68 g\n\nRetained water 2.00 g\n\nRetained dissolved solute 0.63 g\n\nWet cake = 15.68 + 2.00 + 0.63 = 18.31 g\n\nReleased cake: 18.31 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 15.68 / 42.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 15.68 / 22.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "15.68 g",
+        "18.31 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 180,
+      "waterG": 20
+    }
+  },
+  {
+    "name": "noCrop",
+    "t": 0,
+    "view": {
+      "coldC": 40,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 40,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 31.95 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 31.95 + 0.00 = 31.95 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 0.00 g\n\nRetained water 0.00 g\n\nRetained dissolved solute 0.00 g\n\nWet cake = 0.00 + 0.00 + 0.00 = 0.00 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 0.00 / 81.95 = 0.00%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 0.00 / 31.95 = 0.00%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.3899 − 0.3899) / (1 − 0.3899) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "0.00 g",
+        "0.00 g",
+        "0.00%",
+        "0.00%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 0,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "noCrop",
+    "t": 90,
+    "view": {
+      "coldC": 40,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 40 L291.6666666666667 40 L307.5 40 L323.3333333333333 40 L339.1666666666667 40 L355 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 40,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 31.95 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 31.95 + 0.00 = 31.95 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 0.00 g\n\nRetained water 0.00 g\n\nRetained dissolved solute 0.00 g\n\nWet cake = 0.00 + 0.00 + 0.00 = 0.00 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 0.00 / 81.95 = 0.00%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 0.00 / 31.95 = 0.00%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.3899 − 0.3899) / (1 − 0.3899) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "0.00 g",
+        "0.00 g",
+        "0.00%",
+        "0.00%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 90,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "noCrop",
+    "t": 120,
+    "view": {
+      "coldC": 40,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 40 L291.6666666666667 40 L307.5 40 L323.3333333333333 40 L339.1666666666667 40 L355 40 L370.8333333333333 40 L386.6666666666667 40 L402.5 40 L418.3333333333333 40 L434.1666666666667 40 L450 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 40,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 31.95 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 31.95 + 0.00 = 31.95 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 0.00 g\n\nRetained water 0.00 g\n\nRetained dissolved solute 0.00 g\n\nWet cake = 0.00 + 0.00 + 0.00 = 0.00 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 0.00 / 81.95 = 0.00%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 0.00 / 31.95 = 0.00%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.3899 − 0.3899) / (1 − 0.3899) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "0.00 g",
+        "0.00 g",
+        "0.00%",
+        "0.00%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 120,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "noCrop",
+    "t": 150,
+    "view": {
+      "coldC": 40,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 280 L481.66666666666663 280 L497.5 280 L513.3333333333334 280 L529.1666666666666 280 L545 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 40 L291.6666666666667 40 L307.5 40 L323.3333333333333 40 L339.1666666666667 40 L355 40 L370.8333333333333 40 L386.6666666666667 40 L402.5 40 L418.3333333333333 40 L434.1666666666667 40 L450 40 L465.83333333333337 60 L481.66666666666663 80 L497.5 100 L513.3333333333334 119.99999999999997 L529.1666666666666 140.00000000000003 L545 160",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 260 L481.66666666666663 240 L497.5 220 L513.3333333333334 200 L529.1666666666666 180 L545 160",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 40,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 15.97 g\n\nReceiver dissolved 15.97 g\n\n0.00 + 15.97 + 15.97 = 31.95 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 25.00 g\n\nReceiver water 25.00 g\n\n25.00 + 25.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 0.00 g\n\nRetained water 0.00 g\n\nRetained dissolved solute 0.00 g\n\nWet cake = 0.00 + 0.00 + 0.00 = 0.00 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 0.00 / 81.95 = 0.00%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 0.00 / 31.95 = 0.00%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.3899 − 0.3899) / (1 − 0.3899) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "0.00 g",
+        "0.00 g",
+        "0.00%",
+        "0.00%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 150,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "noCrop",
+    "t": 180,
+    "view": {
+      "coldC": 40,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 280 L481.66666666666663 280 L497.5 280 L513.3333333333334 280 L529.1666666666666 280 L545 280 L560.8333333333334 280 L576.6666666666666 280 L592.5 280 L608.3333333333334 280 L624.1666666666666 280 L640 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 40 L291.6666666666667 40 L307.5 40 L323.3333333333333 40 L339.1666666666667 40 L355 40 L370.8333333333333 40 L386.6666666666667 40 L402.5 40 L418.3333333333333 40 L434.1666666666667 40 L450 40 L465.83333333333337 60 L481.66666666666663 80 L497.5 100 L513.3333333333334 119.99999999999997 L529.1666666666666 140.00000000000003 L545 160 L560.8333333333334 180 L576.6666666666666 200 L592.5 220 L608.3333333333334 240 L624.1666666666666 260 L640 280",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 260 L481.66666666666663 240 L497.5 220 L513.3333333333334 200 L529.1666666666666 180 L545 160 L560.8333333333334 140 L576.6666666666666 120 L592.5 100 L608.3333333333334 80 L624.1666666666666 60 L640 40",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 40,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 0.00 g\n\nReceiver dissolved 31.95 g\n\n0.00 + 0.00 + 31.95 = 31.95 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 0.00 g\n\nReceiver water 50.00 g\n\n0.00 + 50.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 0.00 g\n\nRetained water 0.00 g\n\nRetained dissolved solute 0.00 g\n\nWet cake = 0.00 + 0.00 + 0.00 = 0.00 g\n\nReleased cake: 0.00 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 0.00 / 81.95 = 0.00%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 0.00 / 31.95 = 0.00%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.3899 − 0.3899) / (1 − 0.3899) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "0.00 g",
+        "0.00 g",
+        "0.00%",
+        "0.00%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 180,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "retention",
+    "t": 0,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 55.00 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 55.00 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 12.50 g\n\nRetained dissolved solute 3.95 g\n\nWet cake = 39.20 + 12.50 + 3.95 = 55.65 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.5238) / (1 − 0.5238) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "55.65 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.25,
+      "seconds": 0,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "retention",
+    "t": 90,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 23.05 g\n\nUpper dissolved 31.95 g\n\nReceiver dissolved 0.00 g\n\n23.05 + 31.95 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 12.50 g\n\nRetained dissolved solute 3.95 g\n\nWet cake = 39.20 + 12.50 + 3.95 = 55.65 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.3899) / (1 − 0.3899) = 0.2195\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "55.65 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.25,
+      "seconds": 90,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "retention",
+    "t": 120,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 15.80 g\n\nReceiver dissolved 0.00 g\n\n39.20 + 15.80 + 0.00 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 12.50 g\n\nRetained dissolved solute 3.95 g\n\nWet cake = 39.20 + 12.50 + 3.95 = 55.65 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "55.65 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.25,
+      "seconds": 120,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "retention",
+    "t": 150,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 215.36363636363637 L481.66666666666663 219.67272727272726 L497.5 223.98181818181817 L513.3333333333334 228.29090909090908 L529.1666666666666 232.6 L545 236.9090909090909",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 275.6909090909091 L481.66666666666663 271.3818181818182 L497.5 267.07272727272726 L513.3333333333334 262.76363636363635 L529.1666666666666 258.45454545454544 L545 254.14545454545453",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 9.88 g\n\nReceiver dissolved 5.93 g\n\n39.20 + 9.88 + 5.93 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 31.25 g\n\nReceiver water 18.75 g\n\n31.25 + 18.75 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 12.50 g\n\nRetained dissolved solute 3.95 g\n\nWet cake = 39.20 + 12.50 + 3.95 = 55.65 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "55.65 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.25,
+      "seconds": 150,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "retention",
+    "t": 180,
+    "view": {
+      "coldC": 20,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.23636363636365 L291.6666666666667 246.4727272727273 L307.5 229.70909090909092 L323.3333333333333 212.9454545454546 L339.1666666666667 196.18181818181813 L355 179.4181818181818 L370.8333333333333 167.6727272727273 L386.6666666666667 155.92727272727274 L402.5 144.1818181818182 L418.3333333333333 132.43636363636364 L434.1666666666667 120.69090909090909 L450 108.94545454545454 L465.83333333333337 108.94545454545454 L481.66666666666663 108.94545454545454 L497.5 108.94545454545454 L513.3333333333334 108.94545454545454 L529.1666666666666 108.94545454545454 L545 108.94545454545454 L560.8333333333334 108.94545454545454 L576.6666666666666 108.94545454545454 L592.5 108.94545454545454 L608.3333333333334 108.94545454545454 L624.1666666666666 108.94545454545454 L640 108.94545454545454",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.76363636363638 L291.6666666666667 73.5272727272727 L307.5 90.29090909090908 L323.3333333333333 107.05454545454543 L339.1666666666667 123.81818181818187 L355 140.58181818181816 L370.8333333333333 152.3272727272727 L386.6666666666667 164.07272727272726 L402.5 175.8181818181818 L418.3333333333333 187.56363636363636 L434.1666666666667 199.3090909090909 L450 211.05454545454546 L465.83333333333337 215.36363636363637 L481.66666666666663 219.67272727272726 L497.5 223.98181818181817 L513.3333333333334 228.29090909090908 L529.1666666666666 232.6 L545 236.9090909090909 L560.8333333333334 241.21818181818182 L576.6666666666666 245.52727272727273 L592.5 249.83636363636364 L608.3333333333334 254.14545454545453 L624.1666666666666 258.45454545454544 L640 262.76363636363635",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 275.6909090909091 L481.66666666666663 271.3818181818182 L497.5 267.07272727272726 L513.3333333333334 262.76363636363635 L529.1666666666666 258.45454545454544 L545 254.14545454545453 L560.8333333333334 249.83636363636364 L576.6666666666666 245.52727272727273 L592.5 241.21818181818182 L608.3333333333334 236.9090909090909 L624.1666666666666 232.6 L640 228.29090909090908",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 60,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 39.20 g\n\nUpper dissolved 3.95 g\n\nReceiver dissolved 11.85 g\n\n39.20 + 3.95 + 11.85 = 55.00 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 12.50 g\n\nReceiver water 37.50 g\n\n12.50 + 37.50 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 39.20 g\n\nRetained water 12.50 g\n\nRetained dissolved solute 3.95 g\n\nWet cake = 39.20 + 12.50 + 3.95 = 55.65 g\n\nReleased cake: 55.65 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 39.20 / 105.00 = 37.33%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 39.20 / 55.00 = 71.27%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5238 − 0.2401) / (1 − 0.2401) = 0.3733\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "39.20 g",
+        "55.65 g",
+        "37.33%",
+        "71.27%"
+      ],
+      "retainedMotherFraction": 0.25,
+      "seconds": 180,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "interpolated",
+    "t": 0,
+    "view": {
+      "coldC": 30,
+      "graph": [
+        {
+          "path": "M70 280",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 70,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 0.00 g\n\nUpper dissolved 69.75 g\n\nReceiver dissolved 0.00 g\n\n0.00 + 69.75 + 0.00 = 69.75 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 45.88 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 2.39 g\n\nWet cake = 45.88 + 5.00 + 2.39 = 53.26 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 45.88 / 119.75 = 38.31%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 45.88 / 69.75 = 65.77%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5825 − 0.5825) / (1 − 0.5825) = 0.0000\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "45.88 g",
+        "53.26 g",
+        "38.31%",
+        "65.77%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 0,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "interpolated",
+    "t": 90,
+    "view": {
+      "coldC": 30,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.0824372759857 L291.6666666666667 246.16487455197134 L307.5 229.247311827957 L323.3333333333333 216.02867383512546 L339.1666666666667 202.8100358422939 L355 189.59139784946237",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.91756272401429 L291.6666666666667 73.83512544802866 L307.5 90.75268817204301 L323.3333333333333 103.97132616487454 L339.1666666666667 117.1899641577061 L355 130.40860215053763",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 70,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 26.27 g\n\nUpper dissolved 43.48 g\n\nReceiver dissolved 0.00 g\n\n26.27 + 43.48 + 0.00 = 69.75 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 45.88 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 2.39 g\n\nWet cake = 45.88 + 5.00 + 2.39 = 53.26 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 45.88 / 119.75 = 38.31%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 45.88 / 69.75 = 65.77%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5825 − 0.4651) / (1 − 0.4651) = 0.2194\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "45.88 g",
+        "53.26 g",
+        "38.31%",
+        "65.77%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 90,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "interpolated",
+    "t": 120,
+    "view": {
+      "coldC": 30,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.0824372759857 L291.6666666666667 246.16487455197134 L307.5 229.247311827957 L323.3333333333333 216.02867383512546 L339.1666666666667 202.8100358422939 L355 189.59139784946237 L370.8333333333333 176.3727598566308 L386.6666666666667 163.1541218637993 L402.5 149.93548387096774 L418.3333333333333 140.67383512544805 L434.1666666666667 131.41218637992833 L450 122.15053763440858",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.91756272401429 L291.6666666666667 73.83512544802866 L307.5 90.75268817204301 L323.3333333333333 103.97132616487454 L339.1666666666667 117.1899641577061 L355 130.40860215053763 L370.8333333333333 143.62724014336916 L386.6666666666667 156.8458781362007 L402.5 170.06451612903226 L418.3333333333333 179.32616487455198 L434.1666666666667 188.58781362007167 L450 197.8494623655914",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 70,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 45.88 g\n\nUpper dissolved 23.88 g\n\nReceiver dissolved 0.00 g\n\n45.88 + 23.88 + 0.00 = 69.75 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 50.00 g\n\nReceiver water 0.00 g\n\n50.00 + 0.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 45.88 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 2.39 g\n\nWet cake = 45.88 + 5.00 + 2.39 = 53.26 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 45.88 / 119.75 = 38.31%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 45.88 / 69.75 = 65.77%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5825 − 0.3232) / (1 − 0.3232) = 0.3831\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "45.88 g",
+        "53.26 g",
+        "38.31%",
+        "65.77%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 120,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "interpolated",
+    "t": 150,
+    "view": {
+      "coldC": 30,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.0824372759857 L291.6666666666667 246.16487455197134 L307.5 229.247311827957 L323.3333333333333 216.02867383512546 L339.1666666666667 202.8100358422939 L355 189.59139784946237 L370.8333333333333 176.3727598566308 L386.6666666666667 163.1541218637993 L402.5 149.93548387096774 L418.3333333333333 140.67383512544805 L434.1666666666667 131.41218637992833 L450 122.15053763440858 L465.83333333333337 122.15053763440858 L481.66666666666663 122.15053763440858 L497.5 122.15053763440858 L513.3333333333334 122.15053763440858 L529.1666666666666 122.15053763440858 L545 122.15053763440858",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.91756272401429 L291.6666666666667 73.83512544802866 L307.5 90.75268817204301 L323.3333333333333 103.97132616487454 L339.1666666666667 117.1899641577061 L355 130.40860215053763 L370.8333333333333 143.62724014336916 L386.6666666666667 156.8458781362007 L402.5 170.06451612903226 L418.3333333333333 179.32616487455198 L434.1666666666667 188.58781362007167 L450 197.8494623655914 L465.83333333333337 204.01075268817203 L481.66666666666663 210.1720430107527 L497.5 216.33333333333334 L513.3333333333334 222.49462365591398 L529.1666666666666 228.65591397849462 L545 234.81720430107526",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 273.83870967741933 L481.66666666666663 267.6774193548387 L497.5 261.51612903225805 L513.3333333333334 255.35483870967744 L529.1666666666666 249.19354838709677 L545 243.03225806451613",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 70,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 45.88 g\n\nUpper dissolved 13.13 g\n\nReceiver dissolved 10.74 g\n\n45.88 + 13.13 + 10.74 = 69.75 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 27.50 g\n\nReceiver water 22.50 g\n\n27.50 + 22.50 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 45.88 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 2.39 g\n\nWet cake = 45.88 + 5.00 + 2.39 = 53.26 g\n\nReleased cake: Pending drainage. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 45.88 / 119.75 = 38.31%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 45.88 / 69.75 = 65.77%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5825 − 0.3232) / (1 − 0.3232) = 0.3831\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "45.88 g",
+        "53.26 g",
+        "38.31%",
+        "65.77%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 150,
+      "waterG": 50
+    }
+  },
+  {
+    "name": "interpolated",
+    "t": 180,
+    "view": {
+      "coldC": 30,
+      "graph": [
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 263.0824372759857 L291.6666666666667 246.16487455197134 L307.5 229.247311827957 L323.3333333333333 216.02867383512546 L339.1666666666667 202.8100358422939 L355 189.59139784946237 L370.8333333333333 176.3727598566308 L386.6666666666667 163.1541218637993 L402.5 149.93548387096774 L418.3333333333333 140.67383512544805 L434.1666666666667 131.41218637992833 L450 122.15053763440858 L465.83333333333337 122.15053763440858 L481.66666666666663 122.15053763440858 L497.5 122.15053763440858 L513.3333333333334 122.15053763440858 L529.1666666666666 122.15053763440858 L545 122.15053763440858 L560.8333333333334 122.15053763440858 L576.6666666666666 122.15053763440858 L592.5 122.15053763440858 L608.3333333333334 122.15053763440858 L624.1666666666666 122.15053763440858 L640 122.15053763440858",
+          "series": "crystal"
+        },
+        {
+          "path": "M70 40 L85.83333333333333 40 L101.66666666666666 40 L117.5 40 L133.33333333333331 40 L149.16666666666669 40 L165 40 L180.83333333333334 40 L196.66666666666666 40 L212.5 40 L228.33333333333334 40 L244.16666666666666 40 L260 40 L275.8333333333333 56.91756272401429 L291.6666666666667 73.83512544802866 L307.5 90.75268817204301 L323.3333333333333 103.97132616487454 L339.1666666666667 117.1899641577061 L355 130.40860215053763 L370.8333333333333 143.62724014336916 L386.6666666666667 156.8458781362007 L402.5 170.06451612903226 L418.3333333333333 179.32616487455198 L434.1666666666667 188.58781362007167 L450 197.8494623655914 L465.83333333333337 204.01075268817203 L481.66666666666663 210.1720430107527 L497.5 216.33333333333334 L513.3333333333334 222.49462365591398 L529.1666666666666 228.65591397849462 L545 234.81720430107526 L560.8333333333334 240.9784946236559 L576.6666666666666 247.13978494623655 L592.5 253.30107526881721 L608.3333333333334 259.4623655913978 L624.1666666666666 265.6236559139785 L640 271.78494623655916",
+          "series": "upperDissolved"
+        },
+        {
+          "path": "M70 280 L85.83333333333333 280 L101.66666666666666 280 L117.5 280 L133.33333333333331 280 L149.16666666666669 280 L165 280 L180.83333333333334 280 L196.66666666666666 280 L212.5 280 L228.33333333333334 280 L244.16666666666666 280 L260 280 L275.8333333333333 280 L291.6666666666667 280 L307.5 280 L323.3333333333333 280 L339.1666666666667 280 L355 280 L370.8333333333333 280 L386.6666666666667 280 L402.5 280 L418.3333333333333 280 L434.1666666666667 280 L450 280 L465.83333333333337 273.83870967741933 L481.66666666666663 267.6774193548387 L497.5 261.51612903225805 L513.3333333333334 255.35483870967744 L529.1666666666666 249.19354838709677 L545 243.03225806451613 L560.8333333333334 236.8709677419355 L576.6666666666666 230.70967741935485 L592.5 224.54838709677418 L608.3333333333334 218.38709677419354 L624.1666666666666 212.22580645161293 L640 206.06451612903226",
+          "series": "receiverDissolved"
+        }
+      ],
+      "hotC": 70,
+      "panels": [
+        "Where is the solute now?\n\nCrystals 45.88 g\n\nUpper dissolved 2.39 g\n\nReceiver dissolved 21.49 g\n\n45.88 + 2.39 + 21.49 = 69.75 g\n\nThe receiver contains solution, not pure water.",
+        "Where is the water now?\n\nUpper water 5.00 g\n\nReceiver water 45.00 g\n\n5.00 + 45.00 = 50.00 g\n\nCooling does not remove water. Evaporation is excluded.",
+        "What is the wet cake?\n\nPredicted crystal crop 45.88 g\n\nRetained water 5.00 g\n\nRetained dissolved solute 2.39 g\n\nWet cake = 45.88 + 5.00 + 2.39 = 53.26 g\n\nReleased cake: 53.26 g. This is a prediction until drainage completes.",
+        "Phase fraction\n\n100 × 45.88 / 119.75 = 38.31%\n\nDenominator: initial solution, water plus solute.",
+        "Solute recovery\n\n100 × 45.88 / 69.75 = 65.77%\n\nDenominator: initial dissolved solute only.",
+        "Lever rule · current equilibrium\n\n(0.5825 − 0.3232) / (1 − 0.3232) = 0.3831\n\nFraction of original solution that is solid; not a recovery percentage. Read the notebook for full-precision substitutions."
+      ],
+      "predictions": [
+        "45.88 g",
+        "53.26 g",
+        "38.31%",
+        "65.77%"
+      ],
+      "retainedMotherFraction": 0.1,
+      "seconds": 180,
+      "waterG": 50
+    }
+  }
+]

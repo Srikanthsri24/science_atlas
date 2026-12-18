@@ -1,0 +1,4 @@
+import{blankGradientRecord,validateGradientRecord,type GradientRecord}from'../concentrationGradientRecord';import{gradientState,type GradientInputs}from'../concentrationGradient';
+export const gradientFieldMilestones=[0,30,60,75,90,105,120,135,150,165,179.9,180,210,240];
+export function gradientFieldInitialRecord(current:string|null,legacy:string|null):GradientRecord{for(const raw of[current,legacy])if(raw!==null)try{return validateGradientRecord(JSON.parse(raw))}catch{}return blankGradientRecord()}
+export function gradientFieldAccounts(q:GradientInputs){const state=gradientState(q),times=[0,...Array.from({length:48},(_,i)=>(i+1)*5)].filter(t=>t<=q.seconds);if(times.at(-1)!==q.seconds)times.push(q.seconds);return{state,history:times.map(seconds=>{const s=gradientState({...q,seconds});return{seconds,physicalSeconds:s.timeS,left:s.leftMol*1e9,right:s.rightMol*1e9,total:s.totalMol*1e9,probeFlux:s.probeFlux}})}}

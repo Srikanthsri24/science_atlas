@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "verifiedTotal": 165,
+  "remaining": 105,
+  "batch007Verified": 14,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/calibrationCurve.ts",
+    "src/lib/chemistry/calibrationCurveGeometry.ts",
+    "src/lib/chemistry/calibrationCurveRecord.ts",
+    "src/components/chemistry/CalibrationCurveLab.tsx",
+    "src/components/chemistry/CalibrationCurveViewer.tsx",
+    "src/components/chemistry/calibrationCurve.css",
+    "src/components/chemistry/MolarBasisTag.tsx"
+  ],
+  "findings": [
+    "Original scientific model is an ideal single-wavelength colorimeter with six additive-dilution standards and a free-intercept OLS calibration.",
+    "Keep blank correction, deterministic offset versus random error, curvature/residual checks, extrapolation rejection and valid zero concentration explicit.",
+    "Original pending calculation results still expose future numeric readings in some substitutions. New studio should clearly distinguish model predictions from acquired evidence and avoid presenting unreleased readings as measured values.",
+    "Rebuild instrument/rack/optical path and meaningful point-by-point calibration demonstration; preserve original models, notebooks and frozen sources."
+  ],
+  "pending": [],
+  "next": "Continue CL-0166; next push176."
+}

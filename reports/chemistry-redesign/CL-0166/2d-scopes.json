@@ -1,0 +1,1374 @@
+[
+  {
+    "name": "prepared",
+    "preset": "Restore paired comparison",
+    "seconds": 0,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 0 of 12",
+        "Mean = Pending sufficient readings g",
+        "Mean error = Pending sufficient readings g",
+        "Sample SD = Pending sufficient readings g",
+        "RMSE = Pending sufficient readings g"
+      ],
+      [
+        "n = 0 of 12",
+        "Mean = Pending sufficient readings g",
+        "Mean error = Pending sufficient readings g",
+        "Sample SD = Pending sufficient readings g",
+        "RMSE = Pending sufficient readings g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² Pending sufficient readings = mean-error² Pending sufficient readings + SS/n Pending sufficient readings g²",
+        "B: RMSE² Pending sufficient readings = mean-error² Pending sufficient readings + SS/n Pending sufficient readings g²"
+      ],
+      [
+        "A: conditional s/√n = Pending sufficient readings g",
+        "B: conditional s/√n = Pending sufficient readings g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 0 released displayed readings per method"
+      ]
+    ],
+    "parts": [],
+    "readings": []
+  },
+  {
+    "name": "one reading",
+    "preset": "Restore paired comparison",
+    "seconds": 31.8,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 1 of 12",
+        "Mean = 50.780 g",
+        "Mean error = 0.78000 g",
+        "Sample SD = Pending sufficient readings g",
+        "RMSE = 0.78000 g"
+      ],
+      [
+        "n = 1 of 12",
+        "Mean = 50.340 g",
+        "Mean error = 0.34000 g",
+        "Sample SD = Pending sufficient readings g",
+        "RMSE = 0.34000 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: settled reading"
+      ],
+      [
+        "A: RMSE² 0.60840 = mean-error² 0.60840 + SS/n 0.0000 g²",
+        "B: RMSE² 0.11560 = mean-error² 0.11560 + SS/n 0.0000 g²"
+      ],
+      [
+        "A: conditional s/√n = Pending sufficient readings g",
+        "B: conditional s/√n = Pending sufficient readings g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 1 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "650",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "0",
+        "x": "780"
+      },
+      {
+        "id": "B-bias",
+        "width": "123.50427350427562",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "0",
+        "x": "253.5042735042756"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "646.8000000000001",
+        "y": "619.75"
+      },
+      {
+        "id": "B-1",
+        "x": "620.4000000000002",
+        "y": "619.75"
+      }
+    ]
+  },
+  {
+    "name": "two readings",
+    "preset": "Restore paired comparison",
+    "seconds": 43.8,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 2 of 12",
+        "Mean = 50.800 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.028284 g",
+        "RMSE = 0.80025 g"
+      ],
+      [
+        "n = 2 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.48083 g",
+        "RMSE = 0.34000 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: settled reading"
+      ],
+      [
+        "A: RMSE² 0.64040 = mean-error² 0.64000 + SS/n 0.00040000 g²",
+        "B: RMSE² 0.11560 = mean-error² 0.0000 + SS/n 0.11560 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.020000 g",
+        "B: conditional s/√n = 0.34000 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 2 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "649.5940037476519",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "0.405996252342268",
+        "x": "779.5940037476519"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "117.33291692692282",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "646.8000000000001",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "649.2",
+        "y": "603.25"
+      },
+      {
+        "id": "B-1",
+        "x": "620.4000000000002",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "579.5999999999998",
+        "y": "603.25"
+      }
+    ]
+  },
+  {
+    "name": "complete default",
+    "preset": "Restore paired comparison",
+    "seconds": 168,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 12 of 12",
+        "Mean = 50.800 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.040676 g",
+        "RMSE = 0.80095 g"
+      ],
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.35045 g",
+        "RMSE = 0.33553 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.64152 = mean-error² 0.64000 + SS/n 0.0015167 g²",
+        "B: RMSE² 0.11258 = mean-error² 0.0000 + SS/n 0.11258 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.011742 g",
+        "B: conditional s/√n = 0.10117 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 12 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "648.463277129713",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "1.5367228702813622",
+        "x": "778.463277129713"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "114.07212075550204",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "646.8000000000001",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "649.2",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "645.5999999999999",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "650.4000000000002",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "644.4000000000001",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "651.5999999999999",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "646.2000000000002",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "649.8",
+        "y": "504.25"
+      },
+      {
+        "id": "A-9",
+        "x": "647.4",
+        "y": "487.75"
+      },
+      {
+        "id": "A-10",
+        "x": "648.6000000000001",
+        "y": "471.25"
+      },
+      {
+        "id": "A-11",
+        "x": "645",
+        "y": "454.75"
+      },
+      {
+        "id": "A-12",
+        "x": "651.0000000000001",
+        "y": "438.25"
+      },
+      {
+        "id": "B-1",
+        "x": "620.4000000000002",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "579.5999999999998",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "605.4000000000002",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "594.5999999999998",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "631.2000000000002",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "568.7999999999998",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "610.2",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "589.8",
+        "y": "504.25"
+      },
+      {
+        "id": "B-9",
+        "x": "625.8",
+        "y": "487.75"
+      },
+      {
+        "id": "B-10",
+        "x": "574.2",
+        "y": "471.25"
+      },
+      {
+        "id": "B-11",
+        "x": "615.5999999999999",
+        "y": "454.75"
+      },
+      {
+        "id": "B-12",
+        "x": "584.4000000000001",
+        "y": "438.25"
+      }
+    ]
+  },
+  {
+    "name": "narrow centred",
+    "preset": "Both narrow and centred",
+    "seconds": 168,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.040676 g",
+        "RMSE = 0.038944 g"
+      ],
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.040676 g",
+        "RMSE = 0.038944 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.0015167 = mean-error² 0.0000 + SS/n 0.0015167 g²",
+        "B: RMSE² 0.0015167 = mean-error² 0.0000 + SS/n 0.0015167 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.011742 g",
+        "B: conditional s/√n = 0.011742 g"
+      ],
+      [
+        "A chosen loaded bias 0 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.04 g",
+        "Observed statistics use 12 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "650",
+        "x": "130"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "650",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "598.7999999999998",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "601.2000000000002",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "597.6",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "602.4",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "596.3999999999999",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "603.6000000000001",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "598.1999999999999",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "601.8000000000001",
+        "y": "504.25"
+      },
+      {
+        "id": "A-9",
+        "x": "599.4000000000001",
+        "y": "487.75"
+      },
+      {
+        "id": "A-10",
+        "x": "600.5999999999999",
+        "y": "471.25"
+      },
+      {
+        "id": "A-11",
+        "x": "597.0000000000002",
+        "y": "454.75"
+      },
+      {
+        "id": "A-12",
+        "x": "602.9999999999998",
+        "y": "438.25"
+      },
+      {
+        "id": "B-1",
+        "x": "602.4",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "597.6",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "600.5999999999999",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "599.4000000000001",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "603.6000000000001",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "596.3999999999999",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "601.2000000000002",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "598.7999999999998",
+        "y": "504.25"
+      },
+      {
+        "id": "B-9",
+        "x": "602.9999999999998",
+        "y": "487.75"
+      },
+      {
+        "id": "B-10",
+        "x": "597.0000000000002",
+        "y": "471.25"
+      },
+      {
+        "id": "B-11",
+        "x": "601.8000000000001",
+        "y": "454.75"
+      },
+      {
+        "id": "B-12",
+        "x": "598.1999999999999",
+        "y": "438.25"
+      }
+    ]
+  },
+  {
+    "name": "biased scattered",
+    "preset": "Both biased and scattered",
+    "seconds": 168,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 12 of 12",
+        "Mean = 50.800 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.35045 g",
+        "RMSE = 0.86752 g"
+      ],
+      [
+        "n = 12 of 12",
+        "Mean = 49.200 g",
+        "Mean error = -0.80000 g",
+        "Sample SD = 0.49975 g",
+        "RMSE = 0.93217 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.75258 = mean-error² 0.64000 + SS/n 0.11258 g²",
+        "B: RMSE² 0.86893 = mean-error² 0.64000 + SS/n 0.22893 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.10117 g",
+        "B: conditional s/√n = 0.14426 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.35 g",
+        "B chosen loaded bias -0.8 g; unrounded spread 0.5 g",
+        "Observed statistics use 12 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "478.74789013349437",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "84.21723952738998",
+        "x": "608.7478901334944"
+      },
+      {
+        "id": "B-bias",
+        "width": "478.74789013349437",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "171.25210986650285",
+        "x": "608.7478901334944"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "637.8000000000002",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "658.1999999999999",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "627.6",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "668.4000000000001",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "616.8000000000001",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "679.2",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "632.4",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "663.6000000000001",
+        "y": "504.25"
+      },
+      {
+        "id": "A-9",
+        "x": "642.6",
+        "y": "487.75"
+      },
+      {
+        "id": "A-10",
+        "x": "653.4000000000001",
+        "y": "471.25"
+      },
+      {
+        "id": "A-11",
+        "x": "622.1999999999998",
+        "y": "454.75"
+      },
+      {
+        "id": "A-12",
+        "x": "673.7999999999998",
+        "y": "438.25"
+      },
+      {
+        "id": "B-1",
+        "x": "581.3999999999999",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "522.6",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "559.2",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "544.8",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "596.3999999999999",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "507.6",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "567.0000000000002",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "537.0000000000002",
+        "y": "504.25"
+      },
+      {
+        "id": "B-9",
+        "x": "588.6000000000001",
+        "y": "487.75"
+      },
+      {
+        "id": "B-10",
+        "x": "515.4000000000002",
+        "y": "471.25"
+      },
+      {
+        "id": "B-11",
+        "x": "574.2",
+        "y": "454.75"
+      },
+      {
+        "id": "B-12",
+        "x": "529.8",
+        "y": "438.25"
+      }
+    ]
+  },
+  {
+    "name": "constant readings",
+    "preset": "Constant readings control",
+    "seconds": 168,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 12 of 12",
+        "Mean = 50.800 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.0000 g",
+        "RMSE = 0.80000 g"
+      ],
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.0000 g",
+        "RMSE = 0.0000 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.64000 = mean-error² 0.64000 + SS/n 0.0000 g²",
+        "B: RMSE² 0.0000 = mean-error² 0.0000 + SS/n 0.0000 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.0000 g",
+        "B: conditional s/√n = 0.0000 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0 g",
+        "B chosen loaded bias 0 g; unrounded spread 0 g",
+        "Observed statistics use 12 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "650.0000000000003",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "0",
+        "x": "780.0000000000003"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "0",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "647.9999999999998",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "647.9999999999998",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "647.9999999999998",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "647.9999999999998",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "647.9999999999998",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "647.9999999999998",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "647.9999999999998",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "647.9999999999998",
+        "y": "504.25"
+      },
+      {
+        "id": "A-9",
+        "x": "647.9999999999998",
+        "y": "487.75"
+      },
+      {
+        "id": "A-10",
+        "x": "647.9999999999998",
+        "y": "471.25"
+      },
+      {
+        "id": "A-11",
+        "x": "647.9999999999998",
+        "y": "454.75"
+      },
+      {
+        "id": "A-12",
+        "x": "647.9999999999998",
+        "y": "438.25"
+      },
+      {
+        "id": "B-1",
+        "x": "600",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "600",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "600",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "600",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "600",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "600",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "600",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "600",
+        "y": "504.25"
+      },
+      {
+        "id": "B-9",
+        "x": "600",
+        "y": "487.75"
+      },
+      {
+        "id": "B-10",
+        "x": "600",
+        "y": "471.25"
+      },
+      {
+        "id": "B-11",
+        "x": "600",
+        "y": "454.75"
+      },
+      {
+        "id": "B-12",
+        "x": "600",
+        "y": "438.25"
+      }
+    ]
+  },
+  {
+    "name": "coarse display",
+    "preset": "Coarse-display control",
+    "seconds": 168,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.0000 g",
+        "RMSE = 0.0000 g"
+      ],
+      [
+        "n = 12 of 12",
+        "Mean = 50.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.042640 g",
+        "RMSE = 0.040825 g"
+      ],
+      [
+        "Equal reference artifacts: 50 g each",
+        "Display increment: 0.1 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.0000 = mean-error² 0.0000 + SS/n 0.0000 g²",
+        "B: RMSE² 0.0016667 = mean-error² 0.0000 + SS/n 0.0016667 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.0000 g",
+        "B: conditional s/√n = 0.012309 g"
+      ],
+      [
+        "A chosen loaded bias 0 g; unrounded spread 0.02 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.04 g",
+        "Observed statistics use 12 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "650.0000000000001",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "600",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "600",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "600",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "600",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "600",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "600",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "600",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "600",
+        "y": "504.25"
+      },
+      {
+        "id": "A-9",
+        "x": "600",
+        "y": "487.75"
+      },
+      {
+        "id": "A-10",
+        "x": "600",
+        "y": "471.25"
+      },
+      {
+        "id": "A-11",
+        "x": "600",
+        "y": "454.75"
+      },
+      {
+        "id": "A-12",
+        "x": "600",
+        "y": "438.25"
+      },
+      {
+        "id": "B-1",
+        "x": "600",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "600",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "600",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "600",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "606.0000000000001",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "593.9999999999999",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "600",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "600",
+        "y": "504.25"
+      },
+      {
+        "id": "B-9",
+        "x": "600",
+        "y": "487.75"
+      },
+      {
+        "id": "B-10",
+        "x": "600",
+        "y": "471.25"
+      },
+      {
+        "id": "B-11",
+        "x": "600",
+        "y": "454.75"
+      },
+      {
+        "id": "B-12",
+        "x": "600",
+        "y": "438.25"
+      }
+    ]
+  },
+  {
+    "name": "maximum mass",
+    "preset": "Restore paired comparison",
+    "seconds": 168,
+    "referenceG": 100,
+    "repeats": 4,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 4 of 4",
+        "Mean = 100.80 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.036515 g",
+        "RMSE = 0.80062 g"
+      ],
+      [
+        "n = 4 of 4",
+        "Mean = 100.00 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.35251 g",
+        "RMSE = 0.30529 g"
+      ],
+      [
+        "Equal reference artifacts: 100 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.64100 = mean-error² 0.64000 + SS/n 0.0010000 g²",
+        "B: RMSE² 0.093200 = mean-error² 0.0000 + SS/n 0.093200 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.018257 g",
+        "B: conditional s/√n = 0.17626 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 4 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "648.9859594383719",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "1.014040561622348",
+        "x": "778.9859594383719"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "94.50858034321374",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "646.8000000000001",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "649.1999999999996",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "645.6000000000004",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "650.4000000000002",
+        "y": "570.25"
+      },
+      {
+        "id": "B-1",
+        "x": "625.2",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "574.8",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "605.9999999999997",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "594.0000000000003",
+        "y": "570.25"
+      }
+    ]
+  },
+  {
+    "name": "minimum mass",
+    "preset": "Restore paired comparison",
+    "seconds": 168,
+    "referenceG": 10,
+    "repeats": 8,
+    "mode": "2D",
+    "accounts": [
+      [
+        "n = 8 of 8",
+        "Mean = 10.800 g",
+        "Mean error = 0.80000 g",
+        "Sample SD = 0.043095 g",
+        "RMSE = 0.80101 g"
+      ],
+      [
+        "n = 8 of 8",
+        "Mean = 10.000 g",
+        "Mean error = 0.0000 g",
+        "Sample SD = 0.35047 g",
+        "RMSE = 0.32783 g"
+      ],
+      [
+        "Equal reference artifacts: 10 g each",
+        "Display increment: 0.01 g",
+        "Current stage: empty pan / tare"
+      ],
+      [
+        "A: RMSE² 0.64162 = mean-error² 0.64000 + SS/n 0.0016250 g²",
+        "B: RMSE² 0.10747 = mean-error² 0.0000 + SS/n 0.10747 g²"
+      ],
+      [
+        "A: conditional s/√n = 0.015236 g",
+        "B: conditional s/√n = 0.12391 g"
+      ],
+      [
+        "A chosen loaded bias 0.8 g; unrounded spread 0.04 g",
+        "B chosen loaded bias 0 g; unrounded spread 0.35 g",
+        "Observed statistics use 8 released displayed readings per method"
+      ]
+    ],
+    "parts": [
+      {
+        "id": "A-bias",
+        "width": "648.3537892070929",
+        "x": "130"
+      },
+      {
+        "id": "A-dispersion",
+        "width": "1.6462107929086285",
+        "x": "778.3537892070929"
+      },
+      {
+        "id": "B-bias",
+        "width": "0",
+        "x": "130"
+      },
+      {
+        "id": "B-dispersion",
+        "width": "108.87784921098758",
+        "x": "130"
+      }
+    ],
+    "readings": [
+      {
+        "id": "A-1",
+        "x": "646.8",
+        "y": "619.75"
+      },
+      {
+        "id": "A-2",
+        "x": "649.2",
+        "y": "603.25"
+      },
+      {
+        "id": "A-3",
+        "x": "645.6",
+        "y": "586.75"
+      },
+      {
+        "id": "A-4",
+        "x": "650.4",
+        "y": "570.25"
+      },
+      {
+        "id": "A-5",
+        "x": "644.4",
+        "y": "553.75"
+      },
+      {
+        "id": "A-6",
+        "x": "651.5999999999999",
+        "y": "537.25"
+      },
+      {
+        "id": "A-7",
+        "x": "646.1999999999999",
+        "y": "520.75"
+      },
+      {
+        "id": "A-8",
+        "x": "649.8",
+        "y": "504.25"
+      },
+      {
+        "id": "B-1",
+        "x": "621",
+        "y": "619.75"
+      },
+      {
+        "id": "B-2",
+        "x": "579",
+        "y": "603.25"
+      },
+      {
+        "id": "B-3",
+        "x": "605.4",
+        "y": "586.75"
+      },
+      {
+        "id": "B-4",
+        "x": "594.6",
+        "y": "570.25"
+      },
+      {
+        "id": "B-5",
+        "x": "631.1999999999999",
+        "y": "553.75"
+      },
+      {
+        "id": "B-6",
+        "x": "568.8000000000001",
+        "y": "537.25"
+      },
+      {
+        "id": "B-7",
+        "x": "610.2",
+        "y": "520.75"
+      },
+      {
+        "id": "B-8",
+        "x": "589.8",
+        "y": "504.25"
+      }
+    ]
+  }
+]

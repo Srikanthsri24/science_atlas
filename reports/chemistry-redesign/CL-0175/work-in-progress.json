@@ -1,0 +1,57 @@
+{
+  "status": "verified",
+  "verifiedTotal": 175,
+  "remaining": 95,
+  "batch007Verified": 24,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/hydrogenConcentration.ts",
+    "src/lib/chemistry/hydrogenConcentrationNarration.ts",
+    "src/lib/chemistry/hydrogenConcentrationRecord.ts",
+    "src/components/chemistry/HydrogenConcentrationLab.tsx",
+    "src/components/chemistry/HydrogenConcentrationViewer.tsx",
+    "src/components/chemistry/hydrogenConcentration.css"
+  ],
+  "findings": [
+    "H=(1mol/L)10^-pH; concentration approximates activity at fixed25C. Initial1–13 UI range is not a universal pH bound.",
+    "Initial excess D0=−2e−7*sinh(ln10*(pH0−7)); fixed spectator amount dilutes with F; stable positive H root solves H−Kw/H=D0/F. Do not conserve hydronium amount.",
+    "Prescribed60–180s water transfer with negligible tube holdup; reservoir+receiver liquid and spectator amount conserve. Instant mixing/re-equilibration, not arbitrary buffered sample prediction.",
+    "No-water and neutral controls; acidic references approach7frombelow, basicfromabove; naiveH/F comparison is explicitly wrong nearneutrality.",
+    "Current legacy empty; one archived30snapshot practical. Original download and before2D/3D/DOM captured.",
+    "Legacy viewer splits apparatus with tiny overflowing inline logarithm. First60s math pointer is a teaching annotation and must never pretend sample pH changes.",
+    "Original stock and receiving radius/height proportions are schematic. New geometry can make relative vessel capacities coherent while preserving model inventories and original sources."
+  ],
+  "proposedDesign": [
+    "HydrogenScaleStudio with full-area physical reservoir/tube/receiving/probe and a separate selectable logarithmic ruler scene. Label mathematical pointer as annotation; no literal particle count claims.",
+    "Own optimized camera/presentation, selectable stock/transfer/receiving/probe/log close-ups, native picking,1minminimum240steaching sequence with specific explanation at each phase.",
+    "Guide0–60 logarithm/inverse powers/reference ratio;60–120stock/transfer;120–180receiving dilution;180–210probe equilibrium;210–240log naive comparison. Avoid static early guide in fullscreen by bringing math scene into viewer.",
+    "Increase stock-cylinder radius to receive900mLcapacity with same3unitdepth relative to receiving1000mL/3unitdepth: stockRadius=receivingRadius*sqrt(.9). Update2Dand3Dgaugegeometry consistently. Dimensions schematic; relative volume accounts coherent.",
+    "External accessible logarithmic ruler/acquired pH history and six inventory/equilibrium/comparison/amount panels. Keep naiveclippingexplicit ifshown outside1–13scale.",
+    "Readonlylegacy migration, open/start/draft support, originaltwo tables and18workedcalculations preserved;30new+30legacy actual exports."
+  ],
+  "pending": [],
+  "newFiles": [
+    "HydrogenScaleStudio.tsx",
+    "HydrogenScaleViewer.tsx",
+    "HydrogenScalePresentation.tsx",
+    "HydrogenScaleCamera.tsx",
+    "HydrogenScaleAccounts.tsx",
+    "hydrogenScaleStudio.css",
+    "hydrogenScaleExperience.ts",
+    "chemistry-hydrogen-scale-experience.test.mjs"
+  ],
+  "automatedChecks": {
+    "newTests": 16,
+    "legacyTests": 11,
+    "total": 27,
+    "strictTypes": "passed"
+  },
+  "designImplemented": [
+    "Full in-view mathematical ruler in both2D/actual3D with portrait arrangement; explicit moving hypotheticalcursor, sampleunchanged.",
+    "Nearneutralguide6.8/10mL+900water to contrast true pH<7 with naivepH>7.",
+    "Coherent stock radius1.1sqrt(.9) vsreceiver1.1 atsame3depth for900/1000capacities; actual gaugesbothviews.",
+    "Fullframe physical stock/tube/receiver/probe plus6foci, contextual labels and selectable objects.",
+    "Readonlylegacy keys, newcurrent/archive persistence andopen/start/draft;originaltables/18workings retained."
+  ],
+  "next": "Continue CL-0176; push full batch007 after acceptance."
+}

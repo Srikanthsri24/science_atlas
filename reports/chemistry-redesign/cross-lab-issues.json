@@ -1,0 +1,25 @@
+{
+  "issues": [
+    {
+      "id": "mobile-viewer-mode-word-wrapping",
+      "discoveredIn": "CL-0168",
+      "observation": "At390px the original compact dx-toolbar squeezed mode names into broken words.",
+      "fixedFor": [
+        "CL-0168"
+      ],
+      "fix": "Scoped two-row mobile viewer toolbar; final mobile and responsive verification required.",
+      "remainingAction": "Audit shared-toolbar predecessors during cross-lab final review and apply a shared wrapper fix if needed without altering frozen per-lab sources. Verify affected layouts before goal completion.",
+      "status": "cross_lab_audit_required"
+    },
+    {
+      "id": "phone-landscape-final-review",
+      "discoveredIn": "CL-0172",
+      "observation": "Added844x390phone-landscape viewport. Original redox short-screen Show readouts control was redundant because this studio keeps a compactHUDvisible. Removed redundant control forCL-0172; verifyfinal64profiles.",
+      "fixedFor": [
+        "CL-0172"
+      ],
+      "remainingAction": "During final cross-lab review audit CL-0001\u2013CL-0171 in phone landscape, including visible control effects and theatre fit. Do not assume other labs fail; their earlier seven-size matrix did not include short phone landscape. Include the eighth viewport for subsequent upgrades. Preserve frozen per-lab sources; apply any shared fix through an audited wrapper if necessary.",
+      "status": "cross_lab_audit_required"
+    }
+  ]
+}

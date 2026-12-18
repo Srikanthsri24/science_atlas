@@ -1,0 +1,454 @@
+[
+  {
+    "name": "reacting",
+    "preset": "Restore oxidation",
+    "seconds": 105,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0.0050000 mol"
+      ],
+      [
+        "Metal remaining 0.24305 g",
+        "Oxide formed 0.40304 g",
+        "Oxygen incorporated 0.15999 g",
+        "Current contents 0.64609 g"
+      ],
+      [
+        "Contents 0.64609 + catch 0 + O₂ 0.32001 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.020000 mol"
+      ],
+      [
+        "Predicted cooled gross 24.806 g",
+        "Released cooled @180s: Pending observation",
+        "Predicted final retained gross 24.806 g",
+        "Released final @210s: Pending observation"
+      ],
+      [
+        "Naive O:Mg pending210s",
+        "Supported ratio pending210s",
+        "End metal 0 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "supported final",
+    "preset": "Restore oxidation",
+    "seconds": 210,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0.010000 mol"
+      ],
+      [
+        "Metal remaining 0 g",
+        "Oxide formed 0.80608 g",
+        "Oxygen incorporated 0.31998 g",
+        "Current contents 0.80608 g"
+      ],
+      [
+        "Contents 0.80608 + catch 0 + O₂ 0.16002 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.040000 mol"
+      ],
+      [
+        "Predicted cooled gross 24.806 g",
+        "Released cooled @180s: 24.806 g",
+        "Predicted final retained gross 24.806 g",
+        "Released final @210s: 24.806 g"
+      ],
+      [
+        "Signed naive O:Mg = 1.0000",
+        "Supported O:Mg = 1.0000",
+        "End metal 0 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "no oxygen",
+    "preset": "No oxygen control",
+    "seconds": 105,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0 mol",
+        "ξmax = min(nMg/2, nO₂) = 0 mol",
+        "Current ξ = 0 mol"
+      ],
+      [
+        "Metal remaining 0.48610 g",
+        "Oxide formed 0 g",
+        "Oxygen incorporated 0 g",
+        "Current contents 0.48610 g"
+      ],
+      [
+        "Contents 0.48610 + catch 0 + O₂ 0 = 0.48610 g",
+        "Initial Mg + O₂ = 0.48610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0 mol"
+      ],
+      [
+        "Predicted cooled gross 24.486 g",
+        "Released cooled @180s: Pending observation",
+        "Predicted final retained gross 24.486 g",
+        "Released final @210s: Pending observation"
+      ],
+      [
+        "Naive O:Mg pending210s",
+        "Supported ratio pending210s",
+        "End metal 0.48610 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "zero completion",
+    "preset": "Zero completion control",
+    "seconds": 105,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0 mol"
+      ],
+      [
+        "Metal remaining 0.48610 g",
+        "Oxide formed 0 g",
+        "Oxygen incorporated 0 g",
+        "Current contents 0.48610 g"
+      ],
+      [
+        "Contents 0.48610 + catch 0 + O₂ 0.48000 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0 mol"
+      ],
+      [
+        "Predicted cooled gross 24.486 g",
+        "Released cooled @180s: Pending observation",
+        "Predicted final retained gross 24.486 g",
+        "Released final @210s: Pending observation"
+      ],
+      [
+        "Naive O:Mg pending210s",
+        "Supported ratio pending210s",
+        "End metal 0.48610 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "oxygen limited",
+    "preset": "Oxygen-limited control",
+    "seconds": 210,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.0031252 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.0031252 mol",
+        "Current ξ = 0.0031252 mol"
+      ],
+      [
+        "Metal remaining 0.33418 g",
+        "Oxide formed 0.25192 g",
+        "Oxygen incorporated 0.10000 g",
+        "Current contents 0.58610 g"
+      ],
+      [
+        "Contents 0.58610 + catch 0 + O₂ 0 = 0.58610 g",
+        "Initial Mg + O₂ = 0.58610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.0062504 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.012501 mol"
+      ],
+      [
+        "Predicted cooled gross 24.586 g",
+        "Released cooled @180s: 24.586 g",
+        "Predicted final retained gross 24.586 g",
+        "Released final @210s: 24.586 g"
+      ],
+      [
+        "Signed naive O:Mg = 0.31252",
+        "Unsupported: incomplete oxidation or oxide transfer",
+        "End metal 0.33418 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "incomplete",
+    "preset": "Incomplete oxidation",
+    "seconds": 210,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0.0050000 mol"
+      ],
+      [
+        "Metal remaining 0.24305 g",
+        "Oxide formed 0.40304 g",
+        "Oxygen incorporated 0.15999 g",
+        "Current contents 0.64609 g"
+      ],
+      [
+        "Contents 0.64609 + catch 0 + O₂ 0.32001 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.020000 mol"
+      ],
+      [
+        "Predicted cooled gross 24.646 g",
+        "Released cooled @180s: 24.646 g",
+        "Predicted final retained gross 24.646 g",
+        "Released final @210s: 24.646 g"
+      ],
+      [
+        "Signed naive O:Mg = 0.50000",
+        "Unsupported: incomplete oxidation or oxide transfer",
+        "End metal 0.24305 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "powder transfer",
+    "preset": "Powder collection loss",
+    "seconds": 195,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0.010000 mol"
+      ],
+      [
+        "Metal remaining 0 g",
+        "Oxide formed 0.80608 g",
+        "Oxygen incorporated 0.31998 g",
+        "Current contents 0.60456 g"
+      ],
+      [
+        "Contents 0.60456 + catch 0.20152 + O₂ 0.16002 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.040000 mol"
+      ],
+      [
+        "Predicted cooled gross 24.806 g",
+        "Released cooled @180s: 24.806 g",
+        "Predicted final retained gross 24.403 g",
+        "Released final @210s: Pending observation"
+      ],
+      [
+        "Naive O:Mg pending210s",
+        "Supported ratio pending210s",
+        "End metal 0 g; final oxide moved 0.40304 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "all oxide caught",
+    "preset": "All oxide in catch",
+    "seconds": 210,
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.020000 mol",
+        "Initial O₂ 0.015001 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.010000 mol",
+        "Current ξ = 0.010000 mol"
+      ],
+      [
+        "Metal remaining 0 g",
+        "Oxide formed 0.80608 g",
+        "Oxygen incorporated 0.31998 g",
+        "Current contents 0 g"
+      ],
+      [
+        "Contents 0 + catch 0.80608 + O₂ 0.16002 = 0.96610 g",
+        "Initial Mg + O₂ = 0.96610 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.020000 mol; residual 0 mol",
+        "O atoms 0.030002 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.040000 mol"
+      ],
+      [
+        "Predicted cooled gross 24.806 g",
+        "Released cooled @180s: 24.806 g",
+        "Predicted final retained gross 24.000 g",
+        "Released final @210s: 24.000 g"
+      ],
+      [
+        "Signed naive O:Mg = -1.5192",
+        "Unsupported: incomplete oxidation or oxide transfer",
+        "End metal 0 g; final oxide moved 0.80608 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "maximum masses",
+    "preset": "Restore oxidation",
+    "seconds": 105,
+    "extreme": "max",
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.041144 mol",
+        "Initial O₂ 0.031252 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.020572 mol",
+        "Current ξ = 0.010286 mol"
+      ],
+      [
+        "Metal remaining 0.50000 g",
+        "Oxide formed 0.82913 g",
+        "Oxygen incorporated 0.32913 g",
+        "Current contents 1.3291 g"
+      ],
+      [
+        "Contents 1.3291 + catch 0 + O₂ 0.67087 = 2.0000 g",
+        "Initial Mg + O₂ = 2.0000 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.041144 mol; residual 0 mol",
+        "O atoms 0.062504 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.041144 mol"
+      ],
+      [
+        "Predicted cooled gross 51.658 g",
+        "Released cooled @180s: Pending observation",
+        "Predicted final retained gross 51.658 g",
+        "Released final @210s: Pending observation"
+      ],
+      [
+        "Naive O:Mg pending210s",
+        "Supported ratio pending210s",
+        "End metal 0 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  },
+  {
+    "name": "minimum preparation",
+    "preset": "Restore oxidation",
+    "seconds": 210,
+    "extreme": "min",
+    "mode": "3D",
+    "accounts": [
+      [
+        "Initial Mg 0.0041144 mol",
+        "Initial O₂ 0.00031252 mol",
+        "ξmax = min(nMg/2, nO₂) = 0.00031252 mol",
+        "Current ξ = 0.00031252 mol"
+      ],
+      [
+        "Metal remaining 0.084808 g",
+        "Oxide formed 0.025192 g",
+        "Oxygen incorporated 0.010000 g",
+        "Current contents 0.11000 g"
+      ],
+      [
+        "Contents 0.11000 + catch 0 + O₂ 0 = 0.11000 g",
+        "Initial Mg + O₂ = 0.11000 g",
+        "Mass residual 0 g"
+      ],
+      [
+        "Mg atoms 0.0041144 mol; residual 0 mol",
+        "O atoms 0.00062504 mol; residual 0 mol",
+        "Formal electrons = 4ξ = 0.0012501 mol"
+      ],
+      [
+        "Predicted cooled gross 10.110 g",
+        "Released cooled @180s: 10.110 g",
+        "Predicted final retained gross 10.110 g",
+        "Released final @210s: 10.110 g"
+      ],
+      [
+        "Signed naive O:Mg = 0.15192",
+        "Unsupported: incomplete oxidation or oxide transfer",
+        "End metal 0.084808 g; final oxide moved 0 g"
+      ]
+    ],
+    "camera": {
+      "pose": "3.00000000000,6.00000000000,25.0000000000,35.9483108764,0.00000000000,0.00000000000,0.00000000000",
+      "ready": "true"
+    }
+  }
+]

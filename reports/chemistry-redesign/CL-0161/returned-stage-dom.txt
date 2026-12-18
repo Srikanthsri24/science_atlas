@@ -1,0 +1,202 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main [active]:
+  - link "Class 9 chemistry":
+    - /url: "#chemistry/9"
+    - text: Class 9 chemistry
+  - text: THE CHEMISTRY STUDIO
+  - generic: CL-0161
+  - heading "One gas. One temperature. Two volumes." [level=1]
+  - paragraph: Move a sealed piston, follow the isotherm and connect pressure, forces, signed work and heat.
+  - text: Class 9 · Investigation
+  - navigation "Chemistry experience sections":
+    - button "Explore & experiment":
+      - text: Explore & experiment
+    - button "Lab notebook 30":
+      - text: Lab notebook
+      - generic: "30"
+    - button "Understand the science":
+      - text: Understand the science
+  - generic: YOUR INVESTIGATION
+  - strong: What changes when a sealed gas occupies half the volume?
+  - generic: Absolute pressure · physical volume scale · gauge reference · reversible return · work and heat extension
+  - region "Interactive isotherm bench viewer":
+    - button "3D laboratory" [pressed]:
+      - text: 3D laboratory
+    - button "2D explanation":
+      - text: 2D explanation
+    - text: Screen
+    - combobox "Piston presentation format":
+      - option "16:9" [selected]
+      - option "9:16"
+    - button "Reset camera":
+    - button "Fullscreen experiment":
+    - button "Exit theatre" [pressed]:
+    - text: Inspect
+    - combobox "Piston apparatus selection":
+      - option "Sealed piston" [selected]
+      - option "Absolute pressure display"
+      - option "Pressure-volume plot"
+    - button "Piston close-up"
+    - button "Fade cylinder"
+    - button "Apparatus labels" [pressed]
+    - button "Particle glyphs" [pressed]
+    - button "Reset piston camera"
+    - generic "Rotatable sealed piston, physically scaled bore and gas height, moving representative particles and linked pressure-volume plot"
+    - generic "Live ideal gas piston":
+      - strong: Sealed gas 0.01 mol · 300 K
+      - generic: V 400 mL · W by 0 J · 217.1 teaching s
+    - text: GUIDED DISCOVERY · 4 MINUTES
+    - paragraph: 400.0 mL · 62.36 kPa absolute · PV 24.943 J. Complete the pressure-force balance and optional work/heat calculation. The target prediction and current returned state need not be the same state.
+    - button "Pause animation":
+    - text: Guided explanation
+    - slider "Piston guide timeline": "217.1"
+    - status:
+      - text: "217.1"
+      - generic: / 240 s
+    - combobox "Animation playback speed":
+      - option "0.5×"
+      - option "1×" [selected]
+      - option "1.5×"
+    - button "Replay current animation":
+    - generic: Prepare sealed gas → change volume → retrace isotherm → account for work and heat
+    - button "Try it myself"
+  - complementary:
+    - heading "Prepare your sealed gas" [level=2]
+    - text: "Amount: 0.010 mol"
+    - slider "Piston gas amount": "0.01"
+    - text: "Fixed temperature: 300 K"
+    - slider "Piston temperature": "300"
+    - text: "Initial gas volume: 400 mL"
+    - slider "Piston initial volume": "400"
+    - text: "Target gas volume: 200 mL"
+    - slider "Piston target volume": "200"
+    - paragraph: Amount and temperature are changed between preparations. Each animated stroke keeps both fixed.
+    - button "Restore gas preparation"
+    - button "Half the volume"
+    - button "Double the volume"
+    - button "Constant-volume control"
+    - button "Below ambient pressure"
+    - term: Initial absolute pressure
+    - definition: 62.36 kPa
+    - term: Target absolute pressure
+    - definition: 124.72 kPa
+    - term: Fixed nRT = PV
+    - definition: 24.943 J
+    - term: Target work by gas
+    - definition: "-17.289 J"
+    - paragraph: Gold is the initial state, mint the target, purple the current state. The graph pressure scale adapts when n or T changes. Its shape alone cannot compare different preparations.
+    - text: "Teaching position: 217.1 s"
+    - slider "Piston practical position": "217.1"
+    - button "Initial reading"
+    - button "Start forward stroke"
+    - button "Half forward stroke"
+    - button "Target state"
+    - button "Half return stroke"
+    - button "Returned state"
+    - button "Inspect 0 s"
+    - button "Inspect 30 s"
+    - button "Inspect 60 s"
+    - button "Inspect 75 s"
+    - button "Inspect 90 s"
+    - button "Inspect 105 s"
+    - button "Inspect 119.9 s"
+    - button "Inspect 120 s"
+    - button "Inspect 135 s"
+    - button "Inspect 150 s"
+    - button "Inspect 165 s"
+    - button "Inspect 179.9 s"
+    - button "Inspect 180 s"
+    - button "Inspect 210 s"
+    - button "Inspect 240 s"
+    - button "Run selected gas preparation · 240 s" [disabled]
+    - button "Record piston observation" [disabled]
+    - status "Piston notebook status": 30/30 observations. Pause to record. Target evidence releases at 120 s; cycle evidence at 180 s.
+  - generic: ABSOLUTE PRESSURE · EQUILIBRIUM FORCES · SIGNED ENERGY
+  - heading "The state behind the moving piston" [level=2]
+  - article:
+    - heading "Pressure-volume invariant" [level=3]
+    - paragraph: P = 62.358 kPa absolute
+    - paragraph: V = 400.000 mL
+    - paragraph: PV = 62.358 × 400.000 / 1000 = 24.943 J
+    - paragraph: nRT = 0.01 × 8.31446261815324 × 300 = 24.943 J
+    - text: The inverse-volume law uses absolute pressure, never gauge pressure.
+  - article:
+    - heading "Pressure-force balance" [level=3]
+    - paragraph: Gauge = 62.358 − 101.325 = -38.967 kPa
+    - paragraph: Gas up 249.434 N
+    - paragraph: Ambient down 405.300 N
+    - paragraph: Actuator down -155.866 N
+    - generic: Negative down means upward pull. The ideal actuator balances a massless frictionless piston.
+  - article:
+    - heading "Signed work and heat · extension" [level=3]
+    - paragraph: W by = 24.943 × ln(400.000 / 400) = 0.000 J
+    - paragraph: W on = 0.000 J
+    - paragraph: Q into = 0.000 J
+    - paragraph: ΔU = 0 J
+    - text: "Fixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption."
+  - article:
+    - heading "Physical volume scale" [level=3]
+    - paragraph: h = 400.000 / 40 = 10.000 cm
+    - text: 40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.
+  - article:
+    - heading "Predicted target" [level=3]
+    - paragraph: P target = 62.358 × 400 / 200 = 124.717 kPa absolute
+    - paragraph: "Released target: 124.717 kPa absolute"
+    - text: The target remains a prediction until 120 teaching seconds.
+  - article:
+    - heading "Retraced return" [level=3]
+    - paragraph: "Released cycle work: 0 J"
+    - text: The return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds.
+  - region "Acquired signed energy graph":
+    - img "Cumulative work by gas and heat into gas against acquired teaching time":
+      - generic: Signed energy / J · optional isothermal extension
+      - generic: "-17.289"
+      - generic: "0.000"
+      - generic: "17.289"
+      - generic: "0"
+      - generic: "60"
+      - generic: "120"
+      - generic: "180"
+      - generic: "240"
+      - generic: Teaching time / s · prescribed reversible path
+  - paragraph:
+    - generic: ━ Work by gas
+    - generic: ┄ Heat into gas · coincident under ΔU = 0
+  - paragraph: Only acquired states are plotted. Compression has negative work by gas and negative heat into gas. Expansion has positive work and heat. Particle glyphs are schematic and do not calculate pressure, collisions or heat-transfer rates.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

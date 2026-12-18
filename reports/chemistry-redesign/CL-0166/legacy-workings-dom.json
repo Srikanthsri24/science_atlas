@@ -1,0 +1,5912 @@
+[
+  {
+    "trial": 1,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 + 50.82 + 50.76 + 50.84 + 50.74 + 50.86 + 50.77 + 50.83 + 50.79 + 50.81 + 50.75 + 50.85 = 609.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "609.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "609.6 / 12 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.8)² + (50.82−50.8)² + (50.76−50.8)² + (50.84−50.8)² + (50.74−50.8)² + (50.86−50.8)² + (50.77−50.8)² + (50.83−50.8)² + (50.79−50.8)² + (50.81−50.8)² + (50.75−50.8)² + (50.85−50.8)² = 0.0182 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.018200000000000004",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0182 / (12−1) = 0.001654545455 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.001654545454545455",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001654545455) = 0.04067610422 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.040676104220358354",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04067610422 / √12 = 0.01174217986 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.011742179860604584",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.86 − 50.74 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.11999999999999744",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)² + (50.82−50)² + (50.76−50)² + (50.84−50)² + (50.74−50)² + (50.86−50)² + (50.77−50)² + (50.83−50)² + (50.79−50)² + (50.81−50)² + (50.75−50)² + (50.85−50)²)/12] = 0.8009473557 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8009473557398562",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8009473557² − (0.8)² − 0.0182/12 = 5.716781e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.716781215081568e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 + 49.66 + 50.09 + 49.91 + 50.52 + 49.48 + 50.17 + 49.83 + 50.43 + 49.57 + 50.26 + 49.74 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)² = 1.351 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "1.3510000000000113",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1.351 / (12−1) = 0.1228181818 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.12281818181818284",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.1228181818) = 0.3504542507 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.35045425067786357",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3504542507 / √12 = 0.101167428 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.10116742798375657",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.52 − 49.48 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.0400000000000063",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)²)/12] = 0.3355343996 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3355343996274216",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3355343996² − (0)² − 1.351/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "work": [
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "work": [
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 = 50.78 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "50.78",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.78 / 1 = 50.78 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.78",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.78 − 50 = 0.78 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7800000000000011",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.78 / 50 = 1.56 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5600000000000023",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.78)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50.78 − 50.78 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)²)/1] = 0.78 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.7800000000000011",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.78² − (0.78)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 = 50.34 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "50.34",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.34 / 1 = 50.34 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50.34",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.34 − 50 = 0.34 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0.3400000000000034",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.34 / 50 = 0.68 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0.6800000000000068",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50.34)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50.34 − 50.34 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)²)/1] = 0.34 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3400000000000034",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.34² − (0.34)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "work": [
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 + 50.82 = 101.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "101.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "101.6 / 2 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.8)² + (50.82−50.8)² = 0.0008 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.0007999999999999659",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0008 / (2−1) = 0.0008 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.0007999999999999659",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.0008) = 0.02828427125 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.028284271247461298",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.02828427125 / √2 = 0.02 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.019999999999999574",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.82 − 50.78 = 0.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.03999999999999915",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)² + (50.82−50)²)/2] = 0.8002499609 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.800249960949703",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8002499609² − (0.8)² − 0.0008/2 = 5.746163e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.746163093955925e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 + 49.66 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50)² + (49.66−50)² = 0.2312 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.23120000000000465",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.2312 / (2−1) = 0.2312 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.23120000000000465",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.2312) = 0.4808326112 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.48083261120685716",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.4808326112 / √2 = 0.34 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.3400000000000034",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.34 − 49.66 = 0.68 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.6800000000000068",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)² + (49.66−50)²)/2] = 0.34 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3400000000000034",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.34² − (0)² − 0.2312/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "work": [
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 + 50.82 + 50.76 + 50.84 + 50.74 + 50.86 = 304.8 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "304.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "304.8 / 6 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.8)² + (50.82−50.8)² + (50.76−50.8)² + (50.84−50.8)² + (50.74−50.8)² + (50.86−50.8)² = 0.0112 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.011200000000000092",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0112 / (6−1) = 0.00224 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.0022400000000000185",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.00224) = 0.04732863826 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.04732863826479712",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04732863826 / √6 = 0.01932183566 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.019321835661585997",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.86 − 50.74 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.11999999999999744",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)² + (50.82−50)² + (50.76−50)² + (50.84−50)² + (50.74−50)² + (50.86−50)²)/6] = 0.8011658172 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8011658172105621",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8011658172² − (0.8)² − 0.0112/6 = 5.663222e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.663221627760784e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 + 49.66 + 50.09 + 49.91 + 50.52 + 49.48 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² = 0.7882 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.7882000000000124",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.7882 / (6−1) = 0.15764 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.1576400000000025",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.15764) = 0.3970390409 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.3970390409015246",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3970390409 / √6 = 0.1620905097 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.1620905096954592",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.52 − 49.48 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.0400000000000063",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)²)/6] = 0.3624453982 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.36244539818663546",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3624453982² − (0)² − 0.7882/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 + 50.82 + 50.76 + 50.84 + 50.74 + 50.86 + 50.77 + 50.83 + 50.79 + 50.81 + 50.75 + 50.85 = 609.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "609.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "609.6 / 12 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.8)² + (50.82−50.8)² + (50.76−50.8)² + (50.84−50.8)² + (50.74−50.8)² + (50.86−50.8)² + (50.77−50.8)² + (50.83−50.8)² + (50.79−50.8)² + (50.81−50.8)² + (50.75−50.8)² + (50.85−50.8)² = 0.0182 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.018200000000000004",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0182 / (12−1) = 0.001654545455 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.001654545454545455",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001654545455) = 0.04067610422 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.040676104220358354",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04067610422 / √12 = 0.01174217986 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.011742179860604584",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.86 − 50.74 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.11999999999999744",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)² + (50.82−50)² + (50.76−50)² + (50.84−50)² + (50.74−50)² + (50.86−50)² + (50.77−50)² + (50.83−50)² + (50.79−50)² + (50.81−50)² + (50.75−50)² + (50.85−50)²)/12] = 0.8009473557 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8009473557398562",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8009473557² − (0.8)² − 0.0182/12 = 5.716781e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.716781215081568e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 + 49.66 + 50.09 + 49.91 + 50.52 + 49.48 + 50.17 + 49.83 + 50.43 + 49.57 + 50.26 + 49.74 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)² = 1.351 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "1.3510000000000113",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1.351 / (12−1) = 0.1228181818 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.12281818181818284",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.1228181818) = 0.3504542507 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.35045425067786357",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3504542507 / √12 = 0.101167428 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.10116742798375657",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.52 − 49.48 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.0400000000000063",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)²)/12] = 0.3355343996 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3355343996274216",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3355343996² − (0)² − 1.351/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.78 + 50.82 + 50.76 + 50.84 + 50.74 + 50.86 + 50.77 + 50.83 + 50.79 + 50.81 + 50.75 + 50.85 = 609.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "609.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "609.6 / 12 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.78−50.8)² + (50.82−50.8)² + (50.76−50.8)² + (50.84−50.8)² + (50.74−50.8)² + (50.86−50.8)² + (50.77−50.8)² + (50.83−50.8)² + (50.79−50.8)² + (50.81−50.8)² + (50.75−50.8)² + (50.85−50.8)² = 0.0182 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.018200000000000004",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0182 / (12−1) = 0.001654545455 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.001654545454545455",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001654545455) = 0.04067610422 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.040676104220358354",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04067610422 / √12 = 0.01174217986 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.011742179860604584",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.86 − 50.74 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.11999999999999744",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.78−50)² + (50.82−50)² + (50.76−50)² + (50.84−50)² + (50.74−50)² + (50.86−50)² + (50.77−50)² + (50.83−50)² + (50.79−50)² + (50.81−50)² + (50.75−50)² + (50.85−50)²)/12] = 0.8009473557 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8009473557398562",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8009473557² − (0.8)² − 0.0182/12 = 5.716781e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.716781215081568e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.34 + 49.66 + 50.09 + 49.91 + 50.52 + 49.48 + 50.17 + 49.83 + 50.43 + 49.57 + 50.26 + 49.74 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)² = 1.351 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "1.3510000000000113",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1.351 / (12−1) = 0.1228181818 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.12281818181818284",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.1228181818) = 0.3504542507 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.35045425067786357",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3504542507 / √12 = 0.101167428 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.10116742798375657",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.52 − 49.48 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.0400000000000063",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.34−50)² + (49.66−50)² + (50.09−50)² + (49.91−50)² + (50.52−50)² + (49.48−50)² + (50.17−50)² + (49.83−50)² + (50.43−50)² + (49.57−50)² + (50.26−50)² + (49.74−50)²)/12] = 0.3355343996 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3355343996274216",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3355343996² − (0)² − 1.351/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "work": [
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "work": [
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.98 = 49.98 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "49.98",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.98 / 1 = 49.98 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "49.98",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.98 − 50 = -0.02 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "-0.020000000000003126",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -0.02 / 50 = -0.04 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "-0.04000000000000625",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.98−49.98)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "49.98 − 49.98 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.98−50)²)/1] = 0.02 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.020000000000003126",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.02² − (-0.02)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.04 = 50.04 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "50.04",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.04 / 1 = 50.04 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50.04",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.04 − 50 = 0.04 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0.03999999999999915",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.04 / 50 = 0.08 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0.0799999999999983",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.04−50.04)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50.04 − 50.04 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.04−50)²)/1] = 0.04 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.03999999999999915",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04² − (0.04)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "work": [
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.98 + 50.02 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.98−50)² + (50.02−50)² = 0.0008 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.0008000000000002502",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0008 / (2−1) = 0.0008 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.0008000000000002502",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.0008) = 0.02828427125 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.028284271247466325",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.02828427125 / √2 = 0.02 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.020000000000003126",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.02 − 49.98 = 0.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.04000000000000625",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.98−50)² + (50.02−50)²)/2] = 0.02 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.020000000000003126",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.02² − (0)² − 0.0008/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.04 + 49.96 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.04−50)² + (49.96−50)² = 0.0032 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.0031999999999998635",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0032 / (2−1) = 0.0032 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.0031999999999998635",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.0032) = 0.05656854249 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.056568542494922595",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.05656854249 / √2 = 0.04 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.03999999999999915",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.04 − 49.96 = 0.08 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.0799999999999983",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.04−50)² + (49.96−50)²)/2] = 0.04 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.03999999999999915",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04² − (0)² − 0.0032/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "work": [
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.98 + 50.02 + 49.96 + 50.04 + 49.94 + 50.06 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.98−50)² + (50.02−50)² + (49.96−50)² + (50.04−50)² + (49.94−50)² + (50.06−50)² = 0.0112 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.011200000000000659",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0112 / (6−1) = 0.00224 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.0022400000000001316",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.00224) = 0.04732863826 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.04732863826479832",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04732863826 / √6 = 0.01932183566 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.01932183566158649",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.06 − 49.94 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.12000000000000455",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.98−50)² + (50.02−50)² + (49.96−50)² + (50.04−50)² + (49.94−50)² + (50.06−50)²)/6] = 0.04320493799 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.04320493798938701",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04320493799² − (0)² − 0.0112/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.04 + 49.96 + 50.01 + 49.99 + 50.06 + 49.94 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.04−50)² + (49.96−50)² + (50.01−50)² + (49.99−50)² + (50.06−50)² + (49.94−50)² = 0.0106 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.01060000000000033",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0106 / (6−1) = 0.00212 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.002120000000000066",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.00212) = 0.04604345773 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.04604345773288607",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04604345773 / √6 = 0.01879716291 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.018797162906495874",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.06 − 49.94 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.12000000000000455",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.04−50)² + (49.96−50)² + (50.01−50)² + (49.99−50)² + (50.06−50)² + (49.94−50)²)/6] = 0.04203173404 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.04203173404306229",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04203173404² − (0)² − 0.0106/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.98 + 50.02 + 49.96 + 50.04 + 49.94 + 50.06 + 49.97 + 50.03 + 49.99 + 50.01 + 49.95 + 50.05 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.98−50)² + (50.02−50)² + (49.96−50)² + (50.04−50)² + (49.94−50)² + (50.06−50)² + (49.97−50)² + (50.03−50)² + (49.99−50)² + (50.01−50)² + (49.95−50)² + (50.05−50)² = 0.0182 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.018200000000000147",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0182 / (12−1) = 0.001654545455 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.0016545454545454678",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001654545455) = 0.04067610422 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.040676104220358514",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04067610422 / √12 = 0.01174217986 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.011742179860604631",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.06 − 49.94 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.12000000000000455",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.98−50)² + (50.02−50)² + (49.96−50)² + (50.04−50)² + (49.94−50)² + (50.06−50)² + (49.97−50)² + (50.03−50)² + (49.99−50)² + (50.01−50)² + (49.95−50)² + (50.05−50)²)/12] = 0.03894440482 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.03894440481849323",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.03894440482² − (0)² − 0.0182/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.04 + 49.96 + 50.01 + 49.99 + 50.06 + 49.94 + 50.02 + 49.98 + 50.05 + 49.95 + 50.03 + 49.97 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.04−50)² + (49.96−50)² + (50.01−50)² + (49.99−50)² + (50.06−50)² + (49.94−50)² + (50.02−50)² + (49.98−50)² + (50.05−50)² + (49.95−50)² + (50.03−50)² + (49.97−50)² = 0.0182 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.018200000000000147",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0182 / (12−1) = 0.001654545455 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.0016545454545454678",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001654545455) = 0.04067610422 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.040676104220358514",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04067610422 / √12 = 0.01174217986 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.011742179860604631",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.06 − 49.94 = 0.12 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.12000000000000455",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.04−50)² + (49.96−50)² + (50.01−50)² + (49.99−50)² + (50.06−50)² + (49.94−50)² + (50.02−50)² + (49.98−50)² + (50.05−50)² + (49.95−50)² + (50.03−50)² + (49.97−50)²)/12] = 0.03894440482 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.03894440481849323",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.03894440482² − (0)² − 0.0182/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "work": [
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "work": [
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.63 = 50.63 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "50.63",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.63 / 1 = 50.63 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.63",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.63 − 50 = 0.63 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.6300000000000026",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.63 / 50 = 1.26 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.2600000000000051",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.63−50.63)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50.63 − 50.63 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.63−50)²)/1] = 0.63 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.6300000000000026",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.63² − (0.63)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.69 = 49.69 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "49.69",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.69 / 1 = 49.69 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "49.69",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.69 − 50 = -0.31 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "-0.3100000000000023",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -0.31 / 50 = -0.62 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "-0.6200000000000045",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.69−49.69)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "49.69 − 49.69 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.69−50)²)/1] = 0.31 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.3100000000000023",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.31² − (-0.31)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "work": [
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.63 + 50.97 = 101.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "101.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "101.6 / 2 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.63−50.8)² + (50.97−50.8)² = 0.0578 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.05779999999999874",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.0578 / (2−1) = 0.0578 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.05779999999999874",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.0578) = 0.2404163056 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.24041630560342353",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.2404163056 / √2 = 0.17 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.16999999999999812",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.97 − 50.63 = 0.34 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0.3399999999999963",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.63−50)² + (50.97−50)²)/2] = 0.8178630692 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8178630692236938",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8178630692² − (0.8)² − 0.0578/2 = 5.662137e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.662137425588298e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.69 + 48.71 = 98.4 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "98.4",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "98.4 / 2 = 49.2 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "49.2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.2 − 50 = -0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "-0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -0.8 / 50 = -1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "-1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.69−49.2)² + (48.71−49.2)² = 0.4802 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.48019999999999696",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.4802 / (2−1) = 0.4802 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.48019999999999696",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.4802) = 0.6929646456 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.6929646455628143",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.6929646456 / √2 = 0.49 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.4899999999999984",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.69 − 48.71 = 0.98 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.9799999999999969",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.69−50)² + (48.71−50)²)/2] = 0.9381364506 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.938136450629651",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.9381364506² − (-0.8)² − 0.4802/2 = 5.606626e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "5.6066262743570405e-15",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "work": [
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.63 + 50.97 + 50.46 + 51.14 + 50.28 + 51.32 = 304.8 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "304.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "304.8 / 6 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.63−50.8)² + (50.97−50.8)² + (50.46−50.8)² + (51.14−50.8)² + (50.28−50.8)² + (51.32−50.8)² = 0.8298 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0.8297999999999977",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.8298 / (6−1) = 0.16596 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.16595999999999952",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.16596) = 0.4073818847 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.40738188472243037",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.4073818847 / √6 = 0.166312958 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.1663129580038787",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "51.32 − 50.28 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "1.0399999999999991",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.63−50)² + (50.97−50)² + (50.46−50)² + (51.14−50)² + (50.28−50)² + (51.32−50)²)/6] = 0.8822131262 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8822131261775698",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8822131262² − (0.8)² − 0.8298/6 = 5.578871e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "5.578870698741412e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.69 + 48.71 + 49.32 + 49.08 + 49.94 + 48.46 = 295.2 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "295.2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "295.2 / 6 = 49.2 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "49.2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.2 − 50 = -0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "-0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -0.8 / 50 = -1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "-1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.69−49.2)² + (48.71−49.2)² + (49.32−49.2)² + (49.08−49.2)² + (49.94−49.2)² + (48.46−49.2)² = 1.6042 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "1.6041999999999927",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1.6042 / (6−1) = 0.32084 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.32083999999999857",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.32084) = 0.5664274005 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.5664274004671724",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.5664274005 / √6 = 0.2312430179 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.2312430179126131",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.94 − 48.46 = 1.48 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.4799999999999969",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.69−50)² + (48.71−50)² + (49.32−50)² + (49.08−50)² + (49.94−50)² + (48.46−50)²)/6] = 0.9525579597 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.9525579597413831",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.9525579597² − (-0.8)² − 1.6042/6 = 5.606626e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "5.6066262743570405e-15",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.63 + 50.97 + 50.46 + 51.14 + 50.28 + 51.32 + 50.54 + 51.06 + 50.71 + 50.89 + 50.37 + 51.23 = 609.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "609.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "609.6 / 12 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.63−50.8)² + (50.97−50.8)² + (50.46−50.8)² + (51.14−50.8)² + (50.28−50.8)² + (51.32−50.8)² + (50.54−50.8)² + (51.06−50.8)² + (50.71−50.8)² + (50.89−50.8)² + (50.37−50.8)² + (51.23−50.8)² = 1.351 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "1.3509999999999989",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1.351 / (12−1) = 0.1228181818 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.12281818181818172",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.1228181818) = 0.3504542507 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.35045425067786196",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.3504542507 / √12 = 0.101167428 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.1011674279837561",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "51.32 − 50.28 = 1.04 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "1.0399999999999991",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.63−50)² + (50.97−50)² + (50.46−50)² + (51.14−50)² + (50.28−50)² + (51.32−50)² + (50.54−50)² + (51.06−50)² + (50.71−50)² + (50.89−50)² + (50.37−50)² + (51.23−50)²)/12] = 0.8675156098 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.8675156098499516",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8675156098² − (0.8)² − 1.351/12 = 4.676814e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "4.676814491233472e-15",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "49.69 + 48.71 + 49.32 + 49.08 + 49.94 + 48.46 + 49.45 + 48.95 + 49.81 + 48.59 + 49.57 + 48.83 = 590.4 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "590.4000000000001",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "590.4 / 12 = 49.2 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "49.2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.2 − 50 = -0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "-0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -0.8 / 50 = -1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "-1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(49.69−49.2)² + (48.71−49.2)² + (49.32−49.2)² + (49.08−49.2)² + (49.94−49.2)² + (48.46−49.2)² + (49.45−49.2)² + (48.95−49.2)² + (49.81−49.2)² + (48.59−49.2)² + (49.57−49.2)² + (48.83−49.2)² = 2.7472 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "2.7471999999999928",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2.7472 / (12−1) = 0.2497454545 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.24974545454545388",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.2497454545) = 0.4997453897 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.49974538971905874",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.4997453897 / √12 = 0.1442640676 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.14426406764028651",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "49.94 − 48.46 = 1.48 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "1.4799999999999969",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((49.69−50)² + (48.71−50)² + (49.32−50)² + (49.08−50)² + (49.94−50)² + (48.46−50)² + (49.45−50)² + (48.95−50)² + (49.81−50)² + (48.59−50)² + (49.57−50)² + (48.83−50)²)/12] = 0.9321659366 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.9321659365871142",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.9321659366² − (-0.8)² − 2.7472/12 = 3.580469e-15 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "3.58046925441613e-15",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "work": [
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "work": [
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.8 = 50.8 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 / 1 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.8−50.8)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50.8 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.8−50)²)/1] = 0.8 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8² − (0.8)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 = 50 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 / 1 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)²)/1] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "work": [
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.8 + 50.8 = 101.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "101.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "101.6 / 2 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.8−50.8)² + (50.8−50.8)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (2−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √2 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50.8 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.8−50)² + (50.8−50)²)/2] = 0.8 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8² − (0.8)² − 0/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (2−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √2 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)²)/2] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "work": [
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 = 304.8 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "304.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "304.8 / 6 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (6−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √6 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50.8 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)²)/6] = 0.8 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.799999999999997",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8² − (0.8)² − 0/6 = -1.110223e-16 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "-1.1102230246251565e-16",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50 + 50 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (6−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √6 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/6] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 + 50.8 = 609.6 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "609.6",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "609.6 / 12 = 50.8 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50.8",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50 = 0.8 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0.7999999999999972",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0.8 / 50 = 1.6 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "1.5999999999999943",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² + (50.8−50.8)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (12−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √12 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.8 − 50.8 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)² + (50.8−50)²)/12] = 0.8 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0.799999999999997",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.8² − (0.8)² − 0/12 = -1.110223e-16 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "-1.1102230246251565e-16",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (12−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √12 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/12] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "work": [
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "0 released of 12 = 0 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "pending",
+        "status": "pending",
+        "unit": "%"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "work": [
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 = 50 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 / 1 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)²)/1] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "1 released of 12 = 1 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 = 50 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 / 1 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g²"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "Await sufficient released readings before numerical substitution. = Pending sufficient readings",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)²)/1] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/1 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 25,
+    "work": [
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (2−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √2 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)²)/2] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "2 released of 12 = 2 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "2",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 = 100 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "100",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 / 2 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (2−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √2 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)²)/2] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/2 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 26,
+    "work": [
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50 + 50 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (6−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √6 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/6] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "6 released of 12 = 6 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "6",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50.1 + 49.9 = 300 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "300",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "300 / 6 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)² = 0.02 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.02000000000000057",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.02 / (6−1) = 0.004 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.004000000000000114",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.004) = 0.0632455532 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.06324555320336848",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.0632455532 / √6 = 0.02581988897 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.02581988897471648",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.1 − 49.9 = 0.2 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.20000000000000284",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)²)/6] = 0.05773502692 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.0577350269189634",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.05773502692² − (0)² − 0.02/6 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 27,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (12−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √12 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/12] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50.1 + 49.9 + 50 + 50 + 50 + 50 + 50 + 50 = 600 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "600",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "600 / 12 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0.02 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.02000000000000057",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.02 / (12−1) = 0.001818181818 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.00181818181818187",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.001818181818) = 0.04264014327 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.04264014327112269",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04264014327 / √12 = 0.0123091491 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.012309149097933448",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.1 − 49.9 = 0.2 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.20000000000000284",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/12] = 0.04082482905 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.04082482904638688",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.04082482905² − (0)² − 0.02/12 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 28,
+    "work": [
+      {
+        "code": "4 released of 4 = 4 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "4",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 = 200 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "200",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "200 / 4 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (4−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √4 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)²)/4] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/4 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "4 released of 4 = 4 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "4",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 = 200 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "200",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "200 / 4 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (4−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √4 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)²)/4] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/4 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 29,
+    "work": [
+      {
+        "code": "8 released of 8 = 8 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "8",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50 + 50 + 50 + 50 = 400 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "400",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "400 / 8 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² = 0 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0 / (8−1) = 0 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0) = 0 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0 / √8 = 0 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)² + (50−50)²)/8] = 0 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0² − (0)² − 0/8 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "8 released of 8 = 8 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "8",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "50 + 50 + 50 + 50 + 50.1 + 49.9 + 50 + 50 = 400 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "400",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "400 / 8 = 50 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "50",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50 − 50 = 0 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 0 / 50 = 0 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "0",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)² + (50−50)² + (50−50)² = 0.02 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "0.02000000000000057",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "0.02 / (8−1) = 0.002857142857 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.0028571428571429387",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.002857142857) = 0.05345224838 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.05345224838248564",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.05345224838 / √8 = 0.01889822365 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.01889822365046163",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "50.1 − 49.9 = 0.2 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "0.20000000000000284",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((50−50)² + (50−50)² + (50−50)² + (50−50)² + (50.1−50)² + (49.9−50)² + (50−50)² + (50−50)²)/8] = 0.05 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "0.05000000000000071",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.05² − (0)² − 0.02/8 = 0 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "0",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  },
+  {
+    "trial": 30,
+    "work": [
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "A-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "101.5 + 102.5 + 101 + 103 + 100.5 + 103.5 + 101.3 + 102.7 + 101.8 + 102.2 + 100.8 + 103.2 = 1224 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "A-sum",
+        "result": "1224",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "1224 / 12 = 102 g",
+        "formula": "x̄ = Σx / n",
+        "key": "A-mean",
+        "result": "102",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "102 − 100 = 2 g",
+        "formula": "b = x̄ − mref",
+        "key": "A-bias",
+        "result": "2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × 2 / 100 = 2 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "A-relativeBias",
+        "result": "2",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(101.5−102)² + (102.5−102)² + (101−102)² + (103−102)² + (100.5−102)² + (103.5−102)² + (101.3−102)² + (102.7−102)² + (101.8−102)² + (102.2−102)² + (100.8−102)² + (103.2−102)² = 10.94 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "A-squaredDeviations",
+        "result": "10.940000000000023",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "10.94 / (12−1) = 0.9945454545 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "A-variance",
+        "result": "0.9945454545454566",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.9945454545) = 0.9972689981 g",
+        "formula": "s = √s²",
+        "key": "A-sd",
+        "result": "0.9972689980870039",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.9972689981 / √12 = 0.2878867623 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "A-sem",
+        "result": "0.28788676225000004",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "103.5 − 100.5 = 3 g",
+        "formula": "Range = xmax−xmin",
+        "key": "A-range",
+        "result": "3",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((101.5−100)² + (102.5−100)² + (101−100)² + (103−100)² + (100.5−100)² + (103.5−100)² + (101.3−100)² + (102.7−100)² + (101.8−100)² + (102.2−100)² + (100.8−100)² + (103.2−100)²)/12] = 2.216228027 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "A-rmse",
+        "result": "2.216228026775825",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "2.216228027² − (2)² − 10.94/12 = -5.551115e-16 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "A-identity",
+        "result": "-5.551115123125783e-16",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "12 released of 12 = 12 (dimensionless)",
+        "formula": "n = number of released readings",
+        "key": "B-n",
+        "result": "12",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "99 + 97 + 98.2 + 97.8 + 99.5 + 96.5 + 98.5 + 97.5 + 99.2 + 96.8 + 98.7 + 97.3 = 1176 g",
+        "formula": "Σx = sum of displayed released readings",
+        "key": "B-sum",
+        "result": "1176",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "1176 / 12 = 98 g",
+        "formula": "x̄ = Σx / n",
+        "key": "B-mean",
+        "result": "98",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "98 − 100 = -2 g",
+        "formula": "b = x̄ − mref",
+        "key": "B-bias",
+        "result": "-2",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "100 × -2 / 100 = -2 %",
+        "formula": "Relative mean error =100b/mref",
+        "key": "B-relativeBias",
+        "result": "-2",
+        "status": "value",
+        "unit": "%"
+      },
+      {
+        "code": "(99−98)² + (97−98)² + (98.2−98)² + (97.8−98)² + (99.5−98)² + (96.5−98)² + (98.5−98)² + (97.5−98)² + (99.2−98)² + (96.8−98)² + (98.7−98)² + (97.3−98)² = 10.94 g²",
+        "formula": "SS = Σ(x−x̄)²",
+        "key": "B-squaredDeviations",
+        "result": "10.940000000000023",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "10.94 / (12−1) = 0.9945454545 g²",
+        "formula": "s² = SS/(n−1)",
+        "key": "B-variance",
+        "result": "0.9945454545454566",
+        "status": "value",
+        "unit": "g²"
+      },
+      {
+        "code": "√(0.9945454545) = 0.9972689981 g",
+        "formula": "s = √s²",
+        "key": "B-sd",
+        "result": "0.9972689980870039",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.9972689981 / √12 = 0.2878867623 g",
+        "formula": "Conditional random-error term = s/√n",
+        "key": "B-sem",
+        "result": "0.28788676225000004",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "99.5 − 96.5 = 3 g",
+        "formula": "Range = xmax−xmin",
+        "key": "B-range",
+        "result": "3",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "√[((99−100)² + (97−100)² + (98.2−100)² + (97.8−100)² + (99.5−100)² + (96.5−100)² + (98.5−100)² + (97.5−100)² + (99.2−100)² + (96.8−100)² + (98.7−100)² + (97.3−100)²)/12] = 2.216228027 g",
+        "formula": "RMSE = √[Σ(x−mref)²/n]",
+        "key": "B-rmse",
+        "result": "2.216228026775825",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "2.216228027² − (-2)² − 10.94/12 = -5.551115e-16 g²",
+        "formula": "RMSE² − b² − SS/n =0",
+        "key": "B-identity",
+        "result": "-5.551115123125783e-16",
+        "status": "value",
+        "unit": "g²"
+      }
+    ]
+  }
+]

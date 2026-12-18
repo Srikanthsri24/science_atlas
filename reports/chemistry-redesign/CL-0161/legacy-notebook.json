@@ -1,0 +1,5790 @@
+{
+  "conclusion": "For 0.01 mol at 300 K, reducing gas volume from 400 mL to 200 mL doubles absolute pressure from 62.35847 kPa to 124.71694 kPa. PV remains 24.94339 J. Gauge pressure is referenced to ambient and is excluded from Boyle’s-law substitution. Compression gives negative work by the gas and negative heat input; the reversible return cancels cumulative work and heat. These results depend on the fixed-temperature, ideal-gas and massless frictionless piston assumptions.",
+  "notes": [
+    "After the full return, current P and V equal their initial values. Target evidence still describes the earlier compressed state; cumulative work and heat are zero.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "The low-amount expansion returns along the same isotherm. Zero final cycle work is a valid released result, not missing data."
+  ],
+  "plan": "QA CL-0161: hold n and T fixed, compare initial, target and returned states, and test compression, expansion, no stroke and below-ambient absolute-pressure states. Use SI conversion and signed work/heat.",
+  "tables": [
+    {
+      "rows": [
+        [
+          "1",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "240",
+          "Compression",
+          "After the full return, current P and V equal their initial values. Target evidence still describes the earlier compressed state; cumulative work and heat are zero."
+        ],
+        [
+          "2",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "0",
+          "Compression",
+          ""
+        ],
+        [
+          "3",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "60",
+          "Compression",
+          ""
+        ],
+        [
+          "4",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "90",
+          "Compression",
+          ""
+        ],
+        [
+          "5",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "120",
+          "Compression",
+          ""
+        ],
+        [
+          "6",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "150",
+          "Compression",
+          ""
+        ],
+        [
+          "7",
+          "0.01",
+          "300",
+          "400",
+          "200",
+          "180",
+          "Compression",
+          ""
+        ],
+        [
+          "8",
+          "0.01",
+          "300",
+          "200",
+          "400",
+          "0",
+          "Expansion",
+          ""
+        ],
+        [
+          "9",
+          "0.01",
+          "300",
+          "200",
+          "400",
+          "90",
+          "Expansion",
+          ""
+        ],
+        [
+          "10",
+          "0.01",
+          "300",
+          "200",
+          "400",
+          "120",
+          "Expansion",
+          ""
+        ],
+        [
+          "11",
+          "0.01",
+          "300",
+          "200",
+          "400",
+          "150",
+          "Expansion",
+          ""
+        ],
+        [
+          "12",
+          "0.01",
+          "300",
+          "200",
+          "400",
+          "180",
+          "Expansion",
+          ""
+        ],
+        [
+          "13",
+          "0.01",
+          "300",
+          "300",
+          "300",
+          "0",
+          "No volume change",
+          ""
+        ],
+        [
+          "14",
+          "0.01",
+          "300",
+          "300",
+          "300",
+          "120",
+          "No volume change",
+          ""
+        ],
+        [
+          "15",
+          "0.01",
+          "300",
+          "300",
+          "300",
+          "180",
+          "No volume change",
+          ""
+        ],
+        [
+          "16",
+          "0.002",
+          "250",
+          "500",
+          "250",
+          "0",
+          "Compression",
+          ""
+        ],
+        [
+          "17",
+          "0.002",
+          "250",
+          "500",
+          "250",
+          "90",
+          "Compression",
+          ""
+        ],
+        [
+          "18",
+          "0.002",
+          "250",
+          "500",
+          "250",
+          "120",
+          "Compression",
+          ""
+        ],
+        [
+          "19",
+          "0.002",
+          "250",
+          "500",
+          "250",
+          "150",
+          "Compression",
+          ""
+        ],
+        [
+          "20",
+          "0.002",
+          "250",
+          "500",
+          "250",
+          "180",
+          "Compression",
+          ""
+        ],
+        [
+          "21",
+          "0.02",
+          "400",
+          "500",
+          "100",
+          "0",
+          "Compression",
+          ""
+        ],
+        [
+          "22",
+          "0.02",
+          "400",
+          "500",
+          "100",
+          "90",
+          "Compression",
+          ""
+        ],
+        [
+          "23",
+          "0.02",
+          "400",
+          "500",
+          "100",
+          "120",
+          "Compression",
+          ""
+        ],
+        [
+          "24",
+          "0.02",
+          "400",
+          "500",
+          "100",
+          "150",
+          "Compression",
+          ""
+        ],
+        [
+          "25",
+          "0.02",
+          "400",
+          "500",
+          "100",
+          "180",
+          "Compression",
+          ""
+        ],
+        [
+          "26",
+          "0.002",
+          "250",
+          "100",
+          "500",
+          "0",
+          "Expansion",
+          ""
+        ],
+        [
+          "27",
+          "0.002",
+          "250",
+          "100",
+          "500",
+          "90",
+          "Expansion",
+          ""
+        ],
+        [
+          "28",
+          "0.002",
+          "250",
+          "100",
+          "500",
+          "120",
+          "Expansion",
+          ""
+        ],
+        [
+          "29",
+          "0.002",
+          "250",
+          "100",
+          "500",
+          "150",
+          "Expansion",
+          ""
+        ],
+        [
+          "30",
+          "0.002",
+          "250",
+          "100",
+          "500",
+          "180",
+          "Expansion",
+          "The low-amount expansion returns along the same isotherm. Zero final cycle work is a valid released result, not missing data."
+        ]
+      ],
+      "title": "Preparation and teaching position"
+    },
+    {
+      "rows": [
+        [
+          "1",
+          "400",
+          "0.0004",
+          "62.35846964",
+          "-38.96653036",
+          "0.0025",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "2",
+          "400",
+          "0.0004",
+          "62.35846964",
+          "-38.96653036",
+          "0.0025",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "3",
+          "400",
+          "0.0004",
+          "62.35846964",
+          "-38.96653036",
+          "0.0025",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "4",
+          "282.8427125",
+          "0.0002828427125",
+          "88.18819349",
+          "-13.13680651",
+          "0.003535533906",
+          "0.7071067812",
+          "1.414213562",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "5",
+          "200",
+          "0.0002",
+          "124.7169393",
+          "23.39193927",
+          "0.005",
+          "0.5",
+          "2",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "6",
+          "282.8427125",
+          "0.0002828427125",
+          "88.18819349",
+          "-13.13680651",
+          "0.003535533906",
+          "0.7071067812",
+          "1.414213562",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "7",
+          "400",
+          "0.0004",
+          "62.35846964",
+          "-38.96653036",
+          "0.0025",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "8",
+          "200",
+          "0.0002",
+          "124.7169393",
+          "23.39193927",
+          "0.005",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "9",
+          "282.8427125",
+          "0.0002828427125",
+          "88.18819349",
+          "-13.13680651",
+          "0.003535533906",
+          "1.414213562",
+          "0.7071067812",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "10",
+          "400",
+          "0.0004",
+          "62.35846964",
+          "-38.96653036",
+          "0.0025",
+          "2",
+          "0.5",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "11",
+          "282.8427125",
+          "0.0002828427125",
+          "88.18819349",
+          "-13.13680651",
+          "0.003535533906",
+          "1.414213562",
+          "0.7071067812",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "12",
+          "200",
+          "0.0002",
+          "124.7169393",
+          "23.39193927",
+          "0.005",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "13",
+          "300",
+          "0.0003",
+          "83.14462618",
+          "-18.18037382",
+          "0.003333333333",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "14",
+          "300",
+          "0.0003",
+          "83.14462618",
+          "-18.18037382",
+          "0.003333333333",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "15",
+          "300",
+          "0.0003",
+          "83.14462618",
+          "-18.18037382",
+          "0.003333333333",
+          "1",
+          "1",
+          "24.94338785",
+          "0"
+        ],
+        [
+          "16",
+          "500",
+          "0.0005",
+          "8.314462618",
+          "-93.01053738",
+          "0.002",
+          "1",
+          "1",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "17",
+          "353.5533906",
+          "0.0003535533906",
+          "11.7584258",
+          "-89.5665742",
+          "0.002828427125",
+          "0.7071067812",
+          "1.414213562",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "18",
+          "250",
+          "0.00025",
+          "16.62892524",
+          "-84.69607476",
+          "0.004",
+          "0.5",
+          "2",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "19",
+          "353.5533906",
+          "0.0003535533906",
+          "11.7584258",
+          "-89.5665742",
+          "0.002828427125",
+          "0.7071067812",
+          "1.414213562",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "20",
+          "500",
+          "0.0005",
+          "8.314462618",
+          "-93.01053738",
+          "0.002",
+          "1",
+          "1",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "21",
+          "500",
+          "0.0005",
+          "133.0314019",
+          "31.70640189",
+          "0.002",
+          "1",
+          "1",
+          "66.51570095",
+          "0"
+        ],
+        [
+          "22",
+          "223.6067977",
+          "0.0002236067977",
+          "297.4672578",
+          "196.1422578",
+          "0.004472135955",
+          "0.4472135955",
+          "2.236067977",
+          "66.51570095",
+          "0"
+        ],
+        [
+          "23",
+          "100",
+          "0.0001",
+          "665.1570095",
+          "563.8320095",
+          "0.01",
+          "0.2",
+          "5",
+          "66.51570095",
+          "0"
+        ],
+        [
+          "24",
+          "223.6067977",
+          "0.0002236067977",
+          "297.4672578",
+          "196.1422578",
+          "0.004472135955",
+          "0.4472135955",
+          "2.236067977",
+          "66.51570095",
+          "0"
+        ],
+        [
+          "25",
+          "500",
+          "0.0005",
+          "133.0314019",
+          "31.70640189",
+          "0.002",
+          "1",
+          "1",
+          "66.51570095",
+          "0"
+        ],
+        [
+          "26",
+          "100",
+          "0.0001",
+          "41.57231309",
+          "-59.75268691",
+          "0.01",
+          "1",
+          "1",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "27",
+          "223.6067977",
+          "0.0002236067977",
+          "18.59170361",
+          "-82.73329639",
+          "0.004472135955",
+          "2.236067977",
+          "0.4472135955",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "28",
+          "500",
+          "0.0005",
+          "8.314462618",
+          "-93.01053738",
+          "0.002",
+          "5",
+          "0.2",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "29",
+          "223.6067977",
+          "0.0002236067977",
+          "18.59170361",
+          "-82.73329639",
+          "0.004472135955",
+          "2.236067977",
+          "0.4472135955",
+          "4.157231309",
+          "0"
+        ],
+        [
+          "30",
+          "100",
+          "0.0001",
+          "41.57231309",
+          "-59.75268691",
+          "0.01",
+          "1",
+          "1",
+          "4.157231309",
+          "0"
+        ]
+      ],
+      "title": "Absolute pressure and Boyle-law observations"
+    },
+    {
+      "rows": [
+        [
+          "1",
+          "10",
+          "0.004",
+          "249.4338785",
+          "405.3",
+          "-155.8661215",
+          "0"
+        ],
+        [
+          "2",
+          "10",
+          "0.004",
+          "249.4338785",
+          "405.3",
+          "-155.8661215",
+          "0"
+        ],
+        [
+          "3",
+          "10",
+          "0.004",
+          "249.4338785",
+          "405.3",
+          "-155.8661215",
+          "0"
+        ],
+        [
+          "4",
+          "7.071067812",
+          "0.004",
+          "352.752774",
+          "405.3",
+          "-52.54722605",
+          "0"
+        ],
+        [
+          "5",
+          "5",
+          "0.004",
+          "498.8677571",
+          "405.3",
+          "93.56775709",
+          "0"
+        ],
+        [
+          "6",
+          "7.071067812",
+          "0.004",
+          "352.752774",
+          "405.3",
+          "-52.54722605",
+          "0"
+        ],
+        [
+          "7",
+          "10",
+          "0.004",
+          "249.4338785",
+          "405.3",
+          "-155.8661215",
+          "0"
+        ],
+        [
+          "8",
+          "5",
+          "0.004",
+          "498.8677571",
+          "405.3",
+          "93.56775709",
+          "0"
+        ],
+        [
+          "9",
+          "7.071067812",
+          "0.004",
+          "352.752774",
+          "405.3",
+          "-52.54722605",
+          "0"
+        ],
+        [
+          "10",
+          "10",
+          "0.004",
+          "249.4338785",
+          "405.3",
+          "-155.8661215",
+          "0"
+        ],
+        [
+          "11",
+          "7.071067812",
+          "0.004",
+          "352.752774",
+          "405.3",
+          "-52.54722605",
+          "0"
+        ],
+        [
+          "12",
+          "5",
+          "0.004",
+          "498.8677571",
+          "405.3",
+          "93.56775709",
+          "0"
+        ],
+        [
+          "13",
+          "7.5",
+          "0.004",
+          "332.5785047",
+          "405.3",
+          "-72.72149527",
+          "0"
+        ],
+        [
+          "14",
+          "7.5",
+          "0.004",
+          "332.5785047",
+          "405.3",
+          "-72.72149527",
+          "0"
+        ],
+        [
+          "15",
+          "7.5",
+          "0.004",
+          "332.5785047",
+          "405.3",
+          "-72.72149527",
+          "0"
+        ],
+        [
+          "16",
+          "12.5",
+          "0.004",
+          "33.25785047",
+          "405.3",
+          "-372.0421495",
+          "0"
+        ],
+        [
+          "17",
+          "8.838834765",
+          "0.004",
+          "47.03370319",
+          "405.3",
+          "-358.2662968",
+          "0"
+        ],
+        [
+          "18",
+          "6.25",
+          "0.004",
+          "66.51570095",
+          "405.3",
+          "-338.7842991",
+          "0"
+        ],
+        [
+          "19",
+          "8.838834765",
+          "0.004",
+          "47.03370319",
+          "405.3",
+          "-358.2662968",
+          "0"
+        ],
+        [
+          "20",
+          "12.5",
+          "0.004",
+          "33.25785047",
+          "405.3",
+          "-372.0421495",
+          "0"
+        ],
+        [
+          "21",
+          "12.5",
+          "0.004",
+          "532.1256076",
+          "405.3",
+          "126.8256076",
+          "0"
+        ],
+        [
+          "22",
+          "5.590169944",
+          "0.004",
+          "1189.869031",
+          "405.3",
+          "784.5690311",
+          "0"
+        ],
+        [
+          "23",
+          "2.5",
+          "0.004",
+          "2660.628038",
+          "405.3",
+          "2255.328038",
+          "0"
+        ],
+        [
+          "24",
+          "5.590169944",
+          "0.004",
+          "1189.869031",
+          "405.3",
+          "784.5690311",
+          "0"
+        ],
+        [
+          "25",
+          "12.5",
+          "0.004",
+          "532.1256076",
+          "405.3",
+          "126.8256076",
+          "0"
+        ],
+        [
+          "26",
+          "2.5",
+          "0.004",
+          "166.2892524",
+          "405.3",
+          "-239.0107476",
+          "0"
+        ],
+        [
+          "27",
+          "5.590169944",
+          "0.004",
+          "74.36681444",
+          "405.3",
+          "-330.9331856",
+          "0"
+        ],
+        [
+          "28",
+          "12.5",
+          "0.004",
+          "33.25785047",
+          "405.3",
+          "-372.0421495",
+          "0"
+        ],
+        [
+          "29",
+          "5.590169944",
+          "0.004",
+          "74.36681444",
+          "405.3",
+          "-330.9331856",
+          "0"
+        ],
+        [
+          "30",
+          "2.5",
+          "0.004",
+          "166.2892524",
+          "405.3",
+          "-239.0107476",
+          "0"
+        ]
+      ],
+      "title": "Piston geometry and pressure-force balance"
+    },
+    {
+      "rows": [
+        [
+          "1",
+          "-17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "124.7169393",
+          "-17.28943896",
+          "0",
+          "Complete the work, heat and exam-style balances"
+        ],
+        [
+          "2",
+          "-17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "3",
+          "-17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "4",
+          "-17.28943896",
+          "-8.644719482",
+          "8.644719482",
+          "-8.644719482",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "5",
+          "-17.28943896",
+          "-17.28943896",
+          "17.28943896",
+          "-17.28943896",
+          "0",
+          "0",
+          "124.7169393",
+          "-17.28943896",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "6",
+          "-17.28943896",
+          "-8.644719482",
+          "8.644719482",
+          "-8.644719482",
+          "0",
+          "0",
+          "124.7169393",
+          "-17.28943896",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "7",
+          "-17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "124.7169393",
+          "-17.28943896",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ],
+        [
+          "8",
+          "17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "9",
+          "17.28943896",
+          "8.644719482",
+          "-8.644719482",
+          "8.644719482",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "10",
+          "17.28943896",
+          "17.28943896",
+          "-17.28943896",
+          "17.28943896",
+          "0",
+          "0",
+          "62.35846964",
+          "17.28943896",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "11",
+          "17.28943896",
+          "8.644719482",
+          "-8.644719482",
+          "8.644719482",
+          "0",
+          "0",
+          "62.35846964",
+          "17.28943896",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "12",
+          "17.28943896",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "62.35846964",
+          "17.28943896",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ],
+        [
+          "13",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "14",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "83.14462618",
+          "0",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "15",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "83.14462618",
+          "0",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ],
+        [
+          "16",
+          "-2.881573161",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "17",
+          "-2.881573161",
+          "-1.44078658",
+          "1.44078658",
+          "-1.44078658",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "18",
+          "-2.881573161",
+          "-2.881573161",
+          "2.881573161",
+          "-2.881573161",
+          "0",
+          "0",
+          "16.62892524",
+          "-2.881573161",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "19",
+          "-2.881573161",
+          "-1.44078658",
+          "1.44078658",
+          "-1.44078658",
+          "0",
+          "0",
+          "16.62892524",
+          "-2.881573161",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "20",
+          "-2.881573161",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "16.62892524",
+          "-2.881573161",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ],
+        [
+          "21",
+          "-107.0528909",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "22",
+          "-107.0528909",
+          "-53.52644544",
+          "53.52644544",
+          "-53.52644544",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "23",
+          "-107.0528909",
+          "-107.0528909",
+          "107.0528909",
+          "-107.0528909",
+          "0",
+          "0",
+          "665.1570095",
+          "-107.0528909",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "24",
+          "-107.0528909",
+          "-53.52644544",
+          "53.52644544",
+          "-53.52644544",
+          "0",
+          "0",
+          "665.1570095",
+          "-107.0528909",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "25",
+          "-107.0528909",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "665.1570095",
+          "-107.0528909",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ],
+        [
+          "26",
+          "6.69080568",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Read the sealed preparation and physical volume scale"
+        ],
+        [
+          "27",
+          "6.69080568",
+          "3.34540284",
+          "-3.34540284",
+          "3.34540284",
+          "0",
+          "0",
+          "Pending 120 s",
+          "Pending 120 s",
+          "Pending 180 s",
+          "Move the piston along the isothermal path"
+        ],
+        [
+          "28",
+          "6.69080568",
+          "6.69080568",
+          "-6.69080568",
+          "6.69080568",
+          "0",
+          "0",
+          "8.314462618",
+          "6.69080568",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "29",
+          "6.69080568",
+          "3.34540284",
+          "-3.34540284",
+          "3.34540284",
+          "0",
+          "0",
+          "8.314462618",
+          "6.69080568",
+          "Pending 180 s",
+          "Return along the same isotherm"
+        ],
+        [
+          "30",
+          "6.69080568",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "8.314462618",
+          "6.69080568",
+          "0",
+          "Compare inverse volume, pressure and the P–V product"
+        ]
+      ],
+      "title": "Signed work, heat and released stage evidence"
+    }
+  ],
+  "workings": [
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "62.35846963615 − 101.325 = -38.96653036 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 400 = 0.0025 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "62.35846963615 × 400 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "400 / 400 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "62.35846963615 / 62.35846963615 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "400 / 40 = 10 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 62.35846963615 × 0.004 = 249.4338785 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -38.96653036385 × 0.004 = -155.8661215 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "249.4338785446 − 405.3 − (-155.8661214554) = 2.842170943e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(400 / 400) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "124.7169392723 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-17.28943896493 = -17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "62.35846963615 − 101.325 = -38.96653036 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 400 = 0.0025 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "62.35846963615 × 400 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "400 / 400 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "62.35846963615 / 62.35846963615 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "400 / 40 = 10 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 62.35846963615 × 0.004 = 249.4338785 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -38.96653036385 × 0.004 = -155.8661215 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "249.4338785446 − 405.3 − (-155.8661214554) = 2.842170943e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(400 / 400) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "62.35846963615 − 101.325 = -38.96653036 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 400 = 0.0025 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "62.35846963615 × 400 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "400 / 400 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "62.35846963615 / 62.35846963615 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "400 / 40 = 10 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 62.35846963615 × 0.004 = 249.4338785 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -38.96653036385 × 0.004 = -155.8661215 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "249.4338785446 − 405.3 − (-155.8661214554) = 2.842170943e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(400 / 400) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "282.8427124746 × 10⁻⁶ = 0.0002828427125 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002828427124746) = 88.18819349 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "88.18819348827 − 101.325 = -13.13680651 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 282.8427124746 = 0.003535533906 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "88.18819348827 × 282.8427124746 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "282.8427124746 / 400 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "88.18819348827 / 62.35846963615 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "282.8427124746 / 40 = 7.071067812 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 88.18819348827 × 0.004 = 352.752774 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -13.13680651173 × 0.004 = -52.54722605 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "352.7527739531 − 405.3 − (-52.54722604691) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(282.8427124746 / 400) = -8.644719482 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-8.644719482466) = 8.644719482 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-8.644719482466) = -8.644719482 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-8.644719482466) + (-8.644719482466) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "124.7169392723 − 101.325 = 23.39193927 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 200 = 0.005 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "124.7169392723 × 200 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "200 / 400 = 0.5 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "124.7169392723 / 62.35846963615 = 2 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "200 / 40 = 5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 124.7169392723 × 0.004 = 498.8677571 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 23.3919392723 × 0.004 = 93.56775709 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "498.8677570892 − 405.3 − (93.56775708919) = 5.684341886e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-17.28943896493) = 17.28943896 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-17.28943896493) = -17.28943896 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-17.28943896493) + (-17.28943896493) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "124.7169392723 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-17.28943896493 = -17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "282.8427124746 × 10⁻⁶ = 0.0002828427125 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002828427124746) = 88.18819349 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "88.18819348827 − 101.325 = -13.13680651 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 282.8427124746 = 0.003535533906 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "88.18819348827 × 282.8427124746 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "282.8427124746 / 400 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "88.18819348827 / 62.35846963615 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "282.8427124746 / 40 = 7.071067812 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 88.18819348827 × 0.004 = 352.752774 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -13.13680651173 × 0.004 = -52.54722605 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "352.7527739531 − 405.3 − (-52.54722604691) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(282.8427124746 / 400) = -8.644719482 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-8.644719482466) = 8.644719482 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-8.644719482466) = -8.644719482 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-8.644719482466) + (-8.644719482466) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "124.7169392723 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-17.28943896493 = -17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "62.35846963615 × 400 / 200 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "62.35846963615 − 101.325 = -38.96653036 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 400 = 0.0025 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "62.35846963615 × 400 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "400 / 400 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "62.35846963615 / 62.35846963615 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "400 / 40 = 10 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 62.35846963615 × 0.004 = 249.4338785 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -38.96653036385 × 0.004 = -155.8661215 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "249.4338785446 − 405.3 − (-155.8661214554) = 2.842170943e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(200 / 400) = -17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(400 / 400) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "124.7169392723 = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-17.28943896493 = -17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "124.7169392723 × 200 / 400 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "124.7169392723 − 101.325 = 23.39193927 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 200 = 0.005 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "124.7169392723 × 200 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "200 / 200 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "124.7169392723 / 124.7169392723 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "200 / 40 = 5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 124.7169392723 × 0.004 = 498.8677571 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 23.3919392723 × 0.004 = 93.56775709 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "498.8677570892 − 405.3 − (93.56775708919) = 5.684341886e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(200 / 200) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "282.8427124746 × 10⁻⁶ = 0.0002828427125 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "124.7169392723 × 200 / 400 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002828427124746) = 88.18819349 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "88.18819348827 − 101.325 = -13.13680651 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 282.8427124746 = 0.003535533906 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "88.18819348827 × 282.8427124746 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "282.8427124746 / 200 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "88.18819348827 / 124.7169392723 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "282.8427124746 / 40 = 7.071067812 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 88.18819348827 × 0.004 = 352.752774 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -13.13680651173 × 0.004 = -52.54722605 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "352.7527739531 − 405.3 − (-52.54722604691) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(282.8427124746 / 200) = 8.644719482 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(8.644719482466) = -8.644719482 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (8.644719482466) = 8.644719482 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (8.644719482466) + (8.644719482466) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "124.7169392723 × 200 / 400 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "62.35846963615 − 101.325 = -38.96653036 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 400 = 0.0025 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "62.35846963615 × 400 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "400 / 200 = 2 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "62.35846963615 / 124.7169392723 = 0.5 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "400 / 40 = 10 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 62.35846963615 × 0.004 = 249.4338785 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -38.96653036385 × 0.004 = -155.8661215 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "249.4338785446 − 405.3 − (-155.8661214554) = 2.842170943e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(17.28943896493) = -17.28943896 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (17.28943896493) = 17.28943896 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (17.28943896493) + (17.28943896493) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "62.35846963615 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "17.28943896493 = 17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "282.8427124746 × 10⁻⁶ = 0.0002828427125 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "124.7169392723 × 200 / 400 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002828427124746) = 88.18819349 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "88.18819348827 − 101.325 = -13.13680651 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 282.8427124746 = 0.003535533906 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "88.18819348827 × 282.8427124746 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "282.8427124746 / 200 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "88.18819348827 / 124.7169392723 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "282.8427124746 / 40 = 7.071067812 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 88.18819348827 × 0.004 = 352.752774 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -13.13680651173 × 0.004 = -52.54722605 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "352.7527739531 − 405.3 − (-52.54722604691) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(282.8427124746 / 200) = 8.644719482 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(8.644719482466) = -8.644719482 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (8.644719482466) = 8.644719482 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (8.644719482466) + (8.644719482466) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "62.35846963615 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "17.28943896493 = 17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "400 × 10⁻⁶ = 0.0004 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "200 × 10⁻⁶ = 0.0002 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0004) = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "124.7169392723 × 200 / 400 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0002) = 124.7169393 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "124.7169392723 − 101.325 = 23.39193927 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 200 = 0.005 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "124.7169392723 × 200 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "200 / 200 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "124.7169392723 / 124.7169392723 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "200 / 40 = 5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 124.7169392723 × 0.004 = 498.8677571 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 23.3919392723 × 0.004 = 93.56775709 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "498.8677570892 − 405.3 − (93.56775708919) = 5.684341886e-14 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(400 / 200) = 17.28943896 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(200 / 200) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "62.35846963615 = 62.35846964 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "17.28943896493 = 17.28943896 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "83.14462618153 × 300 / 300 = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "83.14462618153 − 101.325 = -18.18037382 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 300 = 0.003333333333 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "83.14462618153 × 300 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = -3.552713679e-15 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "300 / 300 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "83.14462618153 / 83.14462618153 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "300 / 40 = 7.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 83.14462618153 × 0.004 = 332.5785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -18.18037381847 × 0.004 = -72.72149527 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "332.5785047261 − 405.3 − (-72.72149527387) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "83.14462618153 × 300 / 300 = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "83.14462618153 − 101.325 = -18.18037382 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 300 = 0.003333333333 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "83.14462618153 × 300 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = -3.552713679e-15 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "300 / 300 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "83.14462618153 / 83.14462618153 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "300 / 40 = 7.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 83.14462618153 × 0.004 = 332.5785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -18.18037381847 × 0.004 = -72.72149527 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "332.5785047261 − 405.3 − (-72.72149527387) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "83.14462618153 = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "0 = 0 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "300 × 10⁻⁶ = 0.0003 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.01 × 8.31446261815324 × 300 = 24.94338785 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "83.14462618153 × 300 / 300 = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "24.94338785446 / (1000 × 0.0003) = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "83.14462618153 − 101.325 = -18.18037382 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 300 = 0.003333333333 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "83.14462618153 × 300 / 1000 = 24.94338785 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "24.94338785446 − 24.94338785446 = -3.552713679e-15 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "300 / 300 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "83.14462618153 / 83.14462618153 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "300 / 40 = 7.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 83.14462618153 × 0.004 = 332.5785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -18.18037381847 × 0.004 = -72.72149527 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "332.5785047261 − 405.3 − (-72.72149527387) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "24.94338785446 × ln(300 / 300) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "300 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "83.14462618153 = 83.14462618 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "0 = 0 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "8.314462618153 × 500 / 250 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "8.314462618153 − 101.325 = -93.01053738 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 500 = 0.002 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "8.314462618153 × 500 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "500 / 500 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "8.314462618153 / 8.314462618153 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "500 / 40 = 12.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 8.314462618153 × 0.004 = 33.25785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -93.01053738185 × 0.004 = -372.0421495 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "33.25785047261 − 405.3 − (-372.0421495274) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(500 / 500) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "353.5533905933 × 10⁻⁶ = 0.0003535533906 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "8.314462618153 × 500 / 250 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0003535533905933) = 11.7584258 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "11.75842579844 − 101.325 = -89.5665742 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 353.5533905933 = 0.002828427125 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "11.75842579844 × 353.5533905933 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "353.5533905933 / 500 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "11.75842579844 / 8.314462618153 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "353.5533905933 / 40 = 8.838834765 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 11.75842579844 × 0.004 = 47.03370319 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -89.56657420156 × 0.004 = -358.2662968 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "47.03370319375 − 405.3 − (-358.2662968063) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(353.5533905933 / 500) = -1.44078658 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-1.440786580411) = 1.44078658 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-1.440786580411) = -1.44078658 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-1.440786580411) + (-1.440786580411) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "8.314462618153 × 500 / 250 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "16.62892523631 − 101.325 = -84.69607476 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 250 = 0.004 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "16.62892523631 × 250 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "250 / 500 = 0.5 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "16.62892523631 / 8.314462618153 = 2 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "250 / 40 = 6.25 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 16.62892523631 × 0.004 = 66.51570095 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -84.69607476369 × 0.004 = -338.7842991 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "66.51570094523 − 405.3 − (-338.7842990548) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-2.881573160822) = 2.881573161 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-2.881573160822) = -2.881573161 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-2.881573160822) + (-2.881573160822) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "16.62892523631 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-2.881573160822 = -2.881573161 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "353.5533905933 × 10⁻⁶ = 0.0003535533906 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "8.314462618153 × 500 / 250 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0003535533905933) = 11.7584258 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "11.75842579844 − 101.325 = -89.5665742 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 353.5533905933 = 0.002828427125 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "11.75842579844 × 353.5533905933 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "353.5533905933 / 500 = 0.7071067812 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "11.75842579844 / 8.314462618153 = 1.414213562 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "353.5533905933 / 40 = 8.838834765 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 11.75842579844 × 0.004 = 47.03370319 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -89.56657420156 × 0.004 = -358.2662968 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "47.03370319375 − 405.3 − (-358.2662968063) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(353.5533905933 / 500) = -1.44078658 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-1.440786580411) = 1.44078658 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-1.440786580411) = -1.44078658 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-1.440786580411) + (-1.440786580411) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "16.62892523631 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-2.881573160822 = -2.881573161 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "250 × 10⁻⁶ = 0.00025 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00025) = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "8.314462618153 × 500 / 250 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "8.314462618153 − 101.325 = -93.01053738 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 500 = 0.002 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "8.314462618153 × 500 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "500 / 500 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "8.314462618153 / 8.314462618153 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "500 / 40 = 12.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 8.314462618153 × 0.004 = 33.25785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -93.01053738185 × 0.004 = -372.0421495 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "33.25785047261 − 405.3 − (-372.0421495274) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(250 / 500) = -2.881573161 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(500 / 500) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "16.62892523631 = 16.62892524 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-2.881573160822 = -2.881573161 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.02 × 8.31446261815324 × 400 = 66.51570095 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "133.0314018905 × 500 / 100 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "133.0314018905 − 101.325 = 31.70640189 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 500 = 0.002 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "133.0314018905 × 500 / 1000 = 66.51570095 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "66.51570094523 − 66.51570094523 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "500 / 500 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "133.0314018905 / 133.0314018905 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "500 / 40 = 12.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 133.0314018905 × 0.004 = 532.1256076 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 31.70640189045 × 0.004 = 126.8256076 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "532.1256075618 − 405.3 − (126.8256075618) = 1.136868377e-13 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "66.51570094523 × ln(500 / 500) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "400 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "223.60679775 × 10⁻⁶ = 0.0002236067977 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.02 × 8.31446261815324 × 400 = 66.51570095 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "133.0314018905 × 500 / 100 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.00022360679775) = 297.4672578 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "297.4672577691 − 101.325 = 196.1422578 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 223.60679775 = 0.004472135955 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "297.4672577691 × 223.60679775 / 1000 = 66.51570095 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "66.51570094523 − 66.51570094523 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "223.60679775 / 500 = 0.4472135955 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "297.4672577691 / 133.0314018905 = 2.236067977 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "223.60679775 / 40 = 5.590169944 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 297.4672577691 × 0.004 = 1189.869031 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 196.1422577691 × 0.004 = 784.5690311 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "1189.869031077 − 405.3 − (784.5690310766) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "66.51570094523 × ln(223.60679775 / 500) = -53.52644544 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-53.52644543669) = 53.52644544 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "400 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-53.52644543669) = -53.52644544 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-53.52644543669) + (-53.52644543669) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.02 × 8.31446261815324 × 400 = 66.51570095 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "133.0314018905 × 500 / 100 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "665.1570094523 − 101.325 = 563.8320095 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 100 = 0.01 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "665.1570094523 × 100 / 1000 = 66.51570095 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "66.51570094523 − 66.51570094523 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "100 / 500 = 0.2 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "665.1570094523 / 133.0314018905 = 5 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "100 / 40 = 2.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 665.1570094523 × 0.004 = 2660.628038 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 563.8320094523 × 0.004 = 2255.328038 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "2660.628037809 − 405.3 − (2255.328037809) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-107.0528908734) = 107.0528909 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "400 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-107.0528908734) = -107.0528909 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-107.0528908734) + (-107.0528908734) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "665.1570094523 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-107.0528908734 = -107.0528909 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "223.60679775 × 10⁻⁶ = 0.0002236067977 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.02 × 8.31446261815324 × 400 = 66.51570095 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "133.0314018905 × 500 / 100 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.00022360679775) = 297.4672578 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "297.4672577691 − 101.325 = 196.1422578 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 223.60679775 = 0.004472135955 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "297.4672577691 × 223.60679775 / 1000 = 66.51570095 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "66.51570094523 − 66.51570094523 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "223.60679775 / 500 = 0.4472135955 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "297.4672577691 / 133.0314018905 = 2.236067977 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "223.60679775 / 40 = 5.590169944 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 297.4672577691 × 0.004 = 1189.869031 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 196.1422577691 × 0.004 = 784.5690311 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "1189.869031077 − 405.3 − (784.5690310766) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "66.51570094523 × ln(223.60679775 / 500) = -53.52644544 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(-53.52644543669) = 53.52644544 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "400 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (-53.52644543669) = -53.52644544 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (-53.52644543669) + (-53.52644543669) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "665.1570094523 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-107.0528908734 = -107.0528909 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.02 × 8.31446261815324 × 400 = 66.51570095 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0001) = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "133.0314018905 × 500 / 100 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "66.51570094523 / (1000 × 0.0005) = 133.0314019 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "133.0314018905 − 101.325 = 31.70640189 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 500 = 0.002 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "133.0314018905 × 500 / 1000 = 66.51570095 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "66.51570094523 − 66.51570094523 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "500 / 500 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "133.0314018905 / 133.0314018905 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "500 / 40 = 12.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 133.0314018905 × 0.004 = 532.1256076 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × 31.70640189045 × 0.004 = 126.8256076 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "532.1256075618 − 405.3 − (126.8256075618) = 1.136868377e-13 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "66.51570094523 × ln(100 / 500) = -107.0528909 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "66.51570094523 × ln(500 / 500) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "400 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "665.1570094523 = 665.1570095 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "-107.0528908734 = -107.0528909 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "41.57231309077 × 100 / 500 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "41.57231309077 − 101.325 = -59.75268691 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 100 = 0.01 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "41.57231309077 × 100 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "100 / 100 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "41.57231309077 / 41.57231309077 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "100 / 40 = 2.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 41.57231309077 × 0.004 = 166.2892524 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -59.75268690923 × 0.004 = -239.0107476 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "166.2892523631 − 405.3 − (-239.0107476369) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(100 / 100) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "223.60679775 × 10⁻⁶ = 0.0002236067977 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "41.57231309077 × 100 / 500 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00022360679775) = 18.59170361 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "18.59170361057 − 101.325 = -82.73329639 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 223.60679775 = 0.004472135955 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "18.59170361057 × 223.60679775 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "223.60679775 / 100 = 2.236067977 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "18.59170361057 / 41.57231309077 = 0.4472135955 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "223.60679775 / 40 = 5.590169944 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 18.59170361057 × 0.004 = 74.36681444 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -82.73329638943 × 0.004 = -330.9331856 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "74.36681444229 − 405.3 − (-330.9331855577) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(223.60679775 / 100) = 3.34540284 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(3.345402839793) = -3.34540284 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (3.345402839793) = 3.34540284 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (3.345402839793) + (3.345402839793) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "Wait until 120 teaching seconds = Pending stage completion"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "41.57231309077 × 100 / 500 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "8.314462618153 − 101.325 = -93.01053738 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 500 = 0.002 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "8.314462618153 × 500 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "500 / 100 = 5 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "8.314462618153 / 41.57231309077 = 0.2 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "500 / 40 = 12.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 8.314462618153 × 0.004 = 33.25785047 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -93.01053738185 × 0.004 = -372.0421495 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "33.25785047261 − 405.3 − (-372.0421495274) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(6.690805679586) = -6.69080568 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (6.690805679586) = 6.69080568 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (6.690805679586) + (6.690805679586) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "8.314462618153 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "6.690805679586 = 6.69080568 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "223.60679775 × 10⁻⁶ = 0.0002236067977 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "41.57231309077 × 100 / 500 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.00022360679775) = 18.59170361 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "18.59170361057 − 101.325 = -82.73329639 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 223.60679775 = 0.004472135955 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "18.59170361057 × 223.60679775 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "223.60679775 / 100 = 2.236067977 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "18.59170361057 / 41.57231309077 = 0.4472135955 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "223.60679775 / 40 = 5.590169944 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 18.59170361057 × 0.004 = 74.36681444 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -82.73329638943 × 0.004 = -330.9331856 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "74.36681444229 − 405.3 − (-330.9331855577) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(223.60679775 / 100) = 3.34540284 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(3.345402839793) = -3.34540284 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (3.345402839793) = 3.34540284 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (3.345402839793) + (3.345402839793) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "8.314462618153 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "6.690805679586 = 6.69080568 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Wait until 180 teaching seconds = Pending stage completion"
+      }
+    ],
+    [
+      {
+        "formula": "V0,SI = V0,mL × 10⁻⁶",
+        "title": "Initial volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "Vt,SI = Vt,mL × 10⁻⁶",
+        "title": "Target volume in SI",
+        "working": "500 × 10⁻⁶ = 0.0005 m³"
+      },
+      {
+        "formula": "VSI = VmL × 10⁻⁶",
+        "title": "Current volume in SI",
+        "working": "100 × 10⁻⁶ = 0.0001 m³"
+      },
+      {
+        "formula": "K = nRT",
+        "title": "Fixed isothermal product",
+        "working": "0.002 × 8.31446261815324 × 250 = 4.157231309 J"
+      },
+      {
+        "formula": "P0 = nRT/(1000V0,SI)",
+        "title": "Initial absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pt = nRT/(1000Vt,SI)",
+        "title": "Predicted target absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0005) = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Pt = P0V0/Vt",
+        "title": "Boyle-law target cross-check",
+        "working": "41.57231309077 × 100 / 500 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "P = nRT/(1000VSI)",
+        "title": "Current absolute pressure",
+        "working": "4.157231309077 / (1000 × 0.0001) = 41.57231309 kPa absolute"
+      },
+      {
+        "formula": "Pgauge = P − Pambient",
+        "title": "Current gauge pressure",
+        "working": "41.57231309077 − 101.325 = -59.75268691 kPa gauge"
+      },
+      {
+        "formula": "1/V = 1/VmL",
+        "title": "Inverse volume",
+        "working": "1 / 100 = 0.01 mL⁻¹"
+      },
+      {
+        "formula": "PV = PkPa × VmL / 1000",
+        "title": "Current pressure-volume product",
+        "working": "41.57231309077 × 100 / 1000 = 4.157231309 J"
+      },
+      {
+        "formula": "εPV = PV − nRT",
+        "title": "Pressure-volume residual",
+        "working": "4.157231309077 − 4.157231309077 = 0 J"
+      },
+      {
+        "formula": "rV = V/V0",
+        "title": "Volume ratio",
+        "working": "100 / 100 = 1 (dimensionless)"
+      },
+      {
+        "formula": "rP = P/P0",
+        "title": "Pressure ratio",
+        "working": "41.57231309077 / 41.57231309077 = 1 (dimensionless)"
+      },
+      {
+        "formula": "h = VmL/Acm²",
+        "title": "Piston gas height",
+        "working": "100 / 40 = 2.5 cm"
+      },
+      {
+        "formula": "ASI = Acm² × 10⁻⁴",
+        "title": "Bore area in SI",
+        "working": "40 × 10⁻⁴ = 0.004 m²"
+      },
+      {
+        "formula": "Fgas = 1000PkPa ASI",
+        "title": "Gas pressure force upward",
+        "working": "1000 × 41.57231309077 × 0.004 = 166.2892524 N"
+      },
+      {
+        "formula": "Fambient = 1000Pambient,kPa ASI",
+        "title": "Ambient pressure force downward",
+        "working": "1000 × 101.325 × 0.004 = 405.3 N"
+      },
+      {
+        "formula": "Factuator,down = 1000Pgauge,kPa ASI",
+        "title": "Signed actuator force downward",
+        "working": "1000 × -59.75268690923 × 0.004 = -239.0107476 N"
+      },
+      {
+        "formula": "εF = Fgas − Fambient − Factuator,down",
+        "title": "Pressure-force balance residual",
+        "working": "166.2892523631 − 405.3 − (-239.0107476369) = 0 N"
+      },
+      {
+        "formula": "Wt,by = nRT ln(Vt/V0)",
+        "title": "Predicted target work by gas",
+        "working": "4.157231309077 × ln(500 / 100) = 6.69080568 J"
+      },
+      {
+        "formula": "Wby = nRT ln(V/V0)",
+        "title": "Cumulative work by gas",
+        "working": "4.157231309077 × ln(100 / 100) = 0 J"
+      },
+      {
+        "formula": "Won = −Wby",
+        "title": "Cumulative work on gas",
+        "working": "−(0) = 0 J"
+      },
+      {
+        "formula": "ΔU = 0 for fixed-T ideal gas",
+        "title": "Internal energy change",
+        "working": "250 K remains fixed = 0 J"
+      },
+      {
+        "formula": "Qinto = ΔU + Wby",
+        "title": "Cumulative heat into gas",
+        "working": "0 + (0) = 0 J"
+      },
+      {
+        "formula": "εU = ΔU − Qinto + Wby",
+        "title": "First-law residual",
+        "working": "0 − (0) + (0) = 0 J"
+      },
+      {
+        "formula": "Pt,released = Pt after forward stroke",
+        "title": "Released target pressure",
+        "working": "8.314462618153 = 8.314462618 kPa absolute"
+      },
+      {
+        "formula": "Wt,released = Wt after forward stroke",
+        "title": "Released target work by gas",
+        "working": "6.690805679586 = 6.69080568 J"
+      },
+      {
+        "formula": "Wcycle = 0 after return along same path",
+        "title": "Released net cycle work",
+        "working": "Forward and return signed areas cancel = 0 J"
+      }
+    ]
+  ]
+}

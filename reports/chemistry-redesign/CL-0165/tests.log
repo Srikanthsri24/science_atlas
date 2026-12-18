@@ -1,0 +1,38 @@
+✔ 500 varied calibrations agree with independently summed normal equations and inverse estimates (20.915205ms)
+✔ blank correction cancels a common optical background while preserving raw transmission attenuation (0.435463ms)
+✔ independent Beer-Lambert transmission squares when the model optical path doubles (0.285867ms)
+✔ out-of-range180 sample becomes supported after twofold dilution without losing original concentration (0.613721ms)
+✔ zero analyte remains a supported zero rather than pending or unsupported (1.139566ms)
+✔ curvature can retain high R squared while producing structured residuals and concentration bias (0.671497ms)
+✔ deterministic offsets repeat exactly and do not become simulated random uncertainty (2.037964ms)
+✔ every standard acquisition is gated at its own instant and the rack is settled for each reading (2.598658ms)
+✔ beam motion is gated during rack transport and final unknown is aligned before its evidence release (1.323008ms)
+✔ pending substitutions do not disclose future numeric fit or unknown readings (1.380704ms)
+✔ residual graph stays empty before fit and acquires all six residuals at135 (0.361039ms)
+✔ portrait optical geometry preserves concentrations and common path scale (0.479914ms)
+✔ thirty legacy records survive fallback without mutation and current valid record takes precedence (2.709394ms)
+✔ export escapes writing and gates pending substitutions while retaining numerical released workings (3.549054ms)
+✔ invalid preparation and malformed notebook cannot fabricate released evidence (1.014058ms)
+✔ each scheduled standard is centred in the fixed optical slot at reading time (8.087986ms)
+✔ rack motion gates beam between cuvettes and settles unknown before reading (1.06449ms)
+✔ portrait keeps concentration and path scale intact; graph coordinates decode to standard values (1.240892ms)
+✔ record snapshots are independent, capped at30, and preserve all six standard readings per trial (12.828193ms)
+✔ pending evidence and unsupported extrapolation remain distinct from a valid zero result (1.409991ms)
+✔ report escapes writing and embedded JSON while retaining complete formulas and observations (1.888041ms)
+✔ six standards recover hand-derived slope and unknown, with correct dilution volumes (2.452154ms)
+✔ background cancels in log transmission ratios while path scales calibration sensitivity (0.575131ms)
+✔ dilution moves an out-of-range unknown into standards without changing recovered original amount concentration (0.561786ms)
+✔ readings and unknown evidence release at their stated times only (1.04668ms)
+✔ curvature creates systematic residuals and unknown bias despite high R squared (0.71799ms)
+✔ independent normal equations, residual variance, and inverse fit agree for perturbed standards (0.608841ms)
+✔ zero analyte is a valid zero; flat response is not invertible and constant response has undefined R squared (0.834707ms)
+✔ entire allowed input grid stays finite, optical intensities positive, and rack remains within prepared positions (29.163944ms)
+✔ finite validation rejects coercion and invalid pairs without mutating input (2.2363ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 801.749813

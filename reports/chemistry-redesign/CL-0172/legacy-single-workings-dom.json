@@ -1,0 +1,327 @@
+[
+  {
+    "trial": 1,
+    "work": [
+      {
+        "code": "63.546 + 15.999 = 79.545 g mol−1",
+        "formula": "M(CuO) = sum of chosen atomic masses",
+        "key": "oxideMolarMass",
+        "result": "79.545",
+        "status": "value",
+        "unit": "g mol−1"
+      },
+      {
+        "code": "0.5/79.545 = 0.00628575020429 mol",
+        "formula": "noxide,0 = moxide,0/Moxide",
+        "key": "oxideInitial",
+        "result": "0.006285750204286881",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.01 × 0.5 = 0.005 mol",
+        "formula": "ngas,delivered = ngas,0 fdelivery",
+        "key": "gasDelivered",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.01 − 0.005 = 0.005 mol",
+        "formula": "ngas,stock = ngas,0 − ngas,delivered",
+        "key": "gasStock",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "min(0.00628575020429/1, 0.01/1) = 0.00628575020429 mol reaction",
+        "formula": "ξcapacity = min(noxide,0/a, ngas,0/b)",
+        "key": "capacity",
+        "result": "0.006285750204286881",
+        "status": "value",
+        "unit": "mol reaction"
+      },
+      {
+        "code": "min(0.00628575020429/1, 0.005/1) = 0.005 mol reaction",
+        "formula": "ξdelivered = min(noxide,0/a, ngas,delivered/b)",
+        "key": "deliveredCapacity",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol reaction"
+      },
+      {
+        "code": "1 × 1 × 0.00628575020429 = 0.00628575020429 mol reaction",
+        "formula": "ξend = enabled × chosen conversion × ξcapacity",
+        "key": "endExtent",
+        "result": "0.006285750204286881",
+        "status": "value",
+        "unit": "mol reaction"
+      },
+      {
+        "code": "1 × 1 × 0.005 = 0.005 mol reaction",
+        "formula": "ξ = enabled × chosen conversion × ξdelivered",
+        "key": "extent",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol reaction"
+      },
+      {
+        "code": "1 × 0.005 = 0.005 mol",
+        "formula": "noxide,consumed = aξ",
+        "key": "oxideConsumed",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.00628575020429 − 0.005 = 0.00128575020429 mol",
+        "formula": "noxide,remaining = noxide,0 − aξ",
+        "key": "oxideRemaining",
+        "result": "0.0012857502042868812",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "1 × 0.005 = 0.005 mol",
+        "formula": "ngas,consumed = bξ",
+        "key": "gasConsumed",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.005 − 0.005 = 0 mol",
+        "formula": "ngas,unreacted = ngas,delivered − bξ",
+        "key": "gasRemaining",
+        "result": "0",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "1 × 0.005 = 0.005 mol",
+        "formula": "nmetal = cξ",
+        "key": "metalAmount",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.005 × 63.546 = 0.31773 g",
+        "formula": "mmetal = nmetal Mmetal",
+        "key": "metalMass",
+        "result": "0.31773",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "1 × 0.005 = 0.005 mol",
+        "formula": "nproduct = dξ",
+        "key": "productAmount",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.005 × 18.015 = 0.090075 g",
+        "formula": "mproduct = nproduct Mproduct",
+        "key": "productMass",
+        "result": "0.090075",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.005 × 0.8 × 0 = 0 mol",
+        "formula": "nproduct,collected = nproduct fcollection fstage",
+        "key": "collected",
+        "result": "0",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.005 − 0 = 0.005 mol",
+        "formula": "nproduct,uncollected = nproduct − nproduct,collected",
+        "key": "uncollected",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol"
+      },
+      {
+        "code": "0.102275 + 0.31773 = 0.420005 g",
+        "formula": "mboat contents = remaining oxide + formed metal",
+        "key": "boatMass",
+        "result": "0.42000499999999996",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.5 − 0.420005 = 0.079995 g",
+        "formula": "Δmboat contents = initial oxide mass − current dry contents",
+        "key": "boatLoss",
+        "result": "0.07999500000000004",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "1 × 0.005 = 0.005 mol O atoms",
+        "formula": "nO,from oxide = oxygen atoms per oxide × noxide,consumed",
+        "key": "oxygenTransferred",
+        "result": "0.005",
+        "status": "value",
+        "unit": "mol O atoms"
+      },
+      {
+        "code": "Await released final model observations before substitution. = Pending final model observation",
+        "formula": "ξinferred = Δmboat/(oxygen coefficient × MO), when supported and final",
+        "key": "inferredExtent",
+        "result": "pending",
+        "status": "pending",
+        "unit": "mol reaction"
+      },
+      {
+        "code": "0.005 × 2 = 0.01 mol atoms",
+        "formula": "ndonor atoms transformed = ngas,consumed × donor atoms per molecule",
+        "key": "donorAtoms",
+        "result": "0.01",
+        "status": "value",
+        "unit": "mol atoms"
+      },
+      {
+        "code": "0.01 × (1 − 0) = 0.01 mol electrons",
+        "formula": "n(e⁻ lost) = ndonor atoms × (OSafter−OSbefore)",
+        "key": "oxidationElectrons",
+        "result": "0.01",
+        "status": "value",
+        "unit": "mol electrons"
+      },
+      {
+        "code": "0.005 × 2 = 0.01 mol electrons",
+        "formula": "n(e⁻ gained) = nmetal × OSmetal,before",
+        "key": "reductionElectrons",
+        "result": "0.01",
+        "status": "value",
+        "unit": "mol electrons"
+      },
+      {
+        "code": "2 × 0.005 = 0.01 mol electrons",
+        "formula": "n(e⁻ equivalent) = electrons per balanced reaction × ξ",
+        "key": "electronAmount",
+        "result": "0.01",
+        "status": "value",
+        "unit": "mol electrons"
+      },
+      {
+        "code": "0.01 − 0.01 = 0 mol electrons",
+        "formula": "Δn(e⁻) = n(e⁻ lost) − n(e⁻ gained)",
+        "key": "electronResidual",
+        "result": "0",
+        "status": "value",
+        "unit": "mol electrons"
+      },
+      {
+        "code": "96485.33212331001 × 0.01 = 964.853321233 C",
+        "formula": "Qequiv = F n(e⁻); formal equivalent, not a measured current",
+        "key": "equivalentCharge",
+        "result": "964.8533212331001",
+        "status": "value",
+        "unit": "C"
+      },
+      {
+        "code": "0.01 × 8.31446261815324 × 298.15/100000 × 1000000 = 247.89570296 mL",
+        "formula": "Vgas,0,reference = ngas,0 RT/P ×10⁶",
+        "key": "initialGasVolume",
+        "result": "247.8957029602388",
+        "status": "value",
+        "unit": "mL"
+      },
+      {
+        "code": "0.005 × 8.31446261815324 × 298.15/100000 × 1000000 = 123.94785148 mL",
+        "formula": "Vgas,stock,reference = ngas,stock RT/P ×10⁶",
+        "key": "remainingGasVolume",
+        "result": "123.9478514801194",
+        "status": "value",
+        "unit": "mL"
+      },
+      {
+        "code": "0.5 + 0.01 × 2.016 = 0.52016 g",
+        "formula": "minitial = moxide,0 + ngas,0 Mgas",
+        "key": "initialMass",
+        "result": "0.52016",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.102275 + 0.31773 + 0.01008 + 0 + 0.090075 + 0 = 0.52016 g",
+        "formula": "maccounted = sum of all chemical compartment masses",
+        "key": "massAccount",
+        "result": "0.52016",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.52016 − 0.52016 = 0 g",
+        "formula": "Δm = maccounted − minitial",
+        "key": "massResidual",
+        "result": "0",
+        "status": "value",
+        "unit": "g"
+      },
+      {
+        "code": "0.005/0.00628575020429 = 0.79545 (dimensionless)",
+        "formula": "Xoxide = noxide,consumed/noxide,0",
+        "key": "oxideConversion",
+        "result": "0.7954500000000001",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.005/0.01 = 0.5 (dimensionless)",
+        "formula": "Xgas = ngas,consumed/ngas,0",
+        "key": "gasConversion",
+        "result": "0.5",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0/0.005 = 0 (dimensionless)",
+        "formula": "Rproduct = nproduct,collected/nproduct",
+        "key": "productRecovery",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.00128575020429 × 1 + 0.005 × 1 + 0.005 × 0 + 0 × 0 + 0.005 × 0 + 0 × 0 = 0.00628575020429 mol atoms",
+        "formula": "n(Cu)accounted = sum over all compartments",
+        "key": "atom-Cu",
+        "result": "0.006285750204286881",
+        "status": "value",
+        "unit": "mol atoms"
+      },
+      {
+        "code": "0.00128575020429 × 1 + 0.005 × 0 + 0.005 × 0 + 0 × 0 + 0.005 × 1 + 0 × 1 = 0.00628575020429 mol atoms",
+        "formula": "n(O)accounted = sum over all compartments",
+        "key": "atom-O",
+        "result": "0.006285750204286881",
+        "status": "value",
+        "unit": "mol atoms"
+      },
+      {
+        "code": "0.00128575020429 × 0 + 0.005 × 0 + 0.005 × 2 + 0 × 2 + 0.005 × 2 + 0 × 2 = 0.02 mol atoms",
+        "formula": "n(H)accounted = sum over all compartments",
+        "key": "atom-H",
+        "result": "0.02",
+        "status": "value",
+        "unit": "mol atoms"
+      },
+      {
+        "code": "Await released final model observations before substitution. = Pending final model observation",
+        "formula": "Final model metal-component mass, not an isolated weighing (released at ≥210teaching s)",
+        "key": "releasedMetal",
+        "result": "pending",
+        "status": "pending",
+        "unit": "g"
+      }
+    ]
+  }
+]

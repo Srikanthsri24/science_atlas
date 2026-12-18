@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "verifiedTotal": 168,
+  "remaining": 102,
+  "batch007Verified": 17,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/carbonateThermal.ts",
+    "src/lib/chemistry/carbonateThermalGeometry.ts"
+  ],
+  "findings": [
+    "Pure CaCO3->CaO+CO2 with prescribed extent; carbonate and oxide are both white solids. Do not imply a diagnostic real colour change.",
+    "Collector273.15\u2013323.15K and80\u2013120kPa are dry gas reference conditions, not furnace temperature or an extent controller.",
+    "R=8.314462618 inPa*m3 or equivalentlykPa*L;1Lcollector bounds allowed preparations.",
+    "Capture changes routing between collector and counted exhaust, not reaction extent. Include uncollectedCO2 in chemical mass conservation.",
+    "Zero capture yields valid0mLbut undefined correction; pending final observations release180s."
+  ],
+  "pending": [],
+  "next": "Continue CL-0169; next push176."
+}

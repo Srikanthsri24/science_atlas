@@ -1,0 +1,1052 @@
+[
+  {
+    "name": "default",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 400,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 62.358 kPa absolute\n\nV = 400.000 mL\n\nPV = 62.358 × 400.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 62.358 − 101.325 = -38.967 kPa\n\nGas up 249.434 N\n\nAmbient down 405.300 N\n\nActuator down -155.866 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(400.000 / 400) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 400.000 / 40 = 10.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 62.358 × 400 / 200 = 124.717 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "62.36 kPa",
+        "124.72 kPa",
+        "24.943 J",
+        "-17.289 J"
+      ],
+      "seconds": 0,
+      "targetMl": 200,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "default",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 400,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 88.188 kPa absolute\n\nV = 282.843 mL\n\nPV = 88.188 × 282.843 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 88.188 − 101.325 = -13.137 kPa\n\nGas up 352.753 N\n\nAmbient down 405.300 N\n\nActuator down -52.547 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(282.843 / 400) = -8.645 J\n\nW on = 8.645 J\n\nQ into = -8.645 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 282.843 / 40 = 7.071 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 62.358 × 400 / 200 = 124.717 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "62.36 kPa",
+        "124.72 kPa",
+        "24.943 J",
+        "-17.289 J"
+      ],
+      "seconds": 90,
+      "targetMl": 200,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "default",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 400,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 124.717 kPa absolute\n\nV = 200.000 mL\n\nPV = 124.717 × 200.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 124.717 − 101.325 = 23.392 kPa\n\nGas up 498.868 N\n\nAmbient down 405.300 N\n\nActuator down 93.568 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(200.000 / 400) = -17.289 J\n\nW on = 17.289 J\n\nQ into = -17.289 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 200.000 / 40 = 5.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 62.358 × 400 / 200 = 124.717 kPa absolute\n\nReleased target: 124.717 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "62.36 kPa",
+        "124.72 kPa",
+        "24.943 J",
+        "-17.289 J"
+      ],
+      "seconds": 120,
+      "targetMl": 200,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "default",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666669 L545 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666669 L545 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 400,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 88.188 kPa absolute\n\nV = 282.843 mL\n\nPV = 88.188 × 282.843 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 88.188 − 101.325 = -13.137 kPa\n\nGas up 352.753 N\n\nAmbient down 405.300 N\n\nActuator down -52.547 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(282.843 / 400) = -8.645 J\n\nW on = 8.645 J\n\nQ into = -8.645 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 282.843 / 40 = 7.071 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 62.358 × 400 / 200 = 124.717 kPa absolute\n\nReleased target: 124.717 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "62.36 kPa",
+        "124.72 kPa",
+        "24.943 J",
+        "-17.289 J"
+      ],
+      "seconds": 150,
+      "targetMl": 200,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "default",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666669 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666669 L592.5 187.5 L608.3333333333334 178.33333333333331 L624.1666666666666 169.16666666666666 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333334 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666669 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666669 L592.5 187.5 L608.3333333333334 178.33333333333331 L624.1666666666666 169.16666666666666 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 400,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 62.358 kPa absolute\n\nV = 400.000 mL\n\nPV = 62.358 × 400.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 62.358 − 101.325 = -38.967 kPa\n\nGas up 249.434 N\n\nAmbient down 405.300 N\n\nActuator down -155.866 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(400.000 / 400) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 400.000 / 40 = 10.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 62.358 × 400 / 200 = 124.717 kPa absolute\n\nReleased target: 124.717 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "62.36 kPa",
+        "124.72 kPa",
+        "24.943 J",
+        "-17.289 J"
+      ],
+      "seconds": 180,
+      "targetMl": 200,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "expansion",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 200,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 124.717 kPa absolute\n\nV = 200.000 mL\n\nPV = 124.717 × 200.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 124.717 − 101.325 = 23.392 kPa\n\nGas up 498.868 N\n\nAmbient down 405.300 N\n\nActuator down 93.568 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(200.000 / 200) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 200.000 / 40 = 5.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 124.717 × 200 / 400 = 62.358 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "124.72 kPa",
+        "62.36 kPa",
+        "24.943 J",
+        "17.289 J"
+      ],
+      "seconds": 0,
+      "targetMl": 400,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "expansion",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 200,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 88.188 kPa absolute\n\nV = 282.843 mL\n\nPV = 88.188 × 282.843 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 88.188 − 101.325 = -13.137 kPa\n\nGas up 352.753 N\n\nAmbient down 405.300 N\n\nActuator down -52.547 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(282.843 / 200) = 8.645 J\n\nW on = -8.645 J\n\nQ into = 8.645 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 282.843 / 40 = 7.071 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 124.717 × 200 / 400 = 62.358 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "124.72 kPa",
+        "62.36 kPa",
+        "24.943 J",
+        "17.289 J"
+      ],
+      "seconds": 90,
+      "targetMl": 400,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "expansion",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 200,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 62.358 kPa absolute\n\nV = 400.000 mL\n\nPV = 62.358 × 400.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 62.358 − 101.325 = -38.967 kPa\n\nGas up 249.434 N\n\nAmbient down 405.300 N\n\nActuator down -155.866 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(400.000 / 200) = 17.289 J\n\nW on = -17.289 J\n\nQ into = 17.289 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 400.000 / 40 = 10.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 124.717 × 200 / 400 = 62.358 kPa absolute\n\nReleased target: 62.358 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "124.72 kPa",
+        "62.36 kPa",
+        "24.943 J",
+        "17.289 J"
+      ],
+      "seconds": 120,
+      "targetMl": 400,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "expansion",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666664 L529.1666666666666 95.83333333333336 L545 105.00000000000001",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666664 L529.1666666666666 95.83333333333336 L545 105.00000000000001",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 200,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 88.188 kPa absolute\n\nV = 282.843 mL\n\nPV = 88.188 × 282.843 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 88.188 − 101.325 = -13.137 kPa\n\nGas up 352.753 N\n\nAmbient down 405.300 N\n\nActuator down -52.547 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(282.843 / 200) = 8.645 J\n\nW on = -8.645 J\n\nQ into = 8.645 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 282.843 / 40 = 7.071 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 124.717 × 200 / 400 = 62.358 kPa absolute\n\nReleased target: 62.358 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "124.72 kPa",
+        "62.36 kPa",
+        "24.943 J",
+        "17.289 J"
+      ],
+      "seconds": 150,
+      "targetMl": 400,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "expansion",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666664 L529.1666666666666 95.83333333333336 L545 105.00000000000001 L560.8333333333334 114.16666666666669 L576.6666666666666 123.33333333333331 L592.5 132.5 L608.3333333333334 141.66666666666666 L624.1666666666666 150.83333333333331 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105.00000000000001 L370.8333333333333 95.8333333333333 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666664 L529.1666666666666 95.83333333333336 L545 105.00000000000001 L560.8333333333334 114.16666666666669 L576.6666666666666 123.33333333333331 L592.5 132.5 L608.3333333333334 141.66666666666666 L624.1666666666666 150.83333333333331 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 200,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 124.717 kPa absolute\n\nV = 200.000 mL\n\nPV = 124.717 × 200.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 124.717 − 101.325 = 23.392 kPa\n\nGas up 498.868 N\n\nAmbient down 405.300 N\n\nActuator down 93.568 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(200.000 / 200) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 200.000 / 40 = 5.000 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 124.717 × 200 / 400 = 62.358 kPa absolute\n\nReleased target: 62.358 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "124.72 kPa",
+        "62.36 kPa",
+        "24.943 J",
+        "17.289 J"
+      ],
+      "seconds": 180,
+      "targetMl": 400,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 300,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 83.145 kPa absolute\n\nV = 300.000 mL\n\nPV = 83.145 × 300.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 83.145 − 101.325 = -18.180 kPa\n\nGas up 332.579 N\n\nAmbient down 405.300 N\n\nActuator down -72.721 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(300.000 / 300) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 300.000 / 40 = 7.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 83.145 × 300 / 300 = 83.145 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "83.14 kPa",
+        "83.14 kPa",
+        "24.943 J",
+        "0.000 J"
+      ],
+      "seconds": 0,
+      "targetMl": 300,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 300,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 83.145 kPa absolute\n\nV = 300.000 mL\n\nPV = 83.145 × 300.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 83.145 − 101.325 = -18.180 kPa\n\nGas up 332.579 N\n\nAmbient down 405.300 N\n\nActuator down -72.721 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(300.000 / 300) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 300.000 / 40 = 7.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 83.145 × 300 / 300 = 83.145 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "83.14 kPa",
+        "83.14 kPa",
+        "24.943 J",
+        "0.000 J"
+      ],
+      "seconds": 90,
+      "targetMl": 300,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 300,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 83.145 kPa absolute\n\nV = 300.000 mL\n\nPV = 83.145 × 300.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 83.145 − 101.325 = -18.180 kPa\n\nGas up 332.579 N\n\nAmbient down 405.300 N\n\nActuator down -72.721 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(300.000 / 300) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 300.000 / 40 = 7.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 83.145 × 300 / 300 = 83.145 kPa absolute\n\nReleased target: 83.145 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "83.14 kPa",
+        "83.14 kPa",
+        "24.943 J",
+        "0.000 J"
+      ],
+      "seconds": 120,
+      "targetMl": 300,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 300,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 83.145 kPa absolute\n\nV = 300.000 mL\n\nPV = 83.145 × 300.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 83.145 − 101.325 = -18.180 kPa\n\nGas up 332.579 N\n\nAmbient down 405.300 N\n\nActuator down -72.721 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(300.000 / 300) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 300.000 / 40 = 7.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 83.145 × 300 / 300 = 83.145 kPa absolute\n\nReleased target: 83.145 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "83.14 kPa",
+        "83.14 kPa",
+        "24.943 J",
+        "0.000 J"
+      ],
+      "seconds": 150,
+      "targetMl": 300,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160 L560.8333333333334 160 L576.6666666666666 160 L592.5 160 L608.3333333333334 160 L624.1666666666666 160 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160 L560.8333333333334 160 L576.6666666666666 160 L592.5 160 L608.3333333333334 160 L624.1666666666666 160 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 300,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 83.145 kPa absolute\n\nV = 300.000 mL\n\nPV = 83.145 × 300.000 / 1000 = 24.943 J\n\nnRT = 0.01 × 8.31446261815324 × 300 = 24.943 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 83.145 − 101.325 = -18.180 kPa\n\nGas up 332.579 N\n\nAmbient down 405.300 N\n\nActuator down -72.721 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 24.943 × ln(300.000 / 300) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 300.000 / 40 = 7.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 83.145 × 300 / 300 = 83.145 kPa absolute\n\nReleased target: 83.145 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "83.14 kPa",
+        "83.14 kPa",
+        "24.943 J",
+        "0.000 J"
+      ],
+      "seconds": 180,
+      "targetMl": 300,
+      "temperatureK": 300
+    }
+  },
+  {
+    "name": "below",
+    "t": 0,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 8.314 kPa absolute\n\nV = 500.000 mL\n\nPV = 8.314 × 500.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 8.314 − 101.325 = -93.011 kPa\n\nGas up 33.258 N\n\nAmbient down 405.300 N\n\nActuator down -372.042 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(500.000 / 500) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 500.000 / 40 = 12.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 8.314 × 500 / 250 = 16.629 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "8.31 kPa",
+        "16.63 kPa",
+        "4.157 J",
+        "-2.882 J"
+      ],
+      "seconds": 0,
+      "targetMl": 250,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "below",
+    "t": 90,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 11.758 kPa absolute\n\nV = 353.553 mL\n\nPV = 11.758 × 353.553 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 11.758 − 101.325 = -89.567 kPa\n\nGas up 47.034 N\n\nAmbient down 405.300 N\n\nActuator down -358.266 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(353.553 / 500) = -1.441 J\n\nW on = 1.441 J\n\nQ into = -1.441 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 353.553 / 40 = 8.839 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 8.314 × 500 / 250 = 16.629 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "8.31 kPa",
+        "16.63 kPa",
+        "4.157 J",
+        "-2.882 J"
+      ],
+      "seconds": 90,
+      "targetMl": 250,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "below",
+    "t": 120,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 16.629 kPa absolute\n\nV = 250.000 mL\n\nPV = 16.629 × 250.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 16.629 − 101.325 = -84.696 kPa\n\nGas up 66.516 N\n\nAmbient down 405.300 N\n\nActuator down -338.784 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(250.000 / 500) = -2.882 J\n\nW on = 2.882 J\n\nQ into = -2.882 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 250.000 / 40 = 6.250 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 8.314 × 500 / 250 = 16.629 kPa absolute\n\nReleased target: 16.629 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "8.31 kPa",
+        "16.63 kPa",
+        "4.157 J",
+        "-2.882 J"
+      ],
+      "seconds": 120,
+      "targetMl": 250,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "below",
+    "t": 150,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666663 L497.5 242.49999999999997 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666669 L545 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666663 L497.5 242.49999999999997 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666669 L545 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 11.758 kPa absolute\n\nV = 353.553 mL\n\nPV = 11.758 × 353.553 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 11.758 − 101.325 = -89.567 kPa\n\nGas up 47.034 N\n\nAmbient down 405.300 N\n\nActuator down -358.266 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(353.553 / 500) = -1.441 J\n\nW on = 1.441 J\n\nQ into = -1.441 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 353.553 / 40 = 8.839 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 8.314 × 500 / 250 = 16.629 kPa absolute\n\nReleased target: 16.629 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "8.31 kPa",
+        "16.63 kPa",
+        "4.157 J",
+        "-2.882 J"
+      ],
+      "seconds": 150,
+      "targetMl": 250,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "below",
+    "t": 180,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666663 L497.5 242.49999999999997 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666669 L545 215 L560.8333333333334 205.83333333333334 L576.6666666666666 196.66666666666669 L592.5 187.5 L608.3333333333334 178.33333333333331 L624.1666666666666 169.16666666666666 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.49999999999997 L418.3333333333333 251.66666666666663 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666663 L497.5 242.49999999999997 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666669 L545 215 L560.8333333333334 205.83333333333334 L576.6666666666666 196.66666666666669 L592.5 187.5 L608.3333333333334 178.33333333333331 L624.1666666666666 169.16666666666666 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 8.314 kPa absolute\n\nV = 500.000 mL\n\nPV = 8.314 × 500.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 8.314 − 101.325 = -93.011 kPa\n\nGas up 33.258 N\n\nAmbient down 405.300 N\n\nActuator down -372.042 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(500.000 / 500) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 500.000 / 40 = 12.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 8.314 × 500 / 250 = 16.629 kPa absolute\n\nReleased target: 16.629 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "8.31 kPa",
+        "16.63 kPa",
+        "4.157 J",
+        "-2.882 J"
+      ],
+      "seconds": 180,
+      "targetMl": 250,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 0,
+    "view": {
+      "amountMol": 0.02,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 133.031 kPa absolute\n\nV = 500.000 mL\n\nPV = 133.031 × 500.000 / 1000 = 66.516 J\n\nnRT = 0.02 × 8.31446261815324 × 400 = 66.516 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 133.031 − 101.325 = 31.706 kPa\n\nGas up 532.126 N\n\nAmbient down 405.300 N\n\nActuator down 126.826 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 66.516 × ln(500.000 / 500) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 500.000 / 40 = 12.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 133.031 × 500 / 100 = 665.157 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "133.03 kPa",
+        "665.16 kPa",
+        "66.516 J",
+        "-107.053 J"
+      ],
+      "seconds": 0,
+      "targetMl": 100,
+      "temperatureK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 90,
+    "view": {
+      "amountMol": 0.02,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 297.467 kPa absolute\n\nV = 223.607 mL\n\nPV = 297.467 × 223.607 / 1000 = 66.516 J\n\nnRT = 0.02 × 8.31446261815324 × 400 = 66.516 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 297.467 − 101.325 = 196.142 kPa\n\nGas up 1189.869 N\n\nAmbient down 405.300 N\n\nActuator down 784.569 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 66.516 × ln(223.607 / 500) = -53.526 J\n\nW on = 53.526 J\n\nQ into = -53.526 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 223.607 / 40 = 5.590 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 133.031 × 500 / 100 = 665.157 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "133.03 kPa",
+        "665.16 kPa",
+        "66.516 J",
+        "-107.053 J"
+      ],
+      "seconds": 90,
+      "targetMl": 100,
+      "temperatureK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 120,
+    "view": {
+      "amountMol": 0.02,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 665.157 kPa absolute\n\nV = 100.000 mL\n\nPV = 665.157 × 100.000 / 1000 = 66.516 J\n\nnRT = 0.02 × 8.31446261815324 × 400 = 66.516 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 665.157 − 101.325 = 563.832 kPa\n\nGas up 2660.628 N\n\nAmbient down 405.300 N\n\nActuator down 2255.328 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 66.516 × ln(100.000 / 500) = -107.053 J\n\nW on = 107.053 J\n\nQ into = -107.053 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 100.000 / 40 = 2.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 133.031 × 500 / 100 = 665.157 kPa absolute\n\nReleased target: 665.157 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "133.03 kPa",
+        "665.16 kPa",
+        "66.516 J",
+        "-107.053 J"
+      ],
+      "seconds": 120,
+      "targetMl": 100,
+      "temperatureK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 150,
+    "view": {
+      "amountMol": 0.02,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666663 L545 215",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666663 L545 215",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 297.467 kPa absolute\n\nV = 223.607 mL\n\nPV = 297.467 × 223.607 / 1000 = 66.516 J\n\nnRT = 0.02 × 8.31446261815324 × 400 = 66.516 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 297.467 − 101.325 = 196.142 kPa\n\nGas up 1189.869 N\n\nAmbient down 405.300 N\n\nActuator down 784.569 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 66.516 × ln(223.607 / 500) = -53.526 J\n\nW on = 53.526 J\n\nQ into = -53.526 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 223.607 / 40 = 5.590 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 133.031 × 500 / 100 = 665.157 kPa absolute\n\nReleased target: 665.157 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "133.03 kPa",
+        "665.16 kPa",
+        "66.516 J",
+        "-107.053 J"
+      ],
+      "seconds": 150,
+      "targetMl": 100,
+      "temperatureK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 180,
+    "view": {
+      "amountMol": 0.02,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666663 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666666 L592.5 187.5 L608.3333333333334 178.33333333333334 L624.1666666666666 169.16666666666669 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333334 L355 215 L370.8333333333333 224.16666666666669 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666669 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666669 L497.5 242.5 L513.3333333333334 233.33333333333334 L529.1666666666666 224.16666666666663 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666666 L592.5 187.5 L608.3333333333334 178.33333333333334 L624.1666666666666 169.16666666666669 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 500,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 133.031 kPa absolute\n\nV = 500.000 mL\n\nPV = 133.031 × 500.000 / 1000 = 66.516 J\n\nnRT = 0.02 × 8.31446261815324 × 400 = 66.516 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 133.031 − 101.325 = 31.706 kPa\n\nGas up 532.126 N\n\nAmbient down 405.300 N\n\nActuator down 126.826 N\n\nPositive down means a downward push. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 66.516 × ln(500.000 / 500) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 500.000 / 40 = 12.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 133.031 × 500 / 100 = 665.157 kPa absolute\n\nReleased target: 665.157 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "133.03 kPa",
+        "665.16 kPa",
+        "66.516 J",
+        "-107.053 J"
+      ],
+      "seconds": 180,
+      "targetMl": 100,
+      "temperatureK": 400
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 0,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 100,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 41.572 kPa absolute\n\nV = 100.000 mL\n\nPV = 41.572 × 100.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 41.572 − 101.325 = -59.753 kPa\n\nGas up 166.289 N\n\nAmbient down 405.300 N\n\nActuator down -239.011 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(100.000 / 100) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 100.000 / 40 = 2.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 41.572 × 100 / 500 = 8.314 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "41.57 kPa",
+        "8.31 kPa",
+        "4.157 J",
+        "6.691 J"
+      ],
+      "seconds": 0,
+      "targetMl": 500,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 90,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 100,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 18.592 kPa absolute\n\nV = 223.607 mL\n\nPV = 18.592 × 223.607 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 18.592 − 101.325 = -82.733 kPa\n\nGas up 74.367 N\n\nAmbient down 405.300 N\n\nActuator down -330.933 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(223.607 / 100) = 3.345 J\n\nW on = -3.345 J\n\nQ into = 3.345 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 223.607 / 40 = 5.590 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 41.572 × 100 / 500 = 8.314 kPa absolute\n\nReleased target: Pending forward stroke\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "41.57 kPa",
+        "8.31 kPa",
+        "4.157 J",
+        "6.691 J"
+      ],
+      "seconds": 90,
+      "targetMl": 500,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 120,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 100,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 8.314 kPa absolute\n\nV = 500.000 mL\n\nPV = 8.314 × 500.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 8.314 − 101.325 = -93.011 kPa\n\nGas up 33.258 N\n\nAmbient down 405.300 N\n\nActuator down -372.042 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(500.000 / 100) = 6.691 J\n\nW on = -6.691 J\n\nQ into = 6.691 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 500.000 / 40 = 12.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 41.572 × 100 / 500 = 8.314 kPa absolute\n\nReleased target: 8.314 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "41.57 kPa",
+        "8.31 kPa",
+        "4.157 J",
+        "6.691 J"
+      ],
+      "seconds": 120,
+      "targetMl": 500,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 150,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666666 L529.1666666666666 95.83333333333334 L545 104.99999999999999",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666666 L529.1666666666666 95.83333333333334 L545 104.99999999999999",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 100,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 18.592 kPa absolute\n\nV = 223.607 mL\n\nPV = 18.592 × 223.607 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 18.592 − 101.325 = -82.733 kPa\n\nGas up 74.367 N\n\nAmbient down 405.300 N\n\nActuator down -330.933 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(223.607 / 100) = 3.345 J\n\nW on = -3.345 J\n\nQ into = 3.345 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 223.607 / 40 = 5.590 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 41.572 × 100 / 500 = 8.314 kPa absolute\n\nReleased target: 8.314 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "41.57 kPa",
+        "8.31 kPa",
+        "4.157 J",
+        "6.691 J"
+      ],
+      "seconds": 150,
+      "targetMl": 500,
+      "temperatureK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 180,
+    "view": {
+      "amountMol": 0.002,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666666 L529.1666666666666 95.83333333333334 L545 104.99999999999999 L560.8333333333334 114.16666666666666 L576.6666666666666 123.33333333333333 L592.5 132.5 L608.3333333333334 141.66666666666666 L624.1666666666666 150.83333333333331 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666666 L355 104.99999999999999 L370.8333333333333 95.83333333333331 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333333 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333333 L497.5 77.5 L513.3333333333334 86.66666666666666 L529.1666666666666 95.83333333333334 L545 104.99999999999999 L560.8333333333334 114.16666666666666 L576.6666666666666 123.33333333333333 L592.5 132.5 L608.3333333333334 141.66666666666666 L624.1666666666666 150.83333333333331 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialMl": 100,
+      "panels": [
+        "Pressure-volume invariant\n\nP = 41.572 kPa absolute\n\nV = 100.000 mL\n\nPV = 41.572 × 100.000 / 1000 = 4.157 J\n\nnRT = 0.002 × 8.31446261815324 × 250 = 4.157 J\n\nThe inverse-volume law uses absolute pressure, never gauge pressure.",
+        "Pressure-force balance\n\nGauge = 41.572 − 101.325 = -59.753 kPa\n\nGas up 166.289 N\n\nAmbient down 405.300 N\n\nActuator down -239.011 N\n\nNegative down means upward pull. The ideal actuator balances a massless frictionless piston.",
+        "Signed work and heat · extension\n\nW by = 4.157 × ln(100.000 / 100) = 0.000 J\n\nW on = 0.000 J\n\nQ into = 0.000 J\n\nΔU = 0 J\n\nFixed-temperature ideal gas: ΔU = Q into − W by. The thermostat enforces this assumption.",
+        "Physical volume scale\n\nh = 100.000 / 40 = 2.500 cm\n\n40 cm² bore; 1 mL = 1 cm³. No dead volume in this model.",
+        "Predicted target\n\nP target = 41.572 × 100 / 500 = 8.314 kPa absolute\n\nReleased target: 8.314 kPa absolute\n\nThe target remains a prediction until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nThe return follows the same isotherm. There is no enclosed finite cycle area; cumulative work and heat return to zero after 180 teaching seconds."
+      ],
+      "predictions": [
+        "41.57 kPa",
+        "8.31 kPa",
+        "4.157 J",
+        "6.691 J"
+      ],
+      "seconds": 180,
+      "targetMl": 500,
+      "temperatureK": 250
+    }
+  }
+]

@@ -1,0 +1,1927 @@
+[
+  {
+    "preset": "Restore pH3 comparison",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Restore pH3 comparison",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Restore pH3 comparison",
+    "time": 90,
+    "flow": "translate(118 368) rotate(-180)",
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "3.5118833194494705",
+        "x": "206.35938019868553",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 3.0769233712Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 675 + receiving 325 = 1000 mLWater delivered 225 mLDilution 3.25 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00030769230462 mol/LAmount residual -1.3552527156e-20 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3.5118833194 · pOH 10.488116681H 0.00030769233712 · OH 3.2499996892e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.00030769230769 mol/L · pH 3.511883361At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.325 Ln(H₃O⁺) 0.00010000000956 molEnsemble estimate 60221413359000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "58.50000000000001",
+      "volume": "325"
+    },
+    "stock": {
+      "height": "135",
+      "volume": "675",
+      "width": "125.22619534266782",
+      "y": "233"
+    }
+  },
+  {
+    "preset": "Restore pH3 comparison",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "3.999999570049105",
+        "x": "232.85711951695143",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 1.00000099Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.000099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3.99999957 · pOH 10.00000043H 0.000100000099 · OH 9.9999901e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.0001 mol/L · pH 4At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 0.000100000099 molEnsemble estimate 60221467219000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Restore pH3 comparison",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "3.999999570049105",
+        "x": "232.85711951695143",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 1.00000099Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.000099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3.99999957 · pOH 10.00000043H 0.000100000099 · OH 9.9999901e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.0001 mol/L · pH 4At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 0.000100000099 molEnsemble estimate 60221467219000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Near-neutral acid",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "6.8"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 6.8 → H 1.5848931925e-7 mol/LInitial OH 6.3095734448e-8 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1.5848931925Current/reference = 1.5848931925Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 10 = 910 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess 9.5393584798e-8 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 6.8 · pOH 7.2H 1.5848931925e-7 · OH 6.3095734448e-8 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1.5848931925e-7 mol/L · pH 6.8At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.01 Ln(H₃O⁺) 1.5848931925e-9 molEnsemble estimate 954444989460000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "1.7999999999999998",
+      "volume": "10"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Near-neutral acid",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "6.8"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 6.8 → H 1.5848931925e-7 mol/LInitial OH 6.3095734448e-8 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1.5848931925Current/reference = 1.5848931925Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 10 = 910 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess 9.5393584798e-8 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 6.8 · pOH 7.2H 1.5848931925e-7 · OH 6.3095734448e-8 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1.5848931925e-7 mol/L · pH 6.8At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.01 Ln(H₃O⁺) 1.5848931925e-9 molEnsemble estimate 954444989460000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "1.7999999999999998",
+      "volume": "10"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Near-neutral acid",
+    "time": 90,
+    "flow": "translate(118 368) rotate(-180)",
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "6.8"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "6.991185943917757",
+        "x": "395.2358083841068",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 6.8 → H 1.5848931925e-7 mol/LInitial OH 6.3095734448e-8 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1.5848931925Current/reference = 1.0205024603Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 675 + receiving 235 = 910 mLWater delivered 225 mLDilution 23.5 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess 4.0593014808e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 6.9911859439 · pOH 7.0088140561H 1.0205024603e-7 · OH 9.7990944549e-8 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 6.7442263509e-9 mol/L · pH 8.1710678623At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.235 Ln(H₃O⁺) 2.3981807817e-8 molEnsemble estimate 14442182235000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "42.3",
+      "volume": "235"
+    },
+    "stock": {
+      "height": "135",
+      "volume": "675",
+      "width": "125.22619534266782",
+      "y": "233"
+    }
+  },
+  {
+    "preset": "Near-neutral acid",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "6.8"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "6.997723696824305",
+        "x": "395.5907149704623",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 6.8 → H 1.5848931925e-7 mol/LInitial OH 6.3095734448e-8 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1.5848931925Current/reference = 1.0052551418Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 910 = 910 mLWater delivered 900 mLDilution 91 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess 1.0482811516e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 6.9977236968 · pOH 7.0022763032H 1.0052551418e-7 · OH 9.9477233031e-8 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1.7416408708e-9 mol/L · pH 8.7590413923At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.91 Ln(H₃O⁺) 9.1478217907e-8 molEnsemble estimate 55089470471000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "163.8",
+      "volume": "910"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Near-neutral acid",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "6.8"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "6.8",
+        "x": "384.85714285714283",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "6.997723696824305",
+        "x": "395.5907149704623",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 6.8 → H 1.5848931925e-7 mol/LInitial OH 6.3095734448e-8 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1.5848931925Current/reference = 1.0052551418Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 910 = 910 mLWater delivered 900 mLDilution 91 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess 1.0482811516e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 6.9977236968 · pOH 7.0022763032H 1.0052551418e-7 · OH 9.9477233031e-8 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1.7416408708e-9 mol/L · pH 8.7590413923At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.91 Ln(H₃O⁺) 9.1478217907e-8 molEnsemble estimate 55089470471000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "163.8",
+      "volume": "910"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Near-neutral base",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7.2"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7.2 → H 6.3095734448e-8 mol/LInitial OH 1.5848931925e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 0.63095734448Current/reference = 0.63095734448Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 10 = 910 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess -9.5393584798e-8 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7.2 · pOH 6.8H 6.3095734448e-8 · OH 1.5848931925e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 6.3095734448e-8 mol/L · pH 7.2At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.01 Ln(H₃O⁺) 6.3095734448e-10 molEnsemble estimate 379971394200000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "1.7999999999999998",
+      "volume": "10"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Near-neutral base",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7.2"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7.2 → H 6.3095734448e-8 mol/LInitial OH 1.5848931925e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 0.63095734448Current/reference = 0.63095734448Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 10 = 910 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess -9.5393584798e-8 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7.2 · pOH 6.8H 6.3095734448e-8 · OH 1.5848931925e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 6.3095734448e-8 mol/L · pH 7.2At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.01 Ln(H₃O⁺) 6.3095734448e-10 molEnsemble estimate 379971394200000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "1.7999999999999998",
+      "volume": "10"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Near-neutral base",
+    "time": 90,
+    "flow": "translate(118 368) rotate(-180)",
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7.2"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7.008814056082243",
+        "x": "396.19276304446464",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7.2 → H 6.3095734448e-8 mol/LInitial OH 1.5848931925e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 0.63095734448Current/reference = 0.97990944549Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 675 + receiving 235 = 910 mLWater delivered 225 mLDilution 23.5 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess -4.0593014808e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7.0088140561 · pOH 6.9911859439H 9.7990944549e-8 · OH 1.0205024603e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 2.6849248701e-9 mol/L · pH 8.5710678623At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.235 Ln(H₃O⁺) 2.3027871969e-8 molEnsemble estimate 13867708640000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "42.3",
+      "volume": "235"
+    },
+    "stock": {
+      "height": "135",
+      "volume": "675",
+      "width": "125.22619534266782",
+      "y": "233"
+    }
+  },
+  {
+    "preset": "Near-neutral base",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7.2"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7.002276303175695",
+        "x": "395.8378564581092",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7.2 → H 6.3095734448e-8 mol/LInitial OH 1.5848931925e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 0.63095734448Current/reference = 0.99477233031Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 910 = 910 mLWater delivered 900 mLDilution 91 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess -1.0482811516e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7.0022763032 · pOH 6.9977236968H 9.9477233031e-8 · OH 1.0052551418e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 6.9335971921e-10 mol/L · pH 9.1590413923At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.91 Ln(H₃O⁺) 9.0524282059e-8 molEnsemble estimate 54514996876000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "163.8",
+      "volume": "910"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Near-neutral base",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7.2"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "10"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7.2",
+        "x": "406.5714285714286",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7.002276303175695",
+        "x": "395.8378564581092",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7.2 → H 6.3095734448e-8 mol/LInitial OH 1.5848931925e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 0.63095734448Current/reference = 0.99477233031Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 910 = 910 mLWater delivered 900 mLDilution 91 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 9.5393584798e-10 · current 9.5393584798e-10 molSigned excess -1.0482811516e-9 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7.0022763032 · pOH 6.9977236968H 9.9477233031e-8 · OH 1.0052551418e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 6.9335971921e-10 mol/L · pH 9.1590413923At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.91 Ln(H₃O⁺) 9.0524282059e-8 molEnsemble estimate 54514996876000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "163.8",
+      "volume": "910"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Basic reference",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "11"
+      },
+      {
+        "label": "Reference pH",
+        "value": "10"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "10",
+        "x": "558.5714285714287",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 11 → H 1e-11 mol/LInitial OH 0.001 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 10 → H 1e-10 mol/LInitial/reference = 0.1Current/reference = 0.1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 0.000099999999 · current 0.000099999999 molSigned excess -0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 11 · pOH 3H 1e-11 · OH 0.001 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-11 mol/L · pH 11At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 1e-12 molEnsemble estimate 602214076000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Basic reference",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "11"
+      },
+      {
+        "label": "Reference pH",
+        "value": "10"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "10",
+        "x": "558.5714285714287",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 11 → H 1e-11 mol/LInitial OH 0.001 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 10 → H 1e-10 mol/LInitial/reference = 0.1Current/reference = 0.1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 0.000099999999 · current 0.000099999999 molSigned excess -0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 11 · pOH 3H 1e-11 · OH 0.001 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-11 mol/L · pH 11At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 1e-12 molEnsemble estimate 602214076000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Basic reference",
+    "time": 90,
+    "flow": "translate(118 368) rotate(-180)",
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "11"
+      },
+      {
+        "label": "Reference pH",
+        "value": "10"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "10",
+        "x": "558.5714285714287",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "10.48811668055053",
+        "x": "585.0691912298859",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 11 → H 1e-11 mol/LInitial OH 0.001 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 10 → H 1e-10 mol/LInitial/reference = 0.1Current/reference = 0.32499996892Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 675 + receiving 325 = 1000 mLWater delivered 225 mLDilution 3.25 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 0.000099999999 · current 0.000099999999 molSigned excess -0.00030769230462 mol/LAmount residual -1.3552527156e-20 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 10.488116681 · pOH 3.5118833194H 3.2499996892e-11 · OH 0.00030769233712 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 3.0769230769e-12 mol/L · pH 11.511883361At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.325 Ln(H₃O⁺) 1.056249899e-11 molEnsemble estimate 6360885569500 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "58.50000000000001",
+      "volume": "325"
+    },
+    "stock": {
+      "height": "135",
+      "volume": "675",
+      "width": "125.22619534266782",
+      "y": "233"
+    }
+  },
+  {
+    "preset": "Basic reference",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "11"
+      },
+      {
+        "label": "Reference pH",
+        "value": "10"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "10",
+        "x": "558.5714285714287",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "10.000000429950894",
+        "x": "558.57145191162",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 11 → H 1e-11 mol/LInitial OH 0.001 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 10 → H 1e-10 mol/LInitial/reference = 0.1Current/reference = 0.99999901Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 0.000099999999 · current 0.000099999999 molSigned excess -0.000099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 10.00000043 · pOH 3.99999957H 9.9999901e-11 · OH 0.000100000099 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-12 mol/L · pH 12At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 9.9999901e-11 molEnsemble estimate 60221347981000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Basic reference",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "11"
+      },
+      {
+        "label": "Reference pH",
+        "value": "10"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "11",
+        "x": "612.8571428571429",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "10",
+        "x": "558.5714285714287",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "10.000000429950894",
+        "x": "558.57145191162",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 11 → H 1e-11 mol/LInitial OH 0.001 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 10 → H 1e-10 mol/LInitial/reference = 0.1Current/reference = 0.99999901Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Na⁺Initial 0.000099999999 · current 0.000099999999 molSigned excess -0.000099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 10.00000043 · pOH 3.99999957H 9.9999901e-11 · OH 0.000100000099 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-12 mol/L · pH 12At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 9.9999901e-11 molEnsemble estimate 60221347981000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Neutral water",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7 → H 1e-7 mol/LInitial OH 1e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1Current/reference = 1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: noneInitial 0 · current 0 molSigned excess 0 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7 · pOH 7H 1e-7 · OH 1e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-7 mol/L · pH 7At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 1e-8 molEnsemble estimate 6022140760000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Neutral water",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7 → H 1e-7 mol/LInitial OH 1e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1Current/reference = 1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 900 + receiving 100 = 1000 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: noneInitial 0 · current 0 molSigned excess 0 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7 · pOH 7H 1e-7 · OH 1e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-7 mol/L · pH 7At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 1e-8 molEnsemble estimate 6022140760000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "180",
+      "volume": "900",
+      "width": "125.22619534266782",
+      "y": "188"
+    }
+  },
+  {
+    "preset": "Neutral water",
+    "time": 90,
+    "flow": "translate(118 368) rotate(-180)",
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7 → H 1e-7 mol/LInitial OH 1e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1Current/reference = 1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 675 + receiving 325 = 1000 mLWater delivered 225 mLDilution 3.25 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: noneInitial 0 · current 0 molSigned excess 0 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7 · pOH 7H 1e-7 · OH 1e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 3.0769230769e-8 mol/L · pH 7.511883361At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.325 Ln(H₃O⁺) 3.25e-8 molEnsemble estimate 19571957470000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "58.50000000000001",
+      "volume": "325"
+    },
+    "stock": {
+      "height": "135",
+      "volume": "675",
+      "width": "125.22619534266782",
+      "y": "233"
+    }
+  },
+  {
+    "preset": "Neutral water",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7 → H 1e-7 mol/LInitial OH 1e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1Current/reference = 1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: noneInitial 0 · current 0 molSigned excess 0 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7 · pOH 7H 1e-7 · OH 1e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-8 mol/L · pH 8At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 1e-7 molEnsemble estimate 60221407600000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "Neutral water",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "7"
+      },
+      {
+        "label": "Reference pH",
+        "value": "7"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "900"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "7",
+        "x": "395.7142857142857",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 7 → H 1e-7 mol/LInitial OH 1e-7 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 7 → H 1e-7 mol/LInitial/reference = 1Current/reference = 1Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 1000 = 1000 mLWater delivered 900 mLDilution 10 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: noneInitial 0 · current 0 molSigned excess 0 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 7 · pOH 7H 1e-7 · OH 1e-7 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 1e-8 mol/L · pH 8At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 1 Ln(H₃O⁺) 1e-7 molEnsemble estimate 60221407600000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "180",
+      "volume": "1000"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "No water control",
+    "time": 0,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "0"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "0"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 100 = 100 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "No water control",
+    "time": 40,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "0"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "40"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 100 = 100 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "No water control",
+    "time": 90,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "0"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "90"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 100 = 100 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "No water control",
+    "time": 180,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "0"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "180"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 100 = 100 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  },
+  {
+    "preset": "No water control",
+    "time": 240,
+    "inputs": [
+      {
+        "label": "Initial pH",
+        "value": "3"
+      },
+      {
+        "label": "Reference pH",
+        "value": "4"
+      },
+      {
+        "label": "Initial sample volume /mL",
+        "value": "100"
+      },
+      {
+        "label": "Planned pure water /mL",
+        "value": "0"
+      },
+      {
+        "label": "Concentration practical position",
+        "value": "240"
+      }
+    ],
+    "markers": [
+      {
+        "id": "initial",
+        "pH": "3",
+        "x": "178.57142857142856",
+        "y": "90"
+      },
+      {
+        "id": "reference",
+        "pH": "4",
+        "x": "232.85714285714286",
+        "y": "142"
+      },
+      {
+        "id": "equilibrium",
+        "pH": "2.9999999999999996",
+        "x": "178.57142857142856",
+        "y": "194"
+      }
+    ],
+    "panels": [
+      "Invert the initial logarithmpH 3 → H 0.001 mol/LInitial OH 1e-11 mol/LConcentration approximates activity relative to 1 mol/L. pH 1–13 is the chosen initial range, not a universal physical bound.",
+      "Compare with a referenceReference pH 4 → H 0.0001 mol/LInitial/reference = 10Current/reference = 10Each one-unit pH increase divides H by ten. Equal pH differences are ratios, not fixed molarity differences.",
+      "Close the liquid accountStock 0 + receiving 100 = 100 mLWater delivered 0 mLDilution 1 · liquid residual 0 mL900 mL stock and 1000 mL receiving references. Prescribed delivery, negligible tube holdup and additive volumes.",
+      "Conserve the spectatorSelected spectator: Cl⁻Initial 0.000099999999 · current 0.000099999999 molSigned excess 0.00099999999 mol/LAmount residual 0 molThis unbuffered monovalent strong-reference construction does not identify an arbitrary sample from pH alone.",
+      "Re-equilibrate waterpH 3 · pOH 11H 0.001 · OH 1e-11 mol/LH × OH 1e-14 (mol/L)²Naive H/F: 0.001 mol/L · pH 3At 25 °C an acidic reference approaches pH 7 from below; a basic one from above. Water alone does not make it cross neutrality in this model.",
+      "Convert concentration to amountVolume 0.1 Ln(H₃O⁺) 0.0001 molEnsemble estimate 60221407600000000000 entitiesUse litres in n = H V. Hydronium amount can change as water re-equilibrates. Diagram markers are mathematical proxies, not literal particles."
+    ],
+    "receiving": {
+      "height": "18.000000000000004",
+      "volume": "100"
+    },
+    "stock": {
+      "height": "0",
+      "volume": "0",
+      "width": "125.22619534266782",
+      "y": "368"
+    }
+  }
+]

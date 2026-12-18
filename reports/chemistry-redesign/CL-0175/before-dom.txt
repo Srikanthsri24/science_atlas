@@ -1,0 +1,197 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- complementary:
+  - link "Science Atlas 360° OF DISCOVERY":
+    - /url: "#dashboard"
+    - text: Science Atlas
+    - generic: 360° OF DISCOVERY
+  - button "Student workspace Let curiosity lead the way":
+    - text: Student workspace
+    - generic: Let curiosity lead the way
+  - generic: YOUR LEARNING SPACE
+  - navigation:
+    - button "Overview":
+      - generic: Overview
+    - button "Classes & all labs":
+      - generic: Classes & all labs
+    - button "Chemistry Labs":
+      - generic: Chemistry Labs
+    - button "Learning analytics":
+      - generic: Learning analytics
+    - button "Saved experiences":
+      - generic: Saved experiences
+  - button "About VisionariesAI Labs":
+    - text: About VisionariesAI Labs
+  - button "Preferences":
+    - text: Preferences
+  - text: Powered by VisionariesAI Labs
+  - generic: Private Limited
+- banner:
+  - text: Your learning space
+  - strong: Chemistry Labs
+  - generic: 2026–27
+  - button "Use light theme":
+  - button "Open learning preferences": S
+- main:
+  - link "← Class 10 chemistry":
+    - /url: "#chemistry/10"
+  - paragraph: CL-0175 · pH and concentration · Editorial class path
+  - heading "Small pH changes. Orders of magnitude." [level=1]
+  - paragraph: Convert the logarithm, compare concentrations and follow an ideal dilution.
+  - button "2D view" [pressed]
+  - button "3D view"
+  - text: Format
+  - combobox "Concentration presentation format":
+    - option "16:9" [selected]
+    - option "9:16"
+  - button "Theatre"
+  - button "Animate concentration · 240 s"
+  - button "Apparatus labels" [pressed]
+  - button "Vessel cutaway" [pressed]
+  - button "Enlarge receiving vessel"
+  - button "Compare naive dilution"
+  - paragraph: pH 3.000 · H₃O⁺ 0.001 mol/L · stock 900.0 mL · receiving 100.0 mL
+  - img "Calibrated water-stock and receiving-volume representation with ideal pH probe":
+    - generic: 0 mL
+    - generic: 300 mL
+    - generic: 600 mL
+    - generic: 900 mL
+    - generic: pH 3.000
+    - generic: Pure water stock
+    - generic: 900 mL
+    - generic: Water arrived
+    - generic: 0 mL
+    - generic: Receiving 100 mL
+  - region "Logarithmic comparison and concentration values":
+    - 'img "Logarithmic concentration scale: initial, reference and current hydrogen concentrations"':
+      - generic: pH spacing is logarithmic concentration spacing
+      - generic: Invert logarithm · math pointer, not changing sample pH
+      - generic: "1"
+      - generic: "2"
+      - generic: "3"
+      - generic: "4"
+      - generic: "5"
+      - generic: "6"
+      - generic: "7"
+      - generic: "8"
+      - generic: "9"
+      - generic: "10"
+      - generic: "11"
+      - generic: "12"
+      - generic: "13"
+      - generic: 10⁻¹ mol/L
+      - generic: 10⁻¹³ mol/L
+      - generic: Hinitial / Hreference = 10^(4 − 3) = 10
+    - paragraph: "Purple circle: initial. Mint diamond: reference. Amber triangle: current model."
+    - paragraph:
+      - text: Initial H₃O⁺
+      - strong: 0.001 mol/L
+    - paragraph:
+      - text: Current H₃O⁺
+      - strong: 0.001 mol/L
+    - paragraph:
+      - text: Current OH⁻
+      - strong: 1e-11 mol/L
+  - paragraph: Tinted liquid and apparatus dimensions are schematic. Reservoir and receiving gauges use fixed volume scales; tube holdup is neglected. Moving arrow shows prescribed flow, not a molecule. Dilution applies only to the stated unbuffered reference.
+  - generic: YOUR INVESTIGATION
+  - paragraph: "Read initial pH 3. Invert the logarithm: hydrogen concentration is (1 mol/L) × 10 raised to minus pH. The walkthrough pointer is a teaching annotation; sample pH is unchanged."
+  - generic: 240-second programme; prescribed water transfer60–180s. Instant uniform mixing and water equilibrium at25°C. Unit activity coefficients and an unbuffered strong reference are assumptions.
+  - button "Watch how it works · 240 s"
+  - button "Try it myself"
+  - text: Guide timeline
+  - slider "Concentration guide timeline": "0"
+  - text: 0.0 / 240 s
+  - complementary:
+    - heading "Prepare the comparison" [level=2]
+    - paragraph: Direct pH conversion is distinct from the dilution model. A pH value alone does not identify composition or buffering.
+    - text: "Initial pH:"
+    - strong: "3"
+    - slider "Initial pH": "3"
+    - text: "Reference pH:"
+    - strong: "4"
+    - slider "Reference pH": "4"
+    - text: "Initial sample volume /mL:"
+    - strong: "100"
+    - slider "Initial sample volume /mL": "100"
+    - text: "Planned pure water /mL:"
+    - strong: "900"
+    - slider "Planned pure water /mL": "900"
+    - paragraph: "Initial H₃O⁺/reference H₃O⁺: 10. Current dilution: 1. Selected spectator: Cl⁻."
+    - button "Restore pH3 comparison"
+    - button "Near-neutral acid"
+    - button "Near-neutral base"
+    - button "Basic reference"
+    - button "Neutral water"
+    - button "No water control"
+    - text: "Observation position: 0.0 s"
+    - slider "Concentration practical position": "0"
+    - button "Inspect 0 s"
+    - button "Inspect 60 s"
+    - button "Inspect 90 s"
+    - button "Inspect 120 s"
+    - button "Inspect 180 s"
+    - button "Inspect 240 s"
+    - button "Run selected concentration · 240 s"
+    - button "Record concentration observation"
+    - status: 0/30 observations. Pause to record the current model state.
+    - button "Start a new practical"
+    - generic "Saved concentration reports (1)"
+  - heading "Live formula substitution" [level=2]
+  - paragraph: pH = −log₁₀(H/(1mol/L)) · H=(1mol/L)10⁻pH · H×OH=10⁻¹⁴at25°C
+  - generic "Open logarithms, amounts and conservation accounts"
+  - heading "Observation notebook and exam-style practical" [level=2]
+  - heading "How to note this investigation" [level=3]
+  - list:
+    - listitem: Record initial and reference pH, sample volume, chosen water addition and teaching position. Fixed25°C and unit activity coefficients are assumptions, not a calibration certificate.
+    - listitem: Convert each initial/reference pH using H=(1mol/L)10⁻pH. A one-unit pH difference means a tenfold concentration ratio, not a fixed molarity difference.
+    - listitem: Run or seek the prescribed dilution. Record reservoir stock, delivered water, receiving volume, current pH, hydrogen and hydroxide concentrations.
+    - listitem: Conserve the selected strong-reference spectator amount, not hydronium amount. Calculate the new signed ionic excess and solve water equilibrium before taking a logarithm.
+    - listitem: Compare the proper result with naive Hinitial/dilution. Near neutrality, an acid must approach7from below and a base from above when pure water alone is added.
+    - listitem: Calculate n=HV using litres and N=nNA if needed. Entity counts are ensemble estimates; no drawn glyph is a literal molecular count.
+    - listitem: Include acidic, basic, neutral and no-water controls. Conclude with substituted calculations, observation tables, conserved inventories and the limits of this unbuffered reference model.
+  - text: Prediction and controlled-variable plan
+  - textbox "Hydrogen concentration plan"
+  - region "Preparation and liquid observations":
+    - table "Preparation and liquid observations":
+      - caption: Preparation and liquid observations
+      - rowgroup:
+        - row "Trial Initial pH Reference pH Sample /mL Water planned /mL Time /s Water stock /mL Water arrived /mL Receiving /mL Dilution factor Note":
+          - columnheader "Trial"
+          - columnheader "Initial pH"
+          - columnheader "Reference pH"
+          - columnheader "Sample /mL"
+          - columnheader "Water planned /mL"
+          - columnheader "Time /s"
+          - columnheader "Water stock /mL"
+          - columnheader "Water arrived /mL"
+          - columnheader "Receiving /mL"
+          - columnheader "Dilution factor"
+          - columnheader "Note"
+      - rowgroup
+  - region "Concentration, pH and amount accounts":
+    - table "Concentration, pH and amount accounts":
+      - caption: Concentration, pH and amount accounts
+      - rowgroup:
+        - row "Trial Current pH pOH H₃O⁺ /mol L⁻¹ OH⁻ /mol L⁻¹ Hinitial/Hreference n(H₃O⁺) /mol N(H₃O⁺) /entities Spectator Initial spectator /mol Current spectator /mol Naive H /mol L⁻¹":
+          - columnheader "Trial"
+          - columnheader "Current pH"
+          - columnheader "pOH"
+          - columnheader "H₃O⁺ /mol L⁻¹"
+          - columnheader "OH⁻ /mol L⁻¹"
+          - columnheader "Hinitial/Hreference"
+          - columnheader "n(H₃O⁺) /mol"
+          - columnheader "N(H₃O⁺) /entities"
+          - columnheader "Spectator"
+          - columnheader "Initial spectator /mol"
+          - columnheader "Current spectator /mol"
+          - columnheader "Naive H /mol L⁻¹"
+      - rowgroup
+  - text: Result and conclusion
+  - textbox "Hydrogen concentration conclusion"
+  - button "Download practical template"
+  - heading "Model boundaries" [level=2]
+  - paragraph: Concentration approximates activity. Fixed25°C, additive volumes, a monovalent strong-reference spectator and instantaneous water equilibrium. No buffering, CO₂ uptake, real electrode calibration/noise, heat evolution or finite mixing kinetics. A pH value does not determine an arbitrary real sample’s dilution curve. Initial1–13is a model range, not a universal physical pH limit. Reservoir plus receiving liquid and spectator amount conserve; hydronium amount need not.
+  - text: Science Atlas 360°
+  - generic: Built for curious minds. Powered by VisionariesAI Labs Private Limited.
+  - button "VisionariesAI Labs":
+    - text: VisionariesAI Labs

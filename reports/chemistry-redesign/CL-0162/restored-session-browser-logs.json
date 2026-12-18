@@ -1,0 +1,30 @@
+{
+  "production": [
+    {
+      "level": "error",
+      "message": "Error: Unable to preload CSS for http://127.0.0.1:5188/assets/chemistryStudio-CemultZa.css\n    at HTMLLinkElement.<anonymous> (http://127.0.0.1:5188/assets/science-3d-ByzxrPZO.js:1:1037)",
+      "timestamp": "2026-12-17T16:41:59.720Z",
+      "url": "http://127.0.0.1:5188/assets/react-vendor-Dj_z5j-6.js"
+    }
+  ],
+  "development": [
+    {
+      "level": "error",
+      "message": "[vite] failed to connect to websocket.\nyour current setup:\n  (browser) 127.0.0.1:5182/ <--[HTTP]--> 127.0.0.1:5182/ (server)\n  (browser) 127.0.0.1:5182/ <--[WebSocket (failing)]--> 127.0.0.1:5182/ (server)\nCheck out your Vite / network configuration and https://vite.dev/config/server-options.html#server-hmr .",
+      "timestamp": "2026-12-17T16:45:17.615Z",
+      "url": "http://127.0.0.1:5182/@vite/client"
+    },
+    {
+      "level": "error",
+      "message": "TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:5182/src/components/chemistry/ChemistryHub.tsx?t=1797524823332",
+      "timestamp": "2026-12-17T16:45:17.616Z",
+      "url": "http://127.0.0.1:5182/node_modules/.vite-science-atlas-360/deps/chunk-EIN7F7J5.js?v=67544917"
+    },
+    {
+      "level": "warn",
+      "message": "%s\n\n%s\n An error occurred in one of your React components. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.",
+      "timestamp": "2026-12-17T16:45:17.616Z",
+      "url": "http://127.0.0.1:5182/node_modules/.vite-science-atlas-360/deps/chunk-EIN7F7J5.js?v=67544917"
+    }
+  ]
+}

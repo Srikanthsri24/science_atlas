@@ -1,0 +1,6152 @@
+[
+  {
+    "trial": 1,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0 × (64/100)² = 0.512 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.512 + 0/4 = 0.542 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.542",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.542) = 0.2870780582 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.28707805820246907",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0 × (64/100)² = 0.512 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.512 + 0/4 = 0.542 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.542",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.542) = 0.2870780582 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.28707805820246907",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0 × (64/100)² = 0.512 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.512 + 0/4 = 0.542 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.542",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.542) = 0.2870780582 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.28707805820246907",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0 × (64/100)² = 0.512 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.512 + 0/4 = 0.542 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.542",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.542) = 0.2870780582 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.28707805820246907",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0 × (64/100)² = 0.512 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.512 + 0/4 = 0.542 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.542",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.542) = 0.2870780582 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.28707805820246907",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.9332543008/0.2870780582) = 0.512 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "0.512",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(0.512 − -5.551115e-17) / 0.008 = 64 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "1 × 64 = 64 µmol/L",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0.2 × (64/100)² = 0.59392 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.59392 + 0/4 = 0.62392 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.62392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.62392) = 0.2377278157 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.23772781571139934",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0.2 × (64/100)² = 0.59392 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.59392 + 0/4 = 0.62392 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.62392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.62392) = 0.2377278157 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.23772781571139934",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0.2 × (64/100)² = 0.59392 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.59392 + 0/4 = 0.62392 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.62392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.62392) = 0.2377278157 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.23772781571139934",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.168 + 0.352 + 0.552 + 0.768 + 1) / 6 = 0.4733333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.47333333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4733333333) = 70 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "70",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "70 / 7000 = 0.01 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.01",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4733333333 − 0.01 × 50 = -0.02666666667 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.026666666666666672",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002389333333 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0023893333333333314",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002389333333/4) = 0.02444040371 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.024440403706431135",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002389333333 / 0.7023893333 = 0.9965982779 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9965982778781758",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0.2 × (64/100)² = 0.59392 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.59392 + 0/4 = 0.62392 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.62392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.62392) = 0.2377278157 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.23772781571139934",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.168 + 0.352 + 0.552 + 0.768 + 1) / 6 = 0.4733333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.47333333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4733333333) = 70 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "70",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "70 / 7000 = 0.01 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.01",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4733333333 − 0.01 × 50 = -0.02666666667 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.026666666666666672",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002389333333 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0023893333333333314",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002389333333/4) = 0.02444040371 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.024440403706431135",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002389333333 / 0.7023893333 = 0.9965982779 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9965982778781758",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 / 1 = 64 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "64",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "64 × 10⁻⁶ = 6.400000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000064",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 6.400000e-5 + 0.2 × (64/100)² = 0.59392 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.59392 + 0/4 = 0.62392 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.62392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.62392) = 0.2377278157 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.23772781571139934",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.9332543008/0.2377278157) = 0.59392 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "0.59392",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.168 + 0.352 + 0.552 + 0.768 + 1) / 6 = 0.4733333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.47333333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4733333333) = 70 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "70",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "70 / 7000 = 0.01 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.01",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4733333333 − 0.01 × 50 = -0.02666666667 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.026666666666666672",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002389333333 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0023893333333333314",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002389333333/4) = 0.02444040371 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.024440403706431135",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002389333333 / 0.7023893333 = 0.9965982779 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9965982778781758",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(0.59392 − -0.02666666667) / 0.01 = 62.05866667 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "62.05866666666666",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "1 × 62.05866667 = 62.05866667 µmol/L",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "62.05866666666666",
+        "status": "value",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 1 = 180 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 × 10⁻⁶ = 0.00018 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00017999999999999998",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0.00018 + 0 × (180/100)² = 1.44 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 1.44 + 0/4 = 1.47 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "1.47",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−1.47) = 0.03388441561 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.033884415613920256",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 1 = 180 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 × 10⁻⁶ = 0.00018 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00017999999999999998",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0.00018 + 0 × (180/100)² = 1.44 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 1.44 + 0/4 = 1.47 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "1.47",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−1.47) = 0.03388441561 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.033884415613920256",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 1 = 180 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 × 10⁻⁶ = 0.00018 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00017999999999999998",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0.00018 + 0 × (180/100)² = 1.44 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 1.44 + 0/4 = 1.47 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "1.47",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−1.47) = 0.03388441561 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.033884415613920256",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 1 = 180 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 × 10⁻⁶ = 0.00018 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00017999999999999998",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0.00018 + 0 × (180/100)² = 1.44 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 1.44 + 0/4 = 1.47 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "1.47",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−1.47) = 0.03388441561 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.033884415613920256",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 1 = 180 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 × 10⁻⁶ = 0.00018 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00017999999999999998",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0.00018 + 0 × (180/100)² = 1.44 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 1.44 + 0/4 = 1.47 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "1.47",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−1.47) = 0.03388441561 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.033884415613920256",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.9332543008/0.03388441561) = 1.44 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "1.44",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(1.44 − -5.551115e-17) / 0.008 = 180 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "1 × 180 = Unsupported result outside standards",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "not_applicable",
+        "status": "not_applicable",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 2 = 90 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "90 × 10⁻⁶ = 9.000000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00008999999999999999",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 9.000000e-5 + 0 × (90/100)² = 0.72 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.72 + 0/4 = 0.75 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.75",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.75) = 0.177827941 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.1778279410038923",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 2 = 90 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "90 × 10⁻⁶ = 9.000000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00008999999999999999",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 9.000000e-5 + 0 × (90/100)² = 0.72 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.72 + 0/4 = 0.75 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.75",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.75) = 0.177827941 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.1778279410038923",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 2 = 90 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "90 × 10⁻⁶ = 9.000000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00008999999999999999",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 9.000000e-5 + 0 × (90/100)² = 0.72 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.72 + 0/4 = 0.75 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.75",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.75) = 0.177827941 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.1778279410038923",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 2 = 90 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "90 × 10⁻⁶ = 9.000000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00008999999999999999",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 9.000000e-5 + 0 × (90/100)² = 0.72 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.72 + 0/4 = 0.75 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.75",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.75) = 0.177827941 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.1778279410038923",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 2 = 90 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "90 × 10⁻⁶ = 9.000000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.00008999999999999999",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 9.000000e-5 + 0 × (90/100)² = 0.72 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0.72 + 0/4 = 0.75 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.75",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.75) = 0.177827941 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.1778279410038923",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.9332543008/0.177827941) = 0.72 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "0.72",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(0.72 − -5.551115e-17) / 0.008 = 90 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "90",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "2 × 90 = 180 µmol/L",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "180",
+        "status": "value",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 / 1 = 0 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 × 10⁻⁶ = 0 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0 + 0 × (0/100)² = 0 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0 + 0/4 = 0.03 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.03",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 / 1 = 0 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 × 10⁻⁶ = 0 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0 + 0 × (0/100)² = 0 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0 + 0/4 = 0.03 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.03",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 / 1 = 0 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 × 10⁻⁶ = 0 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0 + 0 × (0/100)² = 0 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0 + 0/4 = 0.03 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.03",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 / 1 = 0 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 × 10⁻⁶ = 0 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0 + 0 × (0/100)² = 0 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0 + 0/4 = 0.03 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.03",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 25,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 / 1 = 0 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "0 × 10⁻⁶ = 0 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "8000 × 1 × 10⁻⁶ = 0.008 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "8000 × 1 × 0 + 0 × (0/100)² = 0 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.03 + 0 + 0/4 = 0.03 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.03",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.03) = 0.9332543008 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.933254300796991",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.9332543008/0.9332543008) = 0 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "0",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.16 + 0.32 + 0.48 + 0.64 + 0.8) / 6 = 0.4 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.39999999999999997",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.4) = 56 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "56",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "56 / 7000 = 0.008 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.008",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.4 − 0.008 × 50 = -5.551115e-17 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-5.551115123125783e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 1.925930e-32 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "1.9259299443872359e-32",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(1.925930e-32/4) = 6.938894e-17 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "6.938893903907228e-17",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 1.925930e-32 / 0.448 = 1 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "1",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(0 − -5.551115e-17) / 0.008 = 6.938894e-15 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "6.938893903907228e-15",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "1 × 6.938894e-15 = 6.938894e-15 µmol/L",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "6.938893903907228e-15",
+        "status": "value",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 26,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 4 = 45 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "45",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "45 × 10⁻⁶ = 4.500000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000044999999999999996",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "10000 × 1.5 × 10⁻⁶ = 0.015 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.015",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.15) = 0.7079457844 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.7079457843841379",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10000 × 1.5 × 4.500000e-5 + 0.2 × (45/100)² = 0.7155 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.7154999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.15 + 0.7155 + 0.01/4 = 0.868 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.8679999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.868) = 0.1355189412 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.13551894123510363",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 27,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 4 = 45 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "45",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "45 × 10⁻⁶ = 4.500000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000044999999999999996",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "10000 × 1.5 × 10⁻⁶ = 0.015 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.015",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.15) = 0.7079457844 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.7079457843841379",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10000 × 1.5 × 4.500000e-5 + 0.2 × (45/100)² = 0.7155 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.7154999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.15 + 0.7155 + 0.01/4 = 0.868 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.8679999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.868) = 0.1355189412 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.13551894123510363",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "pending",
+        "status": "pending",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 28,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 4 = 45 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "45",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "45 × 10⁻⁶ = 4.500000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000044999999999999996",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "10000 × 1.5 × 10⁻⁶ = 0.015 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.015",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.15) = 0.7079457844 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.7079457843841379",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10000 × 1.5 × 4.500000e-5 + 0.2 × (45/100)² = 0.7155 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.7154999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.15 + 0.7155 + 0.01/4 = 0.868 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.8679999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.868) = 0.1355189412 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.13551894123510363",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.298 + 0.637 + 0.982 + 1.323 + 1.7) / 6 = 0.8233333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.8233333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.8233333333) = 119.2 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "119.19999999999999",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "119.2 / 7000 = 0.01702857143 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.017028571428571428",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.8233333333 − 0.01702857143 × 50 = -0.0280952381 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.028095238095238173",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002153619048 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0021536190476190223",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002153619048/4) = 0.02320355063 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.0232035506314175",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002153619048 / 2.031959333 = 0.9989401269 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9989401268951155",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 29,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 4 = 45 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "45",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "45 × 10⁻⁶ = 4.500000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000044999999999999996",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "10000 × 1.5 × 10⁻⁶ = 0.015 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.015",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.15) = 0.7079457844 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.7079457843841379",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10000 × 1.5 × 4.500000e-5 + 0.2 × (45/100)² = 0.7155 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.7154999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.15 + 0.7155 + 0.01/4 = 0.868 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.8679999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.868) = 0.1355189412 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.13551894123510363",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "pending",
+        "status": "pending",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.298 + 0.637 + 0.982 + 1.323 + 1.7) / 6 = 0.8233333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.8233333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.8233333333) = 119.2 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "119.19999999999999",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "119.2 / 7000 = 0.01702857143 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.017028571428571428",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.8233333333 − 0.01702857143 × 50 = -0.0280952381 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.028095238095238173",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002153619048 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0021536190476190223",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002153619048/4) = 0.02320355063 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.0232035506314175",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002153619048 / 2.031959333 = 0.9989401269 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9989401268951155",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "Await released measurements before substituting numerical readings. = Pending observation",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "pending",
+        "status": "pending",
+        "unit": "µmol/L"
+      }
+    ]
+  },
+  {
+    "trial": 30,
+    "work": [
+      {
+        "code": "100 × 0 / 10 = 0 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard0",
+        "result": "0",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 2 / 10 = 20 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard1",
+        "result": "20",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 4 / 10 = 40 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard2",
+        "result": "40",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 6 / 10 = 60 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard3",
+        "result": "60",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 8 / 10 = 80 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard4",
+        "result": "80",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "100 × 10 / 10 = 100 µmol/L",
+        "formula": "ci = Cstock Vi / Vf",
+        "key": "standard5",
+        "result": "100",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "180 / 4 = 45 µmol/L",
+        "formula": "csample = coriginal / F",
+        "key": "unknownDilution",
+        "result": "45",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "45 × 10⁻⁶ = 4.500000e-5 mol/L",
+        "formula": "c /mol L⁻¹ = c /µmol L⁻¹ × 10⁻⁶",
+        "key": "unknownSI",
+        "result": "0.000044999999999999996",
+        "status": "value",
+        "unit": "mol/L"
+      },
+      {
+        "code": "10000 × 1.5 × 10⁻⁶ = 0.015 L/µmol",
+        "formula": "mideal = εl × 10⁻⁶",
+        "key": "idealSlope",
+        "result": "0.015",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "10^(−0.15) = 0.7079457844 (dimensionless)",
+        "formula": "Tb = 10^(−Ab)",
+        "key": "blankT",
+        "result": "0.7079457843841379",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10000 × 1.5 × 4.500000e-5 + 0.2 × (45/100)² = 0.7155 (dimensionless)",
+        "formula": "Aanalyte = εlc + κ(cµM/100)²",
+        "key": "unknownAnalyteA",
+        "result": "0.7154999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0.15 + 0.7155 + 0.01/4 = 0.868 (dimensionless)",
+        "formula": "Araw = Ab + Aanalyte + δ/4",
+        "key": "unknownRawA",
+        "result": "0.8679999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "10^(−0.868) = 0.1355189412 (dimensionless)",
+        "formula": "Tu = 10^(−Araw)",
+        "key": "unknownT",
+        "result": "0.13551894123510363",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "log10(0.7079457844/0.1355189412) = 0.718 (dimensionless)",
+        "formula": "Au = log10(Tb/Tu)",
+        "key": "unknownCorrectedA",
+        "result": "0.7179999999999999",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "0 + 20 + 40 + 60 + 80 + 100 divided by 6 = 50 µmol/L",
+        "formula": "c̄ = Σci/n",
+        "key": "meanC",
+        "result": "50",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "(0 + 0.298 + 0.637 + 0.982 + 1.323 + 1.7) / 6 = 0.8233333333 (dimensionless)",
+        "formula": "Ā = ΣAi/n",
+        "key": "meanA",
+        "result": "0.8233333333333333",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ(ci−50)² = 7000 (µmol/L)²",
+        "formula": "Sxx = Σ(ci−c̄)²",
+        "key": "sxx",
+        "result": "7000",
+        "status": "value",
+        "unit": "(µmol/L)²"
+      },
+      {
+        "code": "Σ(ci−50)(Ai−0.8233333333) = 119.2 µmol/L",
+        "formula": "Sxy = Σ(ci−c̄)(Ai−Ā)",
+        "key": "sxy",
+        "result": "119.19999999999999",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "119.2 / 7000 = 0.01702857143 L/µmol",
+        "formula": "m = Sxy/Sxx",
+        "key": "slope",
+        "result": "0.017028571428571428",
+        "status": "value",
+        "unit": "L/µmol"
+      },
+      {
+        "code": "0.8233333333 − 0.01702857143 × 50 = -0.0280952381 (dimensionless)",
+        "formula": "b = Ā − mc̄",
+        "key": "intercept",
+        "result": "-0.028095238095238173",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "Σ residual² over 6 standards = 0.002153619048 (dimensionless)",
+        "formula": "SSE = Σ[Ai−(b+mci)]²",
+        "key": "sse",
+        "result": "0.0021536190476190223",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "√(0.002153619048/4) = 0.02320355063 (dimensionless)",
+        "formula": "sy/x = √[SSE/(n−2)]",
+        "key": "residualStd",
+        "result": "0.0232035506314175",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "1 − 0.002153619048 / 2.031959333 = 0.9989401269 (dimensionless)",
+        "formula": "R² = 1 − SSE/SST",
+        "key": "rSquared",
+        "result": "0.9989401268951155",
+        "status": "value",
+        "unit": "1"
+      },
+      {
+        "code": "(0.718 − -0.0280952381) / 0.01702857143 = 43.81431767 µmol/L",
+        "formula": "ĉsample = (Au−b)/m",
+        "key": "sampleEstimate",
+        "result": "43.81431767337808",
+        "status": "value",
+        "unit": "µmol/L"
+      },
+      {
+        "code": "4 × 43.81431767 = 175.2572707 µmol/L",
+        "formula": "ĉoriginal = F ĉsample",
+        "key": "originalEstimate",
+        "result": "175.2572706935123",
+        "status": "value",
+        "unit": "µmol/L"
+      }
+    ]
+  }
+]

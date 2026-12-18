@@ -1,0 +1,46 @@
+import{decimalRatio as R,ratioAdd as add,ratioSubtract as sub,ratioMultiply as mul,ratioDivide as div,ratioNumber as num,ratioCompare as cmp,type StoichiometricRational as Q}from'./stoichiometricRational';
+export type IsotopeElement='chlorine'|'boron'|'neon';
+export interface IsotopeReference{massNumber:number;atomicMassU:number;color:string}
+export interface IsotopeElementReference{name:string;symbol:string;atomicNumber:number;isotopes:readonly IsotopeReference[];representativeCounts:readonly number[]}
+export const isotopeReferences:Readonly<Record<IsotopeElement,IsotopeElementReference>>=Object.freeze({
+ chlorine:{name:'Chlorine',symbol:'Cl',atomicNumber:17,isotopes:[{massNumber:35,atomicMassU:34.968852682,color:'#ac9cf8'},{massNumber:37,atomicMassU:36.965902602,color:'#69d6b8'}],representativeCounts:[7576,2424]},
+ boron:{name:'Boron',symbol:'B',atomicNumber:5,isotopes:[{massNumber:10,atomicMassU:10.01293695,color:'#edbc77'},{massNumber:11,atomicMassU:11.00930536,color:'#82c9f2'}],representativeCounts:[1990,8010]},
+ neon:{name:'Neon',symbol:'Ne',atomicNumber:10,isotopes:[{massNumber:20,atomicMassU:19.9924401762,color:'#a89af5'},{massNumber:21,atomicMassU:20.993846685,color:'#f0bc72'},{massNumber:22,atomicMassU:21.991385114,color:'#72d8bd'}],representativeCounts:[9048,27,925]},
+});
+for(const r of Object.values(isotopeReferences)){r.isotopes.forEach(Object.freeze);Object.freeze(r.isotopes);Object.freeze(r.representativeCounts);Object.freeze(r)}
+export const isotopeConstants=Object.freeze({atomicMassKg:1.66053906892e-27,electronMassKg:9.1093837139e-31,elementaryChargeC:1.602176634e-19});
+export interface IsotopeInputs{element:IsotopeElement;counts:number[];acceleratingV:number;fieldT:number;seconds:number}
+export const defaultIsotopeInputs:IsotopeInputs={element:'chlorine',counts:[7576,2424],acceleratingV:1000,fieldT:.2,seconds:0};
+Object.freeze(defaultIsotopeInputs.counts);Object.freeze(defaultIsotopeInputs);
+export function isotopePreset(element:IsotopeElement):IsotopeInputs{if(typeof element!=='string'||!Object.hasOwn(isotopeReferences,element))throw new RangeError('Supported isotope element required');return{...defaultIsotopeInputs,element,counts:[...isotopeReferences[element].representativeCounts]}}
+export function validateIsotopeInputs(q:IsotopeInputs):IsotopeInputs{
+ if(!q||typeof q!=='object'||Array.isArray(q)||typeof q.element!=='string'||!Object.hasOwn(isotopeReferences,q.element))throw new RangeError('Supported isotope mixture required');
+ const ref=isotopeReferences[q.element];if(!Array.isArray(q.counts)||q.counts.length!==ref.isotopes.length||Array.from(q.counts).some(n=>typeof n!=='number'||!Number.isInteger(n)||n<0||n>10000))throw new RangeError('One bounded integer population per isotope required');
+ for(const[key,min,max]of[['acceleratingV',500,2000],['fieldT',.1,.3],['seconds',0,240]]as const)if(typeof q[key]!=='number'||!Number.isFinite(q[key])||q[key]<min||q[key]>max)throw new RangeError('Invalid '+key);
+ return{...q,counts:[...q.counts]};
+}
+const sum=(xs:Q[])=>xs.reduce(add,R(0));
+/** Assigned populations and ideal pulsed ion paths; this is not an instrument calibration. */
+export function isotopeWeightedMassState(raw:IsotopeInputs=defaultIsotopeInputs){
+ const q=validateIsotopeInputs(raw),ref=isotopeReferences[q.element],C=isotopeConstants,total=q.counts.reduce((a,b)=>a+b,0),N=R(total),mu=R(C.atomicMassKg),me=R(C.electronMassKg),charge=R(C.elementaryChargeC),energy=mul(charge,R(q.acceleratingV));
+ const contributions=ref.isotopes.map((r,i)=>mul(R(q.counts[i]),R(r.atomicMassU))),massSum=sum(contributions),massNumberSum=sum(ref.isotopes.map((r,i)=>R(q.counts[i]*r.massNumber)));
+ const mean=total?div(massSum,N):null,meanA=total?div(massNumberSum,N):null,equalMean=div(sum(ref.isotopes.map(r=>R(r.atomicMassU))),R(ref.isotopes.length));
+ const ionMasses=ref.isotopes.map(r=>sub(mul(R(r.atomicMassU),mu),me));
+ const physics=ref.isotopes.map((r,i)=>{const ionMass=num(ionMasses[i]),kinetic=num(energy),speed=Math.sqrt(2*kinetic/ionMass),radius=ionMass*speed/(C.elementaryChargeC*q.fieldT),halfPeriod=Math.PI*ionMass/(C.elementaryChargeC*q.fieldT);return{ionMass,kinetic,speed,radius,halfPeriod}});
+ const activeIndices=q.counts.map((n,i)=>n>0?i:-1).filter(i=>i>=0),indices=activeIndices.length?activeIndices:physics.map((_,i)=>i),maximumIonMass=indices.map(i=>ionMasses[i]).reduce((a,b)=>cmp(a,b)>=0?a:b),longestFlight=Math.max(...indices.map(i=>physics[i].halfPeriod));
+ const flightFractionExact=q.seconds<=40?R(0):q.seconds>=140?R(1):div(sub(R(q.seconds),R(40)),R(100)),physicalElapsed=num(flightFractionExact)*longestFlight;
+ const isotopes=ref.isotopes.map((r,i)=>{
+  const p=physics[i],count=q.counts[i],launched=q.seconds>=40&&count>0,elapsedMass=mul(flightFractionExact,maximumIonMass),arrived=launched&&cmp(elapsedMass,ionMasses[i])>=0,progress=arrived?1:launched?Math.min(1-Number.EPSILON,num(div(elapsedMass,ionMasses[i]))):0,theta=Math.PI*progress,sine=progress===0||progress===1?0:Math.sin(theta),cosine=progress===1?-1:Math.cos(theta),inFlight=launched&&!arrived;
+  const velocityMS:[number,number]=inFlight?[p.speed*cosine,p.speed*sine]:[0,0],forceN:[number,number]=inFlight?[-C.elementaryChargeC*q.fieldT*velocityMS[1],C.elementaryChargeC*q.fieldT*velocityMS[0]]:[0,0];
+  return{...r,label:`${r.massNumber}${ref.symbol}`,protons:ref.atomicNumber,neutrons:r.massNumber-ref.atomicNumber,neutralElectrons:ref.atomicNumber,ionElectrons:ref.atomicNumber-1,count,atomFraction:total?num(div(R(count),N)):null,massFraction:total?num(div(contributions[i],massSum)):null,weightedContributionU:total?num(div(contributions[i],N)):null,
+   ionMassKg:p.ionMass,kineticEnergyJ:p.kinetic,predictedSpeedMS:p.speed,radiusM:p.radius,halfFlightSeconds:p.halfPeriod,impactHeightM:2*p.radius,launched,arrived,inFlight,flightProgress:progress,positionM:[p.radius*sine,p.radius*(1-cosine)]as[number,number],velocityMS,magneticForceN:forceN,sourceRemainingCount:launched?0:count,inFlightCount:inFlight?count:0,collectedCount:arrived?count:0};
+ });
+ const collectedTotal=isotopes.reduce((a,r)=>a+r.collectedCount,0),collectedMass=sum(isotopes.map(r=>mul(R(r.collectedCount),R(r.atomicMassU)))),collectedMean=collectedTotal?div(collectedMass,R(collectedTotal)):null,complete=total>0&&q.seconds>=40&&collectedTotal===total;
+ const ionPacketMass=sum(physics.map((p,i)=>mul(sub(mul(R(ref.isotopes[i].atomicMassU),mu),me),R(q.counts[i])))),electronPacketMass=mul(N,me),neutralPacketMass=mul(massSum,mu);
+ return{inputs:q,reference:{name:ref.name,symbol:ref.symbol,atomicNumber:ref.atomicNumber},constants:{...C},magneticFieldVectorT:[0,0,-q.fieldT]as[number,number,number],isotopes,totalCount:total,collectedTotalCount:collectedTotal,inFlightTotalCount:isotopes.reduce((a,r)=>a+r.inFlightCount,0),sourceRemainingTotalCount:isotopes.reduce((a,r)=>a+r.sourceRemainingCount,0),physicalElapsedSeconds:physicalElapsed,longestHalfFlightSeconds:longestFlight,
+  sourceMeanAtomicMassU:mean?num(mean):null,sourceRelativeAtomicMass:mean?num(mean):null,sourceMeanMassNumber:meanA?num(meanA):null,sourceMeanNeutronCount:meanA?num(sub(meanA,R(ref.atomicNumber))):null,equalWeightMeanAtomicMassU:num(equalMean),equalWeightBiasU:mean?num(sub(equalMean,mean)):null,massNumberApproximationBiasU:mean&&meanA?num(sub(meanA,mean)):null,
+  assignedNeutralPacketMassKg:num(neutralPacketMass),assignedIonPacketMassKg:num(ionPacketMass),removedElectronPacketMassKg:num(electronPacketMass),massAccountingResidualKg:num(sub(neutralPacketMass,add(ionPacketMass,electronPacketMass))),
+  collectedMeanAtomicMassU:collectedMean?num(collectedMean):null,collectionComplete:complete,collectionStatus:total===0?'empty_source':q.seconds<40?'not_launched':complete?'complete':'collecting',inferenceRevealed:q.seconds>=150&&complete,releasedMeanAtomicMassU:q.seconds>=150&&complete&&collectedMean?num(collectedMean):null,
+  fractionSum:total?num(sum(isotopes.map(r=>R(r.count))))/total:null,phase:q.seconds<30?'Compare isotope identity and assigned populations':q.seconds<40?'Predict equal-energy ion speeds':q.seconds<140?'Follow ideal magnetic deflection and collection':q.seconds<180?'Compare collected atom fractions and mass fractions':'Apply the weighted sum and examine common mistakes',
+  scope:'Assigned isotope populations and fixed central reference isotope masses, not measured natural abundances or a certified standard atomic weight. Natural compositions vary. Atom fractions are not mass fractions; relative atomic mass is dimensionless, atomic mass in u is a mass, and integer mass number is not an exact isotope mass. Ideal singly positive ions start from rest, gain qV kinetic energy and enter a uniform transverse magnetic field; equal potential gives equal energy, not equal speed. Ion mass subtracts one electron mass and neglects the ionization-energy/c² correction. Collisions, divergence, space charge, detector response, finite aperture and calibration uncertainty are not modeled. One enlarged marker may represent an assigned monoenergetic isotope packet. Physical microsecond flight time is slowed adaptively to a100-second teaching window; educational time is not laboratory flight time. Empty and incomplete collections do not produce a final inferred mean. No nuclear geometry or atomic radius is inferred. Editorial class placement awaits official mapping.'};
+}

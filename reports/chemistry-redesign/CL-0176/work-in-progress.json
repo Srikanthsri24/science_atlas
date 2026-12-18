@@ -1,0 +1,61 @@
+{
+  "status": "verified",
+  "verifiedTotal": 176,
+  "remaining": 94,
+  "batch007Verified": 25,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/tenfoldDilution.ts",
+    "src/lib/chemistry/tenfoldGeometry.ts",
+    "src/lib/chemistry/tenfoldDilutionRecord.ts",
+    "src/components/chemistry/TenfoldDilutionLab.tsx",
+    "src/components/chemistry/TenfoldDilutionViewer.tsx",
+    "src/components/chemistry/tenfoldDilution.css"
+  ],
+  "completed": [
+    "Original2D/3D/DOM captured; actual original legacy30 practical HTMLdownload preserved.",
+    "New original pear-shaped geometry module and four new tests; independent Simpson integration verifies201volumes; one legacy geometry regression also passes. Not yet routed into the app.",
+    "Primary molarity/dilution andpH/water-product educational sources inspected; original model and all sources preserved."
+  ],
+  "findings": [
+    "Original model valid strong monovalent acid/base, Kw1e-14 at25C, formal stock1e-9–.1M,1–3serialstages.",
+    "Each80soperation=20transfer+30make-to-mark+15mix+15compare; ready at65/145/225. Shorter runs hold final result to240. Future pH/results must remain hidden until mixed.",
+    "Each segment starts with10mLalreadyloaded; donor retains90mL. Keep pipette+vessels global volume and solute accounting; do not count whole donor stock as transferred.",
+    "Legacy table n=C*.100 is a completed100mLreference at its preparation stage, not current n left in90mLdonor. Explain explicitly and show separate current-inventory accounts.",
+    "Legacy archive is TenfoldRecord[] (no timestamps/wrappers), unlike preceding labs. New archive migration must preserve every record and use honest undatedlegacy metadata; never invent saved dates.",
+    "Legacy notebook field is prediction, not plan. Preserve exact original schema/scriptid tenfold-inputs and raw payload.",
+    "Legacy focused3D hides pipette/water animations; rebuild purposeful views that retain active-operation demonstration. Current source3Dnative stillpending."
+  ],
+  "proposedDesign": [
+    "SerialLadderStudio with full-frame pear-shaped calibrated flasks,10mLpipette,water dispenser and actual staged operations. Keep original chemical/time model.",
+    "New tenfoldLadderGeometry.ts computes correct non-linear fill from exact piecewise radius integration; new module currentlypasses201independentvolumechecks.",
+    "Centre vessel positions by selected stage count rather than always4slots. Foci:overview,donor,aliquot,calibrationmark,receiving/operation,andcomparison. Follow active flask per operation; retain transfer/water cues in enlarged view.",
+    "Guide choose1e-6M/3stages to show pH flattening near7 versus failing approximatepH0±k; defaultmanual.01M simplecase preserved.240s meaningful3loops. Mixing motion explicitly an operation cue, not CFD or a claim of measured mixing kinetics.",
+    "Keep pH unavailable for unmixed flasks, including probe/labels. External gated comparison graph/table show only stock and completed operations. Optional approximate rule clearly distinct.",
+    "Add current inventory panel/table: all retained vessel quantities plus pipette, water added and initial-total solute/volume; keep100mLcompleted-reference tables separate. Add worked substitutions for any new inventory equations.",
+    "Own presentation/camera, theme/responsive/bothformats/theatre, native all selected apparatus, sourcefreeze only after fullverification.",
+    "New notebooks use readonlyold keys, preserve rawprediction schema and undatedlegacyRecord[] while addingopen/start/draft persistence. Actualnew30+legacy30 UI/table/variable completed-flask calculation/report audits."
+  ],
+  "pending": [],
+  "newSources": [
+    "tenfoldLadderGeometry.ts",
+    "tenfoldLadderExperience.ts",
+    "SerialLadderStudio.tsx",
+    "SerialLadderViewer.tsx",
+    "SerialLadderPresentation.tsx",
+    "SerialLadderCamera.tsx",
+    "SerialLadderAccounts.tsx",
+    "serialLadderStudio.css",
+    "chemistry-tenfold-ladder-geometry.test.mjs",
+    "chemistry-tenfold-ladder-experience.test.mjs"
+  ],
+  "automatedChecks": {
+    "total": 28,
+    "new": 19,
+    "legacy": 9,
+    "independentInventoryCases": 1200,
+    "independentGeometryLevels": 201,
+    "strictTypes": "passed"
+  },
+  "next": "Publish verified batch007 CL0152–0176, then continue CL0177."
+}

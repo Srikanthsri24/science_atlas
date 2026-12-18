@@ -1,0 +1,41 @@
+{
+  "status": "verified",
+  "verifiedTotal": 174,
+  "remaining": 96,
+  "batch007Verified": 23,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/neutralizationCurve.ts",
+    "src/lib/chemistry/neutralizationCurveNarration.ts",
+    "src/lib/chemistry/neutralizationCurveRecord.ts",
+    "src/components/chemistry/NeutralizationCurveLab.tsx",
+    "src/components/chemistry/NeutralizationCurveViewer.tsx",
+    "src/components/chemistry/neutralizationCurve.css"
+  ],
+  "findings": [
+    "Ideal strong HCl/NaOH both directions; concentration-based Kw1e-14 at25C with stable rationalized positive H solution; no activity/electrode/thermal/kinetic solver.",
+    "Burette release and0.45s-flight arrivals are distinct;0.05mL virtual parcels and final partial parcel; preserve reservoir/receiving/inflight volumes.",
+    "240s coarse/fine dosing depends on chosen centre and width, not true equivalence. Fine interval clips to plan.",
+    "Observed equivalence uses only compatible saved preparations and either actual neutral model observation or finite pH7-straddling volume bracket. Never substitute prediction.",
+    "Legacy currentempty and one saved30-observation practical. Actual original report preserved.",
+    "Weak point: apparatus shares limited viewer area with tiny inlinegraph; no component selection/closeups, legacy slow continuously rendered3D, notebook sprawls under experiment."
+  ],
+  "pending": [],
+  "newSourceFiles": [
+    "CurveMeasurementStudio.tsx",
+    "CurveMeasurementViewer.tsx",
+    "CurveMeasurementPresentation.tsx",
+    "CurveMeasurementCamera.tsx",
+    "CurveMeasurementAccounts.tsx",
+    "curveMeasurementStudio.css",
+    "curveMeasurementExperience.ts",
+    "chemistry-curve-measurement-experience.test.mjs"
+  ],
+  "automatedChecks": {
+    "tests": 33,
+    "new": 17,
+    "legacy": 16,
+    "strictTypes": "passed"
+  },
+  "next": "Continue CL-0175; next push CL-0176."
+}

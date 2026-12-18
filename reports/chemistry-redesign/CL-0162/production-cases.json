@@ -1,0 +1,1172 @@
+[
+  {
+    "name": "heating",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 280,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 280.000 K = 6.850 °C\n\nV = 232.805 mL\n\nV/T = 232.805 / 280.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 280 = 0.0035714 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 232.805 × 360 / 280 = 299.321 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "232.80 mL",
+        "299.32 mL",
+        "0.8314 mL/K",
+        "16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 0,
+      "targetK": 360
+    }
+  },
+  {
+    "name": "heating",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666669 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138.00000000000003",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 149.00000000000003 L307.5 143.5 L323.3333333333333 137.99999999999997 L339.1666666666667 132.5 L355 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666669 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 280,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 320.000 K = 46.850 °C\n\nV = 266.063 mL\n\nV/T = 266.063 / 320.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (3.32579e-5) = 3.326 J\n\nΔU = 0.01 × 12.472 × (40.000) = 4.989 J\n\nQ into = 0.01 × 20.786 × (40.000) = 8.314 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 280 = 0.0035714 K⁻¹\n\nFinite-change quotient: 0.0035714 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 232.805 × 360 / 280 = 299.321 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "232.80 mL",
+        "299.32 mL",
+        "0.8314 mL/K",
+        "16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 90,
+      "targetK": 360
+    }
+  },
+  {
+    "name": "heating",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666669 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138.00000000000003 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333333 L434.1666666666667 119.66666666666669 L450 116",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 149.00000000000003 L307.5 143.5 L323.3333333333333 137.99999999999997 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.49999999999999 L386.6666666666667 116.00000000000001 L402.5 110.5 L418.3333333333333 104.99999999999997 L434.1666666666667 99.5 L450 93.99999999999999",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666669 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.6666666666667 L402.5 77.5 L418.3333333333333 68.33333333333329 L434.1666666666667 59.1666666666667 L450 50",
+          "series": "heat"
+        }
+      ],
+      "initialK": 280,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 360.000 K = 86.850 °C\n\nV = 299.321 mL\n\nV/T = 299.321 / 360.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (6.65157e-5) = 6.652 J\n\nΔU = 0.01 × 12.472 × (80.000) = 9.977 J\n\nQ into = 0.01 × 20.786 × (80.000) = 16.629 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 280 = 0.0035714 K⁻¹\n\nFinite-change quotient: 0.0035714 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 232.805 × 360 / 280 = 299.321 mL\n\nReleased target: 299.321 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "232.80 mL",
+        "299.32 mL",
+        "0.8314 mL/K",
+        "16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 120,
+      "targetK": 360
+    }
+  },
+  {
+    "name": "heating",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666669 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138.00000000000003 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333333 L434.1666666666667 119.66666666666669 L450 116 L465.83333333333337 119.66666666666669 L481.66666666666663 123.33333333333333 L497.5 127 L513.3333333333334 130.66666666666666 L529.1666666666666 134.33333333333337 L545 138.00000000000003",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 149.00000000000003 L307.5 143.5 L323.3333333333333 137.99999999999997 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.49999999999999 L386.6666666666667 116.00000000000001 L402.5 110.5 L418.3333333333333 104.99999999999997 L434.1666666666667 99.5 L450 93.99999999999999 L465.83333333333337 99.5 L481.66666666666663 104.99999999999997 L497.5 110.5 L513.3333333333334 115.99999999999997 L529.1666666666666 121.50000000000003 L545 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666669 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.6666666666667 L402.5 77.5 L418.3333333333333 68.33333333333329 L434.1666666666667 59.1666666666667 L450 50 L465.83333333333337 59.1666666666667 L481.66666666666663 68.33333333333329 L497.5 77.5 L513.3333333333334 86.66666666666661 L529.1666666666666 95.83333333333337 L545 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 280,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 320.000 K = 46.850 °C\n\nV = 266.063 mL\n\nV/T = 266.063 / 320.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (3.32579e-5) = 3.326 J\n\nΔU = 0.01 × 12.472 × (40.000) = 4.989 J\n\nQ into = 0.01 × 20.786 × (40.000) = 8.314 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 280 = 0.0035714 K⁻¹\n\nFinite-change quotient: 0.0035714 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 232.805 × 360 / 280 = 299.321 mL\n\nReleased target: 299.321 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "232.80 mL",
+        "299.32 mL",
+        "0.8314 mL/K",
+        "16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 150,
+      "targetK": 360
+    }
+  },
+  {
+    "name": "heating",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666669 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138.00000000000003 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333333 L434.1666666666667 119.66666666666669 L450 116 L465.83333333333337 119.66666666666669 L481.66666666666663 123.33333333333333 L497.5 127 L513.3333333333334 130.66666666666666 L529.1666666666666 134.33333333333337 L545 138.00000000000003 L560.8333333333334 141.66666666666669 L576.6666666666666 145.33333333333334 L592.5 149.00000000000003 L608.3333333333334 152.66666666666669 L624.1666666666666 156.33333333333334 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 149.00000000000003 L307.5 143.5 L323.3333333333333 137.99999999999997 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.49999999999999 L386.6666666666667 116.00000000000001 L402.5 110.5 L418.3333333333333 104.99999999999997 L434.1666666666667 99.5 L450 93.99999999999999 L465.83333333333337 99.5 L481.66666666666663 104.99999999999997 L497.5 110.5 L513.3333333333334 115.99999999999997 L529.1666666666666 121.50000000000003 L545 127 L560.8333333333334 132.5 L576.6666666666666 137.99999999999997 L592.5 143.5 L608.3333333333334 149.00000000000003 L624.1666666666666 154.49999999999997 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333331 L291.6666666666667 141.66666666666669 L307.5 132.5 L323.3333333333333 123.33333333333331 L339.1666666666667 114.16666666666669 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.6666666666667 L402.5 77.5 L418.3333333333333 68.33333333333329 L434.1666666666667 59.1666666666667 L450 50 L465.83333333333337 59.1666666666667 L481.66666666666663 68.33333333333329 L497.5 77.5 L513.3333333333334 86.66666666666661 L529.1666666666666 95.83333333333337 L545 105 L560.8333333333334 114.16666666666669 L576.6666666666666 123.33333333333331 L592.5 132.5 L608.3333333333334 141.66666666666669 L624.1666666666666 150.83333333333331 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 280,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 280.000 K = 6.850 °C\n\nV = 232.805 mL\n\nV/T = 232.805 / 280.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 280 = 0.0035714 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 232.805 × 360 / 280 = 299.321 mL\n\nReleased target: 299.321 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "232.80 mL",
+        "299.32 mL",
+        "0.8314 mL/K",
+        "16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 180,
+      "targetK": 360
+    }
+  },
+  {
+    "name": "cooling",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 360,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 360.000 K = 86.850 °C\n\nV = 299.321 mL\n\nV/T = 299.321 / 360.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 360 = 0.0027778 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 299.321 × 280 / 360 = 232.805 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "299.32 mL",
+        "232.80 mL",
+        "0.8314 mL/K",
+        "-16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 0,
+      "targetK": 280
+    }
+  },
+  {
+    "name": "cooling",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333331 L307.5 171 L323.3333333333333 174.66666666666669 L339.1666666666667 178.33333333333334 L355 182.00000000000003",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.50000000000003 L291.6666666666667 170.99999999999997 L307.5 176.5 L323.3333333333333 182.00000000000003 L339.1666666666667 187.5 L355 193",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666669 L291.6666666666667 178.33333333333331 L307.5 187.5 L323.3333333333333 196.66666666666669 L339.1666666666667 205.83333333333331 L355 215",
+          "series": "heat"
+        }
+      ],
+      "initialK": 360,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 320.000 K = 46.850 °C\n\nV = 266.063 mL\n\nV/T = 266.063 / 320.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (-3.32579e-5) = -3.326 J\n\nΔU = 0.01 × 12.472 × (-40.000) = -4.989 J\n\nQ into = 0.01 × 20.786 × (-40.000) = -8.314 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 360 = 0.0027778 K⁻¹\n\nFinite-change quotient: 0.0027778 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 299.321 × 280 / 360 = 232.805 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "299.32 mL",
+        "232.80 mL",
+        "0.8314 mL/K",
+        "-16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 90,
+      "targetK": 280
+    }
+  },
+  {
+    "name": "cooling",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333331 L307.5 171 L323.3333333333333 174.66666666666669 L339.1666666666667 178.33333333333334 L355 182.00000000000003 L370.8333333333333 185.66666666666669 L386.6666666666667 189.33333333333334 L402.5 193.00000000000003 L418.3333333333333 196.66666666666669 L434.1666666666667 200.33333333333334 L450 204",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.50000000000003 L291.6666666666667 170.99999999999997 L307.5 176.5 L323.3333333333333 182.00000000000003 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215.00000000000003 L434.1666666666667 220.5 L450 226",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666669 L291.6666666666667 178.33333333333331 L307.5 187.5 L323.3333333333333 196.66666666666669 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.1666666666667 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.6666666666667 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "heat"
+        }
+      ],
+      "initialK": 360,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 280.000 K = 6.850 °C\n\nV = 232.805 mL\n\nV/T = 232.805 / 280.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (-6.65157e-5) = -6.652 J\n\nΔU = 0.01 × 12.472 × (-80.000) = -9.977 J\n\nQ into = 0.01 × 20.786 × (-80.000) = -16.629 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 360 = 0.0027778 K⁻¹\n\nFinite-change quotient: 0.0027778 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 299.321 × 280 / 360 = 232.805 mL\n\nReleased target: 232.805 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "299.32 mL",
+        "232.80 mL",
+        "0.8314 mL/K",
+        "-16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 120,
+      "targetK": 280
+    }
+  },
+  {
+    "name": "cooling",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333331 L307.5 171 L323.3333333333333 174.66666666666669 L339.1666666666667 178.33333333333334 L355 182.00000000000003 L370.8333333333333 185.66666666666669 L386.6666666666667 189.33333333333334 L402.5 193.00000000000003 L418.3333333333333 196.66666666666669 L434.1666666666667 200.33333333333334 L450 204 L465.83333333333337 200.33333333333334 L481.66666666666663 196.66666666666669 L497.5 193.00000000000003 L513.3333333333334 189.33333333333334 L529.1666666666666 185.66666666666666 L545 182.00000000000003",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.50000000000003 L291.6666666666667 170.99999999999997 L307.5 176.5 L323.3333333333333 182.00000000000003 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215.00000000000003 L434.1666666666667 220.5 L450 226 L465.83333333333337 220.5 L481.66666666666663 215.00000000000003 L497.5 209.5 L513.3333333333334 204.00000000000003 L529.1666666666666 198.49999999999997 L545 193",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666669 L291.6666666666667 178.33333333333331 L307.5 187.5 L323.3333333333333 196.66666666666669 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.1666666666667 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.6666666666667 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.6666666666667 L497.5 242.5 L513.3333333333334 233.33333333333337 L529.1666666666666 224.16666666666663 L545 215",
+          "series": "heat"
+        }
+      ],
+      "initialK": 360,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 320.000 K = 46.850 °C\n\nV = 266.063 mL\n\nV/T = 266.063 / 320.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (-3.32579e-5) = -3.326 J\n\nΔU = 0.01 × 12.472 × (-40.000) = -4.989 J\n\nQ into = 0.01 × 20.786 × (-40.000) = -8.314 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 360 = 0.0027778 K⁻¹\n\nFinite-change quotient: 0.0027778 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 299.321 × 280 / 360 = 232.805 mL\n\nReleased target: 232.805 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "299.32 mL",
+        "232.80 mL",
+        "0.8314 mL/K",
+        "-16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 150,
+      "targetK": 280
+    }
+  },
+  {
+    "name": "cooling",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333331 L307.5 171 L323.3333333333333 174.66666666666669 L339.1666666666667 178.33333333333334 L355 182.00000000000003 L370.8333333333333 185.66666666666669 L386.6666666666667 189.33333333333334 L402.5 193.00000000000003 L418.3333333333333 196.66666666666669 L434.1666666666667 200.33333333333334 L450 204 L465.83333333333337 200.33333333333334 L481.66666666666663 196.66666666666669 L497.5 193.00000000000003 L513.3333333333334 189.33333333333334 L529.1666666666666 185.66666666666666 L545 182.00000000000003 L560.8333333333334 178.33333333333334 L576.6666666666666 174.66666666666669 L592.5 171 L608.3333333333334 167.33333333333331 L624.1666666666666 163.66666666666669 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.50000000000003 L291.6666666666667 170.99999999999997 L307.5 176.5 L323.3333333333333 182.00000000000003 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215.00000000000003 L434.1666666666667 220.5 L450 226 L465.83333333333337 220.5 L481.66666666666663 215.00000000000003 L497.5 209.5 L513.3333333333334 204.00000000000003 L529.1666666666666 198.49999999999997 L545 193 L560.8333333333334 187.5 L576.6666666666666 182.00000000000003 L592.5 176.5 L608.3333333333334 170.99999999999997 L624.1666666666666 165.50000000000003 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666669 L291.6666666666667 178.33333333333331 L307.5 187.5 L323.3333333333333 196.66666666666669 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.1666666666667 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.6666666666667 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.6666666666667 L497.5 242.5 L513.3333333333334 233.33333333333337 L529.1666666666666 224.16666666666663 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666669 L592.5 187.5 L608.3333333333334 178.33333333333331 L624.1666666666666 169.16666666666669 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 360,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 360.000 K = 86.850 °C\n\nV = 299.321 mL\n\nV/T = 299.321 / 360.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 360 = 0.0027778 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 299.321 × 280 / 360 = 232.805 mL\n\nReleased target: 232.805 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "299.32 mL",
+        "232.80 mL",
+        "0.8314 mL/K",
+        "-16.629 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 180,
+      "targetK": 280
+    }
+  },
+  {
+    "name": "control",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 300,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 300 = 0.0033333 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 249.434 × 300 / 300 = 249.434 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "249.43 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "0.000 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 0,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 300,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 300 = 0.0033333 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 249.434 × 300 / 300 = 249.434 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "249.43 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "0.000 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 90,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 300,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 300 = 0.0033333 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 249.434 × 300 / 300 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "249.43 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "0.000 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 120,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 300,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 300 = 0.0033333 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 249.434 × 300 / 300 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "249.43 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "0.000 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 150,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "control",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160 L560.8333333333334 160 L576.6666666666666 160 L592.5 160 L608.3333333333334 160 L624.1666666666666 160 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160 L560.8333333333334 160 L576.6666666666666 160 L592.5 160 L608.3333333333334 160 L624.1666666666666 160 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 160 L291.6666666666667 160 L307.5 160 L323.3333333333333 160 L339.1666666666667 160 L355 160 L370.8333333333333 160 L386.6666666666667 160 L402.5 160 L418.3333333333333 160 L434.1666666666667 160 L450 160 L465.83333333333337 160 L481.66666666666663 160 L497.5 160 L513.3333333333334 160 L529.1666666666666 160 L545 160 L560.8333333333334 160 L576.6666666666666 160 L592.5 160 L608.3333333333334 160 L624.1666666666666 160 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 300,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 300 = 0.0033333 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 249.434 × 300 / 300 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "249.43 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "0.000 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 180,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "zeroC",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 273.15,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 273.150 K = 0.000 °C\n\nV = 227.110 mL\n\nV/T = 227.110 / 273.150 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 273.15 = 0.0036610 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 227.110 × 300 / 273.15 = 249.434 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "227.11 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "5.581 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 0,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "zeroC",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333326 L291.6666666666667 152.6666666666666 L307.5 149 L323.3333333333333 145.33333333333337 L339.1666666666667 141.6666666666666 L355 137.99999999999994",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 148.99999999999994 L307.5 143.50000000000006 L323.3333333333333 138.00000000000006 L339.1666666666667 132.50000000000003 L355 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.8333333333333 L291.6666666666667 141.6666666666666 L307.5 132.5000000000001 L323.3333333333333 123.3333333333334 L339.1666666666667 114.16666666666671 L355 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 273.15,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 286.575 K = 13.425 °C\n\nV = 238.272 mL\n\nV/T = 238.272 / 286.575 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (1.11622e-5) = 1.116 J\n\nΔU = 0.01 × 12.472 × (13.425) = 1.674 J\n\nQ into = 0.01 × 20.786 × (13.425) = 2.791 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 273.15 = 0.0036610 K⁻¹\n\nFinite-change quotient: 0.0036610 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 227.110 × 300 / 273.15 = 249.434 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "227.11 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "5.581 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 90,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "zeroC",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333326 L291.6666666666667 152.6666666666666 L307.5 149 L323.3333333333333 145.33333333333337 L339.1666666666667 141.6666666666666 L355 137.99999999999994 L370.8333333333333 134.33333333333331 L386.6666666666667 130.66666666666654 L402.5 126.9999999999999 L418.3333333333333 123.33333333333331 L434.1666666666667 119.6666666666666 L450 116.00000000000003",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 148.99999999999994 L307.5 143.50000000000006 L323.3333333333333 138.00000000000006 L339.1666666666667 132.50000000000003 L355 127 L370.8333333333333 121.49999999999997 L386.6666666666667 115.99999999999994 L402.5 110.49999999999993 L418.3333333333333 105.00000000000004 L434.1666666666667 99.50000000000003 L450 94",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.8333333333333 L291.6666666666667 141.6666666666666 L307.5 132.5000000000001 L323.3333333333333 123.3333333333334 L339.1666666666667 114.16666666666671 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.66666666666659 L402.5 77.49999999999987 L418.3333333333333 68.33333333333341 L434.1666666666667 59.166666666666714 L450 50",
+          "series": "heat"
+        }
+      ],
+      "initialK": 273.15,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 300.000 K = 26.850 °C\n\nV = 249.434 mL\n\nV/T = 249.434 / 300.000 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (2.23243e-5) = 2.232 J\n\nΔU = 0.01 × 12.472 × (26.850) = 3.349 J\n\nQ into = 0.01 × 20.786 × (26.850) = 5.581 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 273.15 = 0.0036610 K⁻¹\n\nFinite-change quotient: 0.0036610 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 227.110 × 300 / 273.15 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "227.11 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "5.581 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 120,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "zeroC",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333326 L291.6666666666667 152.6666666666666 L307.5 149 L323.3333333333333 145.33333333333337 L339.1666666666667 141.6666666666666 L355 137.99999999999994 L370.8333333333333 134.33333333333331 L386.6666666666667 130.66666666666654 L402.5 126.9999999999999 L418.3333333333333 123.33333333333331 L434.1666666666667 119.6666666666666 L450 116.00000000000003 L465.83333333333337 119.6666666666666 L481.66666666666663 123.33333333333331 L497.5 126.9999999999999 L513.3333333333334 130.66666666666654 L529.1666666666666 134.33333333333331 L545 137.99999999999994",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 148.99999999999994 L307.5 143.50000000000006 L323.3333333333333 138.00000000000006 L339.1666666666667 132.50000000000003 L355 127 L370.8333333333333 121.49999999999997 L386.6666666666667 115.99999999999994 L402.5 110.49999999999993 L418.3333333333333 105.00000000000004 L434.1666666666667 99.50000000000003 L450 94 L465.83333333333337 99.50000000000003 L481.66666666666663 105.00000000000004 L497.5 110.49999999999993 L513.3333333333334 115.99999999999994 L529.1666666666666 121.49999999999997 L545 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.8333333333333 L291.6666666666667 141.6666666666666 L307.5 132.5000000000001 L323.3333333333333 123.3333333333334 L339.1666666666667 114.16666666666671 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.66666666666659 L402.5 77.49999999999987 L418.3333333333333 68.33333333333341 L434.1666666666667 59.166666666666714 L450 50 L465.83333333333337 59.166666666666714 L481.66666666666663 68.33333333333341 L497.5 77.49999999999987 L513.3333333333334 86.66666666666659 L529.1666666666666 95.83333333333329 L545 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 273.15,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 286.575 K = 13.425 °C\n\nV = 238.272 mL\n\nV/T = 238.272 / 286.575 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (1.11622e-5) = 1.116 J\n\nΔU = 0.01 × 12.472 × (13.425) = 1.674 J\n\nQ into = 0.01 × 20.786 × (13.425) = 2.791 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 273.15 = 0.0036610 K⁻¹\n\nFinite-change quotient: 0.0036610 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 227.110 × 300 / 273.15 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "227.11 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "5.581 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 150,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "zeroC",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333326 L291.6666666666667 152.6666666666666 L307.5 149 L323.3333333333333 145.33333333333337 L339.1666666666667 141.6666666666666 L355 137.99999999999994 L370.8333333333333 134.33333333333331 L386.6666666666667 130.66666666666654 L402.5 126.9999999999999 L418.3333333333333 123.33333333333331 L434.1666666666667 119.6666666666666 L450 116.00000000000003 L465.83333333333337 119.6666666666666 L481.66666666666663 123.33333333333331 L497.5 126.9999999999999 L513.3333333333334 130.66666666666654 L529.1666666666666 134.33333333333331 L545 137.99999999999994 L560.8333333333334 141.6666666666666 L576.6666666666666 145.33333333333337 L592.5 149 L608.3333333333334 152.6666666666666 L624.1666666666666 156.33333333333326 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.49999999999997 L291.6666666666667 148.99999999999994 L307.5 143.50000000000006 L323.3333333333333 138.00000000000006 L339.1666666666667 132.50000000000003 L355 127 L370.8333333333333 121.49999999999997 L386.6666666666667 115.99999999999994 L402.5 110.49999999999993 L418.3333333333333 105.00000000000004 L434.1666666666667 99.50000000000003 L450 94 L465.83333333333337 99.50000000000003 L481.66666666666663 105.00000000000004 L497.5 110.49999999999993 L513.3333333333334 115.99999999999994 L529.1666666666666 121.49999999999997 L545 127 L560.8333333333334 132.50000000000003 L576.6666666666666 138.00000000000006 L592.5 143.50000000000006 L608.3333333333334 148.99999999999994 L624.1666666666666 154.49999999999997 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.8333333333333 L291.6666666666667 141.6666666666666 L307.5 132.5000000000001 L323.3333333333333 123.3333333333334 L339.1666666666667 114.16666666666671 L355 105 L370.8333333333333 95.83333333333329 L386.6666666666667 86.66666666666659 L402.5 77.49999999999987 L418.3333333333333 68.33333333333341 L434.1666666666667 59.166666666666714 L450 50 L465.83333333333337 59.166666666666714 L481.66666666666663 68.33333333333341 L497.5 77.49999999999987 L513.3333333333334 86.66666666666659 L529.1666666666666 95.83333333333329 L545 105 L560.8333333333334 114.16666666666671 L576.6666666666666 123.3333333333334 L592.5 132.5000000000001 L608.3333333333334 141.6666666666666 L624.1666666666666 150.8333333333333 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 273.15,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 273.150 K = 0.000 °C\n\nV = 227.110 mL\n\nV/T = 227.110 / 273.150 = 0.8314 mL/K\n\nFixed slope = 0.8314 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 100.000 kPa\n\nGauge pressure -1.325 kPa\n\nGas up 400.000 N\n\nAmbient down 405.300 N\n\nController down -5.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 100000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 273.15 = 0.0036610 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 227.110 × 300 / 273.15 = 249.434 mL\n\nReleased target: 249.434 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "227.11 mL",
+        "249.43 mL",
+        "0.8314 mL/K",
+        "5.581 J"
+      ],
+      "pressureKPa": 100,
+      "seconds": 180,
+      "targetK": 300
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 0,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 250,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 250.000 K = -23.150 °C\n\nV = 277.149 mL\n\nV/T = 277.149 / 250.000 = 1.1086 mL/K\n\nFixed slope = 1.1086 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 75.000 kPa\n\nGauge pressure -26.325 kPa\n\nGas up 300.000 N\n\nAmbient down 405.300 N\n\nController down -105.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 75000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 250 = 0.0040000 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 277.149 × 400 / 250 = 443.438 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "277.15 mL",
+        "443.44 mL",
+        "1.1086 mL/K",
+        "31.179 J"
+      ],
+      "pressureKPa": 75,
+      "seconds": 0,
+      "targetK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 90,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666666 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.5 L291.6666666666667 149 L307.5 143.5 L323.3333333333333 138 L339.1666666666667 132.5 L355 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666667 L355 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 250,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 325.000 K = 51.850 °C\n\nV = 360.293 mL\n\nV/T = 360.293 / 325.000 = 1.1086 mL/K\n\nFixed slope = 1.1086 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 75.000 kPa\n\nGauge pressure -26.325 kPa\n\nGas up 300.000 N\n\nAmbient down 405.300 N\n\nController down -105.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 75000.000 × (8.31446e-5) = 6.236 J\n\nΔU = 0.01 × 12.472 × (75.000) = 9.354 J\n\nQ into = 0.01 × 20.786 × (75.000) = 15.590 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 250 = 0.0040000 K⁻¹\n\nFinite-change quotient: 0.0040000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 277.149 × 400 / 250 = 443.438 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "277.15 mL",
+        "443.44 mL",
+        "1.1086 mL/K",
+        "31.179 J"
+      ],
+      "pressureKPa": 75,
+      "seconds": 90,
+      "targetK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 120,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666666 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333334 L434.1666666666667 119.66666666666669 L450 116",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.5 L291.6666666666667 149 L307.5 143.5 L323.3333333333333 138 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.5 L386.6666666666667 116 L402.5 110.5 L418.3333333333333 105 L434.1666666666667 99.5 L450 94",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666667 L355 105 L370.8333333333333 95.83333333333334 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333334 L434.1666666666667 59.16666666666667 L450 50",
+          "series": "heat"
+        }
+      ],
+      "initialK": 250,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 400.000 K = 126.850 °C\n\nV = 443.438 mL\n\nV/T = 443.438 / 400.000 = 1.1086 mL/K\n\nFixed slope = 1.1086 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 75.000 kPa\n\nGauge pressure -26.325 kPa\n\nGas up 300.000 N\n\nAmbient down 405.300 N\n\nController down -105.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 75000.000 × (1.66289e-4) = 12.472 J\n\nΔU = 0.01 × 12.472 × (150.000) = 18.708 J\n\nQ into = 0.01 × 20.786 × (150.000) = 31.179 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 250 = 0.0040000 K⁻¹\n\nFinite-change quotient: 0.0040000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 277.149 × 400 / 250 = 443.438 mL\n\nReleased target: 443.438 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "277.15 mL",
+        "443.44 mL",
+        "1.1086 mL/K",
+        "31.179 J"
+      ],
+      "pressureKPa": 75,
+      "seconds": 120,
+      "targetK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 150,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666666 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333334 L434.1666666666667 119.66666666666669 L450 116 L465.83333333333337 119.66666666666669 L481.66666666666663 123.33333333333334 L497.5 127 L513.3333333333334 130.66666666666669 L529.1666666666666 134.33333333333334 L545 138",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.5 L291.6666666666667 149 L307.5 143.5 L323.3333333333333 138 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.5 L386.6666666666667 116 L402.5 110.5 L418.3333333333333 105 L434.1666666666667 99.5 L450 94 L465.83333333333337 99.5 L481.66666666666663 105 L497.5 110.5 L513.3333333333334 116 L529.1666666666666 121.5 L545 127",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666667 L355 105 L370.8333333333333 95.83333333333334 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333334 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333334 L497.5 77.5 L513.3333333333334 86.66666666666667 L529.1666666666666 95.83333333333334 L545 105",
+          "series": "heat"
+        }
+      ],
+      "initialK": 250,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 325.000 K = 51.850 °C\n\nV = 360.293 mL\n\nV/T = 360.293 / 325.000 = 1.1086 mL/K\n\nFixed slope = 1.1086 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 75.000 kPa\n\nGauge pressure -26.325 kPa\n\nGas up 300.000 N\n\nAmbient down 405.300 N\n\nController down -105.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 75000.000 × (8.31446e-5) = 6.236 J\n\nΔU = 0.01 × 12.472 × (75.000) = 9.354 J\n\nQ into = 0.01 × 20.786 × (75.000) = 15.590 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 250 = 0.0040000 K⁻¹\n\nFinite-change quotient: 0.0040000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 277.149 × 400 / 250 = 443.438 mL\n\nReleased target: 443.438 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "277.15 mL",
+        "443.44 mL",
+        "1.1086 mL/K",
+        "31.179 J"
+      ],
+      "pressureKPa": 75,
+      "seconds": 150,
+      "targetK": 400
+    }
+  },
+  {
+    "name": "maximum",
+    "t": 180,
+    "view": {
+      "amountMol": 0.01,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 156.33333333333334 L291.6666666666667 152.66666666666666 L307.5 149.00000000000003 L323.3333333333333 145.33333333333334 L339.1666666666667 141.66666666666669 L355 138 L370.8333333333333 134.33333333333334 L386.6666666666667 130.66666666666669 L402.5 127 L418.3333333333333 123.33333333333334 L434.1666666666667 119.66666666666669 L450 116 L465.83333333333337 119.66666666666669 L481.66666666666663 123.33333333333334 L497.5 127 L513.3333333333334 130.66666666666669 L529.1666666666666 134.33333333333334 L545 138 L560.8333333333334 141.66666666666669 L576.6666666666666 145.33333333333334 L592.5 149.00000000000003 L608.3333333333334 152.66666666666666 L624.1666666666666 156.33333333333334 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 154.5 L291.6666666666667 149 L307.5 143.5 L323.3333333333333 138 L339.1666666666667 132.5 L355 127 L370.8333333333333 121.5 L386.6666666666667 116 L402.5 110.5 L418.3333333333333 105 L434.1666666666667 99.5 L450 94 L465.83333333333337 99.5 L481.66666666666663 105 L497.5 110.5 L513.3333333333334 116 L529.1666666666666 121.5 L545 127 L560.8333333333334 132.5 L576.6666666666666 138 L592.5 143.5 L608.3333333333334 149 L624.1666666666666 154.5 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 150.83333333333334 L291.6666666666667 141.66666666666666 L307.5 132.5 L323.3333333333333 123.33333333333334 L339.1666666666667 114.16666666666667 L355 105 L370.8333333333333 95.83333333333334 L386.6666666666667 86.66666666666667 L402.5 77.5 L418.3333333333333 68.33333333333334 L434.1666666666667 59.16666666666667 L450 50 L465.83333333333337 59.16666666666667 L481.66666666666663 68.33333333333334 L497.5 77.5 L513.3333333333334 86.66666666666667 L529.1666666666666 95.83333333333334 L545 105 L560.8333333333334 114.16666666666667 L576.6666666666666 123.33333333333334 L592.5 132.5 L608.3333333333334 141.66666666666666 L624.1666666666666 150.83333333333334 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 250,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 250.000 K = -23.150 °C\n\nV = 277.149 mL\n\nV/T = 277.149 / 250.000 = 1.1086 mL/K\n\nFixed slope = 1.1086 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 75.000 kPa\n\nGauge pressure -26.325 kPa\n\nGas up 300.000 N\n\nAmbient down 405.300 N\n\nController down -105.300 N\n\nNegative down means an upward pull. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 75000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.01 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.01 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 250 = 0.0040000 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 277.149 × 400 / 250 = 443.438 mL\n\nReleased target: 443.438 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "277.15 mL",
+        "443.44 mL",
+        "1.1086 mL/K",
+        "31.179 J"
+      ],
+      "pressureKPa": 75,
+      "seconds": 180,
+      "targetK": 400
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 0,
+    "view": {
+      "amountMol": 0.005,
+      "graph": [
+        {
+          "path": "M70 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 400,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 400.000 K = 126.850 °C\n\nV = 110.860 mL\n\nV/T = 110.860 / 400.000 = 0.2771 mL/K\n\nFixed slope = 0.2771 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 150.000 kPa\n\nGauge pressure 48.675 kPa\n\nGas up 600.000 N\n\nAmbient down 405.300 N\n\nController down 194.700 N\n\nPositive down means a downward push. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 150000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.005 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.005 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 400 = 0.0025000 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 110.860 × 250 / 400 = 69.287 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "110.86 mL",
+        "69.29 mL",
+        "0.2771 mL/K",
+        "-15.590 J"
+      ],
+      "pressureKPa": 150,
+      "seconds": 0,
+      "targetK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 90,
+    "view": {
+      "amountMol": 0.005,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333334 L307.5 171 L323.3333333333333 174.66666666666666 L339.1666666666667 178.33333333333331 L355 182",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.5 L291.6666666666667 171 L307.5 176.5 L323.3333333333333 182 L339.1666666666667 187.5 L355 193",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215",
+          "series": "heat"
+        }
+      ],
+      "initialK": 400,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 325.000 K = 51.850 °C\n\nV = 90.073 mL\n\nV/T = 90.073 / 325.000 = 0.2771 mL/K\n\nFixed slope = 0.2771 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 150.000 kPa\n\nGauge pressure 48.675 kPa\n\nGas up 600.000 N\n\nAmbient down 405.300 N\n\nController down 194.700 N\n\nPositive down means a downward push. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 150000.000 × (-2.07862e-5) = -3.118 J\n\nΔU = 0.005 × 12.472 × (-75.000) = -4.677 J\n\nQ into = 0.005 × 20.786 × (-75.000) = -7.795 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 400 = 0.0025000 K⁻¹\n\nFinite-change quotient: 0.0025000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 110.860 × 250 / 400 = 69.287 mL\n\nReleased target: Pending forward change\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "110.86 mL",
+        "69.29 mL",
+        "0.2771 mL/K",
+        "-15.590 J"
+      ],
+      "pressureKPa": 150,
+      "seconds": 90,
+      "targetK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 120,
+    "view": {
+      "amountMol": 0.005,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333334 L307.5 171 L323.3333333333333 174.66666666666666 L339.1666666666667 178.33333333333331 L355 182 L370.8333333333333 185.66666666666666 L386.6666666666667 189.33333333333334 L402.5 193 L418.3333333333333 196.66666666666666 L434.1666666666667 200.33333333333331 L450 204",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.5 L291.6666666666667 171 L307.5 176.5 L323.3333333333333 182 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215 L434.1666666666667 220.5 L450 226",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666666 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666666 L434.1666666666667 260.8333333333333 L450 270",
+          "series": "heat"
+        }
+      ],
+      "initialK": 400,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 250.000 K = -23.150 °C\n\nV = 69.287 mL\n\nV/T = 69.287 / 250.000 = 0.2771 mL/K\n\nFixed slope = 0.2771 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 150.000 kPa\n\nGauge pressure 48.675 kPa\n\nGas up 600.000 N\n\nAmbient down 405.300 N\n\nController down 194.700 N\n\nPositive down means a downward push. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 150000.000 × (-4.15723e-5) = -6.236 J\n\nΔU = 0.005 × 12.472 × (-150.000) = -9.354 J\n\nQ into = 0.005 × 20.786 × (-150.000) = -15.590 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 400 = 0.0025000 K⁻¹\n\nFinite-change quotient: 0.0025000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 110.860 × 250 / 400 = 69.287 mL\n\nReleased target: 69.287 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "110.86 mL",
+        "69.29 mL",
+        "0.2771 mL/K",
+        "-15.590 J"
+      ],
+      "pressureKPa": 150,
+      "seconds": 120,
+      "targetK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 150,
+    "view": {
+      "amountMol": 0.005,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333334 L307.5 171 L323.3333333333333 174.66666666666666 L339.1666666666667 178.33333333333331 L355 182 L370.8333333333333 185.66666666666666 L386.6666666666667 189.33333333333334 L402.5 193 L418.3333333333333 196.66666666666666 L434.1666666666667 200.33333333333331 L450 204 L465.83333333333337 200.33333333333331 L481.66666666666663 196.66666666666666 L497.5 193 L513.3333333333334 189.33333333333334 L529.1666666666666 185.66666666666666 L545 182",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.5 L291.6666666666667 171 L307.5 176.5 L323.3333333333333 182 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215 L434.1666666666667 220.5 L450 226 L465.83333333333337 220.5 L481.66666666666663 215 L497.5 209.5 L513.3333333333334 204 L529.1666666666666 198.5 L545 193",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666666 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666666 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666666 L497.5 242.5 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666666 L545 215",
+          "series": "heat"
+        }
+      ],
+      "initialK": 400,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 325.000 K = 51.850 °C\n\nV = 90.073 mL\n\nV/T = 90.073 / 325.000 = 0.2771 mL/K\n\nFixed slope = 0.2771 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 150.000 kPa\n\nGauge pressure 48.675 kPa\n\nGas up 600.000 N\n\nAmbient down 405.300 N\n\nController down 194.700 N\n\nPositive down means a downward push. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 150000.000 × (-2.07862e-5) = -3.118 J\n\nΔU = 0.005 × 12.472 × (-75.000) = -4.677 J\n\nQ into = 0.005 × 20.786 × (-75.000) = -7.795 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 400 = 0.0025000 K⁻¹\n\nFinite-change quotient: 0.0025000 K⁻¹\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 110.860 × 250 / 400 = 69.287 mL\n\nReleased target: 69.287 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: Pending return\n\nReleased cycle heat: Pending return\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "110.86 mL",
+        "69.29 mL",
+        "0.2771 mL/K",
+        "-15.590 J"
+      ],
+      "pressureKPa": 150,
+      "seconds": 150,
+      "targetK": 250
+    }
+  },
+  {
+    "name": "minimum",
+    "t": 180,
+    "view": {
+      "amountMol": 0.005,
+      "graph": [
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 163.66666666666669 L291.6666666666667 167.33333333333334 L307.5 171 L323.3333333333333 174.66666666666666 L339.1666666666667 178.33333333333331 L355 182 L370.8333333333333 185.66666666666666 L386.6666666666667 189.33333333333334 L402.5 193 L418.3333333333333 196.66666666666666 L434.1666666666667 200.33333333333331 L450 204 L465.83333333333337 200.33333333333331 L481.66666666666663 196.66666666666666 L497.5 193 L513.3333333333334 189.33333333333334 L529.1666666666666 185.66666666666666 L545 182 L560.8333333333334 178.33333333333331 L576.6666666666666 174.66666666666666 L592.5 171 L608.3333333333334 167.33333333333334 L624.1666666666666 163.66666666666669 L640 160",
+          "series": "work"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 165.5 L291.6666666666667 171 L307.5 176.5 L323.3333333333333 182 L339.1666666666667 187.5 L355 193 L370.8333333333333 198.5 L386.6666666666667 204 L402.5 209.5 L418.3333333333333 215 L434.1666666666667 220.5 L450 226 L465.83333333333337 220.5 L481.66666666666663 215 L497.5 209.5 L513.3333333333334 204 L529.1666666666666 198.5 L545 193 L560.8333333333334 187.5 L576.6666666666666 182 L592.5 176.5 L608.3333333333334 171 L624.1666666666666 165.5 L640 160",
+          "series": "internal"
+        },
+        {
+          "path": "M70 160 L85.83333333333333 160 L101.66666666666666 160 L117.5 160 L133.33333333333331 160 L149.16666666666669 160 L165 160 L180.83333333333334 160 L196.66666666666666 160 L212.5 160 L228.33333333333334 160 L244.16666666666666 160 L260 160 L275.8333333333333 169.16666666666666 L291.6666666666667 178.33333333333334 L307.5 187.5 L323.3333333333333 196.66666666666666 L339.1666666666667 205.83333333333331 L355 215 L370.8333333333333 224.16666666666666 L386.6666666666667 233.33333333333331 L402.5 242.5 L418.3333333333333 251.66666666666666 L434.1666666666667 260.8333333333333 L450 270 L465.83333333333337 260.8333333333333 L481.66666666666663 251.66666666666666 L497.5 242.5 L513.3333333333334 233.33333333333331 L529.1666666666666 224.16666666666666 L545 215 L560.8333333333334 205.83333333333331 L576.6666666666666 196.66666666666666 L592.5 187.5 L608.3333333333334 178.33333333333334 L624.1666666666666 169.16666666666666 L640 160",
+          "series": "heat"
+        }
+      ],
+      "initialK": 400,
+      "panels": [
+        "Use kelvin in the ratio\n\nT = 400.000 K = 126.850 °C\n\nV = 110.860 mL\n\nV/T = 110.860 / 400.000 = 0.2771 mL/K\n\nFixed slope = 0.2771 mL/K\n\nCelsius ratios are invalid. Zero Celsius means 273.15 K, not zero volume.",
+        "Pressure and forces stay fixed\n\nAbsolute pressure 150.000 kPa\n\nGauge pressure 48.675 kPa\n\nGas up 600.000 N\n\nAmbient down 405.300 N\n\nController down 194.700 N\n\nPositive down means a downward push. The ideal controller holds pressure, not volume, fixed.",
+        "Heat changes internal energy and does work\n\nW by = 150000.000 × (0.00000e+0) = 0.000 J\n\nΔU = 0.005 × 12.472 × (0.000) = 0.000 J\n\nQ into = 0.005 × 20.786 × (0.000) = 0.000 J\n\nΔU = Q into − W by\n\nOptional monatomic ideal-gas extension: Cv = 3R/2, Cp = 5R/2. Internal energy changes with temperature.",
+        "Expansion coefficient\n\nAnalytic α₀ = 1 / 400 = 0.0025000 K⁻¹\n\nFinite-change quotient: Not applicable: ΔT = 0\n\nA zero-change quotient is 0/0; the analytic coefficient remains defined.",
+        "Predicted target\n\nV target = 110.860 × 250 / 400 = 69.287 mL\n\nReleased target: 69.287 mL\n\nPrediction and released evidence remain distinct until 120 teaching seconds.",
+        "Retraced return\n\nReleased cycle work: 0 J\n\nReleased cycle heat: 0 J\n\nHeating and cooling reverse the energy changes. Both strokes follow the same constant-pressure path."
+      ],
+      "predictions": [
+        "110.86 mL",
+        "69.29 mL",
+        "0.2771 mL/K",
+        "-15.590 J"
+      ],
+      "pressureKPa": 150,
+      "seconds": 180,
+      "targetK": 250
+    }
+  }
+]

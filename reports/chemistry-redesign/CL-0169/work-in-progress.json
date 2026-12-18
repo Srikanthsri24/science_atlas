@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "verifiedTotal": 169,
+  "remaining": 101,
+  "batch007Verified": 18,
+  "nextPush": 176,
+  "readEntireSources": [
+    "src/lib/chemistry/electrodeTracking.ts",
+    "src/lib/chemistry/electrodeTrackingGeometry.ts",
+    "src/lib/chemistry/electrodeTrackingRecord.ts",
+    "src/components/chemistry/ElectrodeTrackingLab.tsx",
+    "src/components/chemistry/ElectrodeTrackingViewer.tsx",
+    "src/components/chemistry/electrodeTracking.css",
+    "src/components/chemistry/MolarBasisTag.tsx"
+  ],
+  "findings": [
+    "Configured electrode role must remain separate from retained gas history after polarity reversal.",
+    "Both gases are colourless. Composition bars are keys, not separated gas layers.",
+    "External electron direction switches but liquid current is ionic; no free electrons drawn through solution.",
+    "Faradaic charge controls product amounts; dry-reference ideal pistons250mL each. No voltage/kinetics/energy solver.",
+    "Zero gas has valid0mL and undefined composition; endpoint release180s."
+  ],
+  "pending": [],
+  "implementation": "ElectrodeHistoryStudio rebuilt with own viewer/presentation/camera/accounts, migrations and exam report",
+  "tests": "30 tests passed;15 new independent/scenario tests plus15 legacy tests",
+  "types": "strict passed",
+  "buildLog": "/tmp/cl169-build.log",
+  "next": "Continue CL-0170; next push176."
+}

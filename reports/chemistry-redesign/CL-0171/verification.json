@@ -1,0 +1,59 @@
+{
+  "status": "verified",
+  "reviewScope": "Internal engineering and scientific-model verification; not independent expert certification",
+  "tests": 15,
+  "additionalLegacyRegressionTests": 25,
+  "strictTypes": "passed",
+  "build": "24.29s production build; existing chunk advisory",
+  "viewerProfiles": 56,
+  "inspectionScopes": 28,
+  "notebookProfiles": 3,
+  "graphProfiles": 7,
+  "liveIonTableProfiles": 7,
+  "practical": {
+    "trials": 30,
+    "cells": 1800,
+    "workings": 930,
+    "writing": 32,
+    "visibleModelVersusActualUI": "exact",
+    "rawBrowserNodeMaximumDifference": 0,
+    "rawTolerance": "1e-12 \u00d7 max(1,absolute expected value)"
+  },
+  "legacy": {
+    "trials": 30,
+    "cells": 1800,
+    "workings": 930,
+    "writing": 32,
+    "visibleModelVersusActualUI": "exact",
+    "rawBrowserNodeMaximumDifference": 0,
+    "rawTolerance": "1e-12 \u00d7 max(1,absolute expected value)"
+  },
+  "liveAccounts": {
+    "samples": 40,
+    "panelsPerSample": 6,
+    "visibleAccounts": "exact",
+    "liveIonRows": "exact",
+    "maxGraphDifference": 0,
+    "maxGeometryDifference": 1.1368683772161603e-13
+  },
+  "independentEquilibrium": {
+    "cases": 1000,
+    "independentOracle": "Python Decimal precision96,256iterations in extent space; application solves stable remaining-ion space",
+    "maximumRelativeFreeIonError": 7.76945379269546e-15,
+    "maximumAbsoluteExtentError": 8.673617379884035e-19,
+    "tolerances": {
+      "relativeFreeIon": 1e-10,
+      "absoluteExtentMol": 1e-14
+    },
+    "scope": "Numerical consistency under the chosen ideal concentration model, not experimental accuracy or certified Ksp"
+  },
+  "playback": "240 teaching seconds unseeked1\u00d7 development3D and production2D naturally complete and paused with clean logs. Guide follows finite stockA30\u201390/stockB60\u2013180 delivery, ideal equilibrium snapshots, formation then180\u2013210redistribution. Later stock-only2Dcutaway fix leaves the default cutaway-enabled guide unchanged; final build has56retestedlayouts and bothstockcutaways verified. Final prose-spacing polish was checked on the production mobile page.",
+  "visualQA": "Finite stock vessels, controlled active valves and delivery cues, common geometric volume calibration,10mLminor graduations, stable stock standfeet/collars and contrasting receiver inspection base. Separate whiteBaSO4/yellowPbI2grain proxies scale with represented solid amount. Live reacting/spectator table retains ions in stock/free/solid compartments and six topic-specific account panels. Acquired formed/suspended/settled mass history. Native trusted orbit/wheel/exactreset and stockA/stockB/receiver picking; keyboard allthree; synchronized stock/receiver/whole closeups; actual cutaway/cue/label drawing changes with invariant accounts. Found2Dstockcutaways originally did not change their selected vessel; added explicit stock frontwalls and verified bothstock toggles on finalproduction plus56finalviewerlayouts. Both native themes, theatre fallback, record cap/running gates, graph/liveiontable/threeobservationtable keyboard scrolling, exact reload/Class10return records passed. A remounted second3Dviewer during parallelguideQA caused one CDP clicktimeout; inspected actualstate and switchedmanualcase to2D, guidecontinuedunseeked, and later3Dchecks ran solo.",
+  "scientificScope": "Original ideal uncomplexed-ion25Cmodel, stable equilibrium solver, geometry, narration and records preserved. Independent96-digitPythonDecimal/256extent-bisection1000caseoracle agrees with appremaining-ion solver (maxrelativefreeionerror7.77e\u221215;maxabsoluteextenterror8.67e\u221219mol), numerical consistency only.500stableanalytic1:1tests; congruent1:2cubic; spectatorretention; soluble/separate/missing/dilutecontrols; finite stock/receiver volumes; settling changes partition not yield; atoms/signedsolutioncharge/solute-only mass conservation;210srelease includingvalidzero; acquired0\u20132.5ghistory; shared cylinder volume calibration;readonly30recordmigration/reportescaping. Model assumes activities\u2248c/c0, excludescomplexation/kinetics/Stokessettling/morphology/grosswaterbalance.30production+30legacy each1800cells930workings32writing exactincludingraw;40livecases sixpanels/ionrows/graph exact, geometrymaxdifference1.14e\u221213px fromfloatingpoint within1e\u22129tolerance.",
+  "preservation": {
+    "legacyHashSlots": 971,
+    "preExistingStagedBlobs": 146,
+    "frozenRedesigns": "109\u2013170 unchanged",
+    "original171": "all nine unchanged"
+  }
+}

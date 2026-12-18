@@ -1,0 +1,14 @@
+{
+  "use": "Internal scientificreferenceverificationonly;no learner-facingSourcespanel",
+  "sources": [
+    {
+      "url": "https://physics.nist.gov/cuu/pdf/all.pdf",
+      "supports": "2022CODATA central alpha mass4.001506179129u, atomic mass constant1.66053906892e-27kg, epsilon0 8.8541878188e-12F/m; uncertainty not propagated"
+    },
+    {
+      "url": "https://phyweb.physics.nus.edu.sg/pc3232/restricted/docs/particle-matter-interactions/radiation-matter_01_cross-sections.html",
+      "supports": "RepulsiveCoulomb b=\u03ba/(2E*)cot(theta*/2); implementation explicitlyfixedinfinitemasstargetapproximation, not finiteCM/labtransformation"
+    }
+  ],
+  "verification": "Primarysearchvalues matchoriginalinputs; independentNewtonRK4 andconservationtests pass. Original trajectoryderivationretained;no textbookprosecopied."
+}

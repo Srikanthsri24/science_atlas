@@ -1,0 +1,7 @@
+import{blankBohrRecord,validateBohrRecord,type BohrRecord}from'../bohrEnergyRecord';
+import{bohrEnergyState,type BohrInputs}from'../bohrEnergyLevels';
+export const photonTransitionChapters=[{time:0,title:'Inspect the one-electron instrument'},{time:30,title:'Predict the signed energy difference'},{time:60,title:'Follow the incident or prepared state'},{time:90,title:'Resolve the discrete state change'},{time:120,title:'Track photon energy outside the atom'},{time:150,title:'Release the photon observation'},{time:165,title:'Substitute, reverse and compare Z²'}];
+export const photonTransitionMilestones=[0,29.9,30,60,89.9,90,120,149.9,150,180];
+export function photonTransitionInitialRecord(current:string|null,legacy:string|null):BohrRecord{for(const raw of[current,legacy])if(raw!==null)try{return validateBohrRecord(JSON.parse(raw))}catch{}return blankBohrRecord()}
+/** Acquired states only. Repeated event abscissae encode a discrete jump, never a continuous atomic transition. */
+export function photonTransitionAccounts(q:BohrInputs){const state=bohrEnergyState(q),times=[0,30,60,89.9,90,120,149.9,150,165,180].filter(t=>t<=q.seconds);if(times.at(-1)!==q.seconds)times.push(q.seconds);return{state,countResidual:state.createdCount-state.sourceCount-state.flightCount-state.detectedCount-state.absorbedCount,history:times.map(seconds=>{const s=bohrEnergyState({...q,seconds}),e=s.constants.elementaryChargeC;return{seconds,atomEV:s.atomEnergyJ/e,radiationEV:s.radiationAccountJ/e,totalEV:s.totalAccountJ/e}})}}
